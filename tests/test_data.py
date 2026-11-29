@@ -340,3 +340,33 @@ def test_site_is_up_to_date():
             rel = built.relative_to(dst)
             assert (ROOT / rel).read_text() == built.read_text(), f"{rel} is stale; run python3 docs/_build_site.py"
         assert {p.relative_to(dst) for p in (dst / "docs").rglob("*.html")} == {p.relative_to(ROOT) for p in (ROOT / "docs").rglob("*.html")}
+
+
+def test_reviewed_incipits_point_at_real_pairs():
+    """Each row of data/reviewed_incipits.csv must name a lead and one of its anonymous incipits,
+    so an override cannot silently go stale."""
+    L = leads()
+    with open(ROOT / "data" / "reviewed_incipits.csv") as f:
+        for r in csv.DictReader(f):
+            e = L.get((r["anon_id"], r["composer"]))
+            assert e, (r["anon_id"], r["composer"], "no such lead")
+            assert any(m["inc"] == r["incipit"] for m in e["incipits"]), (r["anon_id"], r["incipit"])
+            assert r["outcome"] in ("same", "different"), r
+
+
+def test_unqualified_new_matches_were_reread_blind():
+    """The main statistic counts unqualified matches not noted in RISM. Each needs at least one
+    incipit pair confirmed in a blind re-read, where the reviewer saw no names and chose among decoys."""
+    with open(ROOT / "data" / "reviewed_incipits.csv") as f:
+        blind = {(r["anon_id"], r["composer"]) for r in csv.DictReader(f) if r["outcome"] == "same" and r["review"].startswith("blind")}
+    for r, e in kept():
+        if r["verdict"] == "confirmed" and r["attribution"] == "secure" and r["prior"] == "new":
+            assert (r["anon_id"], r["composer"]) in blind, (r["anon_id"], r["composer"], "not re-read blind")
+
+
+def test_literature_rows_point_at_kept_leads():
+    kept_keys = {(r["anon_id"], r["composer"]) for r, _ in kept()}
+    with open(ROOT / "data" / "literature.csv") as f:
+        for r in csv.DictReader(f):
+            assert (r["anon_id"], r["composer"]) in kept_keys, r
+            assert len(r["citation"]) >= 40, r

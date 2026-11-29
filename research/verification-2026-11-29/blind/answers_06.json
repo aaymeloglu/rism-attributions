@@ -1,0 +1,128 @@
+[
+{"item": "T158", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 26, "reason": "F G F Eb | D F D Bb F | F Bb F D Bb | A Bb C Bb A G F Eb D C Bb A identical pitches and rhythm for all four bars given"},
+  "B": {"verdict": "different", "reason": "C major guitar: G | E E F D E C E | D G A B C D; no relation to F G F Eb | D F D Bb"},
+  "C": {"verdict": "different", "reason": "G C(q.) E | F G A; leaping melody in C, nothing like F G F Eb | D F D Bb F"},
+  "D": {"verdict": "different", "reason": "D q. then rising scale E F# G A B C# | D D F# F# A; different contour and key"}
+}},
+{"item": "T003", "candidates": {
+  "A": {"verdict": "different", "reason": "C5 q F(g) E D E F G C6 E G | C C C; anon is C6 B5 C6 G A E; diverges at note 2"},
+  "B": {"verdict": "same", "notes_agreeing": 14, "reason": "C6 B5 C6 G5 A5 E5 | F5 D5 G5 G4 C5 G4 A4 E4 identical pitches and rhythm, then continues"},
+  "C": {"verdict": "different", "reason": "vocal G major after 7 bars rest: D D | G G G B B D D; unrelated"},
+  "D": {"verdict": "different", "reason": "G B G B oscillation in G major; unrelated to C B C G A E"}
+}},
+{"item": "T034", "candidates": {
+  "A": {"verdict": "different", "reason": "D6 h. A5 q | A5 h G F# E D; slow descending line in D, not G | G (rest) G F Eb D C Bb A | Bb G"},
+  "B": {"verdict": "different", "reason": "G major chords with B A G / B C D figures; unrelated"},
+  "C": {"verdict": "same", "notes_agreeing": 11, "reason": "G | G (rest) G F Eb D C Bb A | Bb G same pitches; pickup s vs e and C e vs e. minor rhythm differences, then continues"},
+  "D": {"verdict": "different", "reason": "G F E F q F e turn figure in C; anon G F Eb is a rest-filled run into D, contour and rhythm differ"}
+}},
+{"item": "T091", "candidates": {
+  "A": {"verdict": "different", "reason": "F | Bb A G F x3 Eb D C Bb descending sixteenths; anon is F4 h then F E F G / A G A Bb turns"},
+  "B": {"verdict": "different", "reason": "A minor: A A3 A3 A C E G# | A A B B C B; unrelated"},
+  "C": {"verdict": "same", "notes_agreeing": 17, "reason": "F4 h | (G) F E F G (Bb) A G A Bb | C6 q.. D6 C6 rest F6 G6 A6 Bb6 | C7 identical; grace notes written as sixteenths"},
+  "D": {"verdict": "different", "reason": "repeated-note F F D D Eb D C Bb figures in Bb; unrelated"}
+}},
+{"item": "T081", "candidates": {
+  "A": {"verdict": "different", "reason": "D6 rest | E6 rest | D5 F# G# | A A A A repeated; unrelated to C G E B | C C C E G"},
+  "B": {"verdict": "different", "reason": "C4 q. C D E F G q. E | C5 q. D C B A G q.; dotted-quarter shape loosely similar but pitches differ from C G E B | C C C E G G#"},
+  "C": {"verdict": "same", "notes_agreeing": 11, "reason": "C5 q. G4 e E5 q. B4 e | C C C E G4 q rest G#4 | A4 q. E4 e identical, then continues"},
+  "D": {"verdict": "different", "reason": "D D (E) D C# D | A q. F# A q. F#; unrelated"}
+}},
+{"item": "T080", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 12, "reason": "C4 q C5 e. C5 s | C4 q G5 G5 | G5 E5 (rest) C5 G5 F5 D5 B4 | C5 q identical"},
+  "B": {"verdict": "different", "reason": "Bb major F rest G rest | Eb C D; unrelated"},
+  "C": {"verdict": "different", "reason": "Ab major Eb5 Eb4 Eb4~ Eb F G Ab G F; unrelated"},
+  "D": {"verdict": "different", "reason": "Bb arpeggio F | D Bb F D | Bb F D Bb; unrelated"}
+}},
+{"item": "T171", "candidates": {
+  "A": {"verdict": "different", "reason": "Eb4 q Eb e. Eb s Eb Bb Eb Bb | Eb Bb Bb Bb; repeated-note figure in Eb, not descending D C | B A G F# | E D C B"},
+  "B": {"verdict": "different", "reason": "D A B C# D E F# G rising scale | A D C#; anon is descending D C B A G F# E D C B"},
+  "C": {"verdict": "same", "notes_agreeing": 22, "reason": "D6 e. C6 s | B A G F# | E D C B | A C B A C E E D C B A G identical, then F#4; only time signature c/ vs c"},
+  "D": {"verdict": "different", "reason": "F# A F# rest F# | A A A A D; repeated notes in D major, unrelated"}
+}},
+{"item": "T118", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 17, "reason": "G5 q rest D G B G B | G D C B C B q D C B C | B q rest identical"},
+  "B": {"verdict": "different", "reason": "Bb5 | Bb rest Bb4 Bb A Bb C q | C6 C5 C Bb C D; dotted scotch figures in Bb, unrelated"},
+  "C": {"verdict": "different", "reason": "bass vocal Bb Bb | Bb Ab G F | Eb F G; unrelated"},
+  "D": {"verdict": "different", "reason": "F# rest F# E rest D | C# C# D D E F# F# F#; unrelated"}
+}},
+{"item": "T050", "candidates": {
+  "A": {"verdict": "different", "reason": "rest A4 F# rest A A B | G G G G G F# G; unrelated to E~ E C G C~ C G E | G"},
+  "B": {"verdict": "different", "reason": "tenor D B B A B | G G B C D B G; unrelated"},
+  "C": {"verdict": "different", "reason": "A4 | D C# D turns repeated in D major; unrelated"},
+  "D": {"verdict": "same", "notes_agreeing": 7, "reason": "E5 q~ E e C G C q~ C e G E | G q identical pitches and rhythm"}
+}},
+{"item": "T162", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 14, "reason": "D D (E) D C# D e. x2 | A q. F# A q. F# identical; grace written as eighth vs sixteenth grace only"},
+  "B": {"verdict": "different", "reason": "F# F# F# A G F# repeated; unrelated to D D (E) D C# D"},
+  "C": {"verdict": "different", "reason": "F major C A | (G) F F; unrelated"},
+  "D": {"verdict": "different", "reason": "F# rest A G F# F# F# E | F# ...; unrelated to D D D C# D | A F# A F#"}
+}},
+{"item": "T168", "candidates": {
+  "A": {"verdict": "different", "reason": "E5 q. B4 q. | (C) B A B C B C B B B in E minor; unrelated to A3 | D D D D E D C# D"},
+  "B": {"verdict": "same", "notes_agreeing": 23, "reason": "A3 | D q D D E D C# D | E E E E q A3 | E q E E F# E D E | F# D D identical, then D q"},
+  "C": {"verdict": "different", "reason": "A F# | D D D D D D | D F# A D; repeated notes and arpeggio, unrelated to D q D D E D C# D figure"},
+  "D": {"verdict": "different", "reason": "A F# | D x6 | D F# A D F# D; same as C, unrelated to anon"}
+}},
+{"item": "T022", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 13, "reason": "C5 h C C | E C E G | C6 rest C6 B A G G G | C6; same pitches, bar 1 C q C q vs C q. C e only rhythmic difference"},
+  "B": {"verdict": "different", "reason": "D h D q. D e (same rhythm as bar 1) but then rest and D C Bb A G F E D C run | Bb Bb Bb Bb; diverges after bar 1"},
+  "C": {"verdict": "different", "reason": "D F# A rest F# D C# | B D F#; dotted arpeggio in D, unrelated"},
+  "D": {"verdict": "different", "reason": "A h F h | C h A h | F C F A C A G F; descending F arpeggio, unrelated"}
+}},
+{"item": "T032", "candidates": {
+  "A": {"verdict": "different", "reason": "Bb h Bb Bb | Bb C D Eb dotted rise F q. B; unrelated to D6 h~ D A B A A | A A B A G F#"},
+  "B": {"verdict": "different", "reason": "C q C h C q~ repeated syncopated C | C D C D E G C E G; unrelated"},
+  "C": {"verdict": "different", "reason": "D D D D then D A B C# D E F# G scale; unrelated"},
+  "D": {"verdict": "same", "notes_agreeing": 19, "reason": "D6 h~ D A B A A | A A q. B A G F# | D D q. A B A A | A A q. identical, then continues"}
+}},
+{"item": "T030", "candidates": {
+  "A": {"verdict": "different", "reason": "F A C | F h.~ F A E | D h.; slow arpeggio in F, unrelated"},
+  "B": {"verdict": "different", "reason": "rest A Bb | A Bb C q Bb A G F | D E F; F major, contour differs from D E F# G rest D rest B | G"},
+  "C": {"verdict": "different", "reason": "Eb5 | Eb Eb4 Eb4 G | Bb3; unrelated"},
+  "D": {"verdict": "same", "notes_agreeing": 21, "reason": "D E F# G rest D rest B rest | G | A B C B A B C B (D) C B A | G G G rest identical"}
+}},
+{"item": "T163", "candidates": {
+  "A": {"verdict": "different", "reason": "A major [A5 A4] h A B C# | B A G# F# E F# E D; unrelated to C6 h C5 e. C s | C G e. C C"},
+  "B": {"verdict": "different", "reason": "G F Eb D C Bb A G A Bb C D Eb Gb G sixteenth runs; unrelated"},
+  "C": {"verdict": "different", "reason": "A E A | A G# | C E C | C B C D E F A; A minor, unrelated"},
+  "D": {"verdict": "same", "notes_agreeing": 14, "reason": "C6 h C5 e. C5 s | C5 q G4 e. C5 s C5 q | D Eb E F Ab | C4 q B3 e identical for all four bars given"}
+}},
+{"item": "T173", "candidates": {
+  "A": {"verdict": "different", "reason": "G A G | C q C D C E q E F E | G q. A; C major, unrelated to A q F E F G A | F5 F4 G A G F"},
+  "B": {"verdict": "different", "reason": "bass whole notes D C# D A A D; unrelated"},
+  "C": {"verdict": "different", "reason": "rest | C3 E4 D C B A G F | E C D E F#; descending bass line, unrelated"},
+  "D": {"verdict": "different", "reason": "F | A C C E F A F D (C) B C D; ornamented F major line, unrelated to A F E F G A"}
+}},
+{"item": "T120", "candidates": {
+  "A": {"verdict": "different", "reason": "D Eb | Eb4 e Eb q Eb Eb repeated; unrelated to F | F Bb Bb | Bb D D"},
+  "B": {"verdict": "same", "notes_agreeing": 11, "reason": "F | F Bb Bb | Bb D D | (D) C q C e Bb e C q identical (anon's content is 3/4 despite c); anon has one extra grace D before C e"},
+  "C": {"verdict": "different", "reason": "D4 q. rest | G rest F# rest B rest A rest; unrelated"},
+  "D": {"verdict": "different", "reason": "D rest F# rest D E F# G A B C# | D F# E C#; unrelated"}
+}},
+{"item": "T185", "candidates": {
+  "A": {"verdict": "different", "reason": "F Eb | D Bb F Bb2 | F D Bb; Bb arpeggio figure, unrelated to C (C) D C | E F C"},
+  "B": {"verdict": "different", "reason": "G A# B F# G E | C#; unrelated"},
+  "C": {"verdict": "different", "reason": "F G F Eb | D F D Bb F | F Bb F D Bb; unrelated to C (C) D C | E h F C | (C) Bb A"},
+  "D": {"verdict": "unsure", "reason": "Pitches Bb Bb C Bb D Eb Bb Bb Ab G match anon C (C) D C E F C (C) Bb A a step lower exactly if both grace notes are realized, but D is in 2/4 and the rhythm differs (E h vs D q, grace as full quarter, Bb e. Ab s G e vs (C) Bb q A q); text-setting could be an arrangement but the meter mismatch keeps it undecided"}
+}},
+{"item": "T052", "candidates": {
+  "A": {"verdict": "different", "reason": "D q. C# B A B | A D; D major, unrelated to E F G C C C B C D C"},
+  "B": {"verdict": "different", "reason": "C | E h C E | G h E C6; arpeggio half notes, unrelated"},
+  "C": {"verdict": "same", "notes_agreeing": 16, "reason": "E F G C C C B C D C (rest) C | C D E~ E F E same pitches; E F and B C written as 32nds vs 16ths, rest s vs e, small rhythmic copying differences"},
+  "D": {"verdict": "different", "reason": "G A G | C q C D C E q E F E | G q. A; unrelated"}
+}},
+{"item": "T041", "candidates": {
+  "A": {"verdict": "different", "reason": "baritone after rests: B q. A G F# | G F# E rest B | E E G F# B; anon is G h~ G G A B | A h~ A F# B F#; contour and rhythm differ"},
+  "B": {"verdict": "different", "reason": "tenor C rest G C C D E | E A; unrelated"},
+  "C": {"verdict": "different", "reason": "C4 h rest C C | C B C C C B C D | E F; unrelated"},
+  "D": {"verdict": "same", "notes_agreeing": 13, "reason": "G h~ G G A B | A h~ A F# B F# | G q. G G q. F# | E h~ E identical, then B E B"}
+}},
+{"item": "T006", "candidates": {
+  "A": {"verdict": "different", "reason": "C4 w | E h G h | C D E D C C C C; C major arpeggio, unrelated to (D) D5 w | (A) A4 w | F h. E"},
+  "B": {"verdict": "same", "notes_agreeing": 7, "reason": "(D4) D5 w | (A3) A4 w | F4 h. E4 q | D4 A3 rest Db4 identical for the four bars given"},
+  "C": {"verdict": "different", "reason": "Bb q. C D Eb D | G F Eb rest; unrelated"},
+  "D": {"verdict": "different", "reason": "F G F Eb | D Bb C D Eb F G A scales in sixteenths; unrelated"}
+}}
+]

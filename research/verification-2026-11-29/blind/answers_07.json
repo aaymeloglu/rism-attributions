@@ -1,0 +1,107 @@
+[
+{"item":"T067","candidates":{
+ "A":{"verdict":"same","notes_agreeing":17,"reason":"D C# B A G | F# E D C# B | A G F# E D | C# A identical pitches and rhythm; candidate continues further"},
+ "B":{"verdict":"different","reason":"A | B. B E | C#. E A: dotted rising figure, no descending 16th runs"},
+ "C":{"verdict":"different","reason":"F major, C A F | F E F ...; unrelated line"},
+ "D":{"verdict":"different","reason":"vocal A C# | E E F# | E C# C# E: repeated-note syllabic line, not the descending runs"}}},
+{"item":"T075","candidates":{
+ "A":{"verdict":"different","reason":"A A | B. A B C# | C# D C# D C#: different key, rhythm and contour; different text"},
+ "B":{"verdict":"same","notes_agreeing":8,"reason":"G G Ab | Bb Eb | Ab G | F identical pitches and rhythm, same text (war/wär'); only leading rest count differs"},
+ "C":{"verdict":"different","reason":"D q.. B B | B q.. A A G: dotted G-major line, unrelated"},
+ "D":{"verdict":"different","reason":"broken-chord keyboard figure B D G B D; unrelated"}}},
+{"item":"T068","candidates":{
+ "A":{"verdict":"different","reason":"bass vocal G G | (D)C B C ...; unrelated"},
+ "B":{"verdict":"same","notes_agreeing":18,"reason":"C D E F G A B C D E F G A B | C6 C C C then C6 h (repeated eighths abbreviated as half): identical bars 1-2"},
+ "C":{"verdict":"different","reason":"C minor G | C Eb C G Eb D C C: arpeggiated, no scale run"},
+ "D":{"verdict":"different","reason":"vocal rest E G F# E D | C B A G ...: descending, unrelated"}}},
+{"item":"T020","candidates":{
+ "A":{"verdict":"different","reason":"D | D rest A rest D | D tied + 32nd scale: D-major fanfare, unrelated"},
+ "B":{"verdict":"different","reason":"continuous 16ths F G F Eb | D F Bb F D ...: unrelated"},
+ "C":{"verdict":"different","reason":"C | G F | E C B A | G F: half/quarter descending line, unrelated"},
+ "D":{"verdict":"same","notes_agreeing":20,"reason":"G G D C B A G | B D G F# G D C B A G identical; c vs c/ only; candidate continues"}}},
+{"item":"T154","candidates":{
+ "A":{"verdict":"different","reason":"A B C# | D rest A B C# D ...: rising 32nd upbeats and scale, not the descending D-A-F# arpeggio"},
+ "B":{"verdict":"same","notes_agreeing":12,"reason":"D6 A F# | D D A F# A F# | D w | (G) F# E F# identical pitches; minor rhythm variant (D e A e vs D e. A s; trill figure written out)"},
+ "C":{"verdict":"different","reason":"A C# B C# D E A A F# | F# E ...: unrelated"},
+ "D":{"verdict":"different","reason":"Ab q. tied + 64th run, Ab Ab | Ab G Gb G: unrelated"}}},
+{"item":"T161","candidates":{
+ "A":{"verdict":"different","reason":"D D rest D D D rest D | D C rest C C B ...: repeated-note descending line"},
+ "B":{"verdict":"different","reason":"vocal G E G | C q. G D q. G | E C ...: unrelated"},
+ "C":{"verdict":"different","reason":"E | A q. C# E q. C# | D q. ...: dotted A-major line, unrelated"},
+ "D":{"verdict":"same","notes_agreeing":17,"reason":"D | G F# G F# G D B G | G F# G F# G D B G identical; candidate shorter (stops before C rest B rest A)"}}},
+{"item":"T060","candidates":{
+ "A":{"verdict":"different","reason":"(G) F E F | Bb h D | Bb D F | C Eb A: Bb major, unrelated"},
+ "B":{"verdict":"same","notes_agreeing":12,"reason":"C q C B C B | C G C | E C E | G h identical an octave lower; candidate stops at G h"},
+ "C":{"verdict":"different","reason":"vocal G h. | A h B C D | (D) C B A: unrelated"},
+ "D":{"verdict":"different","reason":"D Eb F | G G. A Bb A | G F Eb D Eb F: rising scale line, unrelated"}}},
+{"item":"T184","candidates":{
+ "A":{"verdict":"different","reason":"bass G | B h. C D | E. F# E D C B: stepwise G-major line, unrelated"},
+ "B":{"verdict":"different","reason":"vocal rest rest A | A h. Bb Db | D h. E F: rising stepwise, not leaping half notes with rests"},
+ "C":{"verdict":"different","reason":"C | C q. Eb D C C G C | 16th figuration: unrelated"},
+ "D":{"verdict":"different","reason":"vocal G w G h | A q. G F G F E: stepwise, unrelated"}}},
+{"item":"T008","candidates":{
+ "A":{"verdict":"different","reason":"A. F | C A. F C A. F | (A) G. F G. A: dotted F-major figure, no repeated C6 quarters with rests"},
+ "B":{"verdict":"different","reason":"D rest F# rest A rest | C# rest E rest A: detached arpeggios, unrelated"},
+ "C":{"verdict":"same","notes_agreeing":19,"reason":"C rest C C | C rest C C | C rest (A) G F G E | (A) G F G E x2 identical"},
+ "D":{"verdict":"different","reason":"C6 q. Bb | A A G F | G C F. F: different rhythm and contour"}}},
+{"item":"T103","candidates":{
+ "A":{"verdict":"different","reason":"bass whole notes D C# D A A D: unrelated"},
+ "B":{"verdict":"different","reason":"Eb q. D F Eb G Eb | Bb q. A C Bb Eb Bb: unrelated"},
+ "C":{"verdict":"different","reason":"C C C rest G | C. G E. C G: dotted C-major arpeggio, unrelated"},
+ "D":{"verdict":"same","notes_agreeing":22,"reason":"F# q A A G A F# A G A F# A E A | F# q A A G A F# A G A identical bariolage pattern; anon just has 24 bars rest before"}}},
+{"item":"T188","candidates":{
+ "A":{"verdict":"different","reason":"vocal A G F# | F# E D | D C# B | B A D: descending pairs, unrelated"},
+ "B":{"verdict":"different","reason":"4/4 D 16ths x8, D D D D | E D E F# D: repeated-note figure in different meter and rhythm"},
+ "C":{"verdict":"different","reason":"rest F# G A B C# | D D D D~ | D F# E F# F# F#: rising scale then repeated D, different rhythm from Bb Bb Bb Bb Bb Bb C Bb C"},
+ "D":{"verdict":"different","reason":"D q.. B B | B q.. A A G: unrelated"}}},
+{"item":"T036","candidates":{
+ "A":{"verdict":"different","reason":"C q. C D E F G q. E | C q. ...: organ C-major, unrelated"},
+ "B":{"verdict":"different","reason":"F# F# F# (A) G F# G | A h F#: unrelated"},
+ "C":{"verdict":"different","reason":"Bb Bb Bb rest | Bb3 D F Bb F D arpeggios: unrelated"},
+ "D":{"verdict":"same","notes_agreeing":11,"reason":"D4 q. | G rest F# rest B rest A rest | D4 q. | E rest D rest E rest C# rest | D4 q. identical"}}},
+{"item":"T035","candidates":{
+ "A":{"verdict":"different","reason":"D | G F# G G F# G G F# G G F# G | A G A ...: neighbour-note eighths, different rhythm and pitches from G q G G A Bb A q"},
+ "B":{"verdict":"different","reason":"D | [G B] q rest x3, G B G | F# q rest ...: chordal pulse, unrelated"},
+ "C":{"verdict":"different","reason":"tenor rest... G Ab | C A C Bb: unrelated"},
+ "D":{"verdict":"same","notes_agreeing":15,"reason":"D | G q G G A Bb A q A A Bb A | G A Bb identical; candidate continues"}}},
+{"item":"T010","candidates":{
+ "A":{"verdict":"same","notes_agreeing":15,"reason":"G q rest G F# G G3 B3 D4 | E q rest G F# G G3 C4 E4 | G identical; c/ vs c only"},
+ "B":{"verdict":"different","reason":"C h. (E) D C Bb | A rest G rest A rest Bb rest: unrelated"},
+ "C":{"verdict":"different","reason":"G | G A G E | C q C C D q D D: unrelated"},
+ "D":{"verdict":"different","reason":"C | F F F F F F F F | F C F A G C G Bb: repeated-note pulse, unrelated"}}},
+{"item":"T078","candidates":{
+ "A":{"verdict":"different","reason":"A A A | A C# B A E | D C# B: 16th figure in A major, unrelated"},
+ "B":{"verdict":"different","reason":"G q F e | Ab q G e | F q Eb e | C Bb: q-e pairs falling, not dotted-quarter G F# A G B A C B rising sequence"},
+ "C":{"verdict":"different","reason":"D G B | A. B C B | G B D: arpeggio eighths, unrelated"},
+ "D":{"verdict":"same","notes_agreeing":13,"reason":"G q. | F# | A | G | B | A | C | B | D B A B C identical"}}},
+{"item":"T152","candidates":{
+ "A":{"verdict":"different","reason":"G B G B | F# A F# A: alternating thirds, unrelated"},
+ "B":{"verdict":"different","reason":"Eb G | Bb x8 repeated eighths: unrelated"},
+ "C":{"verdict":"different","reason":"Eb h Eb Eb F G | G Ab E F F: unrelated"},
+ "D":{"verdict":"same","notes_agreeing":12,"reason":"G q C q B A G F | E C F E E D rest identical; c vs c/ only"}}},
+{"item":"T189","candidates":{
+ "A":{"verdict":"different","reason":"vocal E D# D# C# C# B B | C# B B A ...: descending melody, unrelated"},
+ "B":{"verdict":"unsure","reason":"Eb G Bb F | G G Bb F is the same broken-chord figure (1-3-5-2 / 3-3-5-2 shape, same leaps) as G B D A | B B D A, but in eighths not 16ths; it is a generic accompaniment figure and the anon is only two identical bars, so cannot tell"},
+ "C":{"verdict":"different","reason":"A | E E A | F# F# A: repeated-note rising line, unrelated"},
+ "D":{"verdict":"different","reason":"D G A | A q. G | (G) F# E D E C#: melody, unrelated"}}},
+{"item":"T179","candidates":{
+ "A":{"verdict":"different","reason":"Eb | Eb q then (Ab) G F G Ab Bb matches anon's (G) F# E F# G A in shape, but anon then A G F# | E while candidate goes (Bb) Ab G Ab | G Eb Bb; rhythm differs (dotted vs 32nds) and anon has an empty bar the candidate lacks; agree a few notes then diverge"},
+ "B":{"verdict":"different","reason":"vocal D | G A | B A G F# G D: unrelated"},
+ "C":{"verdict":"different","reason":"vocal F | F Eb D D D C Bb Bb: unrelated"},
+ "D":{"verdict":"different","reason":"bass B B | B A G F# G | F#: unrelated"}}},
+{"item":"T002","candidates":{
+ "A":{"verdict":"different","reason":"Bb q. C D Eb D | G F Eb: unrelated"},
+ "B":{"verdict":"different","reason":"C | G h F h | E C B A: unrelated"},
+ "C":{"verdict":"different","reason":"rest A D F# | A rest D rest: detached D-major arpeggio, unrelated"},
+ "D":{"verdict":"same","notes_agreeing":18,"reason":"G G | C h B C B C | G h G F D F | F E D C B A F D identical pitches; upbeat as quarters instead of eighths"}}},
+{"item":"T148","candidates":{
+ "A":{"verdict":"different","reason":"A C# E F# G# | A G# F# E D C# B: rising A-major arpeggio, unrelated"},
+ "B":{"verdict":"same","notes_agreeing":11,"reason":"A (G) F (E) D | D Eb Gb~ | Gb G Bb | Db D identical"},
+ "C":{"verdict":"different","reason":"tenor E E E E E | (D) C# D E: repeated notes, unrelated"},
+ "D":{"verdict":"different","reason":"A h A~ | A G D | C C Bb: unrelated"}}},
+{"item":"T107","candidates":{
+ "A":{"verdict":"different","reason":"A B C# | D rest D E F# rest F# G | A: rising D-major scale fragments, unrelated"},
+ "B":{"verdict":"same","notes_agreeing":16,"reason":"D rest (E) D C# D E D A D rest | F# rest (G) F# E F# G F# D D rest identical"},
+ "C":{"verdict":"different","reason":"D D (E) D C# D. D D ... | A q. F# A q. F#: shares the turn ornament but rhythm and continuation differ"},
+ "D":{"verdict":"different","reason":"bass Bb2 Bb3 D Bb A G A F | Bb x4 D x4: unrelated"}}}
+]

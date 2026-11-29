@@ -1,0 +1,80 @@
+[
+{"item": "M005", "candidates": {
+ "A": {"verdict": "different", "reason": "anon A5 D5 C5 | B4 q A4 e; A is 6/8 E5 q. E5 q. | C5 A4 E5 E5 F5 E5; nothing in common"},
+ "B": {"verdict": "different", "reason": "anon A5 D5 C5 (drop a 5th, step down) | B q A e; B Bb4 D5 C5 (up a 3rd) | Bb4 F4 D4 arpeggio, then F5 16th repeats; diverges at note 1-2"},
+ "C": {"verdict": "different", "reason": "C is stepwise q-e pairs G5 F5 | Ab5 G5 | F5 Eb5; anon has leaps A5 D5 C5 and grace-note figure"},
+ "D": {"verdict": "different", "reason": "D A4 A4 A4 | A4 C#5 B4 A4 E5 16ths; anon A5 D5 C5 | B4 q A4 e"}
+}},
+{"item": "M014", "candidates": {
+ "A": {"verdict": "different", "reason": "anon G5 F#5 | G5 G5 F#5 G5 G5 | Ab5 Bb5 C6 Ab5 F5; A E5 q E5 F5 E5 D5 E5 | G5 F5 ... no match"},
+ "B": {"verdict": "different", "reason": "B D4 q. rising scale E4 F#4 G4 A4 B4 C#5 | D5 ... F#5 ... A5; anon neighbour-note G5 F#5 G5 figure"},
+ "C": {"verdict": "different", "reason": "C descending pairs E5 D#5 D#5 C#5 C#5 B4 B4; anon G5 F#5 G5 G5 F#5 G5 neighbour figure"},
+ "D": {"verdict": "different", "reason": "D G5 q A5 q | B5 q rest B5; anon 16th neighbour figure"}
+}},
+{"item": "M016", "candidates": {
+ "A": {"verdict": "different", "reason": "A rests 2 bars then G5 h. tied, G5 F5 E5 D5; anon repeated E4 eighths with rests"},
+ "B": {"verdict": "different", "reason": "B F4 A4 C5 | F5 h. arpeggio; anon repeated E4"},
+ "C": {"verdict": "different", "reason": "C Eb5 s | Eb5 e rest Eb4 32nd Eb4 e ... G4, Bb3; dotted-rest/32nd octave figure, anon plain E4 e rest E4 e rest; only generic repeated notes"},
+ "D": {"verdict": "different", "reason": "D rest A4 Bb4 | A4 Bb4 C5 Bb4 A4 G4 F4; anon repeated E4"}
+}},
+{"item": "M008", "candidates": {
+ "A": {"verdict": "different", "reason": "A E5 e. F#5 E5 E5 E5 E5 | grace-note turns; anon G5 | E5 C5 E5 G5 | C6 E6 G6 | B5 C6 | D6"},
+ "B": {"verdict": "different", "reason": "B C5 C6 G5 E5 C5 D5 B4 | C5 G4 F4; only generic C-major arpeggios later (E4 G4 C5 E5 G5), no match to anon G5 E5 C5 E5 G5 C6 E6 G6 B5 C6 D6"},
+ "C": {"verdict": "different", "reason": "C E5 E5 E5 G5 | E5 q. D5 | C5 C5 C5 E5; anon G5 E5 C5 E5 G5 | C6 E6 G6"},
+ "D": {"verdict": "different", "reason": "D Eb5 Eb4 Eb4 tied then 16th run F4 G4 Ab4 G4 F4; anon C-major arpeggio"}
+}},
+{"item": "M007", "candidates": {
+ "A": {"verdict": "different", "reason": "A C5 | G5 Ab5 q G5 | G5 E5 F5 q G4; anon C6 C6 C6 C6 | A5 q G5 q"},
+ "B": {"verdict": "same", "notes_agreeing": 14, "reason": "anon C6 C6 C6 C6 | A5 q G5 q | F5 F5 G5 Bb5 G5 E5 | F5 G5 A5 rest; B C5 C5 C5 Bb4 | (Bb) A4 q G4 q | F4 F4 G4 Bb4 G4 E4 | F4 G4 A4 rest: octave lower, 4th note Bb vs C, grace note added"},
+ "C": {"verdict": "different", "reason": "C B5 | D#5 E5 B4 B5 | D#5 E5 B4 G5 | 16ths; anon C6 repeated then A5 G5"},
+ "D": {"verdict": "different", "reason": "D C#5 dotted-16th/32nd figures, F#5 E5 E5 q; anon repeated C6 eighths, A5 q G5 q"}
+}},
+{"item": "M015", "candidates": {
+ "A": {"verdict": "different", "reason": "A E4 | E4 h A4 | E4 A4 C#5 arpeggio in halves/quarters; anon C6 D6 E6 | F6 rest A4 Bb4 C5 dotted figure"},
+ "B": {"verdict": "different", "reason": "B F4 e.. F5 32nd F5 h octave leaps; anon dotted 16th ascent C6 D6 E6 F6"},
+ "C": {"verdict": "different", "reason": "C F5 Eb5 | D5 Bb5 F5 Bb2 ...; anon C6 D6 E6 | F6"},
+ "D": {"verdict": "different", "reason": "D vocal G4 G4 Ab4 | Bb4 h Eb5 | Ab4 h G4; anon dotted figure C6 D6 E6 F6"}
+}},
+{"item": "M024", "candidates": {
+ "A": {"verdict": "different", "reason": "A C5 | F5 q. A5 G5 Bb5; anon D5 A4 F#4 | D4 x12"},
+ "B": {"verdict": "different", "reason": "B bass G3 A3 B3 | D3 E3 F#3 quarters; anon D5 A4 F#4 | repeated D4 16ths"},
+ "C": {"verdict": "same", "notes_agreeing": 15, "reason": "D5 A4 F#4 | D4 x12 16ths identical, C continues D4 B4 A4 G4 F#4 E4"},
+ "D": {"verdict": "different", "reason": "D [A5 A4] h A5 B5 C#6 | B5 A5 G#5 F#5; anon descending D-major triad then repeated D4"}
+}},
+{"item": "M023", "candidates": {
+ "A": {"verdict": "different", "reason": "A A5 q G#5 F#5 | E5 A4 A3 F#5; anon repeated C3 eighths"},
+ "B": {"verdict": "different", "reason": "B vocal D4 | G4 B4 A4 G4; anon repeated C3"},
+ "C": {"verdict": "different", "reason": "C grace F5 E5 D5 E5 F5 | G5 F5 G5 A5 A5; anon repeated C3"},
+ "D": {"verdict": "unsure", "reason": "D C3 x12 eighths over 3 bars, identical to anon C3 x12, but the whole opening is a generic repeated-note bass; nothing distinctive to confirm the same piece"}
+}},
+{"item": "M002", "candidates": {
+ "A": {"verdict": "different", "reason": "A E4 | A4 q. C#5 E5 q. C#5 dotted arpeggio; anon rest then D#5 D#5 e. D#5 s D#5 h repeated-note figure"},
+ "B": {"verdict": "different", "reason": "B G5 B5 alternating eighths, F#5 A5; anon repeated D#5 dotted figure after rests"},
+ "C": {"verdict": "different", "reason": "C F#5 q then A5 A4 G5 A4 16th bariolage; anon rest D#5 D#5 e. D#5 s D#5 h"},
+ "D": {"verdict": "same", "notes_agreeing": 8, "reason": "D#5 s D#5 e. D#5 s D#5 h | rest D#5 s D#5 e. D5 s D5 h identical (D bar 1 just lacks the opening eighth rest); D continues C5 C5 A#4 A#4"}
+}},
+{"item": "M013", "candidates": {
+ "A": {"verdict": "different", "reason": "A vocal chorale C4 | A4 q. A4 F4 G4; anon B4 | E5 then repeated E4 with 16th rests"},
+ "B": {"verdict": "different", "reason": "B C5 B4 A4 G4 A4 dotted figures; anon B4 | E5 rest E4 E4"},
+ "C": {"verdict": "different", "reason": "C C5 q grace F5 E5 D5 E5 F5 G5 C6; anon B4 | E5 rest E4 E4"},
+ "D": {"verdict": "same", "notes_agreeing": 6, "reason": "B4 q | E5 e rest E4 E4 rest E4 E4 rest E4 E4 rest E4: all pitches and the rest pattern agree; anon has E4 s where D has E4 e on 3 notes (anon bar is short, likely a dropped duration in the code). D continues F#4 B5... Anon opening is short"}
+}},
+{"item": "M017", "candidates": {
+ "A": {"verdict": "different", "reason": "A A3 B3 C#4 | D4 q rest; anon C5 C6 alternating 16ths"},
+ "B": {"verdict": "different", "reason": "B Bb4 D5 F5 D5 | Bb4 horn arpeggio; anon C5 C6 octave 16ths"},
+ "C": {"verdict": "different", "reason": "C D5 h tied D5 A5 F#5; anon C5 C6 16ths"},
+ "D": {"verdict": "different", "reason": "D D4 h rest F#4 D4 | A4 A4 A4; anon C5 C6 16ths"}
+}},
+{"item": "M011", "candidates": {
+ "A": {"verdict": "different", "reason": "A A4 B4 C#5 | B4 C#5 D5 stepwise ascent; anon F3 A3 B3 | C4 C3 C3 D3 E3 | F3"},
+ "B": {"verdict": "different", "reason": "B D5 Eb5 | F5 F5 Eb5 C5 C5 A4 | Bb4; anon rising F A B C then octave drop C3 C3 D3 E3 F3"},
+ "C": {"verdict": "different", "reason": "C C5 C5 C5 | F5 C5 C5 | C5 Bb4 A4 G4 | F4 C4 C4; anon F A B C | C C D E | F ... no match"},
+ "D": {"verdict": "different", "reason": "D G4 | C5 C5 E5 G5 E5 C5 x4 | D5 E5 F5 E5 D5; anon F3 A3 B3 | C4 C3 C3 D3 E3"}
+}},
+{"item": "M020", "candidates": {
+ "A": {"verdict": "different", "reason": "A C4 rest C4 D4 Eb4 F4 G4 Eb4 | D4 Ab4; anon D4 D5 D5 | D5 h C#5 B4 A4 G4"},
+ "B": {"verdict": "different", "reason": "B D4 | G4 h. | B4 h D5 | G5 h; anon D4 D5 D5 | D5 h descending 16ths"},
+ "C": {"verdict": "different", "reason": "C D4 A4 F#4 D4 D4 D4 D4 repeated eighths; anon D4 q D5 q D5 q"},
+ "D": {"verdict": "same", "notes_agreeing": 17, "reason": "D4 D5 D5 | D5 h C#5 B4 A4 G4 | F#4 B4 B4 | B4 h A4 G4 F#4 E4 | D4 identical to anon top line (anon adds lower chord notes); D continues F#5 F#5"}
+}}
+]

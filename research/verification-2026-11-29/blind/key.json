@@ -1,0 +1,3008 @@
+{
+ "T001": {
+  "kind": "test",
+  "anon_id": "1001356492",
+  "composer": "Abel, Carl Friedrich (1723-1787)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "400012916",
+   "B": "850008382",
+   "C": "1001110376",
+   "D": "400173224"
+  },
+  "match_source": "1001110376",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T002": {
+  "kind": "test",
+  "anon_id": "1001356492",
+  "composer": "Abel, Carl Friedrich (1723-1787)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "1001348967",
+   "B": "1001376786",
+   "C": "1001223055",
+   "D": "1001110376"
+  },
+  "match_source": "1001110376",
+  "match_incipit": "1.3.1 Allegro ma non troppo"
+ },
+ "T003": {
+  "kind": "test",
+  "anon_id": "600236792",
+  "composer": "Alberti, Giuseppe Matteo (1685-1751)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro spiritoso",
+  "true": "B",
+  "sources": {
+   "A": "850777130",
+   "B": "1001244317",
+   "C": "1001183979",
+   "D": "212001669"
+  },
+  "match_source": "1001244317",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T004": {
+  "kind": "test",
+  "anon_id": "600236792",
+  "composer": "Alberti, Giuseppe Matteo (1685-1751)",
+  "genre": "concertos",
+  "anon_incipit": "1.3.1 Allegro assai",
+  "true": "A",
+  "sources": {
+   "A": "1001244317",
+   "B": "270001178",
+   "C": "212001072",
+   "D": "1001027968"
+  },
+  "match_source": "1001244317",
+  "match_incipit": "1.3.1 Allegro assai"
+ },
+ "T005": {
+  "kind": "test",
+  "anon_id": "400187451",
+  "composer": "Asplmayr, Franz (1728-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con spirito",
+  "true": "A",
+  "sources": {
+   "A": "150201388",
+   "B": "464120749",
+   "C": "190010953",
+   "D": "190004524"
+  },
+  "match_source": "150201388",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T006": {
+  "kind": "test",
+  "anon_id": "850002402",
+  "composer": "Asplmayr, Franz (1728-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con spirito",
+  "true": "B",
+  "sources": {
+   "A": "1001034975",
+   "B": "450009049",
+   "C": "1001348967",
+   "D": "551002435"
+  },
+  "match_source": "450009049",
+  "match_incipit": "1.1.1 Overture. Vivace con spirito"
+ },
+ "T007": {
+  "kind": "test",
+  "anon_id": "850002422",
+  "composer": "Astarita, Gennaro (1745c-1805)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "true": "B",
+  "sources": {
+   "A": "653001962",
+   "B": "1001290294",
+   "C": "110000606",
+   "D": "990012077"
+  },
+  "match_source": "1001290294",
+  "match_incipit": "1.1.1 Sinfonia allegro vivace"
+ },
+ "T008": {
+  "kind": "test",
+  "anon_id": "850026320",
+  "composer": "Bach, Johann Christian (1735-1782)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "true": "C",
+  "sources": {
+   "A": "410002957",
+   "B": "201007161",
+   "C": "200018111",
+   "D": "450116933"
+  },
+  "match_source": "200018111",
+  "match_incipit": "1.1.1 Allegro assai"
+ },
+ "T009": {
+  "kind": "test",
+  "anon_id": "400014316",
+  "composer": "Balbi, Ignazio (1696c-1777p)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "1001010927",
+   "B": "452010711",
+   "C": "190009634",
+   "D": "1001119855"
+  },
+  "match_source": "190009634",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T010": {
+  "kind": "test",
+  "anon_id": "450013960",
+  "composer": "Belletti, G. C.",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "190009831",
+   "B": "990008137",
+   "C": "530003761",
+   "D": "850009190"
+  },
+  "match_source": "190009831",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T011": {
+  "kind": "test",
+  "anon_id": "280004125",
+  "composer": "Bellini, Vincenzo (1801-1835)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Allegro agitato assai",
+  "true": "B",
+  "sources": {
+   "A": "450025734",
+   "B": "1001100739",
+   "C": "464111807",
+   "D": "400110513"
+  },
+  "match_source": "1001100739",
+  "match_incipit": "1.1.1 Allegro agitato assai"
+ },
+ "T012": {
+  "kind": "test",
+  "anon_id": "280004125",
+  "composer": "Bellini, Vincenzo (1801-1835)",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Andante sostenuto",
+  "true": "B",
+  "sources": {
+   "A": "212001620",
+   "B": "1001235060",
+   "C": "858000028",
+   "D": "212001072"
+  },
+  "match_source": "1001235060",
+  "match_incipit": "1.1.1 Quintett from \"Somnambula.\""
+ },
+ "T013": {
+  "kind": "test",
+  "anon_id": "850604858",
+  "composer": "Benatti, Vincenzo (1767-1797)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "530002776",
+   "B": "280000015",
+   "C": "211008487",
+   "D": "850604079"
+  },
+  "match_source": "850604079",
+  "match_incipit": "1.1.1 All.o"
+ },
+ "T014": {
+  "kind": "test",
+  "anon_id": "850609975",
+  "composer": "Benatti, Vincenzo (1767-1797)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "116794",
+   "B": "850601928",
+   "C": "1001151819",
+   "D": "990062058"
+  },
+  "match_source": "850601928",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T015": {
+  "kind": "test",
+  "anon_id": "469190800",
+  "composer": "Benda, Franz (1709-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro assai.",
+  "true": "B",
+  "sources": {
+   "A": "123153",
+   "B": "212002745",
+   "C": "280002186",
+   "D": "850008027"
+  },
+  "match_source": "212002745",
+  "match_incipit": "1.1.1 allegro assai"
+ },
+ "T016": {
+  "kind": "test",
+  "anon_id": "469190800",
+  "composer": "Benda, Franz (1709-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Larghetto.",
+  "true": "A",
+  "sources": {
+   "A": "212002745",
+   "B": "990024171",
+   "C": "452500018",
+   "D": "400006585"
+  },
+  "match_source": "212002745",
+  "match_incipit": "1.2.1 Larghetto"
+ },
+ "T017": {
+  "kind": "test",
+  "anon_id": "469190800",
+  "composer": "Benda, Franz (1709-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Presto.",
+  "true": "B",
+  "sources": {
+   "A": "1001369353",
+   "B": "212002745",
+   "C": "1001380292",
+   "D": "400006437"
+  },
+  "match_source": "212002745",
+  "match_incipit": "1.3.1 Presto"
+ },
+ "T018": {
+  "kind": "test",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro giusto",
+  "true": "A",
+  "sources": {
+   "A": "1001318302",
+   "B": "850508066",
+   "C": "1001112380",
+   "D": "1001174801"
+  },
+  "match_source": "1001318302",
+  "match_incipit": "1.1.1 Overtura"
+ },
+ "T019": {
+  "kind": "test",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "genre": "overtures",
+  "anon_incipit": "1.2.1 Andante | Comodo",
+  "true": "C",
+  "sources": {
+   "A": "653001962",
+   "B": "270001302",
+   "C": "1001318302",
+   "D": "1001119855"
+  },
+  "match_source": "1001318302",
+  "match_incipit": "1.2.1 andante comodo"
+ },
+ "T020": {
+  "kind": "test",
+  "anon_id": "190008967",
+  "composer": "Bernasconi, Andrea (1706-1784)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "280000015",
+   "B": "551002435",
+   "C": "1001376786",
+   "D": "170000057"
+  },
+  "match_source": "170000057",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T021": {
+  "kind": "test",
+  "anon_id": "850026318",
+  "composer": "Borghi, Giovanni Battista (1738-1796)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro con spirito",
+  "true": "D",
+  "sources": {
+   "A": "270001302",
+   "B": "190009634",
+   "C": "1001223112",
+   "D": "500052593"
+  },
+  "match_source": "500052593",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T022": {
+  "kind": "test",
+  "anon_id": "850026319",
+  "composer": "Borghi, Giovanni Battista (1738-1796)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1",
+  "true": "A",
+  "sources": {
+   "A": "500052593",
+   "B": "990012077",
+   "C": "201004265",
+   "D": "407000693"
+  },
+  "match_source": "500052593",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T023": {
+  "kind": "test",
+  "anon_id": "800261847",
+  "composer": "Cambini, Giuseppe (1746-1825)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "851002700",
+   "B": "400004036",
+   "C": "211008487",
+   "D": "990008137"
+  },
+  "match_source": "990008137",
+  "match_incipit": "1.1.1 [p. 2, at left of the 1st stave:] SINFONIA III [underneath the 1st stave:] Allegro"
+ },
+ "T024": {
+  "kind": "test",
+  "anon_id": "850607986",
+  "composer": "Caruso, Luigi (1754-1822)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 All.o",
+  "true": "C",
+  "sources": {
+   "A": "131164",
+   "B": "850610123",
+   "C": "850611268",
+   "D": "1001302071"
+  },
+  "match_source": "850611268",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T025": {
+  "kind": "test",
+  "anon_id": "851002699",
+  "composer": "Chiesa, Melchiorre (1716-1783)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 [Ripresa]. Allegro",
+  "true": "D",
+  "sources": {
+   "A": "800190014",
+   "B": "550500620",
+   "C": "1001183979",
+   "D": "400006391"
+  },
+  "match_source": "400006391",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T026": {
+  "kind": "test",
+  "anon_id": "190026991",
+  "composer": "Ciampi, Vincenzo Legrenzio (1719-1762)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "210045950",
+   "B": "701003291",
+   "C": "250014259",
+   "D": "850008027"
+  },
+  "match_source": "850008027",
+  "match_incipit": "1.1.1 Overtura. Allegro"
+ },
+ "T027": {
+  "kind": "test",
+  "anon_id": "210021818",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Aria. Allegro",
+  "true": "B",
+  "sources": {
+   "A": "1001239711",
+   "B": "858000106",
+   "C": "570010205",
+   "D": "451017131"
+  },
+  "match_source": "858000106",
+  "match_incipit": "1.16.1 [Aria]. Cantabile"
+ },
+ "T028": {
+  "kind": "test",
+  "anon_id": "210021818",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "D",
+  "sources": {
+   "A": "1001380070",
+   "B": "1001252828",
+   "C": "400110500",
+   "D": "858000106"
+  },
+  "match_source": "858000106",
+  "match_incipit": "1.16.2"
+ },
+ "T029": {
+  "kind": "test",
+  "anon_id": "270002463",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "true": "B",
+  "sources": {
+   "A": "1001189733",
+   "B": "270001302",
+   "C": "407000693",
+   "D": "1001174801"
+  },
+  "match_source": "270001302",
+  "match_incipit": "1.1.1 Sinfonia. Allegro assai"
+ },
+ "T030": {
+  "kind": "test",
+  "anon_id": "270002463",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "overtures",
+  "anon_incipit": "1.2.1 Andantino",
+  "true": "D",
+  "sources": {
+   "A": "407000693",
+   "B": "550280518",
+   "C": "101483",
+   "D": "270001302"
+  },
+  "match_source": "270001302",
+  "match_incipit": "1.2.1 Andantino"
+ },
+ "T031": {
+  "kind": "test",
+  "anon_id": "270002463",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "overtures",
+  "anon_incipit": "1.3.1 Allegro con spirito",
+  "true": "C",
+  "sources": {
+   "A": "1001100364",
+   "B": "450111315",
+   "C": "270001302",
+   "D": "990064682"
+  },
+  "match_source": "270001302",
+  "match_incipit": "1.3.1 Allegro con spirito"
+ },
+ "T032": {
+  "kind": "test",
+  "anon_id": "400003941",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con brio",
+  "true": "D",
+  "sources": {
+   "A": "850028226",
+   "B": "1001110376",
+   "C": "190004524",
+   "D": "850008382"
+  },
+  "match_source": "850008382",
+  "match_incipit": "1.1.1 Sinfonia. Allegro con brio"
+ },
+ "T033": {
+  "kind": "test",
+  "anon_id": "850607664",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 All.o con brio",
+  "true": "C",
+  "sources": {
+   "A": "551005015",
+   "B": "850008027",
+   "C": "850008353",
+   "D": "400173224"
+  },
+  "match_source": "850008353",
+  "match_incipit": "1.1.1 Sinfonia. Allegro con molto brio"
+ },
+ "T034": {
+  "kind": "test",
+  "anon_id": "240007321",
+  "composer": "Conti, Francesco Bartolomeo (1681c-1732)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Ouverture.",
+  "true": "C",
+  "sources": {
+   "A": "270001302",
+   "B": "453011452",
+   "C": "1001284367",
+   "D": "1001318302"
+  },
+  "match_source": "1001284367",
+  "match_incipit": "1.1.1"
+ },
+ "T035": {
+  "kind": "test",
+  "anon_id": "240007321",
+  "composer": "Conti, Francesco Bartolomeo (1681c-1732)",
+  "genre": "overtures",
+  "anon_incipit": "1.3.1",
+  "true": "D",
+  "sources": {
+   "A": "212001072",
+   "B": "858000028",
+   "C": "1001235060",
+   "D": "1001284369"
+  },
+  "match_source": "1001284369",
+  "match_incipit": "1.1.1"
+ },
+ "T036": {
+  "kind": "test",
+  "anon_id": "850004869",
+  "composer": "Crispi, Pietro Maria (1737c-1797)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con spirito",
+  "true": "D",
+  "sources": {
+   "A": "850604079",
+   "B": "850008353",
+   "C": "250014259",
+   "D": "131526"
+  },
+  "match_source": "131526",
+  "match_incipit": "1.1.1 Allegro con spirito"
+ },
+ "T037": {
+  "kind": "test",
+  "anon_id": "301002876",
+  "composer": "Dalayrac, Nicolas-Marie (1753-1809)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Adagio lento",
+  "true": "B",
+  "sources": {
+   "A": "452010711",
+   "B": "990012077",
+   "C": "400012564",
+   "D": "1001010927"
+  },
+  "match_source": "990012077",
+  "match_incipit": "1.1.1 Ouverture. Larghetto"
+ },
+ "T038": {
+  "kind": "test",
+  "anon_id": "450011707",
+  "composer": "Dalayrac, Nicolas-Marie (1753-1809)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "D",
+  "sources": {
+   "A": "1001221855",
+   "B": "464111807",
+   "C": "109830",
+   "D": "551005225"
+  },
+  "match_source": "551005225",
+  "match_incipit": "1.1.1 Aria."
+ },
+ "T039": {
+  "kind": "test",
+  "anon_id": "850010403",
+  "composer": "Davaux, Jean-Baptiste (1742-1822)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "1001348967",
+   "B": "1001332889",
+   "C": "240003711",
+   "D": "280002206"
+  },
+  "match_source": "1001348967",
+  "match_incipit": "1.2.1 [p. 4, underneath the 11th stave:] Allegretto"
+ },
+ "T040": {
+  "kind": "test",
+  "anon_id": "850026336",
+  "composer": "Davaux, Jean-Baptiste (1742-1822)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro moderato",
+  "true": "A",
+  "sources": {
+   "A": "1001348889",
+   "B": "117751",
+   "C": "850028226",
+   "D": "854004388"
+  },
+  "match_source": "1001348889",
+  "match_incipit": "1.1.1 [p. 6, at left of the 1st stave:] SINFONIA II [above the 1st stave:] All|o moderato"
+ },
+ "T041": {
+  "kind": "test",
+  "anon_id": "1001220251",
+  "composer": "Desmarets, Henri (1661-1741)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Ouverture",
+  "true": "D",
+  "sources": {
+   "A": "400110513",
+   "B": "1001151819",
+   "C": "990062058",
+   "D": "116794"
+  },
+  "match_source": "116794",
+  "match_incipit": "1.1.1 Ouverture. Lentement"
+ },
+ "T042": {
+  "kind": "test",
+  "anon_id": "240007366",
+  "composer": "Dieter, Christian Ludwig (1757-1822)",
+  "genre": "concertos",
+  "anon_incipit": "1.2.1 Rondo. Alla polacca",
+  "true": "B",
+  "sources": {
+   "A": "650003959",
+   "B": "250014266",
+   "C": "550500119",
+   "D": "137109"
+  },
+  "match_source": "250014266",
+  "match_incipit": "1.3.1 Rondo alla pollacka. Andante"
+ },
+ "T043": {
+  "kind": "test",
+  "anon_id": "121088",
+  "composer": "Dimler, Franz Anton (1753-1827)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro molto",
+  "true": "D",
+  "sources": {
+   "A": "1001183979",
+   "B": "703000219",
+   "C": "1001381475",
+   "D": "840011592"
+  },
+  "match_source": "840011592",
+  "match_incipit": "1.1.1"
+ },
+ "T044": {
+  "kind": "test",
+  "anon_id": "1001305374",
+  "composer": "Farinelli, Giuseppe (1769-1836)",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Andante",
+  "true": "B",
+  "sources": {
+   "A": "550505066",
+   "B": "500239835",
+   "C": "270002403",
+   "D": "990004179"
+  },
+  "match_source": "500239835",
+  "match_incipit": "1.2.2"
+ },
+ "T045": {
+  "kind": "test",
+  "anon_id": "850607317",
+  "composer": "Farinelli, Giuseppe (1769-1836)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 And.e Grazioso - All.o con spirito",
+  "true": "D",
+  "sources": {
+   "A": "400006585",
+   "B": "1001296650",
+   "C": "551007385",
+   "D": "840015171"
+  },
+  "match_source": "840015171",
+  "match_incipit": "1.2.1"
+ },
+ "T046": {
+  "kind": "test",
+  "anon_id": "850779370",
+  "composer": "Fortunati, Gian Francesco (1746-1821)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "250012916",
+   "B": "850779164",
+   "C": "124413",
+   "D": "850030009"
+  },
+  "match_source": "850779164",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T047": {
+  "kind": "test",
+  "anon_id": "850604354",
+  "composer": "Galuppi, Baldassare (1706-1785)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "455040018",
+   "B": "1001369353",
+   "C": "1001102886",
+   "D": "452022045"
+  },
+  "match_source": "1001102886",
+  "match_incipit": "1.1.1 All[egr]o assai"
+ },
+ "T048": {
+  "kind": "test",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "A",
+  "sources": {
+   "A": "840023074",
+   "B": "301006668",
+   "C": "858000028",
+   "D": "450055162"
+  },
+  "match_source": "840023074",
+  "match_incipit": "1.1.1"
+ },
+ "T049": {
+  "kind": "test",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "genre": "operas",
+  "anon_incipit": "1.10.1",
+  "true": "D",
+  "sources": {
+   "A": "990022922",
+   "B": "550280525",
+   "C": "301006668",
+   "D": "840023080"
+  },
+  "match_source": "840023080",
+  "match_incipit": "1.1.1"
+ },
+ "T050": {
+  "kind": "test",
+  "anon_id": "452502351",
+  "composer": "Genée, Richard (1823-1895)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Recitative. Allegro",
+  "true": "D",
+  "sources": {
+   "A": "900011017",
+   "B": "450001406",
+   "C": "127544",
+   "D": "1001284143"
+  },
+  "match_source": "1001284143",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T051": {
+  "kind": "test",
+  "anon_id": "452502351",
+  "composer": "Genée, Richard (1823-1895)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "A",
+  "sources": {
+   "A": "1001284143",
+   "B": "1001323354",
+   "C": "1001093964",
+   "D": "570010205"
+  },
+  "match_source": "1001284143",
+  "match_incipit": "1.1.2"
+ },
+ "T052": {
+  "kind": "test",
+  "anon_id": "450014316",
+  "composer": "Gonelli, Giuseppe (1666-1745)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1",
+  "true": "C",
+  "sources": {
+   "A": "469295700",
+   "B": "1001004676",
+   "C": "703004085",
+   "D": "1001203426"
+  },
+  "match_source": "703004085",
+  "match_incipit": "1.1.1"
+ },
+ "T053": {
+  "kind": "test",
+  "anon_id": "301002142",
+  "composer": "Graun, Carl Heinrich (1704-1759)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "1001054467",
+   "B": "850777969",
+   "C": "530003180",
+   "D": "850008027"
+  },
+  "match_source": "1001054467",
+  "match_incipit": "1.1.1 Sinfonia. Allegro"
+ },
+ "T054": {
+  "kind": "test",
+  "anon_id": "452506142",
+  "composer": "Graun, Carl Heinrich (1704-1759)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1",
+  "true": "A",
+  "sources": {
+   "A": "452019425",
+   "B": "225001935",
+   "C": "211007199",
+   "D": "123874"
+  },
+  "match_source": "452019425",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T055": {
+  "kind": "test",
+  "anon_id": "703002202",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1",
+  "true": "D",
+  "sources": {
+   "A": "1001112380",
+   "B": "1001318302",
+   "C": "850508066",
+   "D": "1001010927"
+  },
+  "match_source": "1001010927",
+  "match_incipit": "1.1.1 Ouverture. Allegretto"
+ },
+ "T056": {
+  "kind": "test",
+  "anon_id": "840021496",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "B",
+  "sources": {
+   "A": "550280525",
+   "B": "400006481",
+   "C": "120749",
+   "D": "850611577"
+  },
+  "match_source": "400006481",
+  "match_incipit": "1.1.1 Allegretto"
+ },
+ "T057": {
+  "kind": "test",
+  "anon_id": "840021497",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "C",
+  "sources": {
+   "A": "840022068",
+   "B": "858000028",
+   "C": "990022922",
+   "D": "850808087"
+  },
+  "match_source": "990022922",
+  "match_incipit": "1.7.1 Allegro tempo giusto"
+ },
+ "T058": {
+  "kind": "test",
+  "anon_id": "117437",
+  "composer": "Guglielmi, Pietro Alessandro (1728-1804)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1",
+  "true": "C",
+  "sources": {
+   "A": "1001318302",
+   "B": "1001151819",
+   "C": "453011452",
+   "D": "400012564"
+  },
+  "match_source": "453011452",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T059": {
+  "kind": "test",
+  "anon_id": "120000486",
+  "composer": "Gyrowetz, Adalbert (1763-1850)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Andante",
+  "true": "B",
+  "sources": {
+   "A": "211007144",
+   "B": "1001163821",
+   "C": "1001380292",
+   "D": "400006437"
+  },
+  "match_source": "1001163821",
+  "match_incipit": "1.2.1 Andante"
+ },
+ "T060": {
+  "kind": "test",
+  "anon_id": "250004185",
+  "composer": "Gyrowetz, Adalbert (1763-1850)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Menuetto.",
+  "true": "B",
+  "sources": {
+   "A": "570004449",
+   "B": "990024171",
+   "C": "1001179385",
+   "D": "840015171"
+  },
+  "match_source": "990024171",
+  "match_incipit": "1.3.1 Minuetto Allegro assai"
+ },
+ "T061": {
+  "kind": "test",
+  "anon_id": "1001215903",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Cantabile",
+  "true": "A",
+  "sources": {
+   "A": "450055162",
+   "B": "270001155",
+   "C": "400110748",
+   "D": "301006668"
+  },
+  "match_source": "450055162",
+  "match_incipit": "1.1.1 Andante"
+ },
+ "T062": {
+  "kind": "test",
+  "anon_id": "1001215903",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "B",
+  "sources": {
+   "A": "1001041064",
+   "B": "450055162",
+   "C": "270001155",
+   "D": "114061"
+  },
+  "match_source": "450055162",
+  "match_incipit": "1.1.1 Andante"
+ },
+ "T063": {
+  "kind": "test",
+  "anon_id": "190011252",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "453011722",
+   "B": "701001563",
+   "C": "200042801",
+   "D": "1001349092"
+  },
+  "match_source": "701001563",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T064": {
+  "kind": "test",
+  "anon_id": "550282790",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Andante",
+  "true": "D",
+  "sources": {
+   "A": "270001995",
+   "B": "469103502",
+   "C": "570001277",
+   "D": "201004134"
+  },
+  "match_source": "201004134",
+  "match_incipit": "1.30.1 [Aria]. Andantino"
+ },
+ "T065": {
+  "kind": "test",
+  "anon_id": "550282790",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "C",
+  "sources": {
+   "A": "1001263265",
+   "B": "570001277",
+   "C": "201004134",
+   "D": "850014180"
+  },
+  "match_source": "201004134",
+  "match_incipit": "1.30.2"
+ },
+ "T066": {
+  "kind": "test",
+  "anon_id": "600236796",
+  "composer": "Heinichen, Johann David (1683-1729)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "211007199",
+   "B": "200042801",
+   "C": "450002599",
+   "D": "1001010113"
+  },
+  "match_source": "450002599",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T067": {
+  "kind": "test",
+  "anon_id": "600236796",
+  "composer": "Heinichen, Johann David (1683-1729)",
+  "genre": "concertos",
+  "anon_incipit": "1.3.1 Presto",
+  "true": "A",
+  "sources": {
+   "A": "455002332",
+   "B": "800190017",
+   "C": "212006902",
+   "D": "451501533"
+  },
+  "match_source": "455002332",
+  "match_incipit": "1.3.1 Presto"
+ },
+ "T068": {
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.3.1 Atto.3. No. 14.. Allegro assai",
+  "true": "B",
+  "sources": {
+   "A": "270002403",
+   "B": "301006668",
+   "C": "1001252828",
+   "D": "1001239303"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.17.1 Atto 3|t|i|o: / Nro 14. Aria. Allegro assai"
+ },
+ "T069": {
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.3.2 Allegro assai",
+  "true": "B",
+  "sources": {
+   "A": "119182",
+   "B": "301006668",
+   "C": "1001380070",
+   "D": "850808124"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.17.2"
+ },
+ "T070": {
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.4.1 Duetto No. 15.. Allegretto",
+  "true": "C",
+  "sources": {
+   "A": "1001251945",
+   "B": "1001238380",
+   "C": "301006668",
+   "D": "240001884"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.18.1 Nro 15 Duetto. Allegretto"
+ },
+ "T071": {
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.5.1 Septetto No.16..",
+  "true": "D",
+  "sources": {
+   "A": "850615786",
+   "B": "1001238515",
+   "C": "400110500",
+   "D": "301006668"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.19.1 Nro 16 Septetto. Moderato"
+ },
+ "T072": {
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.5.2",
+  "true": "B",
+  "sources": {
+   "A": "1001154567",
+   "B": "301006668",
+   "C": "1001234882",
+   "D": "400110513"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.19.2"
+ },
+ "T073": {
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.6.1 No.17.. Larghetto",
+  "true": "D",
+  "sources": {
+   "A": "550506707",
+   "B": "270001155",
+   "C": "114061",
+   "D": "301006668"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.20.1 Nro 17 Aria. Larghetto"
+ },
+ "T074": {
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.7.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "301006668",
+   "B": "201004134",
+   "C": "270001790",
+   "D": "850616365"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.21.1 Nro 18 Recit. Allegro"
+ },
+ "T075": {
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.8.1 Coro. Larghetto",
+  "true": "B",
+  "sources": {
+   "A": "455031311",
+   "B": "301006668",
+   "C": "270001909",
+   "D": "550280026"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.22.2"
+ },
+ "T076": {
+  "kind": "test",
+  "anon_id": "302002415",
+  "composer": "Hiller, Johann Adam (1728-1804)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro non troppo. Allegro non troppo",
+  "true": "C",
+  "sources": {
+   "A": "990024171",
+   "B": "230005753",
+   "C": "990029378",
+   "D": "850002239"
+  },
+  "match_source": "990029378",
+  "match_incipit": "1.1.1 Sinfonie Allegro non troppo"
+ },
+ "T077": {
+  "kind": "test",
+  "anon_id": "302002415",
+  "composer": "Hiller, Johann Adam (1728-1804)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Allegretto. Allegretto",
+  "true": "B",
+  "sources": {
+   "A": "1001369353",
+   "B": "990029378",
+   "C": "404000219",
+   "D": "650002144"
+  },
+  "match_source": "990029378",
+  "match_incipit": "1.2.1 Allegretto"
+ },
+ "T078": {
+  "kind": "test",
+  "anon_id": "302002415",
+  "composer": "Hiller, Johann Adam (1728-1804)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Allegro di molto. Allegro di molto",
+  "true": "D",
+  "sources": {
+   "A": "701003291",
+   "B": "1001179385",
+   "C": "225001445",
+   "D": "990029378"
+  },
+  "match_source": "990029378",
+  "match_incipit": "1.3.1 Allegro di molto"
+ },
+ "T079": {
+  "kind": "test",
+  "anon_id": "900001801",
+  "composer": "Händel, Georg Friedrich (1685-1759)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1",
+  "true": "D",
+  "sources": {
+   "A": "1001284367",
+   "B": "453011452",
+   "C": "1001295610",
+   "D": "806533277"
+  },
+  "match_source": "806533277",
+  "match_incipit": "1.1.1 Tunes compos'd for the Play-house. Ouverture"
+ },
+ "T080": {
+  "kind": "test",
+  "anon_id": "600025915",
+  "composer": "Kospoth, Otto Carl Erdmann (1753-1817)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Grave",
+  "true": "A",
+  "sources": {
+   "A": "450012267",
+   "B": "1001163821",
+   "C": "300033533",
+   "D": "570004449"
+  },
+  "match_source": "450012267",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T081": {
+  "kind": "test",
+  "anon_id": "600025981",
+  "composer": "Koželuh, Leopold (1747-1818)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro di molto",
+  "true": "C",
+  "sources": {
+   "A": "400173224",
+   "B": "850604079",
+   "C": "210045950",
+   "D": "706000763"
+  },
+  "match_source": "210045950",
+  "match_incipit": "1.1.1 Allegro molto"
+ },
+ "T082": {
+  "kind": "test",
+  "anon_id": "540001102",
+  "composer": "Krommer, Franz (1759-1831)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Concerto. Allegro",
+  "true": "A",
+  "sources": {
+   "A": "551002432",
+   "B": "211010918",
+   "C": "550500620",
+   "D": "850008750"
+  },
+  "match_source": "551002432",
+  "match_incipit": "1.1.1 Moderato"
+ },
+ "T083": {
+  "kind": "test",
+  "anon_id": "455008450",
+  "composer": "Küffner, Joseph (1776-1856)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Andante",
+  "true": "C",
+  "sources": {
+   "A": "1001171239",
+   "B": "270001909",
+   "C": "1001059901",
+   "D": "1001384045"
+  },
+  "match_source": "1001059901",
+  "match_incipit": "1.1.1 Andante"
+ },
+ "T084": {
+  "kind": "test",
+  "anon_id": "450004203",
+  "composer": "Küffner, Wilhelm (1727-1797)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro non molto",
+  "true": "B",
+  "sources": {
+   "A": "900011035",
+   "B": "1001383642",
+   "C": "140044",
+   "D": "1001267325"
+  },
+  "match_source": "1001383642",
+  "match_incipit": "1.1.1 [p. 7, at left of the 6th stave:] QUARTETTO IV [at left underneath the 6th stave:] Allegro non Molto"
+ },
+ "T085": {
+  "kind": "test",
+  "anon_id": "450004203",
+  "composer": "Küffner, Wilhelm (1727-1797)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Andante",
+  "true": "D",
+  "sources": {
+   "A": "1001369353",
+   "B": "551007385",
+   "C": "116305",
+   "D": "1001074840"
+  },
+  "match_source": "1001074840",
+  "match_incipit": "1.4.2 Andante"
+ },
+ "T086": {
+  "kind": "test",
+  "anon_id": "450004203",
+  "composer": "Küffner, Wilhelm (1727-1797)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Presto",
+  "true": "B",
+  "sources": {
+   "A": "211007144",
+   "B": "1001074840",
+   "C": "701003291",
+   "D": "990029378"
+  },
+  "match_source": "1001074840",
+  "match_incipit": "1.4.3 Presto"
+ },
+ "T087": {
+  "kind": "test",
+  "anon_id": "1001187741",
+  "composer": "Litta, Giulio (1822-1891)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "D",
+  "sources": {
+   "A": "270001563",
+   "B": "453004877",
+   "C": "1001307118",
+   "D": "1001059800"
+  },
+  "match_source": "1001059800",
+  "match_incipit": "1.2.1 Cantabile"
+ },
+ "T088": {
+  "kind": "test",
+  "anon_id": "402007148",
+  "composer": "Lortzing, Albert (1801-1851)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 N|o 1. Introduction. Allegro affabile",
+  "true": "C",
+  "sources": {
+   "A": "1001285532",
+   "B": "301006668",
+   "C": "1001317046",
+   "D": "1001106012"
+  },
+  "match_source": "1001317046",
+  "match_incipit": "1.2.1 1. Akt No. 1. Introduction Allegro affabile"
+ },
+ "T089": {
+  "kind": "test",
+  "anon_id": "402007148",
+  "composer": "Lortzing, Albert (1801-1851)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "B",
+  "sources": {
+   "A": "552001767",
+   "B": "1001317046",
+   "C": "410005029",
+   "D": "1001280681"
+  },
+  "match_source": "1001317046",
+  "match_incipit": "1.2.1 1. Akt No. 1. Introduction Allegro affabile"
+ },
+ "T090": {
+  "kind": "test",
+  "anon_id": "850729708",
+  "composer": "Millico, Giuseppe (1737-1802)",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Aria Larghetto grazioso",
+  "true": "D",
+  "sources": {
+   "A": "704002407",
+   "B": "119182",
+   "C": "550280525",
+   "D": "852031371"
+  },
+  "match_source": "852031371",
+  "match_incipit": "1.1.1 Larghetto grazioso"
+ },
+ "T091": {
+  "kind": "test",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "550280525",
+   "B": "225003076",
+   "C": "550281812",
+   "D": "450006311"
+  },
+  "match_source": "550281812",
+  "match_incipit": "1.2.1 Allegretto"
+ },
+ "T092": {
+  "kind": "test",
+  "anon_id": "850777456",
+  "composer": "Mozart, Wolfgang Amadeus (1756-1791)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 All.o",
+  "true": "A",
+  "sources": {
+   "A": "211010918",
+   "B": "550500620",
+   "C": "800265562",
+   "D": "650006664"
+  },
+  "match_source": "211010918",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T093": {
+  "kind": "test",
+  "anon_id": "850026335",
+  "composer": "Mysliveček, Josef (1737-1781)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con spirito",
+  "true": "C",
+  "sources": {
+   "A": "1001113755",
+   "B": "400004036",
+   "C": "400004242",
+   "D": "850777969"
+  },
+  "match_source": "400004242",
+  "match_incipit": "1.1.1 Allegro con spirito"
+ },
+ "T094": {
+  "kind": "test",
+  "anon_id": "850609331",
+  "composer": "Mysliveček, Josef (1737-1781)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 All.o con spirito",
+  "true": "B",
+  "sources": {
+   "A": "450064032",
+   "B": "400004242",
+   "C": "117751",
+   "D": "400004036"
+  },
+  "match_source": "400004242",
+  "match_incipit": "1.1.1 Allegro con spirito"
+ },
+ "T095": {
+  "kind": "test",
+  "anon_id": "201001727",
+  "composer": "Méhul, Etienne-Nicolas (1763-1817)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Moderato",
+  "true": "D",
+  "sources": {
+   "A": "1001010927",
+   "B": "1001151819",
+   "C": "201004265",
+   "D": "1001047696"
+  },
+  "match_source": "1001047696",
+  "match_incipit": "1.1.1 Andante"
+ },
+ "T096": {
+  "kind": "test",
+  "anon_id": "570005119",
+  "composer": "Naumann, Johann Gottlieb (1741-1801)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Andante",
+  "true": "C",
+  "sources": {
+   "A": "701003291",
+   "B": "1001025319",
+   "C": "1001179385",
+   "D": "990029378"
+  },
+  "match_source": "1001179385",
+  "match_incipit": "1.2.1 Andante espressivo"
+ },
+ "T097": {
+  "kind": "test",
+  "anon_id": "570005119",
+  "composer": "Naumann, Johann Gottlieb (1741-1801)",
+  "genre": "symphonies",
+  "anon_incipit": "1.4.1 Finale. Allegro",
+  "true": "C",
+  "sources": {
+   "A": "211007144",
+   "B": "404000219",
+   "C": "1001179385",
+   "D": "1001380292"
+  },
+  "match_source": "1001179385",
+  "match_incipit": "1.3.1 Allegro"
+ },
+ "T098": {
+  "kind": "test",
+  "anon_id": "150201913",
+  "composer": "Paisiello, Giovanni (1740-1816)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "852029682",
+   "B": "603001889",
+   "C": "858000031",
+   "D": "840011592"
+  },
+  "match_source": "852029682",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T099": {
+  "kind": "test",
+  "anon_id": "850733911",
+  "composer": "Paisiello, Giovanni (1740-1816)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 All:o vivace",
+  "true": "B",
+  "sources": {
+   "A": "530003180",
+   "B": "850777969",
+   "C": "1001097195",
+   "D": "131164"
+  },
+  "match_source": "850777969",
+  "match_incipit": "1.1.1 Allegro vivace"
+ },
+ "T100": {
+  "kind": "test",
+  "anon_id": "410006475",
+  "composer": "Paër, Ferdinando (1771-1839)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Andante Sostenuto.",
+  "true": "A",
+  "sources": {
+   "A": "452521240",
+   "B": "1001223112",
+   "C": "410002957",
+   "D": "1001151819"
+  },
+  "match_source": "452521240",
+  "match_incipit": "1.1.1 Ouverture. Andante sostenuto"
+ },
+ "T101": {
+  "kind": "test",
+  "anon_id": "850608133",
+  "composer": "Paër, Ferdinando (1771-1839)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Larghetto Stac.to - All.o",
+  "true": "B",
+  "sources": {
+   "A": "1001102886",
+   "B": "850604019",
+   "C": "270000769",
+   "D": "400006585"
+  },
+  "match_source": "850604019",
+  "match_incipit": "1.1.1 Larghetto staccato"
+ },
+ "T102": {
+  "kind": "test",
+  "anon_id": "854005387",
+  "composer": "Paër, Ferdinando (1771-1839)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Larghetto",
+  "true": "A",
+  "sources": {
+   "A": "858000019",
+   "B": "900011035",
+   "C": "706000763",
+   "D": "131164"
+  },
+  "match_source": "858000019",
+  "match_incipit": "1.1.1 [Sinfonia]. Larghetto"
+ },
+ "T103": {
+  "kind": "test",
+  "anon_id": "850613684",
+  "composer": "Pellegrini, Ferdinando (1715c-1766c)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 allegro",
+  "true": "D",
+  "sources": {
+   "A": "211006682",
+   "B": "1001088002",
+   "C": "452514585",
+   "D": "500052924"
+  },
+  "match_source": "500052924",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T104": {
+  "kind": "test",
+  "anon_id": "800238259",
+  "composer": "Perez, Davide (1711-1778)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "C",
+  "sources": {
+   "A": "270000644",
+   "B": "1001019203",
+   "C": "456010318",
+   "D": "850615786"
+  },
+  "match_source": "456010318",
+  "match_incipit": "1.1.1 Cantabile"
+ },
+ "T105": {
+  "kind": "test",
+  "anon_id": "800238259",
+  "composer": "Perez, Davide (1711-1778)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "D",
+  "sources": {
+   "A": "1001044250",
+   "B": "650004773",
+   "C": "270001995",
+   "D": "456010318"
+  },
+  "match_source": "456010318",
+  "match_incipit": "1.1.2"
+ },
+ "T106": {
+  "kind": "test",
+  "anon_id": "850777458",
+  "composer": "Pfeiffer, Johann Michael (1750c*)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 All.o Spiritoso",
+  "true": "B",
+  "sources": {
+   "A": "403008681",
+   "B": "850777130",
+   "C": "1001203426",
+   "D": "703004085"
+  },
+  "match_source": "850777130",
+  "match_incipit": "1.1.1 All.o Spir.so"
+ },
+ "T107": {
+  "kind": "test",
+  "anon_id": "190017764",
+  "composer": "Piazza, Gaetano (18.sc)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "400004242",
+   "B": "450010294",
+   "C": "706000763",
+   "D": "450064032"
+  },
+  "match_source": "450010294",
+  "match_incipit": "1.1.1 Vivace"
+ },
+ "T108": {
+  "kind": "test",
+  "anon_id": "1001220449",
+  "composer": "Pichl, Václav (1741-1805)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Andantino",
+  "true": "B",
+  "sources": {
+   "A": "452524145",
+   "B": "1001113755",
+   "C": "701003291",
+   "D": "452015393"
+  },
+  "match_source": "1001113755",
+  "match_incipit": "1.2.1 Andantino moderato."
+ },
+ "T109": {
+  "kind": "test",
+  "anon_id": "1001220449",
+  "composer": "Pichl, Václav (1741-1805)",
+  "genre": "symphonies",
+  "anon_incipit": "1.4.1 Trio",
+  "true": "A",
+  "sources": {
+   "A": "551007385",
+   "B": "452022045",
+   "C": "850604019",
+   "D": "1001369353"
+  },
+  "match_source": "551007385",
+  "match_incipit": "1.4.1 Trio."
+ },
+ "T110": {
+  "kind": "test",
+  "anon_id": "300257516",
+  "composer": "Pichl, Václav (1741-1805)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con brio",
+  "true": "C",
+  "sources": {
+   "A": "212009106",
+   "B": "1001113755",
+   "C": "1001302071",
+   "D": "1001369353"
+  },
+  "match_source": "1001302071",
+  "match_incipit": "1.1.1 Allo Con Brio"
+ },
+ "T111": {
+  "kind": "test",
+  "anon_id": "300257653",
+  "composer": "Pichl, Václav (1741-1805)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "550248218",
+   "B": "220012351",
+   "C": "212002696",
+   "D": "1001348967"
+  },
+  "match_source": "550248218",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T112": {
+  "kind": "test",
+  "anon_id": "400003938",
+  "composer": "Pokorný, Franz Xaver (1729-1794)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "true": "B",
+  "sources": {
+   "A": "131526",
+   "B": "450010621",
+   "C": "990008137",
+   "D": "280000015"
+  },
+  "match_source": "450010621",
+  "match_incipit": "1.1.1 Allegro assai"
+ },
+ "T113": {
+  "kind": "test",
+  "anon_id": "704003663",
+  "composer": "Rameau, Jean-Philippe (1683-1764)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "A",
+  "sources": {
+   "A": "840026983",
+   "B": "300041451",
+   "C": "212008306",
+   "D": "858000059"
+  },
+  "match_source": "840026983",
+  "match_incipit": "1.3.1"
+ },
+ "T114": {
+  "kind": "test",
+  "anon_id": "840002835",
+  "composer": "Rameau, Jean-Philippe (1683-1764)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Ouverture. Gai",
+  "true": "C",
+  "sources": {
+   "A": "1001238475",
+   "B": "990002094",
+   "C": "840017220",
+   "D": "806156954"
+  },
+  "match_source": "840017220",
+  "match_incipit": "1.2.1"
+ },
+ "T115": {
+  "kind": "test",
+  "anon_id": "450013956",
+  "composer": "Ricci, Francesco Pasquale, OFMConv (1732-1817)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "211008487",
+   "B": "850008382",
+   "C": "400012916",
+   "D": "1001302071"
+  },
+  "match_source": "400012916",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T116": {
+  "kind": "test",
+  "anon_id": "530012636",
+  "composer": "Richter, Franz Xaver (1709-1789)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "990008137",
+   "B": "603000365",
+   "C": "400012916",
+   "D": "123153"
+  },
+  "match_source": "603000365",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T117": {
+  "kind": "test",
+  "anon_id": "400014396",
+  "composer": "Risi, Paolo (18.sc)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "400006585",
+   "B": "570004449",
+   "C": "452500018",
+   "D": "850002239"
+  },
+  "match_source": "850002239",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T118": {
+  "kind": "test",
+  "anon_id": "400014318",
+  "composer": "Riso, Paolo (18.sc)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "800159233",
+   "B": "452521240",
+   "C": "1001151819",
+   "D": "1001174801"
+  },
+  "match_source": "800159233",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T119": {
+  "kind": "test",
+  "anon_id": "850607491",
+  "composer": "Rolla, Alessandro (1757-1841)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Largo - All.o",
+  "true": "A",
+  "sources": {
+   "A": "851002700",
+   "B": "1001383642",
+   "C": "450064032",
+   "D": "104771"
+  },
+  "match_source": "851002700",
+  "match_incipit": "1.1.1 N. 1:. Largo maestoso"
+ },
+ "T120": {
+  "kind": "test",
+  "anon_id": "1001043744",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "1001097195",
+   "B": "570004449",
+   "C": "131526",
+   "D": "190019232"
+  },
+  "match_source": "570004449",
+  "match_incipit": "1.1.1 Synphonia. Allegro"
+ },
+ "T121": {
+  "kind": "test",
+  "anon_id": "1001043744",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.2 Andante",
+  "true": "B",
+  "sources": {
+   "A": "270000769",
+   "B": "570004449",
+   "C": "230005753",
+   "D": "116305"
+  },
+  "match_source": "570004449",
+  "match_incipit": "1.2.1 Andante"
+ },
+ "T122": {
+  "kind": "test",
+  "anon_id": "1001043744",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.3 Menuetto",
+  "true": "A",
+  "sources": {
+   "A": "570004449",
+   "B": "212002745",
+   "C": "840015171",
+   "D": "452500018"
+  },
+  "match_source": "570004449",
+  "match_incipit": "1.3.1 Menuet."
+ },
+ "T123": {
+  "kind": "test",
+  "anon_id": "1001043744",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.4 Finale Allegro",
+  "true": "C",
+  "sources": {
+   "A": "1001113755",
+   "B": "400006437",
+   "C": "570004449",
+   "D": "1001179385"
+  },
+  "match_source": "570004449",
+  "match_incipit": "1.4.1 Allegro"
+ },
+ "T124": {
+  "kind": "test",
+  "anon_id": "553004821",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "true": "D",
+  "sources": {
+   "A": "212001333",
+   "B": "212006902",
+   "C": "850008750",
+   "D": "211007199"
+  },
+  "match_source": "211007199",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T125": {
+  "kind": "test",
+  "anon_id": "553004821",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "concertos",
+  "anon_incipit": "1.2.1 Romance",
+  "true": "A",
+  "sources": {
+   "A": "211007199",
+   "B": "200042801",
+   "C": "1001060344",
+   "D": "850777862"
+  },
+  "match_source": "211007199",
+  "match_incipit": "1.2.1 Romance."
+ },
+ "T126": {
+  "kind": "test",
+  "anon_id": "553004821",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "concertos",
+  "anon_incipit": "1.3.1 Allegro molto",
+  "true": "B",
+  "sources": {
+   "A": "1001010113",
+   "B": "211007199",
+   "C": "600073104",
+   "D": "1001196755"
+  },
+  "match_source": "211007199",
+  "match_incipit": "1.3.1 Rondo."
+ },
+ "T127": {
+  "kind": "test",
+  "anon_id": "850007948",
+  "composer": "Rutini, Giovanni Marco (1723-1797)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Aria.",
+  "true": "C",
+  "sources": {
+   "A": "400110748",
+   "B": "858000028",
+   "C": "270001178",
+   "D": "212001072"
+  },
+  "match_source": "270001178",
+  "match_incipit": "1.34.1 Aria. Allegro"
+ },
+ "T128": {
+  "kind": "test",
+  "anon_id": "530012629",
+  "composer": "Sacchini, Antonio (1730-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "1001098193",
+   "B": "104771",
+   "C": "400012916",
+   "D": "190010953"
+  },
+  "match_source": "104771",
+  "match_incipit": "1.1.1 Overtura."
+ },
+ "T129": {
+  "kind": "test",
+  "anon_id": "230007311",
+  "composer": "Salieri, Antonio (1750-1825)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Allegretto",
+  "true": "D",
+  "sources": {
+   "A": "407001881",
+   "B": "1001075381",
+   "C": "270001159",
+   "D": "1001165517"
+  },
+  "match_source": "1001165517",
+  "match_incipit": "1.1.2"
+ },
+ "T130": {
+  "kind": "test",
+  "anon_id": "840002845",
+  "composer": "Sammartini, Giovanni Battista (1700c-1775)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "1001369353",
+   "B": "455040018",
+   "C": "452500018",
+   "D": "116305"
+  },
+  "match_source": "116305",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T131": {
+  "kind": "test",
+  "anon_id": "800247349",
+  "composer": "Sammartini, Giuseppe (1695-1750)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Andante",
+  "true": "B",
+  "sources": {
+   "A": "124413",
+   "B": "800190014",
+   "C": "800190015",
+   "D": "240009822"
+  },
+  "match_source": "800190014",
+  "match_incipit": "1.1.1 Andante"
+ },
+ "T132": {
+  "kind": "test",
+  "anon_id": "800247350",
+  "composer": "Sammartini, Giuseppe (1695-1750)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Andante",
+  "true": "D",
+  "sources": {
+   "A": "850030009",
+   "B": "1001244317",
+   "C": "300510949",
+   "D": "800190015"
+  },
+  "match_source": "800190015",
+  "match_incipit": "1.1.1"
+ },
+ "T133": {
+  "kind": "test",
+  "anon_id": "800247352",
+  "composer": "Sammartini, Giuseppe (1695-1750)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 29; 486",
+  "true": "D",
+  "sources": {
+   "A": "212006902",
+   "B": "455002332",
+   "C": "451501533",
+   "D": "800190017"
+  },
+  "match_source": "800190017",
+  "match_incipit": "1.1.1 Andante staccato"
+ },
+ "T134": {
+  "kind": "test",
+  "anon_id": "800247358",
+  "composer": "Sammartini, Giuseppe (1695-1750)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "650006737",
+   "B": "800226011",
+   "C": "1001021122",
+   "D": "170000080"
+  },
+  "match_source": "800226011",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T135": {
+  "kind": "test",
+  "anon_id": "800238802",
+  "composer": "Sarri, Domenico Natale (1679-1744)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Vivace e spiccato",
+  "true": "A",
+  "sources": {
+   "A": "1001252828",
+   "B": "850779716",
+   "C": "1001062161",
+   "D": "850025396"
+  },
+  "match_source": "1001252828",
+  "match_incipit": "1.89.1 [Aria] | Vivace e spiccato"
+ },
+ "T136": {
+  "kind": "test",
+  "anon_id": "800238802",
+  "composer": "Sarri, Domenico Natale (1679-1744)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "C",
+  "sources": {
+   "A": "1001280681",
+   "B": "1001062161",
+   "C": "1001252828",
+   "D": "270002403"
+  },
+  "match_source": "1001252828",
+  "match_incipit": "1.89.2"
+ },
+ "T137": {
+  "kind": "test",
+  "anon_id": "240007037",
+  "composer": "Sarti, Giuseppe (1729-1802)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Aria.",
+  "true": "A",
+  "sources": {
+   "A": "990057406",
+   "B": "1001106012",
+   "C": "990056929",
+   "D": "1001101488"
+  },
+  "match_source": "990057406",
+  "match_incipit": "1.23.1"
+ },
+ "T138": {
+  "kind": "test",
+  "anon_id": "240007037",
+  "composer": "Sarti, Giuseppe (1729-1802)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "A",
+  "sources": {
+   "A": "990057406",
+   "B": "551002424",
+   "C": "410005029",
+   "D": "126255"
+  },
+  "match_source": "990057406",
+  "match_incipit": "1.23.2"
+ },
+ "T139": {
+  "kind": "test",
+  "anon_id": "850030784",
+  "composer": "Scarlatti, Alessandro (1660-1725)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "C",
+  "sources": {
+   "A": "450001406",
+   "B": "1001280681",
+   "C": "806154808",
+   "D": "700006666"
+  },
+  "match_source": "806154808",
+  "match_incipit": "1.1.1"
+ },
+ "T140": {
+  "kind": "test",
+  "anon_id": "451026287",
+  "composer": "Schindelmeisser, Louis Alexander Balthasar (1811-1864)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Bachanale.",
+  "true": "D",
+  "sources": {
+   "A": "211007073",
+   "B": "402008143",
+   "C": "1001238475",
+   "D": "270001062"
+  },
+  "match_source": "270001062",
+  "match_incipit": "1.1.1 Allegro moderato e maestoso"
+ },
+ "T141": {
+  "kind": "test",
+  "anon_id": "1001198167",
+  "composer": "Schröter, Johann Samuel (1752c-1788)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro spiritoso",
+  "true": "B",
+  "sources": {
+   "A": "400013124",
+   "B": "400004943",
+   "C": "655001348",
+   "D": "455030827"
+  },
+  "match_source": "400004943",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T142": {
+  "kind": "test",
+  "anon_id": "850023629",
+  "composer": "Schröter, Johann Samuel (1752c-1788)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "1001021122",
+   "B": "201009388",
+   "C": "1001099282",
+   "D": "850780933"
+  },
+  "match_source": "850780933",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T143": {
+  "kind": "test",
+  "anon_id": "450303558",
+  "composer": "Schuster, Joseph (1748-1812)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con spirito",
+  "true": "C",
+  "sources": {
+   "A": "854004388",
+   "B": "400004242",
+   "C": "211008487",
+   "D": "212009106"
+  },
+  "match_source": "211008487",
+  "match_incipit": "1.1.1 Sinfonia. Allegro con spirito"
+ },
+ "T144": {
+  "kind": "test",
+  "anon_id": "469467700",
+  "composer": "Schürer, Johann Georg (1720c-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro assai.",
+  "true": "A",
+  "sources": {
+   "A": "212009106",
+   "B": "400012916",
+   "C": "854004388",
+   "D": "1001110376"
+  },
+  "match_source": "212009106",
+  "match_incipit": "1.16.1 Seconda Parte Sinfonia. Allegro"
+ },
+ "T145": {
+  "kind": "test",
+  "anon_id": "540001081",
+  "composer": "Senfft, Giuseppe (18.sc)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Concerto. Allegro moderato",
+  "true": "D",
+  "sources": {
+   "A": "1001381475",
+   "B": "850777130",
+   "C": "655001348",
+   "D": "540001035"
+  },
+  "match_source": "540001035",
+  "match_incipit": "1.1.2"
+ },
+ "T146": {
+  "kind": "test",
+  "anon_id": "540001081",
+  "composer": "Senfft, Giuseppe (18.sc)",
+  "genre": "concertos",
+  "anon_incipit": "1.2.1 Andante",
+  "true": "D",
+  "sources": {
+   "A": "806532833",
+   "B": "456008961",
+   "C": "301003432",
+   "D": "540001035"
+  },
+  "match_source": "540001035",
+  "match_incipit": "1.2.1 Andante"
+ },
+ "T147": {
+  "kind": "test",
+  "anon_id": "469303700",
+  "composer": "Seyffarth, Johann Gabriel (1711-1796)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Concerto. Allegro.",
+  "true": "A",
+  "sources": {
+   "A": "469295700",
+   "B": "240007380",
+   "C": "212003237",
+   "D": "403008681"
+  },
+  "match_source": "469295700",
+  "match_incipit": "1.1.1 Concerto. Allegro."
+ },
+ "T148": {
+  "kind": "test",
+  "anon_id": "469303700",
+  "composer": "Seyffarth, Johann Gabriel (1711-1796)",
+  "genre": "concertos",
+  "anon_incipit": "1.2.1 Adagio.",
+  "true": "B",
+  "sources": {
+   "A": "806532833",
+   "B": "469295700",
+   "C": "200043789",
+   "D": "1001099282"
+  },
+  "match_source": "469295700",
+  "match_incipit": "1.2.1 Adagio."
+ },
+ "T149": {
+  "kind": "test",
+  "anon_id": "280002277",
+  "composer": "Spohr, Louis (1784-1859)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Adagio",
+  "true": "A",
+  "sources": {
+   "A": "1001244813",
+   "B": "117751",
+   "C": "701003291",
+   "D": "450059532"
+  },
+  "match_source": "1001244813",
+  "match_incipit": "1.1.1 Adagio"
+ },
+ "T150": {
+  "kind": "test",
+  "anon_id": "852034586",
+  "composer": "Sterkel, Johann Franz Xaver (1750-1817)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1",
+  "true": "A",
+  "sources": {
+   "A": "990062058",
+   "B": "116794",
+   "C": "1001151819",
+   "D": "850601928"
+  },
+  "match_source": "990062058",
+  "match_incipit": "1.1.1 [p. 2, at left of the 1st stave:] OUVERTURE | Allegro"
+ },
+ "T151": {
+  "kind": "test",
+  "anon_id": "530000729",
+  "composer": "Süßmayr, Franz Xaver (1766-1803)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "530003761",
+   "B": "530002776",
+   "C": "851002700",
+   "D": "454000360"
+  },
+  "match_source": "530003761",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T152": {
+  "kind": "test",
+  "anon_id": "800273642",
+  "composer": "Telemann, Georg Philipp (1681-1767)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "300510949",
+   "B": "211007199",
+   "C": "400004943",
+   "D": "452513485"
+  },
+  "match_source": "452513485",
+  "match_incipit": "1.1.1 Concerto."
+ },
+ "T153": {
+  "kind": "test",
+  "anon_id": "400007392",
+  "composer": "Toeschi, Carl Joseph (1731-1788)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "854004388",
+   "B": "140044",
+   "C": "104771",
+   "D": "1001369353"
+  },
+  "match_source": "140044",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T154": {
+  "kind": "test",
+  "anon_id": "800261901",
+  "composer": "Toeschi, Carl Joseph (1731-1788)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "900011035",
+   "B": "150203709",
+   "C": "701003291",
+   "D": "1001244813"
+  },
+  "match_source": "150203709",
+  "match_incipit": "1.1.1"
+ },
+ "T155": {
+  "kind": "test",
+  "anon_id": "400187877",
+  "composer": "Valentini, Giuseppe (1681-1753)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Adagio andante",
+  "true": "A",
+  "sources": {
+   "A": "212001333",
+   "B": "302005518",
+   "C": "852029682",
+   "D": "240007380"
+  },
+  "match_source": "212001333",
+  "match_incipit": "1.1.1 Adagio andante"
+ },
+ "T156": {
+  "kind": "test",
+  "anon_id": "1001247888",
+  "composer": "Vanhal, Johann Baptist (1739-1813)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "210045950",
+   "B": "701003291",
+   "C": "190019232",
+   "D": "280002186"
+  },
+  "match_source": "280002186",
+  "match_incipit": "1.1.1 Allegro con brio"
+ },
+ "T157": {
+  "kind": "test",
+  "anon_id": "1001356080",
+  "composer": "Vanhal, Johann Baptist (1739-1813)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Moderato.",
+  "true": "D",
+  "sources": {
+   "A": "570001277",
+   "B": "1001317046",
+   "C": "1001218217",
+   "D": "1001106012"
+  },
+  "match_source": "1001106012",
+  "match_incipit": "1.1.1 Moderato"
+ },
+ "T158": {
+  "kind": "test",
+  "anon_id": "1001356080",
+  "composer": "Vanhal, Johann Baptist (1739-1813)",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Var. I.",
+  "true": "A",
+  "sources": {
+   "A": "1001106012",
+   "B": "1001283299",
+   "C": "1001218217",
+   "D": "1001317046"
+  },
+  "match_source": "1001106012",
+  "match_incipit": "1.2.1 Var 1"
+ },
+ "T159": {
+  "kind": "test",
+  "anon_id": "1001356080",
+  "composer": "Vanhal, Johann Baptist (1739-1813)",
+  "genre": "operas",
+  "anon_incipit": "1.3.1 Var. 2.",
+  "true": "A",
+  "sources": {
+   "A": "990065803",
+   "B": "300000305",
+   "C": "270001909",
+   "D": "990056929"
+  },
+  "match_source": "990065803",
+  "match_incipit": "1.4.1 Var.3."
+ },
+ "T160": {
+  "kind": "test",
+  "anon_id": "840002357",
+  "composer": "Venturini, C. M.",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 N.1 Marchia.",
+  "true": "B",
+  "sources": {
+   "A": "400110500",
+   "B": "451511750",
+   "C": "464111807",
+   "D": "456010318"
+  },
+  "match_source": "451511750",
+  "match_incipit": "1.1.1 Marsch."
+ },
+ "T161": {
+  "kind": "test",
+  "anon_id": "800252419",
+  "composer": "Vivaldi, Antonio (1678-1741)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "806549972",
+   "B": "455003884",
+   "C": "551002432",
+   "D": "850030009"
+  },
+  "match_source": "850030009",
+  "match_incipit": "1.1.1 Allegro"
+ },
+ "T162": {
+  "kind": "test",
+  "anon_id": "530012639",
+  "composer": "Wagenseil, Georg Christoph (1715-1777)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "true": "A",
+  "sources": {
+   "A": "706000763",
+   "B": "400187377",
+   "C": "1001383642",
+   "D": "450010621"
+  },
+  "match_source": "706000763",
+  "match_incipit": "1.1.1 Allegro assai"
+ },
+ "T163": {
+  "kind": "test",
+  "anon_id": "1001150759",
+  "composer": "Weber, Carl Maria von (1786-1826)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Adagio ma non troppo",
+  "true": "D",
+  "sources": {
+   "A": "858000031",
+   "B": "1001098811",
+   "C": "137109",
+   "D": "1001090507"
+  },
+  "match_source": "1001090507",
+  "match_incipit": "1.1.1 Adagio ma non troppo"
+ },
+ "T164": {
+  "kind": "test",
+  "anon_id": "1001150759",
+  "composer": "Weber, Carl Maria von (1786-1826)",
+  "genre": "concertos",
+  "anon_incipit": "1.2.1 Andante",
+  "true": "A",
+  "sources": {
+   "A": "1001010113",
+   "B": "800092933",
+   "C": "455003884",
+   "D": "270001747"
+  },
+  "match_source": "1001010113",
+  "match_incipit": "1.2.1 Andante"
+ },
+ "T165": {
+  "kind": "test",
+  "anon_id": "1001083393",
+  "composer": "Woelfl, Joseph (1773-1812)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 ALLEGRO MODERATO",
+  "true": "C",
+  "sources": {
+   "A": "450055071",
+   "B": "800190014",
+   "C": "1001088002",
+   "D": "1001381475"
+  },
+  "match_source": "1001088002",
+  "match_incipit": "1.1.1 Allegro Moderato"
+ },
+ "T166": {
+  "kind": "test",
+  "anon_id": "220017252",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro di molto",
+  "true": "B",
+  "sources": {
+   "A": "1001332889",
+   "B": "280000015",
+   "C": "1001287072",
+   "D": "450009049"
+  },
+  "match_source": "280000015",
+  "match_incipit": "1.1.1 Allegro di molto"
+ },
+ "T167": {
+  "kind": "test",
+  "anon_id": "220017252",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Lento",
+  "true": "A",
+  "sources": {
+   "A": "280000015",
+   "B": "280002206",
+   "C": "1001223055",
+   "D": "469221900"
+  },
+  "match_source": "280000015",
+  "match_incipit": "1.2.1 Lento"
+ },
+ "T168": {
+  "kind": "test",
+  "anon_id": "220017252",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Presto",
+  "true": "B",
+  "sources": {
+   "A": "280002206",
+   "B": "280000015",
+   "C": "469321200",
+   "D": "469221900"
+  },
+  "match_source": "280000015",
+  "match_incipit": "1.3.1 Presto"
+ },
+ "T169": {
+  "kind": "test",
+  "anon_id": "220017253",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro di molto",
+  "true": "A",
+  "sources": {
+   "A": "280002206",
+   "B": "551002435",
+   "C": "212002745",
+   "D": "1001287072"
+  },
+  "match_source": "280002206",
+  "match_incipit": "1.1.1 Allegro di molto"
+ },
+ "T170": {
+  "kind": "test",
+  "anon_id": "220017253",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Comodetto",
+  "true": "B",
+  "sources": {
+   "A": "469321200",
+   "B": "280002206",
+   "C": "280000015",
+   "D": "469221900"
+  },
+  "match_source": "280002206",
+  "match_incipit": "1.2.1 Comodetto"
+ },
+ "T171": {
+  "kind": "test",
+  "anon_id": "220017253",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "551005015",
+   "B": "530003180",
+   "C": "280002206",
+   "D": "850032622"
+  },
+  "match_source": "280002206",
+  "match_incipit": "1.3.1 Allegro"
+ },
+ "T172": {
+  "kind": "control",
+  "anon_id": "706000598",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": null,
+  "near_miss_source": "211011620",
+  "near_miss_incipit": "1.1.1"
+ },
+ "T173": {
+  "kind": "control",
+  "anon_id": "1001011669",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": null,
+  "near_miss_source": "200042801",
+  "near_miss_incipit": "1.11.1 8 Aria Largo"
+ },
+ "T174": {
+  "kind": "control",
+  "anon_id": "1001170744",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Preludio",
+  "true": null,
+  "near_miss_source": "1001151819",
+  "near_miss_incipit": "1.3.1 [p. 10: Akt I, Zweiter Auftritt] Adagio maestoso."
+ },
+ "T175": {
+  "kind": "control",
+  "anon_id": "453002236",
+  "genre": "concertos",
+  "anon_incipit": "1.1.3",
+  "true": null,
+  "near_miss_source": "1001019395",
+  "near_miss_incipit": "1.1.2"
+ },
+ "T176": {
+  "kind": "control",
+  "anon_id": "190015610",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Vivement",
+  "true": null,
+  "near_miss_source": "200043789",
+  "near_miss_incipit": "1.63.2"
+ },
+ "T177": {
+  "kind": "control",
+  "anon_id": "850007501",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Aria.",
+  "true": null,
+  "near_miss_source": "455011739",
+  "near_miss_incipit": "1.1.1 Allegro"
+ },
+ "T178": {
+  "kind": "control",
+  "anon_id": "600241007",
+  "genre": "concertos",
+  "anon_incipit": "1.4.1 Allegro",
+  "true": null,
+  "near_miss_source": "1001099282",
+  "near_miss_incipit": "1.1.2 Andante"
+ },
+ "T179": {
+  "kind": "control",
+  "anon_id": "270002531",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": null,
+  "near_miss_source": "270001141",
+  "near_miss_incipit": "1.18.1 Aria. Andante con moto"
+ },
+ "T180": {
+  "kind": "control",
+  "anon_id": "806156916",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": null,
+  "near_miss_source": "1001238380",
+  "near_miss_incipit": "1.1.1 Gemässigtes Marschtempo"
+ },
+ "T181": {
+  "kind": "control",
+  "anon_id": "1001321317",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": null,
+  "near_miss_source": "1001262910",
+  "near_miss_incipit": "1.1.1 Andante"
+ },
+ "T182": {
+  "kind": "control",
+  "anon_id": "706000603",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Vivace",
+  "true": null,
+  "near_miss_source": "1001128070",
+  "near_miss_incipit": "1.5.1 N|o 5. DAS MENSCHLICHE LEBEN. Haug. Munter, entschlossen"
+ },
+ "T183": {
+  "kind": "control",
+  "anon_id": "400003780",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": null,
+  "near_miss_source": "1001223055",
+  "near_miss_incipit": "1.1.1 Allegro"
+ },
+ "T184": {
+  "kind": "control",
+  "anon_id": "190004899",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Adagio",
+  "true": null,
+  "near_miss_source": "225001935",
+  "near_miss_incipit": "1.1.1"
+ },
+ "T185": {
+  "kind": "control",
+  "anon_id": "850815501",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Andantino",
+  "true": null,
+  "near_miss_source": "1001125973",
+  "near_miss_incipit": "1.1.1 Nro. I. Etwas langsam. Der Ehegatte beim Tode seiner Gattinn."
+ },
+ "T186": {
+  "kind": "control",
+  "anon_id": "450060145",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Andante maestoso",
+  "true": null,
+  "near_miss_source": "570010205",
+  "near_miss_incipit": "1.1.1 Andante maestoso"
+ },
+ "T187": {
+  "kind": "control",
+  "anon_id": "850007502",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Aria.",
+  "true": null,
+  "near_miss_source": "400014708",
+  "near_miss_incipit": "1.14.1 [p.29: 5. Szene, Nr. 13 Duett] Andante."
+ },
+ "T188": {
+  "kind": "control",
+  "anon_id": "850739131",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": null,
+  "near_miss_source": "900010981",
+  "near_miss_incipit": "1.1.1 Sinfonia. Vivace"
+ },
+ "T189": {
+  "kind": "control",
+  "anon_id": "1001102497",
+  "genre": "operas",
+  "anon_incipit": "1.1.2 Allegretto",
+  "true": null,
+  "near_miss_source": "280004241",
+  "near_miss_incipit": "1.1.1"
+ },
+ "T190": {
+  "kind": "control",
+  "anon_id": "806250192",
+  "genre": "concertos",
+  "anon_incipit": "1.2.2",
+  "true": null,
+  "near_miss_source": "1001098811",
+  "near_miss_incipit": "1.2.1 Allegro"
+ },
+ "T191": {
+  "kind": "control",
+  "anon_id": "706001411",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": null,
+  "near_miss_source": "453002609",
+  "near_miss_incipit": "1.1.1 Adagio; Allegro fresco; Adagio"
+ },
+ "T192": {
+  "kind": "control",
+  "anon_id": "212003573",
+  "genre": "concertos",
+  "anon_incipit": "1.3.1 Presto",
+  "true": null,
+  "near_miss_source": "123874",
+  "near_miss_incipit": "1.1.1"
+ },
+ "T193": {
+  "kind": "control",
+  "anon_id": "600241003",
+  "genre": "concertos",
+  "anon_incipit": "1.3.1 Adagio",
+  "true": null,
+  "near_miss_source": "455018323",
+  "near_miss_incipit": "1.5.1 Nr. 5 / Sanctus. Andante"
+ },
+ "T194": {
+  "kind": "control",
+  "anon_id": "450001617",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Maestoso",
+  "true": null,
+  "near_miss_source": "452506483",
+  "near_miss_incipit": "1.1.1 Allegro"
+ },
+ "T195": {
+  "kind": "control",
+  "anon_id": "456007997",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": null,
+  "near_miss_source": "300033533",
+  "near_miss_incipit": "1.1.1 Sonata. Andante non molto"
+ },
+ "T196": {
+  "kind": "control",
+  "anon_id": "469467900",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro.",
+  "true": null,
+  "near_miss_source": "650002144",
+  "near_miss_incipit": "1.1.1 Moderato"
+ },
+ "T197": {
+  "kind": "control",
+  "anon_id": "800238351",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": null,
+  "near_miss_source": "704002407",
+  "near_miss_incipit": "1.2.2"
+ },
+ "T198": {
+  "kind": "control",
+  "anon_id": "850744600",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": null,
+  "near_miss_source": "455026783",
+  "near_miss_incipit": "1.1.3"
+ },
+ "T199": {
+  "kind": "control",
+  "anon_id": "852035179",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": null,
+  "near_miss_source": "550280525",
+  "near_miss_incipit": "1.66.1 Moderato"
+ },
+ "T200": {
+  "kind": "control",
+  "anon_id": "400061304",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro spiritoso",
+  "true": null,
+  "near_miss_source": "1001276280",
+  "near_miss_incipit": "1.2.1 Gloria All[egr]o"
+ },
+ "T201": {
+  "kind": "control",
+  "anon_id": "551001583",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Aria I.",
+  "true": null,
+  "near_miss_source": "850026595",
+  "near_miss_incipit": "1.1.1 Allegro non tanto"
+ }
+}

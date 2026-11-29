@@ -1,0 +1,72 @@
+[
+{"item":"M018","candidates":{
+ "A":{"verdict":"different","reason":"anon F A C | C D E | F G A in 3/4 crotchets; A is running 2/4 semiquavers Bb C D Bb C D Eb C"},
+ "B":{"verdict":"different","reason":"B is C C C | C - G A B repeated-note figure; anon rising arpeggio F A C"},
+ "C":{"verdict":"different","reason":"C is A | A(h) A G F E | D A A, descending; anon rises F A C C D E F"},
+ "D":{"verdict":"different","reason":"D is F | F Bb Bb | Bb D D repeated notes; anon F A C | C(h) D E"}}},
+{"item":"M025","candidates":{
+ "A":{"verdict":"different","reason":"A is Bb | Eb F G Eb F G on beats; anon is offbeat pairs rest B C rest F A"},
+ "B":{"verdict":"different","reason":"B is D | G G D D; anon offbeat pairs B C, F A"},
+ "C":{"verdict":"different","reason":"C is continuous A C# E F# A F# arpeggio quavers; anon has rests on beats"},
+ "D":{"verdict":"same","notes_agreeing":19,"reason":"rest A Bb rest Eb G | rest G C rest G Ab | rest B C rest A Bb~ | Bb Ab G F Eb D C Bb A C A = anon rest B C rest F A | rest A D rest A Bb | ... | C Bb A G F E D C B D B a whole tone lower (Bb clarinet sounding pitch); bar 3 first pair B C not transposed"}}},
+{"item":"M012","candidates":{
+ "A":{"verdict":"different","reason":"different text; A C C C F C Db C Db repeated C/Db; anon C C D E E E E E F A G"},
+ "B":{"verdict":"different","reason":"different text; B A Bb C A Bb D C A F G; anon C C D E rising then A G"},
+ "C":{"verdict":"different","reason":"different text; C G G C B C C B C; anon C C D E E E E F A G"},
+ "D":{"verdict":"different","reason":"different text; D G A B C D E C D G; anon C C D E E E E F"}}},
+{"item":"M026","candidates":{
+ "A":{"verdict":"different","reason":"A D | G G D D B; anon F F | F F F A Bb D D F"},
+ "B":{"verdict":"different","reason":"B A C# E F# A F# arpeggio; anon repeated F then F A Bb D"},
+ "C":{"verdict":"different","reason":"C Bb | Eb F G Eb F G; anon F F F F F A Bb D D F"},
+ "D":{"verdict":"different","reason":"D Bb. A Bb C D dotted figure; anon repeated F quavers then F A Bb D"}}},
+{"item":"M004","candidates":{
+ "A":{"verdict":"different","reason":"A rest G C rest C C G | D D D D G C; anon G | E G F A E~ E G A E"},
+ "B":{"verdict":"different","reason":"B Bb octave tremolo then F F F; anon G E G F A E"},
+ "C":{"verdict":"different","reason":"C A | D D F# D | G G E C#; anon G | E G F A E"},
+ "D":{"verdict":"different","reason":"D C C C~ | C C C~ | C D C D E; anon G E G F A E G A E"}}},
+{"item":"M006","candidates":{
+ "A":{"verdict":"different","reason":"A F. E F A F E D | C Bb A; anon C C C | C - C | B C B | G"},
+ "B":{"verdict":"same","notes_agreeing":9,"reason":"C C C | C - C | B C A | G - - an octave lower vs anon C C C | C - C | B C B | G - -; one note (B vs A) differs"},
+ "C":{"verdict":"different","reason":"C G(h.) | A B C D | C B A; anon repeated C C C C then C B C B G"},
+ "D":{"verdict":"different","reason":"D F# G F# F#. F# ...; anon C C C | C - C | B C B | G"}}},
+{"item":"M022","candidates":{
+ "A":{"verdict":"different","reason":"A C | C A Bb C D E | F; anon C | C C C C | F. F - F | E F G F E D C Bb"},
+ "B":{"verdict":"different","reason":"B Bb D Eb F. | F G F F.; anon C C C C C F"},
+ "C":{"verdict":"different","reason":"C E. B. | C B A B C B C B B B; anon C repeated then F leap"},
+ "D":{"verdict":"different","reason":"D F. C C C | D E F C; anon C | C C C C | F. F - F; order reversed, diverges"}}},
+{"item":"M019","candidates":{
+ "A":{"verdict":"different","reason":"A [D D] - D C# B A G F# D E F#; anon [D A F#] D F# E G A C# | D A G E"},
+ "B":{"verdict":"different","reason":"B C C C C C then C D E F G A B scales; anon F# D F# E G A C#"},
+ "C":{"verdict":"same","notes_agreeing":21,"reason":"F# D F# E G A C# | D A G E | F# D E F# E F# G A B C# triplets = anon top-voice [..F#] D F# E G A C# | D A G E | F# D E F# E F# G A B C#; anon has chords"},
+ "D":{"verdict":"different","reason":"D D - D C# D A D F# | D - F# E F# D F# A; anon F# D F# E G A C#"}}},
+{"item":"M009","candidates":{
+ "A":{"verdict":"different","reason":"A F# F# F# F# | F# - A F# D A F# D; anon F#4 - D5 D5 - F#5 | D B - D E C# A A"},
+ "B":{"verdict":"different","reason":"B F(h.) then F A F A broken thirds; anon F# - D D - F#"},
+ "C":{"verdict":"same","notes_agreeing":12,"reason":"F# - D C# - F# | D B - D E C# A A | F# D - = anon F# - D D - F# | D B - D E C# A A | F# D -; one note (C# vs D) differs, C continues"},
+ "D":{"verdict":"different","reason":"D C. B A G A A. G A; anon F# - D D - F#"}}},
+{"item":"M003","candidates":{
+ "A":{"verdict":"different","reason":"A E E E E E | D C# D E; anon Bb(h.) | C(h.) | D(h.) | F Eb D C Bb Bb Bb Bb"},
+ "B":{"verdict":"different","reason":"B 4/4 F(h.) A Bb A G | F - C D C Bb A; anon Bb C D long notes 3/4"},
+ "C":{"verdict":"different","reason":"C G B | B(h) A G A | A G B D; anon Bb C D semibreve-like dotted halves"},
+ "D":{"verdict":"different","reason":"D E E E | E A(h) | F# A C#; anon Bb | C | D dotted halves"}}},
+{"item":"M001","candidates":{
+ "A":{"verdict":"different","reason":"A C Ab F | E. F G F | Db. C Db Eb Db; anon C A B | A G C | F D C"},
+ "B":{"verdict":"different","reason":"B A | A(h) A G F E | D A A | Bb; anon C A B | A G C"},
+ "C":{"verdict":"same","notes_agreeing":11,"reason":"C A Bb | A G C | F D C | C(g) Bb(h) = anon C A B | A G C | F D C | C(g) B(h); only key signature (B vs Bb) differs"},
+ "D":{"verdict":"different","reason":"D G F E F | Bb(h) D | Bb D F; anon C A B | A G C"}}},
+{"item":"M010","candidates":{
+ "A":{"verdict":"different","reason":"A D D Eb | G F F~ F D Eb C; anon F A - D | B C - | - C Bb A | G"},
+ "B":{"verdict":"different","reason":"B G. F# G A B | A. B C; anon F A - D | B C"},
+ "C":{"verdict":"different","reason":"C bass after rests D C | B B B A B; anon F A D B C | C Bb A G"},
+ "D":{"verdict":"different","reason":"D Eb D Eb | C Eb | B(h); anon F A - D | B C - | - C Bb A | G -"}}},
+{"item":"M027","candidates":{
+ "A":{"verdict":"different","reason":"A E E E E E E | D C# D E; anon Bb | Bb Ab G F Ab G F Eb | D Bb Bb Bb"},
+ "B":{"verdict":"different","reason":"B Bb | Bb G5 F Eb D Eb F D | Eb Bb Bb; anon Bb | Bb Ab5 G F Ab G F Eb | D Bb Bb Bb Bb Bb; same rhythm in bar 2 but intervals differ (anon -1 -1 +3rd -1 -1 -1, B -1 -1 -1 +1 +1 -3rd) and bar 3 diverges"},
+ "C":{"verdict":"different","reason":"C A C# E F# G# | A G# F# E D C# B; anon Bb Bb Ab G F Ab G F Eb"},
+ "D":{"verdict":"different","reason":"D F C F C broken octaves; anon Bb Ab G F Ab G F Eb D"}}},
+{"item":"M021","candidates":{
+ "A":{"verdict":"different","reason":"A C C D E E F G G | G. A G F E G; anon F | A. G F | G C F | G G A Bb"},
+ "B":{"verdict":"different","reason":"B G G G | A A A | B C B A B G; anon F | A. G F | G C F"},
+ "C":{"verdict":"different","reason":"C G G. F G | A. A# A | F D G; anon F | A. G F | G C F | G G A Bb"},
+ "D":{"verdict":"different","reason":"D 2/2 F(h) D C | F. G F E | D C D C D E; anon 3 F | A. G F | G C F; shares only an F. G F figure"}}}
+]
