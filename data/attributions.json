@@ -10768,15 +10768,10 @@
     "identity": "",
     "verdict": "confirmed",
     "attribution": "secure",
-    "prior": "comparator-record",
-    "note": "Comparator 840018321 already cites this copy. Its pieces match the Sinfonia (incipit 1.1.1) and the aria 'Tornerai nel fido amante' (incipit 1.3.1) of Hasse's Ipermestra.",
+    "prior": "anonymous-record",
+    "note": "The copy's own title page reads 'Ipermestra | Dramma per musica | del Sig.r Adolfo Hasse', so the record already names composer and opera. Its pieces match the Sinfonia (incipit 1.1.1) and the aria 'Tornerai nel fido amante' (incipit 1.3.1) of Hasse's Ipermestra. RISM 840018321 mentions this copy only for its paper (same watermark), not its music.",
     "class": "known",
-    "prior_documentation": [
-     {
-      "source": "840018321",
-      "text": ", cor 2 (en ut, sol, mi bémol), b\", \"Rôles restitués d'après Schmidt-Hensel\", \"Deux copistes\", \"Même papier (filigrane \\\"ICH\\\") que F-Pn D-5395, D-5394 et D-5433\", \"Pagination ajoutée\"]}}]}, \"exemplar"
-     }
-    ],
+    "prior_documentation": [],
     "attribution_flags": [],
     "internal_matches": [
      "1.2.1 -> 1001260893 1.1.1 Sinfonia. Allegro"
@@ -16347,8 +16342,8 @@
     "identity": "",
     "verdict": "confirmed",
     "attribution": "secure",
-    "prior": "new",
-    "note": "The Entre-Act, the duet 'Schlagt zu Gevatter', the Trinkchor and the Schlussgesang match Oertzen's Das Grab des Mufti (incipits 1.7.1, the Duetto 1.9.1 and 1.9.2 with the same words, the chorus 1.10.1 and the Schluss-Gesang 1.12.1). Baumgarten also set Das Grab des Mufti; the match identifies Oertzen's setting, consistent with the copy's date of about 1830.",
+    "prior": "anonymous-record",
+    "note": "The Entre-Act, the duet 'Schlagt zu Gevatter', the Trinkchor and the Schlussgesang match Oertzen's Das Grab des Mufti (incipits 1.7.1, the Duetto 1.9.1 and 1.9.2 with the same words, the chorus 1.10.1 and the Schluss-Gesang 1.12.1). Baumgarten also set Das Grab des Mufti; the match identifies Oertzen's setting. The Schwerin library has since recatalogued this material under Oertzen as RISM 1001381138 (Mus.4059/2, formerly Mus.2818/6), and this anonymous record no longer exists in RISM.",
     "class": "strong",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -26870,8 +26865,8 @@
     "identity": "",
     "verdict": "confirmed",
     "attribution": "secure",
-    "prior": "new",
-    "note": "The one encoded movement matches a Winter concerto in B-flat (RISM 240005358) note for note.",
+    "prior": "anonymous-record",
+    "note": "The one encoded movement matches a Winter concerto in B-flat (RISM 240005358) note for note. RISM now names Winter as composer of this copy and links it to that Schwerin copy.",
     "class": "plausible",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -26917,6 +26912,90 @@
      {
       "id": "240005358",
       "label": "Concertos–B♭ major; Manuscript copy; D-SWl Mus.5737/4"
+     }
+    ]
+   }
+  ],
+  "verdict": "confirmed"
+ },
+ {
+  "id": "800261899",
+  "genre": "concertos",
+  "label": "Concertos–F major; Manuscript copy; GB-Lbl R.M.21.d.16.",
+  "shelfmark": "GB-Lbl R.M.21.d.16.",
+  "leads": [
+   {
+    "composer": "Winter, Peter von (1754-1825)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "anonymous-record",
+    "note": "The violin opening agrees in F major with Winter's concerto in Parma, RISM 850777862, whose scoring lists one oboe first and no solo violin; this copy has a solo violin, so the solo instrument may differ between the copies. RISM now names Winter as composer of this copy, citing the Parma manuscript. An E-flat Winter clarinet concerto (RISM 450000625) has the same melody a tone lower.",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro moderato",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c/",
+       "data": "2.''F{8AF}/2.4CF/4bEEEE/{8xCD}"
+      },
+      "notes": 8,
+      "overlap": 8,
+      "from_start": 8,
+      "counts": true,
+      "match": {
+       "source": "850777862",
+       "incipit": "1.1.1 Allegro Mod.to",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c/",
+       "data": "2.''F{8AF}/2.C4F/bEEEE/{8xCD}4D2-"
+      },
+      "witnesses": [
+       {
+        "source": "450000625",
+        "source_inc": "1.1.1",
+        "source_voice": "vl 1",
+        "overlap": 8,
+        "agree": 8,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": true,
+        "eligible": true
+       }
+      ]
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro moderato"
+    ],
+    "sources": [
+     {
+      "id": "450000625",
+      "label": "Concertos–E♭ major; Manuscript copy; D-BFb W-in 92"
+     },
+     {
+      "id": "850777862",
+      "label": "Concertos–F major; Manuscript copy; I-PAc Borb.1024/I-IX"
      }
     ]
    }
@@ -35101,90 +35180,6 @@
      {
       "id": "1001171239",
       "label": "Pieces d'harmonie pour musique militaire; Print"
-     }
-    ]
-   }
-  ],
-  "verdict": "probable"
- },
- {
-  "id": "800261899",
-  "genre": "concertos",
-  "label": "Concertos–F major; Manuscript copy; GB-Lbl R.M.21.d.16.",
-  "shelfmark": "GB-Lbl R.M.21.d.16.",
-  "leads": [
-   {
-    "composer": "Winter, Peter von (1754-1825)",
-    "identity": "",
-    "verdict": "probable",
-    "attribution": "secure",
-    "prior": "new",
-    "note": "The violin opening agrees in F major with a concerto attributed to Winter, RISM 850777862, which is for solo oboe, whereas the anonymous material has a solo violin part; the relationship and extent need checking. An E-flat Winter concerto (RISM 450000625) has the same melody a tone lower.",
-    "class": "good",
-    "prior_documentation": [],
-    "attribution_flags": [],
-    "internal_matches": [],
-    "anonymous_record_authorship": [],
-    "incipits": [
-     {
-      "incipit": "1.1.1 Allegro moderato",
-      "voice": "vl 1",
-      "text": "",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "bB",
-       "timesig": "c/",
-       "data": "2.''F{8AF}/2.4CF/4bEEEE/{8xCD}"
-      },
-      "notes": 8,
-      "overlap": 8,
-      "from_start": 8,
-      "counts": true,
-      "match": {
-       "source": "850777862",
-       "incipit": "1.1.1 Allegro Mod.to",
-       "voice": "vl",
-       "text": "",
-       "offset": [
-        0,
-        0
-       ],
-       "first": true,
-       "clef": "G-2",
-       "keysig": "bB",
-       "timesig": "c/",
-       "data": "2.''F{8AF}/2.C4F/bEEEE/{8xCD}4D2-"
-      },
-      "witnesses": [
-       {
-        "source": "450000625",
-        "source_inc": "1.1.1",
-        "source_voice": "vl 1",
-        "overlap": 8,
-        "agree": 8,
-        "offset": [
-         0,
-         0
-        ],
-        "figuration": 0.0,
-        "same_key": false,
-        "same_voice": true,
-        "eligible": true
-       }
-      ]
-     }
-    ],
-    "incipits_matched": [
-     "1.1.1 Allegro moderato"
-    ],
-    "sources": [
-     {
-      "id": "450000625",
-      "label": "Concertos–E♭ major; Manuscript copy; D-BFb W-in 92"
-     },
-     {
-      "id": "850777862",
-      "label": "Concertos–F major; Manuscript copy; I-PAc Borb.1024/I-IX"
      }
     ]
    }

@@ -309,6 +309,21 @@ def test_shelfmark_references_need_library_and_boundaries():
         assert not context.prior_documentation("123456", anon, [("9", other)]), other
 
 
+def test_shared_paper_is_not_a_concordance():
+    """F-Pn 840018321 cites the anonymous Hasse copy D-5433 only for its watermark; that once
+    counted as the comparator documenting the music."""
+    import context
+    def source(siglum, callno, note=""):
+        return {"label": {"en": [f"Pieces; Manuscript copy; {siglum} {callno}"]},
+                "notes": {"summary": [{"label": {"en": ["General note"]}, "value": {"none": [note]}}]}}
+    anon = source("F-Pn", "D-5433")
+    paper = source("F-Pn", "D-5434", 'Même papier (filigrane "ICH") que F-Pn D-5395, D-5394 et D-5433')
+    assert not context.prior_documentation("123456", anon, [("9", paper)])
+    assert context.physical_only('Same watermark as F-Pn D-5433')
+    assert not context.physical_only("Konkordanz: F-Pn D-5433, gleicher Kopist")
+    assert context.prior_documentation("123456", anon, [("9", source("F-Pn", "D-5434", "Concordance: F-Pn D-5433 (anonyme)"))])
+
+
 def test_no_local_paths_or_secrets():
     bad = re.compile(r"/Users/|/private/tmp|AIza[0-9A-Za-z_-]{20,}")
     for p in [*ROOT.glob("*.md"), *(ROOT / "tools").glob("*.py"), *(ROOT / "data").glob("*"), *(ROOT / "docs").rglob("*.html")]:
