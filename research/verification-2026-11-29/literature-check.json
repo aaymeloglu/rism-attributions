@@ -1178,8 +1178,8 @@
  {
   "anon_id": "550282790",
   "composer": "Hasse, Johann Adolf (1699-1783)",
-  "catalogue": "Millner, The Operas of Johann Adolf Hasse (1979); no numbered thematic catalogue of Hasse's operas reached. Hasse-Studien (2006) lists the arias of Didone abbandonata (1742) by Dresden shelfmark.",
-  "work_in_catalogue": "Didone abbandonata (Hubertusburg 1742), Act I aria 'Non ha ragione, ingrato' (Didone); no catalogue number",
+  "catalogue": "Millner, The Operas of Johann Adolf Hasse (1979); no numbered thematic catalogue of Hasse's operas reached",
+  "work_in_catalogue": "Didone abbandonata (Hubertusburg 1742), Act I aria 'Non ha ragione, ingrato' (Didone); Hasse-Studien (2006) lists the aria among the 1742 Didone numbers ('Bü 3687, 1/04'); no catalogue number",
   "conflict": "none-found",
   "conflict_detail": "",
   "anon_copy_in_literature": "none-found",
@@ -1213,7 +1213,7 @@
   "conflict": "none-found",
   "conflict_detail": "The task note says the five-bar search also returns a copy under Lechleitner. Literature checks found nothing: Google Books 'Heinichen Lechleitner concerto' returned only two irrelevant hits, and a RISM full-text search for 'Lechleitner concerto' returned only sacred vocal works. That copy is a RISM-internal lead, not a conflict documented in print, so I record none-found.",
   "anon_copy_in_literature": "listed-anonymous",
-  "anon_copy_detail": "Haas, Die Estensischen Musikalien (1927), p. 203, lists A-Wn E.M. 156e: '„ Concerto con Violini Soli . \" 156 e . Stimmen : Violino principale , 2 Violini , Alto Viola , Violone , Cembalo . 7 Bl.' The snippet does not show the composer heading. 'Listed-anonymous' is an inference: RISM cites HaasE p.203 but still catalogues the copy as Anonymus, so Haas very likely gives no composer. Confirming it needs the page.",
+  "anon_copy_detail": "Haas, Die Estensischen Musikalien (1927), p. 203, lists A-Wn E.M. 156e: '„ Concerto con Violini Soli . \" 156 e . Stimmen : Violino principale , 2 Violini , Alto Viola , Violone , Cembalo . 7 Bl.' The snippet does not show the composer heading. 'Listed-anonymous' is an inference: RISM cites HaasE p.203 but still catalogues the copy as Anonymus, so Haas very likely gives no composer. Confirming it needs the page. Supporting this: a RISM search for 'E. M. 156' returns 17 Este concerto manuscripts (156a-r), and all are Anonymus except 156g, which RISM gives to Alberti with a modern catalogue number (TalA 29). That suggests Haas's group of these concertos is unattributed, but it remains an inference.",
   "evidence": [
    {
     "source": "Robert Haas, Die Estensischen Musikalien (1927), GB id zekZAAAAMAAJ",
@@ -1237,7 +1237,7 @@
   "catalogue": null,
   "work_in_catalogue": "Die Waldmänner (Schikaneder; Vienna, Theater auf der Wieden, 1793); no Henneberg work list reached",
   "conflict": "none-found",
-  "conflict_detail": "Every source found credits the music to Henneberg: Komorzynski 1901, the Mannheim theatre-library catalogue of 1899, Buch 2007 and the vocal-score title. In Google Books metadata the 1800/1813 vocal-score prints have Mozart among their 'authors'. That reads as cataloguing noise, because the title itself says 'In Musik gesezt von Johann Henneberg', so I do not treat it as a conflict.",
+  "conflict_detail": "Every source found credits the music to Henneberg: Komorzynski 1901, the Mannheim theatre-library catalogue of 1899, Buch 2007, and the vocal-score title 'In Musik gesezt von Johann Henneberg'. Google Books metadata for the 1800/1813 vocal-score prints also has Mozart among the 'authors'. The reason is unexplained (no snippet), and the title page itself names only Henneberg, so I do not count it as a conflict.",
   "anon_copy_in_literature": "none-found",
   "anon_copy_detail": "A search for 'HMA 3896' returned only unrelated hits. Griffel, Operas in German (2018), has the snippet 'Waldmänner* (1793, Vienna). Lost.' The snippet is a fragment and its context is not visible. If it is Griffel's Henneberg entry, the Weimar score (95 ff., 3 acts, partial) would be a surviving full-score source unknown to that dictionary.",
   "evidence": [
@@ -1268,12 +1268,12 @@
  {
   "anon_id": "302002415",
   "composer": "Hiller, Johann Adam (1728-1804)",
-  "catalogue": "No Hiller thematic catalogue reached. Used Bauman, North German Opera in the Age of Goethe (1985), and Graf (1934) on how the score is divided between Hiller and Standfuss. RISM files the 1771 vocal score as both A/I H 5272 and A/I S 4633.",
-  "work_in_catalogue": "Der lustige Schuster (Weisse; Leipzig 1766 revision of Standfuss's 1759 setting), Sinfonie (overture); 1771 Junius vocal score = RISM A/I H 5272 / S 4633",
+  "catalogue": null,
+  "work_in_catalogue": "Der lustige Schuster (Weisse; Leipzig 1766 revision of Standfuss's 1759 setting), Sinfonie (overture); 1771 Junius vocal score = RISM A/I H 5272 / S 4633. No Hiller thematic catalogue was reached. The authorship split comes from Bauman, North German Opera in the Age of Goethe (1985), and Graf (1934).",
   "conflict": "none-found",
   "conflict_detail": "The opera is a joint work. Standfuss composed the 1759 setting, and Hiller added seven arias and the overture in 1766. RISM therefore files the 1771 print under both Hiller (H 5272) and Standfuss (S 4633). For the overture itself the literature names Hiller: Bauman says 'just seven arias and the overture are his', and Graf says 'Ouvertüre und sieben neuen Gesängen von Hiller'. The Hiller attribution of the overture is supported. A source that does not separate the numbers could credit the whole opera, overture included, to Standfuss.",
-  "anon_copy_in_literature": "none-found",
-  "anon_copy_detail": "Günther, Katalog der Handschriften der Danziger Stadtbibliothek (1903), describes Ms. Joh. 425 only generically: '9 Faszikel in fol . Ms. Joh . 425 . 18. Jahrh . , von verschiedenen Händen 9 Kompositionen für Instrumente ( Stimmen , z . T. unvollständig ) : Heft 1 ( 7 Bl . ) Vlo . 1. 2 ...'. The snippet shows no composer for the G major Sinfonia. Popinigis, Thematic Catalogue ... Gdańsk Library (2011), GB id kMGbDzVS7UAC, matches the shelfmark but gave no snippet. It probably lists the item, presumably as anonymous, but I could not verify that.",
+  "anon_copy_in_literature": "listed-anonymous",
+  "anon_copy_detail": "Günther, Katalog der Handschriften der Danziger Stadtbibliothek (1903), lists Ms. Joh. 425 as a convolute: '9 Faszikel in fol . Ms. Joh . 425 . 18. Jahrh . , von verschiedenen Händen 9 Kompositionen für Instrumente ( Stimmen , z . T. unvollständig ) : Heft 1 ( 7 Bl . ) Vlo . 1. 2 ...'. The item-level heading for the G major Sinfonia is not visible, so 'listed-anonymous' is an inference, on the same rule I used for Heinichen/Haas and Mysliveček/Rostirolla: a printed catalogue lists the manuscript, RISM still has it as Anonymus, and the heading was not seen. Popinigis, Thematic Catalogue of Music in Manuscript at the ... Gdańsk Library (2011), GB id kMGbDzVS7UAC, matches the shelfmark but gave no snippet.",
   "evidence": [
    {
     "source": "Thomas Bauman, North German Opera in the Age of Goethe (1985), GB id EB49AAAAIAAJ",
@@ -1305,7 +1305,7 @@
   "catalogue": "Händel-Handbuch (HWV); Marx/Voss, Die G. F. Händel zugeschriebenen Kompositionen 1700-1800 (HWV Anh. B, 2017)",
   "work_in_catalogue": "HWV 43 (The Alchemist), now HWV Anh. B 363. Its overture is the overture of Rodrigo, HWV 5.",
   "conflict": "doubtful-in-literature",
-  "conflict_detail": "The doubt concerns the compilation, not the music. The Cambridge Handel Encyclopedia calls the Alchemist set 'the anonymous adaptation ( formerly HWV 43 )', and Burrows calls it 'presumably a pirated arrangement' with '1 of uncertain authenticity'. Hence the reclassification as HWV Anh. B 363. The movements, the overture included, are taken from Handel's overture to Rodrigo (HWV 5), so the music is Handel's while the arrangement for the play is anonymous and not his. No other composer is named.",
+  "conflict_detail": "The doubt concerns the compilation, not the music. The Cambridge Handel Encyclopedia calls the Alchemist set 'the anonymous adaptation ( formerly HWV 43 )', and Burrows calls it 'presumably a pirated arrangement' with '1 of uncertain authenticity'. Hence the reclassification as HWV Anh. B 363. Burrows says 8 of the 9 items come from the overture to Rodrigo (HWV 5); the snippets do not say which item is the doubtful one, but the matched 'Overture' is presumably among the 8, so the music is Handel's while the arrangement for the play is anonymous and not his. No other composer is named.",
   "anon_copy_in_literature": "none-found",
   "anon_copy_detail": "The Filmer collection is described in Robert Ford, 'The Filmer Manuscripts: A Handlist', Notes 34 (1978), 814-25, and in Shay, Notes 2001. No snippet of either showed Filmer 29 or an Alchemist/Rodrigo identification. Searches for 'Filmer' with 'Alchemist' or Handel returned nothing relevant.",
   "evidence": [
@@ -1332,8 +1332,8 @@
  {
   "anon_id": "600025915",
   "composer": "Kospoth, Otto Carl Erdmann (1753-1817)",
-  "catalogue": "No Kospoth thematic catalogue found. LaRue, A Catalogue of 18th-Century Symphonies (1988), GB id pCgKAQAAMAAJ, returned no snippet. Comparator literature: KBM 1 (Weyarn/Tegernsee/Benediktbeuern, 1971), p.107.",
-  "work_in_catalogue": "Not determinable from snippets. The comparator's title ('Grande Sinfonie ... Composée par Monsieur Comte de Kospoth Chambellan de Majeste le Roi de Prusse') matches the wording of the printed 'Grande Sinfonie' C major listed as op. 13 in the Ochsenhausen catalogue (2016), but Kospoth has several C major symphonies, so op. 13 is a lead only.",
+  "catalogue": null,
+  "work_in_catalogue": "No Kospoth thematic catalogue. LaRue (1988) was attempted but gave no snippet in Google Books, and the Internet Archive copy is access-restricted. The comparator literature is KBM 1, p.107. Work not determinable: the comparator's title wording matches the printed C major 'Grande Sinfonie' listed as op. 13 in the Ochsenhausen catalogue (2016), but Kospoth has several C major symphonies, so op. 13 is only a lead.",
   "conflict": "none-found",
   "conflict_detail": "",
   "anon_copy_in_literature": "none-found",
@@ -1354,12 +1354,12 @@
  {
   "anon_id": "600025981",
   "composer": "Koželuh, Leopold (1747-1818)",
-  "catalogue": "Poštolka, Leopold Koželuh: život a dílo (1964) [PosK]; LaRue (1988) not reachable in snippets",
+  "catalogue": "Poštolka, Leopold Koželuh: život a dílo (1964) [PosK], known here only through RISM's citation; LaRue (1988) attempted but no snippet (Google Books) and the Internet Archive copy is access-restricted",
   "work_in_catalogue": "PosK I:9 (Symphony in C)",
   "conflict": "none-found",
   "conflict_detail": "RISM gives PosK I:9 for at least two attributed copies, D-Dl Mus.3540-N-1 (Oels, 'Del Sigre: Leopoldo Kozëluch') and D-KA Don Mus.Ms. 1101. Google Books searches for a rival attribution of a Koželuh C major symphony found nothing relevant. The one Haydn/Kozeluch confusion that surfaced concerns the oboe concerto Hob. VIIg:C1, a different work.",
   "anon_copy_in_literature": "none-found",
-  "anon_copy_detail": "No printed Seitenstetten catalogue found. The copy is two violin parts only.",
+  "anon_copy_detail": "Google Books 'Seitenstetten Musikarchiv Katalog Sinfonien Kozeluch' returned 0 hits. No printed Seitenstetten catalogue was found. The copy is two violin parts only.",
   "evidence": [
    {
     "source": "RISM 210045950 (rism.online)",
@@ -1397,7 +1397,7 @@
   "catalogue": "Henke, Thematisch-bibliographisches Verzeichnis der Werke Joseph Küffners (1985) [HenK]. Weber numbers: WeV C.7 / J 277 are Weber's catalogue numbers for Der Freischütz itself (WeV section C = stage works), not for a potpourri.",
   "work_in_catalogue": "HenK 119 = op. 119, '7me Potpourri tiré de l'opéra Freischütz' for guitar, flute or violin, and viola (Schott)",
   "conflict": "none-found",
-  "conflict_detail": "No other arranger is named for op. 119. A caveat: Küffner published several Freischütz potpourris for the same trio scoring (op. 117, 119, 123, 125; Schmid 1865 lists op. 119 as '7. Potp.', op. 123 as '8. Potp.', op. 125 as '9. Pop[ourri]'), and other arrangers made Freischütz potpourris too. A 31-pitch match on a Weber theme could in principle hit another potpourri that opens with the same theme. The anonymous copy's own title, 'No 9. Potpourri aus Freischütz', is a number within the Frankfurt set of 12 trios and need not be Küffner's numbering.",
+  "conflict_detail": "No other arranger is named for op. 119. A caveat: Küffner published several Freischütz potpourris for the same trio scoring (op. 117, 119, 123, 125; Schmid 1865 lists op. 119 as '7. Potp.', op. 123 as '8. Potp.', op. 125 as '9. Pop[ourri]'), and other arrangers made Freischütz potpourris too. A 31-pitch match on a Weber theme could in principle hit another potpourri that opens with the same theme. The anonymous copy's own title, 'No 9. Potpourri aus Freischütz', is a number within the Frankfurt set of 12 trios and need not be Küffner's numbering. A further difference: the anonymous Frankfurt copy is scored for vl, fl and guit (only fl and guit parts survive), whereas op. 119 is for fl or vl, viola and guitar, so the anonymous trio is at least a re-scoring.",
   "anon_copy_in_literature": "none-found",
   "anon_copy_detail": "Google Books 'Mus Hs 2173' Frankfurt returned only irrelevant hits.",
   "evidence": [
@@ -1429,7 +1429,7 @@
   "conflict": "none-found",
   "conflict_detail": "",
   "anon_copy_in_literature": "none-found",
-  "anon_copy_detail": "The Bamberg copy (from the parish of Ebrach, c1770, parts vl 1, 2, vla, labelled 'Unbekannter | Sinf. ex F') was not found in literature.",
+  "anon_copy_detail": "Google Books, Ebrach / Bamberg Diözesanarchiv with 'EB 819': 0 hits. The Bamberg copy (from the parish of Ebrach, c1770, parts vl 1, 2, vla, labelled 'Unbekannter | Sinf. ex F') was not found in literature.",
   "evidence": [
    {
     "source": "RISM 1001074840 (rism.online)",
@@ -1455,7 +1455,7 @@
   "conflict": "none-found",
   "conflict_detail": "Every contemporary source names Litta as composer: the 1844 libretto, Il Pirata 1843, Fétis, and the Boston catalogue entry for the vocal score reduced by Truzzi. No other setting of this libretto turned up.",
   "anon_copy_in_literature": "none-found",
-  "anon_copy_detail": "Not searched beyond RISM: the copy is a violin piece in a Płock album, titled 'Larghetto z Opery Bienvia', with 'Bienvia' apparently a corruption of 'Bianca'. That last point is my interpretation, not a source.",
+  "anon_copy_detail": "Google Books, Płock (Towarzystwo Naukowe Płockie) music manuscripts with 'Muz. 251': 0 hits. The copy is a violin piece in a Płock album, titled 'Larghetto z Opery Bienvia'. Reading 'Bienvia' as a corruption of 'Bianca' is my interpretation, not a source.",
   "evidence": [
    {
     "source": "Libretto, Bianca di Santafiore melodramma tragico (Florence 1844), GB id XBFED1h0sFsC",
@@ -1499,9 +1499,9 @@
   "anon_id": "850729708",
   "composer": "Millico, Giuseppe (1737-1802)",
   "catalogue": null,
-  "work_in_catalogue": "Not in any catalogue. The text is Mirteo's aria 'Fiumicel che s'ode appena' (preceded by the recitative 'Tiranna, e qual tormento') from Metastasio's Semiramide riconosciuta, Act II (Wotquenne, Table alphabétique: 'Fiumicel che s'ode appena . II 349 Semiramide'). Whose opera setting this would be is not established.",
+  "work_in_catalogue": "No catalogue. A setting of Mirteo's aria text 'Fiumicel che s'ode appena' (Metastasio, Semiramide riconosciuta, Act II), here a chamber duet for 2 S and b. The attributed copy is no. zb of a Montecassino collection of 37 pieces ('28 duetti, 9 arie'), all of them catalogued by RISM under Millico.",
   "conflict": "none-found",
-  "conflict_detail": "No source names another composer for this B-flat setting. There is a singer-versus-composer problem worth checking, though. Millico is documented as the singer of Mirteo, the character who sings this aria, in Manfredini's Semiramide riconosciuta (St Petersburg, 1765). Mooser: 'Semiramide riconosciuta était la suivante : Semiramide : Maria Camati Mirteo : Giuseppe Millico'. Sartori's libretto entry: '... Millico, al serv. di sua maestà imperiale (Mirteo) ...'. The Montecassino 'Millico' heading (the only attributed copy) might therefore name the singer rather than the composer, with Manfredini or another setter as composer. No source states that. Millico was also a composer and set Calzabigi texts. RISM lists many other settings of the text (Gluck WotG 1A.13, Hasse, others), but those are different keys and settings and not conflicts.",
+  "conflict_detail": "No source names another composer for this B-flat setting. I checked whether 'Millico' might be the singer's name rather than the composer's. He did sing Mirteo, the character who has this aria, in a St Petersburg Semiramide riconosciuta (Mooser lists 'Mirteo : Giuseppe Millico'; Ritzarev discusses that production as Manfredini's). But the attributed copy is not an opera excerpt. It sits in a Montecassino set of 37 chamber pieces (28 duets, 9 arias) all headed Millico, scored like this one for voices and b. Another piece of that set, 'Che preme a me', also turns up in the same Milan Noseda I.88.2 anthology as 'Che preme a me se jella', and Millico is documented as a composer (Di Castiglione: 'con musiche di Giuseppe Millico'). That makes Millico the composer of a chamber-duet setting of the Metastasio text far more likely than a singer attribution. The Milan heading 'La semiramide att.o 2.do Scena IX' records where the text comes from. It does not show that the music comes from an opera. RISM lists many other settings of the text (e.g. Gluck WotG 1A.13), which are different settings and not conflicts.",
   "anon_copy_in_literature": "none-found",
   "anon_copy_detail": "No snippet hits for Noseda I.88.2 with Fiumicel or Semiramide.",
   "evidence": [
@@ -1526,20 +1526,36 @@
     "snippet": "Fiumicel che s'ode appena–B♭ major; Millico, Giuseppe; part of 37 Vocal pieces - V (X), b; I-MC 4-A-10/5 a-zk; Larghetto grazioso"
    },
    {
-    "source": "Insom, Il fondo musicale dell'Archivio di Montecassino: N-Z (2003), GB id XvA7AQAAIAAJ",
-    "snippet": "[full-text match for '\"Fiumicel che s'ode appena\" Millico', no snippet returned; presumably the catalogue entry for the attributed comparator I-MC 4-A-10/5zb, so the 'Millico' heading is in print there]"
+    "source": "Marina Ritzarev, Eighteenth-Century Russian Music (2017), GB id sy8rDwAAQBAJ",
+    "snippet": "... Millico rather than to Berezovsky. But there is Berezovsky's name in the role of Poro. the libretto of Manfredini's Semiramide riconosciuta also indicates that all the participants were either women (Maria Camati, nunciata garani, Maria ..."
+   },
+   {
+    "source": "Ruggiero Di Castiglione, La Massoneria nelle Due Sicilie, vol. III (2014), GB id 3BqEBAAAQBAJ",
+    "snippet": "... Ipermestra o Le Danaidi ( in Napoli , 1784 ) con musiche di Giuseppe Millico ..."
+   },
+   {
+    "source": "Gluck, Sämtliche Werke (1994), GB id lrrRrkeMbRUC",
+    "snippet": "... Fiumicel , che s'ode appena ( Mirteo ) ..."
+   },
+   {
+    "source": "RISM 852031343 (rism.online), parent collection",
+    "snippet": "37 Vocal pieces; I-MC 4-A-10/5 a-zk; Additional title: '28 duetti, 9 arie'; all 37 items (Oppresse languide le mie pupille ... Fiumicel che s'ode appena [zb] ... Che preme a me [zc] ... Su la sua spina) catalogued under Millico, Giuseppe (1737-1802)"
+   },
+   {
+    "source": "RISM 1001260948 (rism.online), parent of the anonymous copy",
+    "snippet": "35 Vocal pieces; I-Mc Noseda I.88.2; items include ... La Semiramide–B♭ major (Excerpts, Arrangement) ... Che preme a me se jella–B♭ major"
    }
   ],
-  "confidence": "low",
-  "summary": "The aria is Mirteo's 'Fiumicel che s'ode appena' from Metastasio's Semiramide riconosciuta; its only attribution is 'Millico' on one Montecassino copy, and since Millico sang Mirteo in Manfredini's 1765 setting, the name may be the singer's rather than the composer's (not proven either way); the Milan copy is not in print."
+  "confidence": "medium",
+  "summary": "This is a chamber-duet setting of Mirteo's text 'Fiumicel che s'ode appena' from Metastasio's Semiramide, and it is part of a Montecassino set of 37 duets and arias all under Millico, which another Noseda anthology piece shares, so Millico as composer is well supported; no conflict and no prior identification of the Milan copy were found."
  },
  {
   "anon_id": "450060124",
   "composer": "Moscheles, Ignaz (1794-1870)",
   "catalogue": "Moscheles work list in Charlotte Moscheles, Life of Moscheles / Aus Moscheles' Leben (1873); Smidak (1988) not reached in snippets",
-  "work_in_catalogue": "Probably op. 72 no. 2, 'Bijoux à la Sontag. Fantaisie dramatique sur des airs favoris chantés à Londres par Henriette Sontag'. That the Vienna Czerny print (RISM 550281812) is op. 72/2 is an inference from the title.",
-  "conflict": "none-found",
-  "conflict_detail": "No source gives the fantasy to anyone but Moscheles. The problem lies elsewhere. The fantasy is, by its title, a paraphrase 'sur des Motifs des Airs les plus favoris chantés par Mlle Sonntag', and the anonymous source is headed 'Sonatine. | L'Opera: der Barbier von Sevilla [right:] v Rossini' (RISM itself cross-references Rossini). Both pieces are therefore built on borrowed opera themes. The matched Allegro/Allegretto is very likely a Rossini melody from Il barbiere di Siviglia (Sontag sang Rosina), arranged independently by Moscheles and by the anonymous arranger. If so, the match identifies the Rossini theme, not Moscheles's arrangement. No source states which air the Allegretto quotes, so this is my reading, not a documented conflict.",
+  "work_in_catalogue": "Not determined. The Vienna Czerny print (RISM 550281812, 1825-30) is a 'Fantaisie dramatique ... sur des Motifs des Airs les plus favoris chantés par Mlle Sonntag'. Its relation to op. 72 no. 2 ('Bijoux à la Sontag', Kistner, 'chantés à Londres') is unclear, because the Vienna title lacks 'à Londres'.",
+  "conflict": "conflict",
+  "conflict_detail": "Other composer named in a source: the anonymous manuscript is headed 'Sonatine. | L'Opera: der Barbier von Sevilla [right side:] v Rossini', and RISM gives it a composer cross-reference to Rossini. The Moscheles comparator is by its own title a paraphrase of airs sung by Sontag. Both pieces are built on opera themes, so the shared Allegro/Allegretto is most likely a melody from Rossini's Il barbiere di Siviglia arranged independently by each. If so, the match identifies Rossini's theme, not Moscheles's arrangement. Caveat: no source says which air the Allegretto quotes. The 'conflict' value rests on the anonymous source naming Rossini, not on printed literature.",
   "anon_copy_in_literature": "none-found",
   "anon_copy_detail": "Not found. The copy is a manuscript album piece (D-KNmi R 1111 R, copyist Klühenspies).",
   "evidence": [
@@ -1561,7 +1577,7 @@
    }
   ],
   "confidence": "low",
-  "summary": "The Fantaisie dramatique (probably op. 72/2) is Moscheles's, but it is a paraphrase of airs Sontag sang, and the anonymous source names Rossini's Barbiere, so the shared Allegro is probably a Rossini theme arranged by both; the Moscheles identification of the Cologne sonatina is doubtful, and the copy is not in print."
+  "summary": "The anonymous Cologne sonatina names Rossini's Barbiere, and Moscheles's Fantaisie dramatique is itself a paraphrase of airs Sontag sang, so the shared theme is probably Rossini's and the Moscheles identification is doubtful; the copy is not in print."
  },
  {
   "anon_id": "850777456",
@@ -1588,7 +1604,7 @@
  {
   "anon_id": "850026335",
   "composer": "Mysliveček, Josef (1737-1781)",
-  "catalogue": "Evans & Dearling, Josef Mysliveček: A Thematic Catalogue of his Instrumental and Orchestral Works (1999) [EvaM]; Freeman, Josef Mysliveček (2022), Katalog 1; LaRue not reachable",
+  "catalogue": "Evans & Dearling, Josef Mysliveček: A Thematic Catalogue of his Instrumental and Orchestral Works (1999) [EvaM]; Freeman, Josef Mysliveček (2022), Katalog 1; LaRue not checked",
   "work_in_catalogue": "EvaM 10:D22, overture to La Calliroe (Naples 1778); Freeman no. 24 ('Předehra v D dur, La Calliroe')",
   "conflict": "none-found",
   "conflict_detail": "Searches found no rival attribution. Freeman (2022) corrects Evans/Dearling on another overture (Ezio), not on this one.",
@@ -1614,12 +1630,12 @@
  {
   "anon_id": "850609331",
   "composer": "Mysliveček, Josef (1737-1781)",
-  "catalogue": "Evans & Dearling, Josef Mysliveček: A Thematic Catalogue of his Instrumental and Orchestral Works (1999) [EvaM]; Freeman (2022); LaRue not reachable",
+  "catalogue": "Evans & Dearling, Josef Mysliveček: A Thematic Catalogue of his Instrumental and Orchestral Works (1999) [EvaM]; Freeman (2022); LaRue not checked",
   "work_in_catalogue": "EvaM 10:D22, overture to La Calliroe (Naples 1778)",
   "conflict": "none-found",
   "conflict_detail": "No rival attribution found (catalogue work shared with entry 850026335).",
   "anon_copy_in_literature": "none-found",
-  "anon_copy_detail": "No printed catalogue entry found for I-OS Mss.Mus.B 4697 (vl 1, vl 2 parts, owners Laffranchi and Picinelli).",
+  "anon_copy_detail": "No snippet-level hit. Sartori's catalogue of the Greggiati library, Ostiglia, Biblioteca dell'Opera Pia Greggiati (1983), GB id KrpGAAAAMAAJ, exists, but 'Sartori Ostiglia Greggiati Misliwecek sinfonia' returned 0 hits. The copy is vl 1 and vl 2 parts, with owners Laffranchi and Picinelli.",
   "evidence": [
    {
     "source": "Evans & Dearling, Josef Mysliveček (1999), GB id wR8KAQAAMAAJ",
@@ -1636,8 +1652,8 @@
  {
   "anon_id": "201001727",
   "composer": "Méhul, Etienne-Nicolas (1763-1817)",
-  "catalogue": "No numbered Méhul thematic catalogue consulted; standard work lists (Nouvelle biographie générale 1860; Darmstadt Hofbibliothek catalogue 1874)",
-  "work_in_catalogue": "Les Deux Aveugles de Tolède (opéra comique, 1 act, Marsollier; Paris, 28 Jan 1806), overture",
+  "catalogue": null,
+  "work_in_catalogue": "Les Deux Aveugles de Tolède (opéra comique, 1 act, Marsollier; Paris, 28 Jan 1806), overture. No numbered Méhul catalogue was consulted, only standard work lists (Nouvelle biographie générale 1860; Darmstadt Hofbibliothek catalogue 1874).",
   "conflict": "none-found",
   "conflict_detail": "",
   "anon_copy_in_literature": "none-found",
@@ -1662,8 +1678,8 @@
  {
   "anon_id": "570005119",
   "composer": "Naumann, Johann Gottlieb (1741-1801)",
-  "catalogue": "No Naumann thematic catalogue reached. Used Engländer, Johann Gottlieb Naumann als Opernkomponist (1922; cited by RISM, p.134) and the MGG work list. LaRue not reachable.",
-  "work_in_catalogue": "La clemenza di Tito (Metastasio; Dresden, 1 Feb 1769), sinfonia; no catalogue number",
+  "catalogue": null,
+  "work_in_catalogue": "La clemenza di Tito (Metastasio; Dresden, 1 Feb 1769), sinfonia; no catalogue number. No Naumann thematic catalogue was reached. Sources used: Engländer, Johann Gottlieb Naumann als Opernkomponist (1922; cited by RISM, p.134), and the MGG work list. LaRue not checked.",
   "conflict": "none-found",
   "conflict_detail": "Searches for La clemenza di Tito overture/symphony attributions returned only Mozart's unrelated K. 621 setting. That is a different opera and not a conflict.",
   "anon_copy_in_literature": "none-found",
@@ -1745,7 +1761,7 @@
   "conflict": "none-found",
   "conflict_detail": "",
   "anon_copy_in_literature": "none-found",
-  "anon_copy_detail": "No literature found. The copy is an incomplete keyboard score from the Montorge monastery, given to CH-Fcu in 2016.",
+  "anon_copy_detail": "Google Books 'Fribourg Montorge manuscrits musicaux ouverture Paër': 0 hits. The copy is an incomplete keyboard score from the Montorge monastery, given to CH-Fcu in 2016.",
   "evidence": [
    {
     "source": "Paer's Favorite Overture to Agnese Arranged for the Piano Forte (1828), GB id PMAsygAACAAJ",
@@ -1763,11 +1779,11 @@
   "anon_id": "850608133",
   "composer": "Paër, Ferdinando (1771-1839)",
   "catalogue": null,
-  "work_in_catalogue": "Not determinable. The only attributed copy is I-OS Mss.Mus.B 1228 in the same library, with no catalogue number or literature. PaWV vol. 1 covers only the operas, and no Paër instrumental catalogue was reached. LaRue was not reachable.",
+  "work_in_catalogue": "Not determinable. The only attributed copy is I-OS Mss.Mus.B 1228 in the same library, with no catalogue number or literature. PaWV vol. 1 covers only the operas, and no Paër instrumental catalogue was reached. LaRue not checked.",
   "conflict": "none-found",
   "conflict_detail": "Nothing found either way. Three Google Books searches (Paër sinfonia 'do minore' Ostiglia; Paer symphony C minor Romance; German equivalents) returned nothing relevant. The attribution rests on a single Ostiglia copy, so the lack of a conflict says little.",
   "anon_copy_in_literature": "none-found",
-  "anon_copy_detail": "",
+  "anon_copy_detail": "The Ostiglia holdings are catalogued in Sartori, Ostiglia, Biblioteca dell'Opera Pia Greggiati (1983), GB id KrpGAAAAMAAJ. A query 'Sartori Ostiglia Greggiati Paer sinfonia Romance' matched that book but returned no snippet, so whether and how it lists B 4683 (or the attributed B 1228) is unverified.",
   "evidence": [
    {
     "source": "RISM 850604019 (rism.online)",
@@ -1784,12 +1800,12 @@
  {
   "anon_id": "854005387",
   "composer": "Paër, Ferdinando (1771-1839)",
-  "catalogue": "Chronologisch-thematisches Verzeichnis der Werke Ferdinando Paërs, Bd. 1: Die Opern [PaWV]",
+  "catalogue": "Chronologisch-thematisches Verzeichnis der Werke Ferdinando Paërs, Bd. 1: Die Opern [PaWV]; LaRue not checked",
   "work_in_catalogue": "PaWV 18, Griselda ossia La virtù al cimento (Anelli; Parma, Jan 1798), Sinfonia (Larghetto - Allegro vivace)",
   "conflict": "none-found",
   "conflict_detail": "",
   "anon_copy_in_literature": "none-found",
-  "anon_copy_detail": "No literature found for the Vessella collection copy (bass part only).",
+  "anon_copy_detail": "Not found. Biblioteche d'Italia (1996), GB id H_sVAQAAIAAJ, describes the Vessella fondo only in general terms ('manoscritti musicali databili dal 1850 agli inizi del Novecento'). The copy is a bass part only.",
   "evidence": [
    {
     "source": "Buhr/Waltenberger/Zegowitz, Mittelalterrezeption im Musiktheater (2021), GB id dpc9EAAAQBAJ",

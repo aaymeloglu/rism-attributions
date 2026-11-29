@@ -8,8 +8,8 @@ the composers' thematic catalogues and other literature. Raw packets, answers an
 
 | | Before | After |
 |---|---|---|
-| Unqualified, not noted in RISM | 127 | 117 (3 of them already identified in print) |
-| Qualified, not noted in RISM | 13 | 20 |
+| Unqualified, not noted in RISM | 127 | 115 (3 of them already identified in print) |
+| Qualified, not noted in RISM | 13 | 22 |
 | Already documented | 73 | 77 |
 | Probable | 61 | 61 (one confirmed by RISM, one rejected lead promoted) |
 
@@ -87,7 +87,7 @@ matched work and for any earlier identification of the anonymous copy. Each find
 source ([`literature-check.json`](verification-2026-11-29/literature-check.json)). The findings
 that changed the data were checked again against the sources.
 
-**Attribution changed (7 now qualified):**
+**Attribution changed (9 now qualified):**
 - Asplmayr 850002402, **disputed**. Most sources (MGG, Noverre's ballet lists) give Agamemnon
   vengé to Aspelmayr, but Sonneck (1914) and a 2005 study name Starzer.
 - Cimarosa 210021818, **disputed**. The Rome score has the aria in sequence under Cimarosa, but
@@ -104,6 +104,10 @@ that changed the data were checked again against the sources.
   suggests may contain his re-settings.
 - Venturini 840002357, **uncertain**. The anonymous march is a Milan ballet piece of 1746, five
   years before Venturini's Braunschweig ballets, and the match covers 11 pitches.
+- Moscheles 450060124 and Küffner 455008450, **uncertain**. Both are arrangements of opera
+  themes (a "Sonatine" on Il barbiere di Siviglia, a Freischütz potpourri), and the matched
+  incipit may be the opera composer's melody, which any arranger would share. The match then
+  identifies the theme, not the arranger.
 
 **Conflicts the standard catalogue considers and rejects** (kept unqualified, and cited in the
 note): Rosetti 1001043744 (Murray A44 records the "Zobl" copy), Vanhal 1001247888 (Bryan D3

@@ -62,7 +62,7 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
    catalogues. A conflicting attribution that the literature leaves open makes the attribution
    disputed or uncertain; one the standard catalogue considers and rejects is cited in the note.
    A copy already identified in print goes in `data/literature.csv` and is labelled on the site.
-6. **Export and build** (`tools/export.py`, `python3 docs/_build_site.py`). Joins verdicts
+6. **Export and build** (`tools/export.py`, `python3 docs/_build_site.py`, `tools/readme_table.py` for the README table). Joins verdicts
    with the evidence into `data/attributions.json` and builds the site. A source with leads in
    several genres (an anonymous "overture" that is also an opera excerpt) appears once, under
    the genre searched first, and its verdict is shared.
