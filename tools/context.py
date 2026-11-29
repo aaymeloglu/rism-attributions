@@ -28,6 +28,38 @@ def shelfmark(src):
     return (m.group(0), tail[m.end():].strip()) if m else ("", tail)
 
 
+# A note can cite another copy only to describe the physical object it shares (same paper,
+# watermark or copyist). That says nothing about the music, so it is not a concordance.
+PHYSICAL = re.compile(r"\b(?:papier\w*|paper|filigran\w*|watermarks?|wasserzeichen|carta|copist\w*|kopist\w*|copyists?|"
+                      r"schreiber\w*|binding|einband|reliure|legatura)\b", re.I)
+MUSICAL = re.compile(r"\b(?:concordan\w*|konkordanz\w*|same work|même (?:œuvre|oeuvre|musique)|stesso brano|"
+                     r"identisch\w*|identical|idem|also in|auch in|see also|siehe auch|cf\.|vgl\.|version|fassung|"
+                     r"partitur|score|parties|parts|stimmen)\b", re.I)
+
+
+def _unescaped_quote(text, i):
+    k, n = i - 1, 0
+    while k >= 0 and text[k] == "\\":
+        n, k = n + 1, k - 1
+    return text[i] == '"' and n % 2 == 0
+
+
+def _enclosing_string(text, pos):
+    """The JSON string value around text[pos] (text is json.dumps output), escaped quotes included."""
+    q0 = pos - 1
+    while q0 >= 0 and not _unescaped_quote(text, q0):
+        q0 -= 1
+    q1 = pos
+    while q1 < len(text) and not _unescaped_quote(text, q1):
+        q1 += 1
+    return text[q0 + 1:q1]
+
+
+def physical_only(note):
+    """True when a note ties two copies only through paper, watermark, hand or binding."""
+    return bool(PHYSICAL.search(note)) and not MUSICAL.search(note)
+
+
 def _call_tail(callno):
     """Last token with a digit ('1808', 'II-369', '31/263'): what a note citing the copy must contain."""
     toks = [t.strip(".,") for t in callno.split() if re.search(r"\d", t)]
@@ -58,7 +90,7 @@ def _local_citations(src, siglum, callno):
     call = re.compile(r"(?<![\w/-])" + re.escape(callno) + r"(?![\w/-]|[.,]\d)")
     reference = re.compile(r"\b(?:unter|siehe|see|concordan\w*|konkordanz\w*|manus[ck]ript\w*)\b", re.I)
     for note in _catalogue_notes(src):
-        if call.search(note) and reference.search(note):
+        if call.search(note) and reference.search(note) and not physical_only(note):
             yield note
 
 
@@ -86,8 +118,9 @@ def prior_documentation(anon_id, anon_src, comparators):
             if re.match(r"[\w/-]|[.,]\d", text[m.end():]) or re.search(r"[\w/-]$", text[:m.start()]):
                 continue
             window = text[max(0, m.start() - 60):m.start()]
-            q0, q1 = text.rfind('"', 0, m.start()), text.find('"', m.end())
-            note = text[q0 + 1:q1]  # the catalogue note containing the call number
+            note = _enclosing_string(text, m.start())  # the catalogue note containing the call number
+            if physical_only(note):
+                continue
             if any(sg in window for sg in sigla) or re.search(r"anonym", note, re.I):
                 hits.append((cid, text[max(0, m.start() - 160):m.end() + 40]))
                 break
