@@ -67,7 +67,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -87,13 +87,13 @@
       "counts": true,
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       },
       "match": {
-       "source": "1001110376",
+       "source": "1001111292",
        "incipit": "1.2.1 Andante",
-       "voice": "vl 1",
+       "voice": "vl",
        "text": "",
        "offset": [
         0,
@@ -103,7 +103,7 @@
        "clef": "G-2",
        "keysig": "bB",
        "timesig": "3/4",
-       "data": "''4C'AB/AG''C/'F''DC/qC2'B"
+       "data": "''4C'AB/AG''C/'F''DC/qC2'B4A/2G"
       }
      },
      {
@@ -154,7 +154,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -168,6 +168,7 @@
      "1001110376",
      "1001111292"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001110376",
@@ -180,6 +181,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -424,6 +426,7 @@
      "190009385",
      "190009386"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001057046",
@@ -448,6 +451,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -518,7 +522,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -538,13 +542,13 @@
       "counts": true,
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       },
       "match": {
-       "source": "1001244317",
-       "incipit": "1.2.1 Adagio",
-       "voice": "vl 1",
+       "source": "212001450",
+       "incipit": "1.2.1 ad.[agi]|o",
+       "voice": "vl obl",
        "text": "",
        "offset": [
         0,
@@ -554,7 +558,7 @@
        "clef": "G-2",
        "keysig": "n",
        "timesig": "c",
-       "data": "6-''bE{8.E6E}2E/8-6-bE{8.E6D}2D/8-6-C{8.C6'bB}2B/"
+       "data": "6-''b{E8.E6E}2E/8-6-{bE8.E6D}2D/8-6-{C8.C6'B}2B/"
       }
      },
      {
@@ -605,7 +609,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -619,6 +623,7 @@
      "1001244317",
      "212001450"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001244317",
@@ -631,6 +636,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -746,7 +752,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -759,6 +765,7 @@
      "453011435",
      "650002015"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "150201388",
@@ -775,6 +782,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -845,7 +853,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -872,6 +880,7 @@
      "450009049",
      "450012685"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001383008",
@@ -888,6 +897,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -942,7 +952,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -953,6 +963,7 @@
     "agreeing_copies": [
      "1001290294"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001290294",
@@ -961,6 +972,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -1204,6 +1216,7 @@
      "225001606",
      "301009643"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001239711",
@@ -1224,6 +1237,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -1401,7 +1415,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -1420,6 +1434,7 @@
      "600055142",
      "850005023"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001075342",
@@ -1460,6 +1475,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -1590,7 +1606,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -1606,6 +1622,7 @@
      "603000040",
      "603000041"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "190009634",
@@ -1634,6 +1651,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -1791,6 +1809,7 @@
     "agreeing_copies": [
      "990004179"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "990004179",
@@ -1799,6 +1818,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -1894,6 +1914,7 @@
     "agreeing_copies": [
      "990004179"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "990004179",
@@ -1902,6 +1923,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -2126,6 +2148,7 @@
      "550280026",
      "551002424"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "550280025",
@@ -2142,6 +2165,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -2196,7 +2220,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -2207,6 +2231,7 @@
     "agreeing_copies": [
      "190009831"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "190009831",
@@ -2215,6 +2240,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -2277,6 +2303,7 @@
     "agreeing_copies": [
      "1001186685"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001186685",
@@ -2285,6 +2312,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -2357,7 +2385,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -2424,7 +2452,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -2440,6 +2468,7 @@
      "450059585",
      "850509124"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001100739",
@@ -2464,6 +2493,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -2518,7 +2548,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -2529,6 +2559,7 @@
     "agreeing_copies": [
      "850604079"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850604079",
@@ -2537,6 +2568,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -2616,6 +2648,7 @@
      "850601928",
      "850605404"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850601928",
@@ -2628,6 +2661,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -2698,7 +2732,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -2710,6 +2744,7 @@
      "850601928",
      "850605404"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850601928",
@@ -2722,6 +2757,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -2776,7 +2812,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -2812,7 +2848,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -2848,7 +2884,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -2861,6 +2897,7 @@
     "agreeing_copies": [
      "212002745"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "212002745",
@@ -2869,6 +2906,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -2923,7 +2961,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -2959,7 +2997,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -3092,6 +3130,7 @@
     "agreeing_copies": [
      "1001318302"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001318302",
@@ -3116,6 +3155,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -3170,7 +3210,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -3181,6 +3221,7 @@
     "agreeing_copies": [
      "170000057"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "170000057",
@@ -3189,6 +3230,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -3266,6 +3308,7 @@
      "410005029",
      "603000933"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "410005029",
@@ -3278,6 +3321,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -3348,7 +3392,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -3360,6 +3404,7 @@
      "500052593",
      "850007012"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "500052593",
@@ -3372,6 +3417,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -3442,7 +3488,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -3454,6 +3500,7 @@
      "500052593",
      "850007012"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "500052593",
@@ -3466,6 +3513,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -3536,7 +3584,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -3548,6 +3596,7 @@
      "104650",
      "990008137"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "104650",
@@ -3560,6 +3609,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -3620,6 +3670,7 @@
     "agreeing_copies": [
      "704003649"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "704003649",
@@ -3628,6 +3679,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -3701,7 +3753,12 @@
        "timesig": "12/8",
        "data": "2.''A+{8.A3BA}{6GA}{8.'''C6''BAG}/4.G+{8.G6FAG}4F8-4F+{6FG}/4A8-4F+{6FG}4.A4'''D8C/4D+{6DC}gD{8C''BA}4.B4-8-/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.3.1 Tempo di marcia",
@@ -3725,6 +3782,7 @@
     "agreeing_copies": [
      "455002540"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "455002540",
@@ -3733,6 +3791,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -3787,7 +3846,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -3798,6 +3857,7 @@
     "agreeing_copies": [
      "850611268"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850611268",
@@ -3806,6 +3866,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -3913,6 +3974,7 @@
      "1001283299",
      "270001412"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001283299",
@@ -3925,6 +3987,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -3979,7 +4042,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -3990,6 +4053,7 @@
     "agreeing_copies": [
      "400006391"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400006391",
@@ -3998,6 +4062,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -4052,7 +4117,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -4063,6 +4128,7 @@
     "agreeing_copies": [
      "850008027"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850008027",
@@ -4071,6 +4137,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -4128,7 +4195,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -4164,7 +4231,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -4176,6 +4243,7 @@
     "agreeing_copies": [
      "858000106"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "858000106",
@@ -4184,6 +4252,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -4196,9 +4265,9 @@
     "composer": "Cimarosa, Domenico (1749-1801)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "secure",
+    "attribution": "disputed",
     "prior": "new",
-    "note": "All three encoded incipits (Allegro assai, Andantino, Allegro con spirito) match the Sinfonia of Cimarosa's L'amor costante in the Dresden score of the same library (Mus.3556-F-512, given as Giulietta e Armidoro in 1790); copies of Il ritorno di Don Calandrino and L'Armida immaginaria open with the same Allegro. The anonymous record names Cimarosa only as the composer of L'infedeltà fedele, into whose overture this sinfonia is bound as a Dresden alternative.",
+    "note": "All three encoded incipits (Allegro assai, Andantino, Allegro con spirito) match the Sinfonia of Cimarosa's L'amor costante in the Dresden score of the same library (Mus.3556-F-512, given as Giulietta e Armidoro in 1790); copies of Il ritorno di Don Calandrino and L'Armida immaginaria open with the same Allegro. The anonymous record names Cimarosa only as the composer of L'infedeltà fedele, into whose overture this sinfonia is bound as a Dresden alternative. A keyboard copy at Savona (I-SSVcap Ms 397, RISM 850694288) has the same opening Allegro a tone lower under Paisiello's name.",
     "class": "known",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -4359,7 +4428,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -4395,7 +4464,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -4431,7 +4500,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -4452,6 +4521,7 @@
      "858000054",
      "858000096"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "270001302",
@@ -4492,6 +4562,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -4562,7 +4633,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -4574,6 +4645,7 @@
      "850008382",
      "858000080"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850008382",
@@ -4586,6 +4658,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -4640,7 +4713,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -4651,6 +4724,7 @@
     "agreeing_copies": [
      "850008353"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850008353",
@@ -4659,6 +4733,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -4789,6 +4864,7 @@
      "270002403",
      "270002405"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "270002403",
@@ -4801,6 +4877,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -4882,6 +4959,7 @@
      "126255",
      "800070483"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "126255",
@@ -4894,6 +4972,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -4973,6 +5052,7 @@
      "126255",
      "800070483"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "126255",
@@ -4985,6 +5065,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -5041,7 +5122,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -5092,7 +5173,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -5105,6 +5186,7 @@
      "1001284367",
      "1001284369"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001284367",
@@ -5117,6 +5199,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -5187,7 +5270,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -5199,6 +5282,7 @@
      "131526",
      "450012798"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "131526",
@@ -5211,6 +5295,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -5265,7 +5350,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -5291,6 +5376,7 @@
     "agreeing_copies": [
      "990012077"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "990012077",
@@ -5299,6 +5385,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -5353,7 +5440,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -5364,6 +5451,7 @@
     "agreeing_copies": [
      "551005225"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "551005225",
@@ -5372,6 +5460,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -5459,7 +5548,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -5472,6 +5561,7 @@
      "1001381603",
      "201001936"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001348967",
@@ -5488,6 +5578,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -5633,7 +5724,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -5650,6 +5741,7 @@
      "400011783",
      "551005498"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001348889",
@@ -5682,6 +5774,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -5752,7 +5845,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -5779,6 +5872,7 @@
      "116794",
      "840011874"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "116794",
@@ -5791,6 +5885,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -5868,6 +5963,7 @@
      "1001369932",
      "551005419"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001369932",
@@ -5880,6 +5976,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -5940,6 +6037,7 @@
     "agreeing_copies": [
      "806930493"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "806930493",
@@ -5948,6 +6046,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -6021,7 +6120,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -6032,6 +6131,7 @@
     "agreeing_copies": [
      "250014266"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "250014266",
@@ -6040,6 +6140,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -6094,7 +6195,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -6105,6 +6206,7 @@
     "agreeing_copies": [
      "840011592"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "840011592",
@@ -6113,6 +6215,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -6306,6 +6409,7 @@
      "551001555",
      "650002241"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001369353",
@@ -6326,6 +6430,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -6570,6 +6675,7 @@
      "453006570",
      "453600457"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001008849",
@@ -6647,6 +6753,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -6740,6 +6847,7 @@
      "1001138033",
      "301009943"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001075381",
@@ -6756,6 +6864,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -6881,6 +6990,7 @@
      "702006052",
      "800070098"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001126122",
@@ -6905,6 +7015,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -6958,7 +7069,12 @@
        "timesig": "2/2",
        "data": "''4.G8D4GA/2F+8FGAF/4.G8A4B'''C/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.1.2 Ouverture",
@@ -6998,6 +7114,7 @@
     "agreeing_copies": [
      "450028011"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450028011",
@@ -7006,6 +7123,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -7062,7 +7180,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -7073,6 +7191,7 @@
     "agreeing_copies": [
      "500239835"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "500239835",
@@ -7081,6 +7200,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -7168,7 +7288,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -7181,6 +7301,7 @@
      "850033517",
      "850610816"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "840015171",
@@ -7197,6 +7318,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -7261,6 +7383,7 @@
     "agreeing_copies": [
      "1001238515"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001238515",
@@ -7269,6 +7392,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -7364,6 +7488,7 @@
      "450016732",
      "450019664"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "124413",
@@ -7380,6 +7505,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -7450,7 +7576,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -7462,6 +7588,7 @@
      "850779164",
      "850779176"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850779164",
@@ -7474,6 +7601,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -7527,7 +7655,12 @@
        "timesig": "c",
        "data": "''4B'6BAB''C'2B/6BBBBAAAABBBB''CCCC/DDDDEEEEDDDDCCCC/4B6DCDE2D/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -7536,6 +7669,7 @@
     "agreeing_copies": [
      "400004036"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400004036",
@@ -7544,6 +7678,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -7604,6 +7739,7 @@
     "agreeing_copies": [
      "850025410"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850025410",
@@ -7612,6 +7748,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -7665,7 +7802,12 @@
        "timesig": "c",
        "data": "''8C6DE8.D6C2C/-8C6DE8.D6C/4C8-EED8.D6C/8C"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -7674,6 +7816,7 @@
     "agreeing_copies": [
      "850014180"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850014180",
@@ -7682,6 +7825,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -7735,7 +7879,12 @@
        "timesig": "3/4",
        "data": "48.68.6''C{CGEC}/'G{G''EC'G}/E{E''C'GE}/8.6{Ct,B}gB2'C/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 andante",
@@ -7766,7 +7915,12 @@
        "timesig": "2/4",
        "data": "8''C/G4bA8G/6{GnE}gnE4F8'G/6{GnBnB''D}{DFFbA}/848bAtGF/6{E'nB}gnB4''C"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.3.1 allegro",
@@ -7797,7 +7951,12 @@
        "timesig": "2/4",
        "data": "{''8C'''6C''G}{ECD'B}/''8C4'G8F/{8E'''6C''G}{ECD'B}/''8C4'E8D/6{CEG''C}{EDC'B}/{EG''CE}{GFED}/{'G''CEG}8{'''C''E}/{EtD}4-/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -7808,6 +7967,7 @@
     "agreeing_copies": [
      "404000219"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "404000219",
@@ -7816,6 +7976,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -7872,7 +8033,12 @@
        "timesig": "2/4",
        "data": "'8G/''6{D'BFG},8G-/''6{EC'FG},8G-/''6{D'BFG},8G-"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -7881,6 +8047,7 @@
     "agreeing_copies": [
      "400006437"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400006437",
@@ -7889,6 +8056,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -8066,7 +8234,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -8085,6 +8253,7 @@
      "466000315",
      "530011562"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001102886",
@@ -8137,6 +8306,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -8193,7 +8363,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -8381,7 +8551,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -8424,6 +8594,7 @@
      "840023074",
      "840023080"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "840023074",
@@ -8436,6 +8607,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -8496,6 +8668,7 @@
     "agreeing_copies": [
      "455025142"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "455025142",
@@ -8504,6 +8677,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -8562,7 +8736,12 @@
        "timesig": "6/8",
        "data": "4'B8B4A8A/q6A4.G8G-''D/4D8'G4''E8E/4.'A"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 Var 1.",
@@ -8609,7 +8788,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.3.1 Var 2.",
@@ -8640,7 +8824,12 @@
        "timesig": "6/8",
        "data": "''8D/'48BBAA/8qA48GG-''D/D'B''EE/'4A8---"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.4.1 Var 3.",
@@ -8728,6 +8917,7 @@
      "220039395",
      "900008474"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "220039395",
@@ -8760,6 +8950,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -8818,7 +9009,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -8854,7 +9045,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -8866,6 +9057,7 @@
     "agreeing_copies": [
      "1001284143"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001284143",
@@ -8874,6 +9066,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -8989,6 +9182,7 @@
      "140005",
      "452025089"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "120749",
@@ -9009,6 +9203,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -9063,7 +9258,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -9074,6 +9269,7 @@
     "agreeing_copies": [
      "703004085"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "703004085",
@@ -9082,6 +9278,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -9181,7 +9378,12 @@
        "timesig": "c",
        "data": "4''D/GGAA/{8B'''C''BA}4G{8GxG}/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -9190,6 +9392,7 @@
     "agreeing_copies": [
      "240007380"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "240007380",
@@ -9198,6 +9401,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -9212,7 +9416,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The first incipit (1.1.1 Allegro) matches the sinfonia of Ifigenia in Aulide in a keyboard arrangement (RISM 1001054467, 1.1.1 Sinfonia. Allegro). The arrangement's next encoded piece (1.3.1, an Allegro in 6/8) differs from the anonymous Presto, and the record does not say whether it is the sinfonia's finale; the anonymous Andante has no counterpart there.",
+    "note": "All three movements match Graun's sinfonia to Ifigenia in Aulide: the Allegro in a keyboard arrangement (RISM 1001054467), the Andante and the Presto in the Dresden copy of the sinfonia (RISM 212002696), the Presto differing only in its first note.",
     "class": "good",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -9298,7 +9502,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -9315,7 +9519,7 @@
       "notes": 18,
       "overlap": 5,
       "from_start": 5,
-      "counts": false,
+      "counts": true,
       "match": {
        "source": "212002696",
        "incipit": "1.2.1 Andante",
@@ -9331,7 +9535,12 @@
        "timesig": "c/",
        "data": "4''G/{6EGFA}4G+{8GB'''C''G}/q8G4AG-'''C/8C4''B8Aq6A{8G6FE}{8FF}/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.3.1 Presto",
@@ -9346,11 +9555,33 @@
       "notes": 10,
       "overlap": 0,
       "from_start": 0,
-      "counts": false
+      "counts": true,
+      "review": {
+       "outcome": "same",
+       "by": "hand-2026-11-30",
+       "note": "identical except the first note (A against G)"
+      },
+      "match": {
+       "source": "212002696",
+       "incipit": "1.3.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "3/8",
+       "data": "{8''GDC}/q8C4'B8A/{G''DE}/q8'G4F8G/{6A''D}4C/"
+      }
      }
     ],
     "incipits_matched": [
-     "1.1.1 Allegro"
+     "1.1.1 Allegro",
+     "1.2.1 Andante",
+     "1.3.1 Presto"
     ],
     "agreeing_copies": [
      "1001054467",
@@ -9358,6 +9589,7 @@
      "212002696",
      "450060908"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001054467",
@@ -9378,6 +9610,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -9432,7 +9665,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -9443,6 +9676,7 @@
     "agreeing_copies": [
      "452019425"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "452019425",
@@ -9451,6 +9685,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -9552,7 +9787,12 @@
         "same_voice": true,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -9564,6 +9804,7 @@
      "190010955",
      "450016845"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "190010953",
@@ -9584,6 +9825,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -9717,6 +9959,7 @@
     "agreeing_copies": [
      "230008400"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "230008400",
@@ -9725,6 +9968,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -9870,7 +10114,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -9887,6 +10131,7 @@
      "280001854",
      "550401388"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001010927",
@@ -9919,6 +10164,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -9989,7 +10235,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -10000,6 +10246,7 @@
     "agreeing_copies": [
      "400006481"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400006481",
@@ -10008,6 +10255,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -10064,7 +10312,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -10075,6 +10323,7 @@
     "agreeing_copies": [
      "990022922"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "990022922",
@@ -10083,6 +10332,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -10199,6 +10449,7 @@
      "455034741",
      "840016153"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001022421",
@@ -10219,6 +10470,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -10233,7 +10485,7 @@
     "verdict": "confirmed",
     "attribution": "uncertain",
     "prior": "new",
-    "note": "Matches the Sinfonia of Guglielmi's Il ratto della sposa (three copies, two naming Guglielmi), rhythm included; here captioned 'Overture in La Schiava'. One Guglielmi copy notes the sinfonia also circulated, wrongly, as Sacchini's. The caption names the London title of Piccinni's Gli stravaganti, whose overture was printed under Piccinni's name (RISM A/I P 2191-2192); those prints have no incipits to compare, so a Piccinni attribution of this music cannot be ruled out.",
+    "note": "Matches the Sinfonia of Guglielmi's Il ratto della sposa, rhythm included, in three copies that each name Guglielmi (RISM 453011452, 706000009, 850002132); one of them notes the sinfonia also circulated, wrongly, as Sacchini's. This copy is captioned 'Overture in La Schiava', the London title of Piccinni's Gli stravaganti. The four Gli stravaganti sinfonias RISM encodes (in A and B-flat) do not match, but the overture printed under Piccinni's name as 'Overture to La schiava' (RISM A/I P 2191-2192) has no incipit to compare, so whether that print is this music is open.",
     "class": "good",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -10304,7 +10556,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -10317,6 +10569,7 @@
      "706000009",
      "850002132"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "453011452",
@@ -10333,6 +10586,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -10465,7 +10719,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -10481,6 +10735,7 @@
      "280001849",
      "990024170"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001036367",
@@ -10509,6 +10764,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -10547,7 +10803,7 @@
       "counts": true,
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       },
       "match": {
@@ -10582,7 +10838,7 @@
       "counts": true,
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       },
       "match": {
@@ -10633,7 +10889,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -10661,6 +10917,7 @@
     "agreeing_copies": [
      "990024171"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "990024171",
@@ -10669,6 +10926,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -10722,7 +10980,12 @@
        "timesig": "c/",
        "data": "''4F{6AGFE}4D'A/{'8F6DE}{8FG}{A,A}8-8A/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 Andante",
@@ -10753,7 +11016,12 @@
        "timesig": "2/4",
        "data": "''8E/{3CD6E}{3DE6F}{8E'A}/{3B6.G8A}''4A/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.3.1 Presto",
@@ -10784,7 +11052,12 @@
        "timesig": "6/8",
        "data": "{6'AF}/{8DDD}{DDD}/{DFA}4''D{6FD}/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -10795,6 +11068,7 @@
     "agreeing_copies": [
      "469221900"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "469221900",
@@ -10864,7 +11138,12 @@
         "same_voice": true,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 Andante",
@@ -10895,7 +11174,12 @@
        "timesig": "2/4",
        "data": "''8E/{3CD6E}{3DE6F}{8E'A}/{3B6.G8A}4''A/'{3B6.G8A}4''A/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.3.1 Presto",
@@ -10942,7 +11226,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -10954,6 +11243,7 @@
      "1001287072",
      "469321200"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001287072",
@@ -10966,6 +11256,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -11038,7 +11329,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -11090,7 +11381,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -11102,6 +11393,7 @@
     "agreeing_copies": [
      "450055162"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450055162",
@@ -11110,6 +11402,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -11161,12 +11454,7 @@
        "timesig": "c",
        "data": "8{''D'DD''D}4C'B/{8A,AA'A}4GF/{8''E'EE''E}4DC/"
       },
-      "witnesses": [],
-      "review": {
-       "outcome": "same",
-       "by": "blind-2026-11-29",
-       "note": ""
-      }
+      "witnesses": []
      }
     ],
     "incipits_matched": [
@@ -11175,6 +11463,7 @@
     "agreeing_copies": [
      "701001563"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "701001563",
@@ -11183,97 +11472,7 @@
     ]
    }
   ],
-  "verdict": "confirmed"
- },
- {
-  "id": "240007711",
-  "genre": "operas",
-  "label": "Solimano (Excerpts, Arrangement); Manuscript copy; D-SWl Mus.616",
-  "shelfmark": "D-SWl Mus.616",
-  "leads": [
-   {
-    "composer": "Hasse, Johann Adolf (1699-1783)",
-    "identity": "",
-    "verdict": "confirmed",
-    "attribution": "uncertain",
-    "prior": "new",
-    "note": "Matches an 'Elephanten-Marsch' attributed to Hasse only conjecturally; the anonymous copy is an arrangement from Solimano, one of several settings, so the match names Hasse's setting if the attribution holds.",
-    "class": "good",
-    "prior_documentation": [],
-    "attribution_flags": [
-     "455036554: composer qualified as Conjectural"
-    ],
-    "internal_matches": [],
-    "anonymous_record_authorship": [],
-    "literature": "",
-    "incipits": [
-     {
-      "incipit": "1.1.1 Polonoise.",
-      "voice": "pf",
-      "text": "",
-      "anon": {
-       "clef": "C-1",
-       "keysig": "xFC",
-       "timesig": "c/",
-       "data": "{6'D3EFGAB''C}/4D{8.D6D}4DD/D'AF"
-      },
-      "notes": 10,
-      "overlap": 10,
-      "from_start": 10,
-      "counts": true,
-      "match": {
-       "source": "452511831",
-       "incipit": "1.1.1",
-       "voice": "pf",
-       "text": "",
-       "offset": [
-        0,
-        0
-       ],
-       "first": true,
-       "clef": "C-1",
-       "keysig": "xFC",
-       "timesig": "c",
-       "data": "5-{'DEFGAB''C}/{8D6DD}{8DD}{D'A}{FD}/{A6AA}{8A''D}'4.At"
-      },
-      "witnesses": [
-       {
-        "source": "455036554",
-        "source_inc": "1.1.1",
-        "source_voice": "cemb",
-        "overlap": 10,
-        "agree": 10,
-        "offset": [
-         0,
-         0
-        ],
-        "figuration": 0.0,
-        "same_key": true,
-        "same_voice": false,
-        "eligible": true
-       }
-      ]
-     }
-    ],
-    "incipits_matched": [
-     "1.1.1 Polonoise."
-    ],
-    "agreeing_copies": [
-     "452511831",
-     "455036554"
-    ],
-    "sources": [
-     {
-      "id": "452511831",
-      "label": "Elephanten-Marsch–D major; Manuscript copy; D-ALTbethmannhollweg Mus.ms. S 1"
-     },
-     {
-      "id": "455036554",
-      "label": "Elephanten-Marsch–D major; Manuscript copy; D-B Mus.ms. 30327 (64)"
-     }
-    ]
-   }
-  ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -11452,7 +11651,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -11594,7 +11793,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -11614,6 +11813,7 @@
      "852022211",
      "852022276"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "201004134",
@@ -11654,6 +11854,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -11812,6 +12013,7 @@
      "840018321",
      "840018322"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001260893",
@@ -11828,6 +12030,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -11842,7 +12045,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "Movements I and III match Heinichen's concerto HauH 1.13 in two copies; the five-bar search also returns a copy under Lechleitner. The middle incipit (1.2.1 Affettuoso) matches as well, with one differing note.",
+    "note": "All three incipits match Heinichen's concerto HauH 1.13: the opening Allegro in two copies (RISM 455002332, 450002599), the Affettuoso (with one differing note) and the Presto in 455002332, which alone encodes them; the five-bar search also returns a copy under Lechleitner.",
     "class": "strong",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -11898,7 +12101,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -11918,7 +12121,7 @@
       "counts": true,
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       },
       "match": {
@@ -11969,7 +12172,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -11983,6 +12186,7 @@
      "450002599",
      "455002332"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450002599",
@@ -11995,6 +12199,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -12009,7 +12214,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "Numbers match Henneberg's Die Waldmänner with the same words: the aria (1.3.1, 1.3.2 as 1.17.1, 1.17.2), Duetto (1.4.1 as 1.18.1), Septetto (1.5.1, 1.5.2 as 1.19.1, 1.19.2), aria (1.6.1 as 1.20.1), recitative (1.7.1 as 1.21.1) and chorus (1.8.1 as 1.22.2). One text differs ('Bleibt zurück ihr feinen Liebchen' against 'Bleibt zurück liebe Weibchen').",
+    "note": "Numbers match Henneberg's Die Waldmänner with the same words: the No. 13 finale (1.2.1, 1.2.2 as 1.16.1, 1.16.2), the aria (1.3.1, 1.3.2 as 1.17.1, 1.17.2), Duetto (1.4.1 as 1.18.1), Septetto (1.5.1, 1.5.2 as 1.19.1, 1.19.2), aria (1.6.1 as 1.20.1), recitative and its continuation (1.7.1, 1.7.2 as 1.21.1, 1.21.2) and chorus (1.8.1 as 1.22.2). One text differs ('Bleibt zurück ihr feinen Liebchen' against 'Bleibt zurück liebe Weibchen'). The aria No. 17 'Schön ist der Abend' (1.6.1, as 1.20.1) is Mozart's 'Non più di fiori' from La clemenza di Tito with German words; three Clemenza arrangements in RISM have the same music.",
     "class": "strong",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -12039,7 +12244,27 @@
       "notes": 12,
       "overlap": 0,
       "from_start": 0,
-      "counts": false
+      "counts": true,
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      },
+      "match": {
+       "source": "301006668",
+       "incipit": "1.16.1 Nro 13 Finale. Andante",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "2/4",
+       "data": "'4F{8A6-''D}/'{8B''C}4-/8-4C'{6BA}/8G-4-/8-''4C'{6BA}/"
+      }
      },
      {
       "incipit": "1.2.2 Andante",
@@ -12054,23 +12279,27 @@
       "notes": 18,
       "overlap": 5,
       "from_start": 1,
-      "counts": false,
+      "counts": true,
       "match": {
        "source": "301006668",
-       "incipit": "1.21.2",
+       "incipit": "1.16.2",
        "voice": "V",
-       "text": "Wir sind schon da beendigt ist die Reise",
+       "text": "Warum so traurig liebes Kind",
        "offset": [
-        4,
+        0,
         0
        ],
-       "first": false,
+       "first": true,
        "clef": "F-4",
-       "keysig": "n",
-       "timesig": "c",
-       "data": "=14/1-/8-,CCDE6-EEEEF/8AG4-2-/8-F6GDGB'8D6-,GGGFD/4C4-2-/"
+       "keysig": "bB",
+       "timesig": "2/4",
+       "data": "=10/4-6-,FAq6G6B/'8C,CC{6DE}/8qG4F8-8A/'{6C,B}6-6G{BA}{GF}/"
       },
-      "witnesses": []
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.3.1 Atto.3. No. 14.. Allegro assai",
@@ -12101,12 +12330,7 @@
        "timesig": "c",
        "data": "'{8C6DE}{FGAB}''{8C6DE}{6FGAB}/'''{8CCCC}2C/"
       },
-      "witnesses": [],
-      "review": {
-       "outcome": "same",
-       "by": "blind-2026-11-29",
-       "note": ""
-      }
+      "witnesses": []
      },
      {
       "incipit": "1.3.2 Allegro assai",
@@ -12140,7 +12364,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -12176,7 +12400,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -12212,7 +12436,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -12248,7 +12472,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -12315,7 +12539,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -12351,7 +12575,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -12368,7 +12592,7 @@
       "notes": 14,
       "overlap": 6,
       "from_start": 6,
-      "counts": false,
+      "counts": true,
       "match": {
        "source": "301006668",
        "incipit": "1.21.2",
@@ -12384,7 +12608,12 @@
        "timesig": "c",
        "data": "=14/1-/8-,CCDE6-EEEEF/8AG4-2-/8-F6GDGB'8D6-,GGGFD/4C4-2-/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.8.1 Coro. Larghetto",
@@ -12418,12 +12647,14 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
     ],
     "incipits_matched": [
+     "1.2.1 No.13. Final.. Andante",
+     "1.2.2 Andante",
      "1.3.1 Atto.3. No. 14.. Allegro assai",
      "1.3.2 Allegro assai",
      "1.4.1 Duetto No. 15.. Allegretto",
@@ -12431,11 +12662,13 @@
      "1.5.2",
      "1.6.1 No.17.. Larghetto",
      "1.7.1 Allegro",
+     "1.7.2 Allegro",
      "1.8.1 Coro. Larghetto"
     ],
     "agreeing_copies": [
      "301006668"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "301006668",
@@ -12444,6 +12677,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -12498,7 +12732,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -12534,7 +12768,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -12570,7 +12804,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -12583,6 +12817,7 @@
     "agreeing_copies": [
      "990029378"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "990029378",
@@ -12591,6 +12826,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -12676,6 +12912,7 @@
     "agreeing_copies": [
      "550500620"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "550500620",
@@ -12684,6 +12921,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -12746,6 +12984,7 @@
     "agreeing_copies": [
      "806251971"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "806251971",
@@ -12754,6 +12993,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -12823,6 +13063,7 @@
     "agreeing_copies": [
      "453011722"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "453011722",
@@ -12831,6 +13072,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -12894,6 +13136,7 @@
     "agreeing_copies": [
      "452014247"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "452014247",
@@ -12902,6 +13145,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -13011,6 +13255,7 @@
      "452504070",
      "852028876"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001209695",
@@ -13031,6 +13276,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -13045,7 +13291,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The 'First Treble Overture' matches, rhythm included, the Overture of the 'Tunes compos'd for the Play-house' for The Alchemist, music drawn from Handel's Rodrigo overture (HWV 5). The Alchemist set itself (formerly HWV 43, now HWV Anh. B 363) is an anonymous adaptation; the music is Handel's, the arrangement is not.",
+    "note": "The 'First Treble Overture' matches, rhythm included, the Overture of Handel's Rodrigo (HWV 5) in his autograph (RISM 800238136, GB-Lbl R.M.20.c.5) and in a Berlin copy (RISM 452014150), and the Overture of the music for The Alchemist (RISM 806533277), the anonymous 1710 adaptation (formerly HWV 43, now HWV Anh. B 363) that took eight of its nine numbers from the Rodrigo overture.",
     "class": "plausible",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -13085,7 +13331,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -13096,6 +13342,7 @@
     "agreeing_copies": [
      "806533277"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "806533277",
@@ -13104,6 +13351,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -13230,6 +13478,7 @@
      "450065556",
      "551007752"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001023033",
@@ -13254,6 +13503,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -13324,7 +13574,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -13336,6 +13586,7 @@
      "450012267",
      "990034157"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450012267",
@@ -13348,6 +13599,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -13418,7 +13670,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -13430,6 +13682,7 @@
      "210045950",
      "450013478"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "210045950",
@@ -13442,6 +13695,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -13456,7 +13710,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "Both encoded movements match a Krommer concerto in A (RISM 551002432): the Allegro, whose turn in bar 2 the comparator writes as grace notes (which the automatic comparison drops), and the Adagio.",
+    "note": "Both encoded movements match a Krommer concerto in A (RISM 551002432): the Allegro, whose turn in bar 2 the comparator writes as grace notes, and the Adagio.",
     "class": "good",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -13512,7 +13766,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -13532,7 +13786,7 @@
       "counts": true,
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       },
       "match": {
@@ -13560,6 +13814,7 @@
      "551002432",
      "600026045"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "551002432",
@@ -13572,6 +13827,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -13665,6 +13921,7 @@
      "452028889",
      "452502333"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "451024831",
@@ -13681,6 +13938,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -13695,7 +13953,7 @@
     "verdict": "confirmed",
     "attribution": "uncertain",
     "prior": "new",
-    "note": "Matches Joseph Küffner's autograph potpourri (RISM 1001059901) over 31 pitches; the anonymous title carries Weber's catalogue number J 277 for the themes. Küffner wrote several Freischütz potpourris and this copy's scoring differs from the autograph's; if the Andante is Weber's own melody, the match identifies the theme rather than the arranger.",
+    "note": "Matches Joseph Küffner's autograph potpourri (RISM 1001059901) over 31 pitches; RISM gives both copies Weber's number J 277 for the themes. Küffner wrote several Freischütz potpourris and this copy's scoring differs from the autograph's; if the Andante is Weber's own melody, the match identifies the theme rather than the arranger.",
     "class": "plausible",
     "prior_documentation": [],
     "attribution_flags": [
@@ -13739,7 +13997,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -13750,6 +14008,7 @@
     "agreeing_copies": [
      "1001059901"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001059901",
@@ -13758,6 +14017,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -13833,7 +14093,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -13885,7 +14145,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -13937,7 +14197,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -13951,6 +14211,7 @@
      "1001074840",
      "1001383642"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001074840",
@@ -13963,6 +14224,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -14019,7 +14281,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -14030,6 +14292,7 @@
     "agreeing_copies": [
      "1001059800"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001059800",
@@ -14038,6 +14301,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -14126,7 +14390,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -14193,7 +14457,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -14237,6 +14501,7 @@
      "280001951",
      "453500928"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001317046",
@@ -14253,6 +14518,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -14585,6 +14851,7 @@
      "900020531",
      "900020885"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001149837",
@@ -14629,6 +14896,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -14694,6 +14962,7 @@
     "agreeing_copies": [
      "990038698"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "990038698",
@@ -14702,6 +14971,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -14764,6 +15034,7 @@
     "agreeing_copies": [
      "1001057900"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001057900",
@@ -14772,6 +15043,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -14933,6 +15205,7 @@
      "450001406",
      "806435672"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450001406",
@@ -14945,6 +15218,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -15007,6 +15281,7 @@
     "agreeing_copies": [
      "551005992"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "551005992",
@@ -15015,6 +15290,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -15075,6 +15351,7 @@
     "agreeing_copies": [
      "101483"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "101483",
@@ -15087,6 +15364,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -15232,6 +15510,7 @@
      "270001790",
      "455001012"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "270001790",
@@ -15244,6 +15523,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -15562,6 +15842,7 @@
      "250015926",
      "455003763"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001010648",
@@ -15594,6 +15875,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -15656,6 +15938,7 @@
     "agreeing_copies": [
      "270002074"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "270002074",
@@ -15664,6 +15947,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -15773,6 +16057,7 @@
      "850779716",
      "850808246"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001141113",
@@ -15793,6 +16078,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -15849,7 +16135,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -15860,6 +16146,7 @@
     "agreeing_copies": [
      "852031371"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "852031371",
@@ -15868,6 +16155,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -15954,7 +16242,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -15965,6 +16253,7 @@
     "agreeing_copies": [
      "550281812"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "550281812",
@@ -16119,6 +16408,7 @@
      "138989",
      "450301210"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001101488",
@@ -16139,6 +16429,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -16204,6 +16495,7 @@
     "agreeing_copies": [
      "651004152"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "651004152",
@@ -16212,6 +16504,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -16401,6 +16694,7 @@
      "500027820",
      "650007549"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "230007315",
@@ -16429,6 +16723,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -16544,7 +16839,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -16559,6 +16854,7 @@
      "551001167",
      "600503137"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "211010918",
@@ -16583,6 +16879,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -16668,7 +16965,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -16681,6 +16978,7 @@
      "400012586",
      "850008755"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400004242",
@@ -16697,6 +16995,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -16782,7 +17081,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -16795,6 +17094,7 @@
      "400012586",
      "850008755"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400004242",
@@ -16811,6 +17111,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -16825,7 +17126,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The slow introduction matches the overture to Méhul's Les Deux Aveugles de Tolède in several piano arrangements, rhythm included.",
+    "note": "The slow introduction matches the overture to Méhul's Les Deux Aveugles de Tolède in several piano arrangements, rhythm included, and the Allegro moderato's accompaniment matches the same overture's Allegro moderato as encoded in RISM 301002827 (1.1.2).",
     "class": "good",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -16986,7 +17287,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -17003,11 +17304,32 @@
       "notes": 5,
       "overlap": 0,
       "from_start": 0,
-      "counts": false
+      "counts": true,
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      },
+      "match": {
+       "source": "301002827",
+       "incipit": "1.1.2 Allegro moderato",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "3/4",
+       "data": "8'E8-8E8-8E8-/{8E6EE}{8EEFF}/8E8-8E8-8E8-/{8E6EE}{8EEFF}/"
+      }
      }
     ],
     "incipits_matched": [
-     "1.1.1 Moderato"
+     "1.1.1 Moderato",
+     "1.2.1 Allegro moderato"
     ],
     "agreeing_copies": [
      "1001010010",
@@ -17016,10 +17338,12 @@
      "270001484",
      "280000181",
      "300000839",
+     "301002827",
      "310000108",
      "400066061",
      "400090381"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001010010",
@@ -17072,6 +17396,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -17132,6 +17457,7 @@
     "agreeing_copies": [
      "450056213"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450056213",
@@ -17140,6 +17466,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -17250,6 +17577,7 @@
     "agreeing_copies": [
      "850601495"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850601495",
@@ -17258,6 +17586,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -17272,7 +17601,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The Allegro, Andante and Finale derive from the overture to La clemenza di Tito (its incipits 1.1.2, 1.2.1 and 1.3.1), transposed from B-flat to C. The added Minuetto is not identified and is not attributed here.",
+    "note": "The Andante and Finale match the overture to Naumann's La clemenza di Tito (RISM 1001179385, incipits 1.2.1 and 1.3.1), transposed from B-flat to C. The Allegro opens with the same octave tremolo as the overture's first violins (1.1.2) but continues differently within the incipit, and the added Minuetto is not identified.",
     "class": "strong",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -17361,7 +17690,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -17519,7 +17848,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -17533,6 +17862,7 @@
      "230006006",
      "270001204"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001179385",
@@ -17549,6 +17879,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -17646,6 +17977,7 @@
      "454005920",
      "454013250"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "453004877",
@@ -17662,6 +17994,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -17962,6 +18295,7 @@
     "agreeing_copies": [
      "270001995"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "270001995",
@@ -17989,6 +18323,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "This record no longer exists in RISM: the Schwerin library recatalogued the material under Oertzen as RISM 1001381138 (Mus.4059/2, formerly Mus.2818/6).",
   "verdict": "confirmed"
  },
  {
@@ -18043,7 +18378,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -18054,6 +18389,7 @@
     "agreeing_copies": [
      "852029682"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "852029682",
@@ -18062,6 +18398,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -18237,7 +18574,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -18256,6 +18593,7 @@
      "852029667",
      "853000289"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "806435695",
@@ -18296,6 +18634,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -18356,6 +18695,7 @@
     "agreeing_copies": [
      "850025379"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850025379",
@@ -18364,6 +18704,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -18418,7 +18759,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -18444,6 +18785,7 @@
     "agreeing_copies": [
      "452521240"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "452521240",
@@ -18452,6 +18794,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -18506,7 +18849,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -18517,6 +18860,7 @@
     "agreeing_copies": [
      "850604019"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850604019",
@@ -18525,6 +18869,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -18579,7 +18924,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -18590,6 +18935,7 @@
     "agreeing_copies": [
      "858000019"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "858000019",
@@ -18598,6 +18944,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -18652,7 +18999,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -18663,6 +19010,7 @@
     "agreeing_copies": [
      "500052924"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "500052924",
@@ -18671,6 +19019,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -18728,7 +19077,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -18764,7 +19113,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -18776,6 +19125,7 @@
     "agreeing_copies": [
      "456010318"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "456010318",
@@ -18784,6 +19134,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -18838,7 +19189,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -18849,6 +19200,7 @@
     "agreeing_copies": [
      "850777130"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850777130",
@@ -18857,6 +19209,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -18950,6 +19303,7 @@
     "agreeing_copies": [
      "270002585"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "270002585",
@@ -18958,6 +19312,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -19012,7 +19367,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -19023,6 +19378,7 @@
     "agreeing_copies": [
      "450010294"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450010294",
@@ -19031,6 +19387,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -20515,6 +20872,7 @@
      "400006576",
      "400006579"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001263265",
@@ -20973,6 +21331,7 @@
      "1001091677",
      "450203565"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001091677",
@@ -20985,6 +21344,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -21039,7 +21399,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -21106,7 +21466,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -21126,7 +21486,7 @@
       "counts": true,
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       },
       "match": {
@@ -21208,7 +21568,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -21225,6 +21585,7 @@
      "551007385",
      "570002761"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001113755",
@@ -21257,6 +21618,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -21417,7 +21779,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -21435,6 +21797,7 @@
      "550500664",
      "551005012"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001302071",
@@ -21471,6 +21834,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -21556,7 +21920,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -21569,6 +21933,7 @@
      "550270761",
      "551007628"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "550248218",
@@ -21585,6 +21950,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -21694,6 +22060,7 @@
     "agreeing_copies": [
      "212003237"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "212003237",
@@ -21702,6 +22069,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -21714,9 +22082,9 @@
     "composer": "Pokorný, Franz Xaver (1729-1794)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "secure",
+    "attribution": "disputed",
     "prior": "new",
-    "note": "Matches a Pokorný autograph (AngP D62) in the Eisenmann collection, which cross-references Angelus Anton Eisenmann. Angerer's Pokorný catalogue assigns it to Pokorný from the autograph, although its title page and the 1782 Thurn und Taxis catalogue file it under Eisenmann.",
+    "note": "Matches the Regensburg copy D-Rtt Eisenmann 2 (RISM 450010621), which RISM catalogues as a Pokorný autograph, AngP D62. Its title page and the 1782 Thurn und Taxis catalogue name Angelus Anton Eisenmann, and LaRue's catalogue lists a near-identical incipit under Eisenmann next to Pokorný's; the Regensburg Pokorný symphonies have a known authenticity problem.",
     "class": "plausible",
     "prior_documentation": [],
     "attribution_flags": [
@@ -21758,7 +22126,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -21769,6 +22137,7 @@
     "agreeing_copies": [
      "450010621"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450010621",
@@ -21777,6 +22146,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -21839,6 +22209,7 @@
     "agreeing_copies": [
      "400006585"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400006585",
@@ -21847,6 +22218,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -21912,6 +22284,7 @@
     "agreeing_copies": [
      "1001248421"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001248421",
@@ -21920,6 +22293,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -21983,6 +22357,7 @@
     "agreeing_copies": [
      "850746381"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850746381",
@@ -21991,6 +22366,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -22005,7 +22381,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "'C'est assez verser de larmes' matches the violin incipit 1.3.1 of an arrangement from Rameau's Dardanus. The copy is headed 'Air ajouté à l'opéra de Proserpine', and a 1766 index gives the words to Castor et Pollux: the music is Rameau's, the words a parody or insertion.",
+    "note": "'C'est assez verser de larmes' matches the violin incipit 1.3.1 of an arrangement from Rameau's Dardanus. The copy is headed 'Air ajouté à l'opéra de Proserpine', and a 1766 index of ariettes gives the words to Castor et Pollux; how the words came to this music is not settled.",
     "class": "plausible",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -22047,7 +22423,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -22058,6 +22434,7 @@
     "agreeing_copies": [
      "840026983"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "840026983",
@@ -22066,6 +22443,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -22153,7 +22531,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -22196,6 +22574,7 @@
      "840017223",
      "840026887"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "840017220",
@@ -22212,6 +22591,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -22282,7 +22662,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -22294,6 +22674,7 @@
      "400012916",
      "550040745"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400012916",
@@ -22306,6 +22687,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -22366,6 +22748,7 @@
     "agreeing_copies": [
      "452500237"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "452500237",
@@ -22374,6 +22757,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -22569,6 +22953,7 @@
     "agreeing_copies": [
      "450002659"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450002659",
@@ -22577,6 +22962,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -22631,7 +23017,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -22642,6 +23028,7 @@
     "agreeing_copies": [
      "603000365"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "603000365",
@@ -22650,6 +23037,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -22704,7 +23092,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -22715,6 +23103,7 @@
     "agreeing_copies": [
      "850002239"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850002239",
@@ -22723,6 +23112,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -22777,7 +23167,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -22788,6 +23178,7 @@
     "agreeing_copies": [
      "800159233"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "800159233",
@@ -22796,6 +23187,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -22850,7 +23242,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -22861,6 +23253,7 @@
     "agreeing_copies": [
      "851002700"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "851002700",
@@ -22869,6 +23262,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -22929,7 +23323,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -22965,7 +23359,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -23001,7 +23395,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -23037,7 +23431,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -23051,6 +23445,7 @@
     "agreeing_copies": [
      "570004449"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "570004449",
@@ -23059,6 +23454,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -23129,7 +23525,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -23181,7 +23577,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -23233,7 +23629,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -23247,6 +23643,7 @@
      "211007199",
      "552000409"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "211007199",
@@ -23259,6 +23656,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -23361,7 +23759,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -23372,6 +23770,7 @@
     "agreeing_copies": [
      "270001178"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "270001178",
@@ -23380,6 +23779,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -23555,7 +23955,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -23574,6 +23974,7 @@
      "800159227",
      "858000503"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "104771",
@@ -23618,6 +24019,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -23795,7 +24197,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -23813,6 +24215,7 @@
      "450055313",
      "455024112"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001017015",
@@ -23865,6 +24268,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -23944,6 +24348,7 @@
      "225003076",
      "270001340"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "225003076",
@@ -23956,6 +24361,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -24041,7 +24447,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -24054,6 +24460,7 @@
      "150201617",
      "190019057"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "116305",
@@ -24070,6 +24477,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -24140,7 +24548,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -24152,6 +24560,7 @@
      "800190014",
      "800226002"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "800190014",
@@ -24164,6 +24573,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -24234,7 +24644,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -24246,6 +24656,7 @@
      "800190015",
      "800226003"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "800190015",
@@ -24258,6 +24669,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -24328,7 +24740,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -24340,6 +24752,7 @@
      "800190017",
      "800226005"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "800190017",
@@ -24352,6 +24765,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -24422,7 +24836,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -24434,6 +24848,7 @@
      "800190023",
      "800226011"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "800190023",
@@ -24446,6 +24861,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -24579,7 +24995,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -24646,7 +25062,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -24660,6 +25076,7 @@
      "201009311",
      "852032532"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001252828",
@@ -24676,6 +25093,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -24749,7 +25167,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -24801,7 +25219,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -24813,6 +25231,7 @@
     "agreeing_copies": [
      "990057406"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "990057406",
@@ -24821,6 +25240,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -24833,9 +25253,9 @@
     "composer": "Scarlatti, Alessandro (1660-1725)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "uncertain",
+    "attribution": "secure",
     "prior": "new",
-    "note": "'Per seguirti idolo mio' matches, with the same words, an excerpt from Alessandro Scarlatti's La Teodora Augusta. The only Scarlatti copy is a mid-18th-century anthology. This copy belongs to a Teodora clemente collection connected with Bernardo Sabadini (Venice 1685, Piacenza 1689), which RISM suggests may contain his re-settings; whether this setting is Scarlatti's or reached the collection through Sabadini is not settled.",
+    "note": "'Per seguirti idolo mio' matches, with the same words, an excerpt from Alessandro Scarlatti's La Teodora Augusta (Naples 1692) in two copies: GB-Lbl Add. 14218 and F-Pn RES VMF MS-37 (RISM 840028796), whose record identifies the aria from the complete score of the opera (GB-Och Ms. 991) and names I-Nc A 227 as a further copy of the same version. This copy belongs to a Teodora clemente collection connected with Bernardo Sabadini, which RISM suggests may contain re-settings; the match shows this aria is Scarlatti's setting.",
     "class": "good",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -24891,7 +25311,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -24903,6 +25323,7 @@
      "806154808",
      "840028796"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "806154808",
@@ -24915,6 +25336,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -25046,6 +25468,7 @@
     "agreeing_copies": [
      "701003291"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "701003291",
@@ -25054,6 +25477,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -25112,7 +25536,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -25123,6 +25547,7 @@
     "agreeing_copies": [
      "270001062"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "270001062",
@@ -25131,6 +25556,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -25184,7 +25610,12 @@
        "timesig": "c",
        "data": "4''FF{8FAGF}/4FF{8FAGF}/4.B{6GE}4.A{6FD}/4.G8E{CD}4-/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -25193,6 +25624,7 @@
     "agreeing_copies": [
      "400187377"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400187377",
@@ -25201,6 +25633,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -25318,6 +25751,7 @@
      "450066806",
      "452503744"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001295610",
@@ -25338,6 +25772,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -25423,7 +25858,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -25436,6 +25871,7 @@
      "850779832",
      "850782549"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400004943",
@@ -25452,6 +25888,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -25582,7 +26019,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -25598,6 +26035,7 @@
      "530004386",
      "850780933"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "124898",
@@ -25626,6 +26064,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -25696,7 +26135,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -25708,6 +26147,7 @@
      "211008487",
      "270001259"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "211008487",
@@ -25720,6 +26160,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -25792,7 +26233,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -25804,6 +26245,7 @@
      "212009106",
      "469250400"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "212009106",
@@ -25816,6 +26258,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -25872,7 +26315,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -25908,7 +26351,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -25935,6 +26378,7 @@
     "agreeing_copies": [
      "540001035"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "540001035",
@@ -25943,6 +26387,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -25997,7 +26442,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -26033,7 +26478,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -26053,7 +26498,7 @@
       "counts": true,
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       },
       "match": {
@@ -26081,6 +26526,7 @@
     "agreeing_copies": [
      "469295700"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "469295700",
@@ -26089,6 +26535,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -26143,7 +26590,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -26169,6 +26616,7 @@
     "agreeing_copies": [
      "1001244813"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001244813",
@@ -26177,6 +26625,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -26247,6 +26696,7 @@
     "agreeing_copies": [
      "650002967"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "650002967",
@@ -26255,6 +26705,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -26350,6 +26801,7 @@
      "190007059",
      "500027563"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001198035",
@@ -26366,6 +26818,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -26426,6 +26879,7 @@
     "agreeing_copies": [
      "400013124"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400013124",
@@ -26434,6 +26888,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -26488,7 +26943,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -26499,6 +26954,7 @@
     "agreeing_copies": [
      "990062058"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "451018280",
@@ -26515,6 +26971,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -26535,7 +26992,7 @@
     "attribution_flags": [],
     "internal_matches": [],
     "anonymous_record_authorship": [],
-    "literature": "Duda, Das musikalische Werk Franz Xaver Süssmayrs (2000), lists the Keszthely parts (no. 1188) under SmWV 404.",
+    "literature": "Duda, Das musikalische Werk Franz Xaver Süssmayrs, Nachträge und Berichtigungen (2012), pp. 331-332, lists the Keszthely parts (no. 1188) under SmWV 404.",
     "incipits": [
      {
       "incipit": "1.1.1 Allegro",
@@ -26569,7 +27026,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -26580,6 +27037,7 @@
     "agreeing_copies": [
      "530003761"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "530003761",
@@ -26588,6 +27046,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -26672,6 +27131,7 @@
      "1001152132",
      "806550013"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001152132",
@@ -26684,6 +27144,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -26738,7 +27199,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -26749,6 +27210,7 @@
     "agreeing_copies": [
      "452513485"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "452513485",
@@ -26757,6 +27219,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -26811,7 +27274,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -26852,6 +27315,7 @@
     "agreeing_copies": [
      "140044"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "140044",
@@ -26860,6 +27324,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -26960,7 +27425,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -26974,6 +27439,7 @@
      "190024271",
      "400006746"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "150203709",
@@ -26994,6 +27460,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -27064,7 +27531,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -27076,6 +27543,7 @@
      "212001333",
      "212001742"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "212001333",
@@ -27088,6 +27556,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -27218,7 +27687,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -27234,6 +27703,7 @@
      "550248285",
      "551007540"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "240005219",
@@ -27262,6 +27732,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -27353,7 +27824,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -27420,7 +27891,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -27487,7 +27958,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -27502,6 +27973,7 @@
      "1001358183",
      "990065803"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001106012",
@@ -27518,6 +27990,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -27578,6 +28051,7 @@
     "agreeing_copies": [
      "850025580"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850025580",
@@ -27586,6 +28060,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -27600,7 +28075,7 @@
     "verdict": "confirmed",
     "attribution": "uncertain",
     "prior": "new",
-    "note": "The march matches a march in Venturini's ballets (RISM 451511750) over 11 pitches. The anonymous copy is a 'Ballo primo' from the second Milan opera of Carnival 1746, with companion pieces credited to the Milan ballet masters, five years before Venturini's Braunschweig ballets; the march could have passed from one to the other in either direction.",
+    "note": "The march matches a march in Venturini's ballets (RISM 451511750) over 11 pitches. The anonymous copy is a 'Ballo primo' catalogued among ballets from the 'opera seconda di Milano'; a companion Ballo secondo is dated 1746 and credited to Milan ballet masters. If the Ballo primo is of the same date, it is five years older than Venturini's Braunschweig ballets, and the march could have passed between them in either direction.",
     "class": "plausible",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -27640,7 +28115,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -27651,6 +28126,7 @@
     "agreeing_copies": [
      "451511750"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "451511750",
@@ -27659,6 +28135,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -27788,6 +28265,7 @@
      "455016164",
      "455016167"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001386832",
@@ -27808,6 +28286,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -27862,7 +28341,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -27873,6 +28352,7 @@
     "agreeing_copies": [
      "850030009"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850030009",
@@ -27881,6 +28361,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -27937,7 +28418,12 @@
        "timesig": "2/4",
        "data": "8'B/{''E6GF}{8EE}/{6EFGbA}{8BD}/{E6DE}{8'BA}/{6GEGB}{''E'B''EF}/{G'BAB}"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -27946,6 +28432,7 @@
     "agreeing_copies": [
      "190021287"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "190021287",
@@ -27954,6 +28441,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -28016,6 +28504,7 @@
     "agreeing_copies": [
      "1001044250"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001044250",
@@ -28024,6 +28513,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -28167,6 +28657,7 @@
      "400110847",
      "402009894"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001044250",
@@ -28187,6 +28678,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -28241,7 +28733,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -28252,6 +28744,7 @@
     "agreeing_copies": [
      "706000763"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "706000763",
@@ -28260,6 +28753,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -28559,6 +29053,7 @@
      "450036362",
      "455022446"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001021122",
@@ -28587,6 +29082,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -28649,6 +29145,7 @@
     "agreeing_copies": [
      "452518759"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "452518759",
@@ -28657,6 +29154,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -28742,7 +29240,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -28794,7 +29292,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -28830,7 +29328,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -28846,6 +29344,7 @@
      "1001254592",
      "550504372"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001010113",
@@ -28866,6 +29365,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -28981,6 +29481,7 @@
      "1001087919",
      "400057094"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001074001",
@@ -28997,6 +29498,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -29057,6 +29559,7 @@
     "agreeing_copies": [
      "240005358"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "240005358",
@@ -29065,6 +29568,7 @@
     ]
    }
   ],
+  "rism_update": "RISM now names Peter von Winter as composer of this copy.",
   "verdict": "confirmed"
  },
  {
@@ -29142,6 +29646,7 @@
      "450000625",
      "850777862"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450000625",
@@ -29154,6 +29659,7 @@
     ]
    }
   ],
+  "rism_update": "RISM now names Peter von Winter as composer of this copy, on the basis of the Parma manuscript.",
   "verdict": "confirmed"
  },
  {
@@ -29239,7 +29745,7 @@
       ],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -29282,6 +29788,7 @@
      "991007003",
      "991007004"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001088002",
@@ -29298,6 +29805,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -29352,7 +29860,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -29388,7 +29896,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -29424,7 +29932,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -29437,6 +29945,7 @@
     "agreeing_copies": [
      "280000015"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "280000015",
@@ -29445,6 +29954,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -29499,7 +30009,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -29535,7 +30045,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      },
@@ -29571,7 +30081,7 @@
       "witnesses": [],
       "review": {
        "outcome": "same",
-       "by": "blind-2026-11-29",
+       "by": "blind-2026-11-30",
        "note": ""
       }
      }
@@ -29584,6 +30094,7 @@
     "agreeing_copies": [
      "280002206"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "270003031",
@@ -29596,6 +30107,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -29656,6 +30168,7 @@
     "agreeing_copies": [
      "850025396"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850025396",
@@ -29664,6 +30177,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "confirmed"
  },
  {
@@ -29756,6 +30270,7 @@
      "212008306",
      "451513302"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "212008306",
@@ -29768,6 +30283,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -29830,6 +30346,7 @@
     "agreeing_copies": [
      "455040018"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "455040018",
@@ -29838,6 +30355,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -30025,6 +30543,7 @@
      "550266258",
      "650002015"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "150201388",
@@ -30057,6 +30576,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -30121,6 +30641,7 @@
     "agreeing_copies": [
      "201007161"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "201007161",
@@ -30129,6 +30650,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -30191,6 +30713,7 @@
     "agreeing_copies": [
      "703000219"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "703000219",
@@ -30199,6 +30722,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -30276,6 +30800,7 @@
      "1001343886",
      "452004508"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001343886",
@@ -30288,6 +30813,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -30348,6 +30874,7 @@
     "agreeing_copies": [
      "850610123"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850610123",
@@ -30356,6 +30883,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -30418,6 +30946,7 @@
     "agreeing_copies": [
      "270001185"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "270001185",
@@ -30426,6 +30955,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -30486,6 +31016,7 @@
     "agreeing_copies": [
      "114061"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "114061",
@@ -30494,6 +31025,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -30586,6 +31118,7 @@
     "agreeing_copies": [
      "650004773"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "650004773",
@@ -30594,6 +31127,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -30783,6 +31317,7 @@
      "452504394",
      "600502792"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001223112",
@@ -30835,6 +31370,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -30897,6 +31433,7 @@
     "agreeing_copies": [
      "452015393"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "452015393",
@@ -30905,6 +31442,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -30919,7 +31457,7 @@
     "verdict": "probable",
     "attribution": "secure",
     "prior": "new",
-    "note": "The Andante maestoso introduction (incipit 1.1.1), with its tremolo opening and dotted continuation, is identical to the opening of Diabelli's Drittes Potpourri (RISM 570010205), the only incipit that copy encodes. Both are potpourris on Donizetti themes; this copy's heading names Lucia di Lammermoor. The automatic comparison set the match aside as figuration; a blind re-read found the two openings identical.",
+    "note": "The Andante maestoso introduction (incipit 1.1.1) is the same as the opening of Diabelli's Drittes Potpourri (RISM 570010205), the only incipit that copy encodes: the same tremolo (written as eight notes against sixteen) and the same dotted continuation. Both are potpourris on Donizetti themes; this copy's heading names Lucia di Lammermoor. The automatic comparison set the match aside as figuration; a blind re-read found it.",
     "class": "weak",
     "prior_documentation": [],
     "attribution_flags": [
@@ -30944,7 +31482,7 @@
       "notes": 13,
       "overlap": 13,
       "from_start": 10,
-      "counts": false,
+      "counts": true,
       "match": {
        "source": "570010205",
        "incipit": "1.1.1 Andante maestoso",
@@ -30960,7 +31498,12 @@
        "timesig": "c",
        "data": "!{3'''D''D'''D''D}!fff8'''D6-''D{8.D6E}/4..F6'F2(F)/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "hand-2026-11-30",
+       "note": "found by a round-1 blind control item; the openings checked by hand"
+      }
      },
      {
       "incipit": "1.1.2",
@@ -31024,8 +31567,13 @@
       "counts": false
      }
     ],
-    "incipits_matched": [],
-    "agreeing_copies": [],
+    "incipits_matched": [
+     "1.1.1 Andante maestoso"
+    ],
+    "agreeing_copies": [
+     "570010205"
+    ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "570010205",
@@ -31034,6 +31582,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -31289,6 +31838,7 @@
      "603000076",
      "850028982"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "211007144",
@@ -31325,6 +31875,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -31514,6 +32065,7 @@
      "600171915",
      "600502590"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001034975",
@@ -31558,6 +32110,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -31652,6 +32205,7 @@
     "agreeing_copies": [
      "450116933"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450116933",
@@ -31660,6 +32214,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -31769,6 +32324,7 @@
     "agreeing_copies": [
      "800265562"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "800265562",
@@ -31777,6 +32333,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -32004,6 +32561,7 @@
     "agreeing_copies": [
      "456008961"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "456008961",
@@ -32012,6 +32570,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -32104,6 +32663,7 @@
      "452017272",
      "840026405"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "452017272",
@@ -32116,6 +32676,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -32196,6 +32757,7 @@
     "agreeing_copies": [
      "900011017"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "900011017",
@@ -32204,6 +32766,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -32285,6 +32848,7 @@
      "1001138783",
      "552002016"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001138783",
@@ -32297,6 +32861,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -32486,6 +33051,7 @@
      "550031893",
      "990021534"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001381475",
@@ -32502,6 +33068,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -32566,6 +33133,7 @@
     "agreeing_copies": [
      "469103502"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "469103502",
@@ -32574,6 +33142,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -32634,6 +33203,7 @@
     "agreeing_copies": [
      "854004388"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "854004388",
@@ -32642,6 +33212,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -32702,6 +33273,7 @@
     "agreeing_copies": [
      "452022045"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "452022045",
@@ -32710,6 +33282,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -32837,6 +33410,7 @@
      "240001884",
      "850611577"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "240001884",
@@ -32849,6 +33423,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -32959,6 +33534,7 @@
     "agreeing_copies": [
      "550505066"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "550505066",
@@ -32967,6 +33543,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -33158,6 +33735,7 @@
      "600172810",
      "850611515"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001004676",
@@ -33206,6 +33784,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -33284,6 +33863,7 @@
     "agreeing_copies": [
      "270000644"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "270000644",
@@ -33292,6 +33872,100 @@
     ]
    }
   ],
+  "rism_update": "",
+  "verdict": "probable"
+ },
+ {
+  "id": "240007711",
+  "genre": "operas",
+  "label": "Solimano (Excerpts, Arrangement); Manuscript copy; D-SWl Mus.616",
+  "shelfmark": "D-SWl Mus.616",
+  "leads": [
+   {
+    "composer": "Hasse, Johann Adolf (1699-1783)",
+    "identity": "",
+    "verdict": "probable",
+    "attribution": "uncertain",
+    "prior": "new",
+    "note": "The Polonoise from this Solimano arrangement shares the opening run and D-major fanfare pitches with an 'Elephanten-Marsch' attributed to Hasse only conjecturally (RISM 452511831), but not its rhythm; an anonymous concerto (RISM 250006372) has the Polonoise's version exactly. Solimano was set by several composers, so the match would name Hasse's setting only if both the march attribution and the identity hold.",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "455036554: composer qualified as Conjectural"
+    ],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Polonoise.",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "C-1",
+       "keysig": "xFC",
+       "timesig": "c/",
+       "data": "{6'D3EFGAB''C}/4D{8.D6D}4DD/D'AF"
+      },
+      "notes": 10,
+      "overlap": 10,
+      "from_start": 10,
+      "counts": true,
+      "match": {
+       "source": "452511831",
+       "incipit": "1.1.1",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "C-1",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "5-{'DEFGAB''C}/{8D6DD}{8DD}{D'A}{FD}/{A6AA}{8A''D}'4.At"
+      },
+      "witnesses": [
+       {
+        "source": "455036554",
+        "source_inc": "1.1.1",
+        "source_voice": "cemb",
+        "overlap": 10,
+        "agree": 10,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Polonoise."
+    ],
+    "agreeing_copies": [
+     "452511831",
+     "455036554"
+    ],
+    "copies_capped": false,
+    "sources": [
+     {
+      "id": "452511831",
+      "label": "Elephanten-Marsch–D major; Manuscript copy; D-ALTbethmannhollweg Mus.ms. S 1"
+     },
+     {
+      "id": "455036554",
+      "label": "Elephanten-Marsch–D major; Manuscript copy; D-B Mus.ms. 30327 (64)"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -33387,6 +34061,7 @@
     "agreeing_copies": [
      "1001083400"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001083400",
@@ -33395,6 +34070,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -33455,6 +34131,7 @@
     "agreeing_copies": [
      "400173224"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400173224",
@@ -33463,6 +34140,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -33714,6 +34392,7 @@
      "201009379",
      "800262206"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001225573",
@@ -33762,6 +34441,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -33931,6 +34611,7 @@
      "452024199",
      "850008601"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400012344",
@@ -33951,6 +34632,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -34028,6 +34710,7 @@
      "210045950",
      "450013478"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "210045950",
@@ -34040,6 +34723,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -34151,6 +34835,7 @@
      "1001188686",
      "450119185"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001119855",
@@ -34171,6 +34856,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -34312,6 +34998,7 @@
      "900020642",
      "900021171"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001154660",
@@ -34340,6 +35027,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -34515,6 +35203,7 @@
      "551005992",
      "858000048"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001261009",
@@ -34551,6 +35240,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -34628,6 +35318,7 @@
      "452010711",
      "452010725"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "452010711",
@@ -34640,6 +35331,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -34770,6 +35462,7 @@
     "agreeing_copies": [
      "800159655"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "800159655",
@@ -34778,6 +35471,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -34918,6 +35612,7 @@
      "455013156",
      "659000817"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450064032",
@@ -34934,6 +35629,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -35044,6 +35740,7 @@
      "990043815",
      "990043817"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001301831",
@@ -35060,6 +35757,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -35120,6 +35818,7 @@
     "agreeing_copies": [
      "141483"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "141483",
@@ -35128,6 +35827,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -35325,6 +36025,7 @@
     "agreeing_copies": [
      "850012018"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850012018",
@@ -35333,6 +36034,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -35408,6 +36110,7 @@
     "agreeing_copies": [
      "850808124"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850808124",
@@ -35416,6 +36119,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -35557,6 +36261,7 @@
      "455016639",
      "551005015"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "455016633",
@@ -35573,6 +36278,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -35762,6 +36468,7 @@
      "450034846",
      "456010364"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001098193",
@@ -35814,6 +36521,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -36278,6 +36986,7 @@
      "840026871",
      "850041517"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "126696",
@@ -36294,6 +37003,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -36386,6 +37096,7 @@
     "agreeing_copies": [
      "550506707"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "550506707",
@@ -36394,6 +37105,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -36582,6 +37294,7 @@
      "220033542",
      "450007399"
     ],
+    "copies_capped": true,
     "sources": [
      {
       "id": "1001017015",
@@ -36634,6 +37347,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -36743,6 +37457,7 @@
      "132189",
      "455027523"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001244108",
@@ -36763,6 +37478,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -36946,6 +37662,7 @@
     "agreeing_copies": [
      "840022068"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "840022068",
@@ -36954,6 +37671,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -37014,6 +37732,7 @@
     "agreeing_copies": [
      "454000360"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "454000360",
@@ -37022,6 +37741,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -37149,6 +37869,7 @@
      "702001747",
      "858000134"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001093964",
@@ -37173,6 +37894,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -37229,6 +37951,7 @@
     ],
     "incipits_matched": [],
     "agreeing_copies": [],
+    "copies_capped": false,
     "sources": [
      {
       "id": "138045",
@@ -37237,6 +37960,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -37331,6 +38055,7 @@
     "agreeing_copies": [
      "190019232"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "190019232",
@@ -37357,6 +38082,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -37417,6 +38143,7 @@
     "agreeing_copies": [
      "170000080"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "170000080",
@@ -37425,6 +38152,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -37517,6 +38245,7 @@
     "agreeing_copies": [
      "136107"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "136107",
@@ -37525,6 +38254,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -37581,6 +38311,7 @@
     ],
     "incipits_matched": [],
     "agreeing_copies": [],
+    "copies_capped": false,
     "sources": [
      {
       "id": "806549972",
@@ -37589,6 +38320,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -37682,6 +38414,7 @@
      "452504412",
      "452515086"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "119908",
@@ -37698,6 +38431,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -37778,6 +38512,7 @@
     "agreeing_copies": [
      "1001360842"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001360842",
@@ -37786,6 +38521,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -37850,6 +38586,7 @@
     "agreeing_copies": [
      "1001171239"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001171239",
@@ -37858,6 +38595,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "probable"
  },
  {
@@ -37920,6 +38658,7 @@
     "agreeing_copies": [
      "1001025319"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001025319",
@@ -37928,6 +38667,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -38006,6 +38746,7 @@
     "agreeing_copies": [
      "1001056315"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001056315",
@@ -38014,6 +38755,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -38074,6 +38816,7 @@
     "agreeing_copies": [
      "850032622"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850032622",
@@ -38082,6 +38825,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -38142,6 +38886,7 @@
     "agreeing_copies": [
      "990002094"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "990002094",
@@ -38150,6 +38895,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -38830,6 +39576,7 @@
      "1001239303",
      "1001242602"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001238475",
@@ -38943,6 +39690,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -39003,6 +39751,7 @@
     "agreeing_copies": [
      "190004524"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "190004524",
@@ -39011,6 +39760,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -39090,6 +39840,7 @@
      "1001238264",
      "450114457"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001238264",
@@ -39102,6 +39853,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -39158,6 +39910,7 @@
     ],
     "incipits_matched": [],
     "agreeing_copies": [],
+    "copies_capped": false,
     "sources": [
      {
       "id": "400012564",
@@ -39166,6 +39919,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -39222,6 +39976,7 @@
     ],
     "incipits_matched": [],
     "agreeing_copies": [],
+    "copies_capped": false,
     "sources": [
      {
       "id": "301000539",
@@ -39230,6 +39985,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -39323,6 +40079,7 @@
      "530002776",
      "600033684"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "201008913",
@@ -39339,6 +40096,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -39416,6 +40174,7 @@
     "agreeing_copies": [
      "1001352962"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001352962",
@@ -39424,6 +40183,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -39536,6 +40296,7 @@
      "452507441",
      "850710766"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "452507441",
@@ -39653,6 +40414,7 @@
      "450025734",
      "655000353"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "450025734",
@@ -39665,6 +40427,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -39804,6 +40567,7 @@
      "1001031724",
      "1001031795"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001031724",
@@ -39832,6 +40596,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -39892,6 +40657,7 @@
     "agreeing_copies": [
      "1001384292"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "1001384292",
@@ -39900,6 +40666,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -39986,6 +40753,7 @@
     ],
     "incipits_matched": [],
     "agreeing_copies": [],
+    "copies_capped": false,
     "sources": [
      {
       "id": "212008859",
@@ -39998,6 +40766,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -40090,6 +40859,7 @@
     "agreeing_copies": [
      "990064682"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "990064682",
@@ -40098,6 +40868,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -40158,6 +40929,7 @@
     "agreeing_copies": [
      "850009190"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "850009190",
@@ -40166,6 +40938,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -40228,6 +41001,7 @@
     "agreeing_copies": [
      "452514585"
     ],
+    "copies_capped": false,
     "sources": [
      {
       "id": "452514585",
@@ -40236,6 +41010,7 @@
     ]
    }
   ],
+  "rism_update": "",
   "verdict": "unresolved"
  },
  {
@@ -40261,6 +41036,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -40284,6 +41060,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -40621,6 +41398,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -40644,6 +41422,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -40924,6 +41703,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41176,6 +41956,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41201,6 +41982,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41224,6 +42006,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41247,6 +42030,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41270,6 +42054,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41293,6 +42078,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41318,6 +42104,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41341,6 +42128,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41364,6 +42152,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41391,6 +42180,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41416,6 +42206,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41439,6 +42230,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41464,6 +42256,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41489,6 +42282,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41514,6 +42308,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41539,6 +42334,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41562,6 +42358,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41587,6 +42384,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41629,6 +42427,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41656,6 +42455,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41681,6 +42481,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41708,6 +42509,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41739,6 +42541,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41766,6 +42569,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41789,6 +42593,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41816,6 +42621,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41839,6 +42645,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41862,6 +42669,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41885,6 +42693,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41908,6 +42717,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41931,6 +42741,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41958,6 +42769,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -41981,6 +42793,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42004,6 +42817,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42027,6 +42841,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42052,6 +42867,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42075,6 +42891,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42100,6 +42917,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42123,6 +42941,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42150,6 +42969,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42175,6 +42995,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42216,6 +43037,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42241,6 +43063,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42266,6 +43089,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42289,6 +43113,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42332,6 +43157,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42357,6 +43183,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42380,6 +43207,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42407,6 +43235,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42432,6 +43261,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42457,6 +43287,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42480,6 +43311,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42503,6 +43335,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42528,6 +43361,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42553,6 +43387,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42578,6 +43413,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42603,6 +43439,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42628,6 +43465,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42651,6 +43489,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42676,6 +43515,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42701,6 +43541,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42724,6 +43565,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42749,6 +43591,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42772,6 +43615,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42795,6 +43639,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42820,6 +43665,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42846,6 +43692,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42869,6 +43716,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42892,6 +43740,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42915,6 +43764,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42938,6 +43788,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42963,6 +43814,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -42991,6 +43843,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43016,6 +43869,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43041,6 +43895,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43066,6 +43921,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43093,6 +43949,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43118,6 +43975,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43141,6 +43999,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43164,6 +44023,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43193,6 +44053,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43216,6 +44077,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43239,6 +44101,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43262,6 +44125,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43287,6 +44151,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43312,6 +44177,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43337,6 +44203,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43362,6 +44229,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43387,6 +44255,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43412,6 +44281,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43437,6 +44307,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43464,6 +44335,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43487,6 +44359,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43510,6 +44383,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43536,6 +44410,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43561,6 +44436,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43588,6 +44464,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43614,6 +44491,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43639,6 +44517,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43664,6 +44543,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43689,6 +44569,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43716,6 +44597,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43741,6 +44623,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43771,6 +44654,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43797,6 +44681,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43822,6 +44707,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43847,6 +44733,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43870,6 +44757,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43895,6 +44783,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43918,6 +44807,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43943,6 +44833,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43968,6 +44859,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -43993,6 +44885,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44016,6 +44909,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44043,6 +44937,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44068,6 +44963,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44093,6 +44989,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44116,6 +45013,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44141,6 +45039,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44164,6 +45063,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44187,6 +45087,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44212,6 +45113,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44235,6 +45137,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44258,6 +45161,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44283,6 +45187,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44308,6 +45213,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44331,6 +45237,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44358,6 +45265,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44381,6 +45289,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44404,6 +45313,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44431,6 +45341,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44456,6 +45367,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44481,6 +45393,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44508,6 +45421,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44533,6 +45447,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44556,6 +45471,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  },
  {
@@ -44579,6 +45495,7 @@
     "literature": ""
    }
   ],
+  "rism_update": "",
   "verdict": "rejected"
  }
 ]

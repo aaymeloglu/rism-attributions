@@ -1,0 +1,112 @@
+[
+{"item": "JNDVS", "candidates": {
+  "A": {"verdict": "different", "reason": "F Eb D C Bb | G Bb Eb G in C metre; nothing like A | D A F# | F# D# E syncopated 2/4 line"},
+  "B": {"verdict": "same", "notes_agreeing": 17, "reason": "A | D A F#~ | F# D# E~ | E B G~ | G F F#: identical pitches, rhythm and ties throughout"},
+  "C": {"verdict": "different", "reason": "G C B A | G - G - | G F E F, even eighths in C major; no syncopated leaping line"},
+  "D": {"verdict": "different", "reason": "3/4 vocal G | C~ C G E C# | D~ D A E D; contour and metre unrelated"}}},
+{"item": "ZDXHV", "candidates": {
+  "A": {"verdict": "different", "reason": "D F# A D | F# D in plain quarters, D major; anon is G (rest) G B (rest) B | D (rest) G B G D B with rests"},
+  "B": {"verdict": "different", "reason": "F# q then 16th arpeggios D F# A D F#; different rhythm and key"},
+  "C": {"verdict": "different", "reason": "G | B q. D e G q B q | A G - D: shares the G-B-D-G arpeggio only; no rest-separated pairs, dotted rhythm, then falls to A G"},
+  "D": {"verdict": "different", "reason": "C E G | C E half notes then repeated C eighths; generic arpeggio in C"}}},
+{"item": "BMKBQ", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 12, "reason": "C6 h. G5 q | G5 h F E D C | repeated = anon D6 h. A5 q | A5 h G F# E D | repeated, a tone lower with identical rhythm for the whole anon opening"},
+  "B": {"verdict": "different", "reason": "6/8 vocal D | B C D D D G D | D C B A G; unrelated"},
+  "C": {"verdict": "different", "reason": "dotted F C C Bb A G F; no held high tonic falling to dominant"},
+  "D": {"verdict": "same", "notes_agreeing": 12, "reason": "D6 h. A5 q | A5 h G F# E D | D6 h. A5 q | A5 h G F# E D: identical"}}},
+{"item": "PBQKD", "candidates": {
+  "A": {"verdict": "different", "reason": "2/4 dotted F F F G A | C Bb Bb; anon 6/8 G | C q C e C D E | F q F e F E D sequence"},
+  "B": {"verdict": "different", "reason": "G F# E | D A D E | F# E G F# E: descending line, not the repeated-note sequence"},
+  "C": {"verdict": "different", "reason": "B C | D D E E | D B C | D D E F# G; stepwise song tune, different contour"},
+  "D": {"verdict": "different", "reason": "D | B C C# D B G 16ths; unrelated"}}},
+{"item": "FDCHG", "candidates": {
+  "A": {"verdict": "different", "reason": "F Eb | D Bb F Bb2 then scale runs in Bb; unrelated"},
+  "B": {"verdict": "different", "reason": "D q D C# D E D D | D A D F# E G: shares the D A D F# arpeggio start of bar 2 but bar 1 is ornamented and bar 2 goes E G where anon goes A F#; then F# sequence"},
+  "C": {"verdict": "same", "notes_agreeing": 21, "reason": "D D D | D A D F# A F# | E G E C# A C# | D A D F# A F#: identical for all four bars encoded"},
+  "D": {"verdict": "different", "reason": "E | E A | E A C# | E C#: quarter/half arpeggio in A; unrelated"}}},
+{"item": "PVWZM", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 12, "reason": "C q C e. G s E e. C s | G q G e. E s C e. G s | E q E e. C s G e. E s: identical"},
+  "B": {"verdict": "different", "reason": "Ab h Eb q | C q.. Ab s Eb e. C s: broken chords in Ab but different rhythm and pattern"},
+  "C": {"verdict": "different", "reason": "D E F# G - D - B - | G; scalar upbeat and detached arpeggio, different"},
+  "D": {"verdict": "different", "reason": "D A F# D D D D repeated eighths; unrelated"}}},
+{"item": "MPDBD", "candidates": {
+  "A": {"verdict": "different", "reason": "G | G q. G F Eb D C Bb A; unrelated"},
+  "B": {"verdict": "different", "reason": "C Bb Ab G F Db C organ figure; unrelated"},
+  "C": {"verdict": "different", "reason": "G~ G G F Eb D C Bb A | G~ scale runs; unrelated"},
+  "D": {"verdict": "same", "notes_agreeing": 14, "reason": "A A A A F#~ | F# E E D C#~ | C# B B A G# A | A G: same; D ties the last A and has G# for G"}}},
+{"item": "GSRHH", "candidates": {
+  "A": {"verdict": "different", "reason": "G q. F Eb Eb F G | (g)F Eb F Eb; different contour and text-less"},
+  "B": {"verdict": "same", "notes_agreeing": 15, "reason": "C# D E D C# C# | - C# D E D C# | C# - E E D D C#: same, same text; last D dotted in B"},
+  "C": {"verdict": "different", "reason": "Bb q Bb A Bb C Bb h then repeated-16th groups; unrelated"},
+  "D": {"verdict": "different", "reason": "C | C Bb A C Bb A Bb G; unrelated"}}},
+{"item": "QHZSD", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 11, "reason": "D6 h A q. F# e | D q D A F# q A F# | D w | (g)G F# E F#: same; small rhythm variants (D e A e for D e. A s; F# e. E 32 F# 32)"},
+  "B": {"verdict": "different", "reason": "D4 q - D C# D A D F#; begins low with turn figure, no descending D major arpeggio in long notes"},
+  "C": {"verdict": "different", "reason": "A F | C A halves in F, then broken chord eighths; descending arpeggio in different rhythm and key, then diverges"},
+  "D": {"verdict": "different", "reason": "G G3 G3 G4 G A B C D E F# scale; unrelated"}}},
+{"item": "QVRLS", "candidates": {
+  "A": {"verdict": "different", "reason": "D q - D C# D A D F#: similar texture (quarter, rest, 16ths, eighths) but contour differs"},
+  "B": {"verdict": "different", "reason": "G B G B alternating eighths throughout; shares only the G B G B figure"},
+  "C": {"verdict": "same", "notes_agreeing": 17, "reason": "G - D G B G B | G D C B C B D C B C | B: identical"},
+  "D": {"verdict": "different", "reason": "Bb D Bb D alternating eighths; unrelated"}}},
+{"item": "CQJZL", "candidates": {
+  "A": {"verdict": "different", "reason": "C# D | F# E D C# B A G#: descending ornamented line in A, unrelated"},
+  "B": {"verdict": "same", "notes_agreeing": 15, "reason": "F# (rest) E F# G A G F# E | repeated | D: same pitches; F# lengthened to a quarter and the E F# G pickup written as triplet 32nds instead of 16ths"},
+  "C": {"verdict": "different", "reason": "C# D | E D E D C# B A A3; unrelated"},
+  "D": {"verdict": "different", "reason": "Eb | Eb q Ab G F G Ab Bb; unrelated"}}},
+{"item": "MHHJV", "candidates": {
+  "A": {"verdict": "different", "reason": "C# D E D C# C# vocal line in C metre; unrelated"},
+  "B": {"verdict": "different", "reason": "E h F G A G | G C B F D B; unrelated"},
+  "C": {"verdict": "different", "reason": "A F | C A halves then arpeggio; anon Bb q. F | D q. Bb | A Bb C Bb"},
+  "D": {"verdict": "different", "reason": "D Eb | G F Eb D D D vocal; unrelated"}}},
+{"item": "LJQTR", "candidates": {
+  "A": {"verdict": "different", "reason": "G D G B A G F# E D D6 in eighths: same opening pitches but in diminution, then leaps to D6 where anon goes C C B - B | A C B"},
+  "B": {"verdict": "different", "reason": "Bb repeated eighths, Bb q. A G | F F F F; unrelated"},
+  "C": {"verdict": "different", "reason": "F - A G F E D C Bb A sextuplets; unrelated"},
+  "D": {"verdict": "same", "notes_agreeing": 20, "reason": "G D G B | A G F# E D C C B - B | A C B A C B A F#: identical, D adds G"}}},
+{"item": "GKKJN", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 17, "reason": "G F | E G F# G C E | G C E G | B A G F | E C G: anon a tone higher; only bar 2 rhythm differs (q. e e e vs q e e q)"},
+  "B": {"verdict": "same", "notes_agreeing": 17, "reason": "Bb Ab | G Bb A Bb Eb G | Bb Eb G Bb | D C Bb Ab | G Eb Bb: anon a fourth higher; same bar-2 rhythm variant as A"},
+  "C": {"verdict": "same", "notes_agreeing": 19, "reason": "F Eb | D F E F Bb D | F Bb D F | A G F Eb | D Bb F: identical, adds F Eb"},
+  "D": {"verdict": "same", "notes_agreeing": 17, "reason": "identical to A (C major) with a text: G F | E G F# G C E | G C E G | B A G F | E C G; bar-2 rhythm q. vs q"}}},
+{"item": "SXNMT", "candidates": {
+  "A": {"verdict": "different", "reason": "G G D C B A G | B D G F# G; unrelated"},
+  "B": {"verdict": "same", "notes_agreeing": 16, "reason": "C q. C D E F G q. E | C q. D C B A G q. B A G F: identical"},
+  "C": {"verdict": "different", "reason": "after rests Eb D C Bb Bb Bb D C Bb; unrelated"},
+  "D": {"verdict": "different", "reason": "D E F# | G - B - D - B - detached arpeggio; unrelated"}}},
+{"item": "TJRLD", "candidates": {
+  "A": {"verdict": "different", "reason": "octave Ds repeated, D C# B A; unrelated"},
+  "B": {"verdict": "different", "reason": "F major broken-chord 16ths; unrelated"},
+  "C": {"verdict": "same", "notes_agreeing": 12, "reason": "Bb - F D | D Eb F D D Eb F Eb D | Bb - A Bb A G: same; D Eb as 16ths instead of eighths"},
+  "D": {"verdict": "different", "reason": "D | B D B D B G 16ths; unrelated"}}},
+{"item": "JVJJG", "candidates": {
+  "A": {"verdict": "different", "reason": "A h~ A A# A A# A G | F~; vocal descending sequence, unrelated"},
+  "B": {"verdict": "different", "reason": "C - C D E F G - G A B: 32nd scale runs like the anon but separated by rests, then C C B A G; different pitches and continuation"},
+  "C": {"verdict": "same", "notes_agreeing": 22, "reason": "D q. D E F G A q. A B C# A | D D C Bb A Ab A q. A Bb A Bb | C C: identical, continues"},
+  "D": {"verdict": "different", "reason": "after rests Ab q. 64th scale Ab Ab | Ab G F# G; unrelated"}}},
+{"item": "GJLRL", "candidates": {
+  "A": {"verdict": "different", "reason": "F F F F A A C | Bb A F D vocal; unrelated"},
+  "B": {"verdict": "same", "notes_agreeing": 18, "reason": "F | Bb (C) Bb A Bb C Bb Bb D F | F Eb Eb~ Eb D C | C Bb Bb: identical"},
+  "C": {"verdict": "different", "reason": "after rests F | F Eb D D D C Bb Bb triplets; unrelated"},
+  "D": {"verdict": "different", "reason": "bass repeated C C C C | B B B B; unrelated"}}},
+{"item": "LKFBC", "candidates": {
+  "A": {"verdict": "different", "reason": "6/8 G | C G E D C | G G: same 1-5-3-2-1 contour shape but different metre and rhythm; generic triadic figure"},
+  "B": {"verdict": "same", "notes_agreeing": 12, "reason": "D A | F# E D A A | D A | F# E D A: identical"},
+  "C": {"verdict": "different", "reason": "bass A E C# B A | E E; unrelated"},
+  "D": {"verdict": "unsure", "reason": "voice entry after 12 bars: D q A q F# e. E s D q, rests, A A | D A: same pitch sequence as anon D A F# E D A A D A but rhythm altered by the text setting and broken by rests; could be the singer taking the ritornello motto, but the shared figure is a descending triad"}}},
+{"item": "THJSD", "candidates": {
+  "A": {"verdict": "different", "reason": "G q. G F Eb D C Bb A; unrelated"},
+  "B": {"verdict": "same", "notes_agreeing": 20, "reason": "G D G B A G F# E D D6 | repeated: identical"},
+  "C": {"verdict": "different", "reason": "G q D q G q. B e | A G F# E D C C B: same pitches but quarter-note rhythm, then goes on to C B where anon leaps to D6 and repeats"},
+  "D": {"verdict": "different", "reason": "F - A G F E D C sextuplets; unrelated"}}},
+{"item": "XBBPL", "candidates": {
+  "A": {"verdict": "different", "reason": "E | A q. C# E q. C# arpeggio; unrelated"},
+  "B": {"verdict": "different", "reason": "A Bb | C C C D C Bb dotted; unrelated"},
+  "C": {"verdict": "same", "notes_agreeing": 11, "reason": "A F# G A B B A G~ | G F# E D: identical"},
+  "D": {"verdict": "different", "reason": "E h F G A G | G C B F D B; unrelated"}}},
+{"item": "KCXTJ", "candidates": {
+  "A": {"verdict": "different", "reason": "Bb q. C Bb A - F - | C Bb A Bb D G F; unrelated"},
+  "B": {"verdict": "different", "reason": "whole-note alto A A Bb A Bb; unrelated"},
+  "C": {"verdict": "same", "notes_agreeing": 22, "reason": "(G F E) F q F e - twice per bar for two bars, then (A G F) G q G e twice: same pattern, grace triplets written as 16ths/32nds; F natural where anon has F#"},
+  "D": {"verdict": "different", "reason": "3/4 F A C | F~ F A E; unrelated"}}}
+]

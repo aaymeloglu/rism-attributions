@@ -39,12 +39,21 @@ def _dur(el, inherit=None):
 
 def readable(clef, keysig, timesig, data):
     """'| C4 q  C4 h ... |' for one incipit. Pitches are sounding pitches (key signature and
-    accidentals applied); chords are [A4 C5]; (g) marks a grace note; ~ a tie into the next note."""
+    accidentals applied); chords are [A4 C5]; (g) marks a grace note; ~ a tie into the next note;
+    (3:2) marks a note inside a tuplet (three in the time of two)."""
     tk = _toolkit()
     tk.loadData(json.dumps({"clef": clef, "keysig": keysig, "timesig": timesig, "data": data}))
     tk.renderToMIDI()
     root = ET.fromstring(tk.getMEI())
     flats = (keysig or "").startswith("b")
+    parent = {child: p for p in root.iter() for child in p}
+
+    def tuplet(el):
+        while el is not None:
+            if el.tag == MEI + "tuplet":
+                return f"({el.get('num') or '3'}:{el.get('numbase') or '2'})"
+            el = parent.get(el)
+        return ""
     tied = {t.get("startid", "").lstrip("#") for t in root.iter(MEI + "tie")}
     bars = []
     for m in root.iter(MEI + "measure"):
@@ -54,7 +63,7 @@ def readable(clef, keysig, timesig, data):
                 tag = el.tag.replace(MEI, "")
                 if tag == "note" and el.get("_inchord") is None:
                     pitch = tk.getMIDIValuesForElement(el.get(XMLID)).get("pitch")
-                    tok = (name(pitch, flats) if pitch else "?") + " " + _dur(el)
+                    tok = (name(pitch, flats) if pitch else "?") + " " + _dur(el) + tuplet(el)
                     if el.get("grace"):
                         tok += "(g)"
                     if el.get(XMLID) in tied:
@@ -65,9 +74,9 @@ def readable(clef, keysig, timesig, data):
                     for n in notes:
                         n.set("_inchord", "1")
                     ps = [tk.getMIDIValuesForElement(n.get(XMLID)).get("pitch") for n in notes]
-                    toks.append("[" + " ".join(name(p, flats) for p in ps if p) + "] " + _dur(el))
+                    toks.append("[" + " ".join(name(p, flats) for p in ps if p) + "] " + _dur(el) + tuplet(el))
                 elif tag == "rest":
-                    toks.append("rest " + _dur(el))
+                    toks.append("rest " + _dur(el) + tuplet(el))
                 elif tag in ("mRest", "multiRest"):
                     toks.append("rest" + (f" x{el.get('num')} bars" if el.get("num") else ""))
         bars.append("  ".join(toks) or "rest")

@@ -78,18 +78,30 @@ AUTHOR_FILTERS = {"secure": "Unqualified", "disputed": "Disputed", "uncertain": 
                   "shared": "Shared", "": "Not assessed"}
 PRIOR_FILTERS = {"new": "Not noted", "anonymous-record": "Names composer", "comparator-record": "Cites copy",
                  "title-names-work": "Names work", "": "Not assessed"}
-EVIDENCE_FILTERS = {"several": "Two or more movements or numbers", "one": "One movement or number", "": "Not scored"}
+EVIDENCE_FILTERS = {"several": "Two or more movements or numbers", "one": "One movement or number",
+                    "none": "No counted incipit", "": "Not scored"}
+
+
+def _prefix(label):
+    return label.split(" ")[0].rsplit(".", 1)[0]
 
 
 def movements_matched(lead):
-    """Differently numbered incipits that agree (1.1.1 and 1.1.2 are one movement, 1.2.1 another)."""
-    return {i.split(" ")[0].rsplit(".", 1)[0] for i in lead.get("incipits_matched", [])}
+    """How many different movements or numbers agree. RISM numbers a movement's parts 1.2.1, 1.2.2
+    (one movement), but some records number movements 1.1.1-1.1.4, so count distinct numbers on
+    whichever side, anonymous or attributed, separates them more."""
+    hit = [p for p in lead.get("incipits", []) if p.get("counts")]
+    anon = {_prefix(p["incipit"]) for p in hit}
+    comp = {(p["match"]["source"], _prefix(p["match"]["incipit"])) for p in hit if p.get("match")}
+    return max(len(anon), len(comp))
 
 
 def evidence_level(lead):
-    if "incipits" not in lead or not lead.get("incipits_matched"):
+    if "incipits" not in lead:
         return ""
-    return "several" if len(movements_matched(lead)) >= 2 else "one"
+    if not lead.get("incipits_matched"):
+        return "none"
+    return "several" if movements_matched(lead) >= 2 else "one"
 
 
 def page(title, body, crumbs="", depth=0, results=False):
@@ -130,7 +142,8 @@ def evidence(lead, compact=False):
     if compact:
         if "incipits" not in lead:
             return "Not scored"
-        extra = f'<small class="copies">{copies} attributed cop{"ies" if copies != 1 else "y"}</small>' if copies else ""
+        more = "+" if lead.get("copies_capped") else ""
+        extra = f'<small class="copies">{copies}{more} attributed cop{"ies" if copies != 1 or more else "y"}</small>' if copies else ""
         return f"{len(hit)} of {len(inc)}{extra}"
     return f"{len(hit)} of {len(inc)} encoded incipit{'s' if len(inc) != 1 else ''}"
 
@@ -164,8 +177,10 @@ def pair_caption(p):
 
 def record_page(r):
     parts = [f"<h1>{html.escape(r['shelfmark'])}</h1>",
-             f'<p class="lede">Catalogued in RISM as “{html.escape(r["label"])}” by Anonymus. '
-             f'<a href="{RISM}{r["id"]}">RISM {r["id"]}</a></p>']
+             (f'<p class="lede">Catalogued in RISM as “{html.escape(r["label"])}” by Anonymus when reviewed. '
+              f'{html.escape(r["rism_update"])} <a href="{RISM}{r["id"]}">RISM {r["id"]}</a></p>' if r.get("rism_update") else
+              f'<p class="lede">Catalogued in RISM as “{html.escape(r["label"])}” by Anonymus. '
+              f'<a href="{RISM}{r["id"]}">RISM {r["id"]}</a></p>')]
     for lead in r["leads"]:
         if lead["verdict"] not in SHOWN:
             continue
@@ -311,7 +326,7 @@ def build():
     new_secure = sum(1 for x in same if x["attribution"] == "secure" and x["prior"] == "new")
     in_print = sum(1 for x in same if x["attribution"] == "secure" and x["prior"] == "new" and x.get("literature"))
     documented = len(documented_data)
-    multi = sum(1 for x in same if len(movements_matched(x)) >= 2)
+    multi = sum(1 for x in same if movements_matched(x) >= 2)
     qualified = sum(1 for x in same if x["prior"] == "new" and x["attribution"] != "secure")
     burn = []
     for g in genres:
@@ -342,10 +357,11 @@ def build():
         '<li><b>Authorship</b> records the strength of the attribution. “Unqualified” means a single, unqualified composer attribution '
         'in the reviewed evidence. <b>RISM record</b> says whether the work was already named or linked there. '
         '“Not noted” does not mean unknown to scholars; printed thematic catalogues may already list the copy.</li>'
-        f'<li>Of the {count["confirmed"]} matches above, {multi} have two or more differently numbered incipits; {count["confirmed"] - multi} have one. '
+        f'<li>Of the {count["confirmed"]} matches above, {multi} agree in two or more movements or numbers; {count["confirmed"] - multi} in one. '
         'Automatic matching uses pitch contour, ignoring rhythm; candidates are then reviewed against the incipit notation.</li>'
-        '<li>Every unqualified match not noted in RISM was also re-read blind: a reviewer shown no names, titles or RISM numbers '
-        'had to pick the matching copy from among decoys. Incipit counts show the reviewed result, which can differ from the automatic one. '
+        '<li>Every incipit of a match not noted in RISM was also re-read blind: a reviewer shown no names, titles or RISM numbers '
+        'judged it against four candidates, chosen where possible from other music that RISM\'s own search finds starting the same way. '
+        'Incipit counts show the reviewed result, which can differ from the automatic one. '
         'Attributions were then checked against composers\' thematic catalogues and other literature where these were reachable.</li></ul>'
         f'<p>Research by Claude; reviewed by Codex. See the <a href="{REPO}/blob/main/METHOD.md">method</a>, '
         f'<a href="{REPO}/blob/main/research/source-check-2026-09-27.md">selected manuscript checks</a> and the '

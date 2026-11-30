@@ -1,0 +1,2382 @@
+[
+ {
+  "item": "BTVQN",
+  "kind": "movement-search",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "expected": null,
+  "anon_incipit": "1.7.2 Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.7.2",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.16.2",
+    "agree": 5
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.21.2",
+    "agree": 6
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.17.1 Atto 3|t|i|o: / Nro 14. Aria. Allegro assai",
+    "agree": 4
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reasons": {
+   "A": "A Bb | C A Bb D | C. A F G in 2/4; anon C C D E E E E E F | A G",
+   "B": "F A G Bb | C C C D E in 2/4; the anon has a different contour and metre",
+   "C": "rest C C D E rest E E E E F | A G rest | rest G/F G D G B D, rest, G G G F D | C; identical except the first note of bar 3 (G vs F) and the D rhythm; a parody text (Krise/Reise)",
+   "D": "a rising C major scale run to repeated C6; unrelated"
+  },
+  "notes_agreeing": {
+   "C": 20
+  }
+ },
+ {
+  "item": "CPZHJ",
+  "kind": "movement-search",
+  "anon_id": "301002142",
+  "composer": "Graun, Carl Heinrich (1704-1759)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001054467",
+    "incipit": "1.1.1 Sinfonia. Allegro",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "212002696",
+    "incipit": "1.2.1 Andante",
+    "agree": 5
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "107640",
+    "incipit": "1.3.2 Allegro",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "107640",
+    "incipit": "1.1.1 Sinfonia. Allegro",
+    "agree": 3
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reasons": {
+   "A": "G. F# G D G dotted figures; anon G | E G F A E~ E G A E",
+   "B": "G | E G F A, then G~G B C G (anon E~E G A E, the same contour a third higher) | A G rest C | C B A G F E F F; bars 3-4 identical",
+   "C": "a vocal line E. E. | E C# E E F# E in 6/8 A major; unrelated",
+   "D": "the same as A, a dotted G F# G D G figure; unrelated"
+  },
+  "notes_agreeing": {
+   "B": 16
+  }
+ },
+ {
+  "item": "CRJRK",
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.4.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon F Bb Bb Bb Bb | Bb Bb C D Eb D; A is E D C B A, E D C E D C, a falling line with nothing in common",
+   "B": "B is B E | C C B A | B E in half notes in 6/4; anon is repeated Bb eighths in 4/4"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "CSHZF",
+  "kind": "movement-search",
+  "anon_id": "600236792",
+  "composer": "Alberti, Giuseppe Matteo (1685-1751)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Grave e spicco",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "212001450",
+    "incipit": "1.1.1 all:[egr]|o",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "212001450",
+    "incipit": "1.2.1 ad.[agi]|o",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "1001244317",
+    "incipit": "1.2.1 Adagio",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001244317",
+    "incipit": "1.1.1 Allegro",
+    "agree": 2
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "B",
+   "C"
+  ],
+  "unsure": [],
+  "reasons": {
+   "A": "C6 B5 C6 G A E | F D G G ...; anon has repeated Eb in a dotted figure then D",
+   "B": "bar 1 Eb Eb. Eb Eb(h), bar 2 Eb Eb. D D(h), same dotted anacrusis rhythm (bar 1 starts a sixteenth earlier in the rests); the pae marks Eb, which Verovio decoded as E; it continues with C C. B B",
+   "C": "D#/Eb D# D#. D# D#h | D# D#. D D h, identical pitches and rhythm; it continues C C. Bb Bb",
+   "D": "the same as A, C B C G A E arpeggiation; unrelated"
+  },
+  "notes_agreeing": {
+   "B": 8,
+   "C": 8
+  }
+ },
+ {
+  "item": "CSWWS",
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.3.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon F5 E. F C. D | A. Bb C (dotted descent in F); A is B h E q | C C B A | B E, 6/4 halves, different text",
+   "B": "B is E D C B A - E D C E D. C | C B; anon F E F C D A Bb C with dotted rhythm; different text"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "DCWDJ",
+  "kind": "movement-search",
+  "anon_id": "840002835",
+  "composer": "Rameau, Jean-Philippe (1683-1764)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Vivement",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840017220",
+    "incipit": "1.3.1",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840017223",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "840026887",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "840017220",
+    "incipit": "1.2.1",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "C C A Bb C D E | F; anon C | C C C C C | F. F, F | E F G F E D C Bb",
+   "B": "2/2 F D C | F. G F E | D C D C D E; unrelated",
+   "C": "the same incipit as B; unrelated",
+   "D": "the same incipit as B; unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "DJRFN",
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.9.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 5
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon B E C B A G A | B B; A is E D C B A - E D C E D C | C B, starts descending from E, different text",
+   "B": "B is B h E q | C h C q B h A q | B h E q (6/4): shares B E C opening but then C C B A B E vs anon C B A G A B B, rhythm entirely different, different text"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "DMDWT",
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.2.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 4
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "B E | C C B A | B E in 6/4 half notes; anon A. C B E | E D C BBCD G#BAB",
+   "B": "E D C B A, E D C E D. C | C B; anon starts A. C B E, then E D C with sixteenths B B C D G# B A B; shares only a falling E D C scrap; different text"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "FTBJR",
+  "kind": "movement-search",
+  "anon_id": "1001220251",
+  "composer": "Desmarets, Henri (1661-1741)",
+  "expected": null,
+  "anon_incipit": "1.1.2 Ouverture",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "116794",
+    "incipit": "1.1.1 Ouverture. Lentement",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840011874",
+    "incipit": "1.3.1",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "840011874",
+    "incipit": "1.2.1",
+    "agree": 1
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon bass E q. B e E q. E e | E h D# h | E h~ E B E B | C C B A G# h; dessus G h~ G G A B | A h~ A F# B F# | G q. G G q. F# | E h~ E B E B. Shares the E~E B E B figure but in a different bar, and the lines are not the same or moving together (anon bar 1 E B E E vs G h~ G G A B)",
+   "B": "G G G C q. C | B B B C C D | E E, entering after rests: unrelated to anon's E B E E | E D#",
+   "C": "same music as A (G h~ G G A B | A h~ A F# B F# | G q. G G q. F# | E); different from anon as A is"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "FWXNS",
+  "kind": "movement-search",
+  "anon_id": "552010264",
+  "composer": "Gelinek, Josef, SJ (1758-1825)",
+  "expected": null,
+  "anon_incipit": "1.7.1 Var 6. Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.2.1 V[ariation] 1.",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.2.1 Var: I",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.1.1 Thema. Andantino",
+    "agree": 3
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon G | C q C e C D E | F q F e F E D | B q B e B C D | E q E e E D C (q-e plus three-eighth run); A is D | B q B e A q A e | G q G e r D | D B E E | A, q-e q-e pattern, no runs",
+   "B": "B is D | B C C# D B G G# A B C A F# semiquavers; anon is q-e plus eighth runs",
+   "C": "same semiquaver line as B; unrelated to anon",
+   "D": "B q B e A q A e | G q. G e r D | D G E E | A; anon C q C e C D E | F q F e F E D; rhythm and contour differ"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "FZDVX",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.9.1 Andante Maestoso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 1
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon Eb h G h | Bb h r G. F | Eb Eb Eb D. F | F Eb r Bb. Ab; A is G F E F turn figures",
+   "B": "B is E h F G A G | G~ G C B F D B; anon rising Eb G Bb triad in halves then G F Eb Eb Eb; contour and rhythm differ"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "GDJMM",
+  "kind": "movement-search",
+  "anon_id": "301002142",
+  "composer": "Graun, Carl Heinrich (1704-1759)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Presto",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "107640",
+    "incipit": "1.1.1 Sinfonia. Allegro",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001054467",
+    "incipit": "1.1.1 Sinfonia. Allegro",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "107640",
+    "incipit": "1.2.1 Recitativo.",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001054467",
+    "incipit": "1.3.1 Allegro",
+    "agree": 1
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon A D C | (C) B q A | G D E | (G) F# q G in 3/8; A is G e. F# G D G repeated, F# G A A h.: different contour and rhythm",
+   "B": "same music as A (G e. F# G D G | F# G A A h.); unrelated to anon",
+   "C": "G C - C C G | D D - D D G C C, syllabic repeated notes; anon A D C B A G D E: different",
+   "D": "E q. E q. | C A E E F E 6/8; anon A D C | B q A: different"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "GGTMX",
+  "kind": "movement-search",
+  "anon_id": "570005119",
+  "composer": "Naumann, Johann Gottlieb (1741-1801)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001179385",
+    "incipit": "1.38.1 Aria Andante",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001179385",
+    "incipit": "1.1.1 Ouverture Allegro con spirito",
+    "agree": 1
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "230006006",
+    "incipit": "1.1.1 Allegro con spirito",
+    "agree": 8
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001179385",
+    "incipit": "1.1.2",
+    "agree": 16
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "A is Eb5 q Eb4 q r Bb G Eb | Ab F r Bb D; anon is two bars of C5/C6 octave semiquavers then C6 q",
+   "B": "B is horn Bb D F D | Bb, plain arpeggio; anon octave tremolo",
+   "C": "shares only the generic octave-tremolo figure (Bb4/Bb5 one bar vs anon C5/C6 two bars), then Bb q r F F F | Gb G G r Eb Eb Eb; anon has nothing after the tremolo but C6 q, and tremolo length differs",
+   "D": "same as C: one bar of Bb octave semiquavers vs anon two bars of C octaves; only a generic tremolo figure in common"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "GHBSC",
+  "kind": "movement-search",
+  "anon_id": "1001150759",
+  "composer": "Weber, Carl Maria von (1786-1826)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001090507",
+    "incipit": "1.1.1 Adagio ma non troppo",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001010113",
+    "incipit": "1.1.1 Adagio ma non troppo",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "1001010113",
+    "incipit": "1.3.1 cl solo",
+    "agree": 7
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001010113",
+    "incipit": "1.2.1 Andante",
+    "agree": 2
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reasons": {
+   "A": "3/4 C6(h) C5. C5 | C5 G. C C; anon 6/8 rest B C rest F A offbeat pairs",
+   "B": "a variant of A; unrelated",
+   "C": "offbeat pairs A Bb, Eb G | G C, G Ab | B C, A Bb~ | Bb Ab G F Eb D C Bb A C A: anon a tone higher throughout (B-flat clarinet, written vs sounding), except bar 3 pair 1 (B C in both)",
+   "D": "Eb(h) Bb G | G(h) C F in cut time; unrelated"
+  },
+  "notes_agreeing": {
+   "C": 21
+  }
+ },
+ {
+  "item": "GNWPP",
+  "kind": "movement-search",
+  "anon_id": "240007379",
+  "composer": "Graun",
+  "expected": null,
+  "anon_incipit": "1.2.1 Romance.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "240007380",
+    "incipit": "1.2.1 Affectuoso",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "240007380",
+    "incipit": "1.1.1 Allegro",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "240007380",
+    "incipit": "1.3.1 Allegro assai",
+    "agree": 1
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon D h F# q. G# e | B A A q. A B C# | D; A is E B A | G F# E | A F# E D#, 3/4 descending line",
+   "B": "B is G | B. D G B | A G - D, G-major arpeggio; anon D F# G# B A rising scale-ish",
+   "C": "C is D | G G A A | B C B A G; anon D h F# q. G# e B A; contour and rhythm differ"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "HBGLS",
+  "kind": "movement-search",
+  "anon_id": "410006475",
+  "composer": "Paër, Ferdinando (1771-1839)",
+  "expected": null,
+  "anon_incipit": "1.1.2 Allegro.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "452521240",
+    "incipit": "1.1.1 Ouverture. Andante sostenuto",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "452521240",
+    "incipit": "1.2.1 N|o 1. Introduction. Allegro vivace",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "452521240",
+    "incipit": "1.2.2",
+    "agree": 1
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "dotted-figure Bb - Bb Bb. A Bb C q | C - C C. Bb C D; anon Bb C D Eb F G F E | F F Bb D: different",
+   "B": "D6 h. | D Db alternating 16ths | D F A arpeggio; unrelated to anon's rising scale",
+   "C": "tenor chorus F h.~ | F h. | D h: long notes, unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "HMTFG",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.5.1 Le Ninfe Scacciate Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "E(h) F G A G | G C B F D B in C major; anon F C C | F F FGAF | C C C C",
+   "B": "G F E F F rest figures; unrelated to the anon's repeated-note figure"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "HPHWV",
+  "kind": "movement-search",
+  "anon_id": "402007148",
+  "composer": "Lortzing, Albert (1801-1851)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "453500928",
+    "incipit": "1.1.1 Nr.1 Introduction. Allegro affettuoso",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "280001951",
+    "incipit": "1.2.1 Allegro affabile",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "1001317046",
+    "incipit": "1.2.1 1. Akt No. 1. Introduction Allegro affabile",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001317046",
+    "incipit": "1.1.1 Ouverture Andante con moto",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon B | B C# D# | D# C# C# | C# D# E | E D# D# D# D#, stepwise quarters around B-E; A is D q. then 16th scale E F# G A B C# D: unrelated",
+   "B": "same D q. + rising 16th scale as A; unrelated to anon",
+   "C": "same D q. + rising 16th scale as A; unrelated to anon",
+   "D": "Bb Bb Bb - D | F - Bb - G | A - Bb, detached chord tones in Eb/Bb; anon B B C# D# stepwise quarters: unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "HZWXM",
+  "kind": "movement-search",
+  "anon_id": "250004185",
+  "composer": "Gyrowetz, Adalbert (1763-1850)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.2.1 Andantino",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.4.1 Finale Allegretto",
+    "agree": 1
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.3.1 Minuetto Allegro assai",
+    "agree": 4
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reasons": {
+   "A": "2/4 C C C Bb | A G | F F G Bb G E; anon 3/4 C C C | C - C(8va) | B C B | G: different metre and contour after the repeated Cs",
+   "B": "C C C | C - C(8va) | B C A | G - -: same rhythm and contour an octave lower; one note differs (A for anon's last B in bar 3)",
+   "C": "E E E G | E q. D | C C C E | E D in 2/4: only repeated notes in common",
+   "D": "C C B C B | C G C | E C E | G: diverges from note 2"
+  },
+  "notes_agreeing": {
+   "B": 8
+  }
+ },
+ {
+  "item": "JBPNM",
+  "kind": "movement-search",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "expected": null,
+  "anon_incipit": "1.1.2",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 4
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon C D. E | F r F D. Bb | C r C | C. Bb A. G; A is F e.. F5 h | A A | D D | C# h., octave leaps with long notes",
+   "B": "B is F h G F E F G Bb A G A Bb | C q.. D C ..., in c; anon 3/4 dotted bass line C D E F"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "JKGWZ",
+  "kind": "movement-search",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "expected": null,
+  "anon_incipit": "1.2.2 Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.16.2",
+    "agree": 16
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.17.1 Atto 3|t|i|o: / Nro 14. Aria. Allegro assai",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.2.2",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.21.2",
+    "agree": 5
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reasons": {
+   "A": "F A (grace G) B/Bb | C C C D E | F rest A | C Bb rest G Bb A G F; identical, with the same text; the anon B natural vs Bb is a copying difference",
+   "B": "a C major scale run; unrelated",
+   "C": "D. Eb | F. F Eb C C A | Bb Bb; a different line and text",
+   "D": "C C D E E E E E F | A G in 4/4; anon F A B | C C C D E in 2/4; they share only C C D E, then the rhythm and continuation differ"
+  },
+  "notes_agreeing": {
+   "A": 17
+  }
+ },
+ {
+  "item": "KDRQM",
+  "kind": "movement-search",
+  "anon_id": "1001083393",
+  "composer": "Woelfl, Joseph (1773-1812)",
+  "expected": null,
+  "anon_incipit": "1.2.1 ROMANCE | ANDANTINO",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "991007004",
+    "incipit": "1.3.1 FINALE ALLEGRO MODERATO",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "991007003",
+    "incipit": "1.2.1 Romanza. Andantino.",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "991007003",
+    "incipit": "1.3.1 Finale. Allegro moderato.",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "991007004",
+    "incipit": "1.2.1 ROMANCE. ANDANTINO.",
+    "agree": 4
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "Bb | Bb G F Eb D Eb F D | Eb Bb Bb C Bb in 3/4; anon F F | F F F A Bb D D F | F E F G Eb F D",
+   "B": "Bb. A Bb C D repeated, then Bb. A G G F E; a different contour",
+   "C": "a variant of A; unrelated",
+   "D": "the same as B; unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "KHSRQ",
+  "kind": "movement-search",
+  "anon_id": "400007392",
+  "composer": "Toeschi, Carl Joseph (1731-1788)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Presto",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "140044",
+    "incipit": "1.1.1 Allegro",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon A q E A | C# D B G# | A q E C# | E F# D B | C#; A has chord A then A e. A s A3 e. A s B A B | C# chord C#. C# A3 C# D C# D: dotted repeated-note rhythm, different contour after first note"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "KJHDD",
+  "kind": "movement-search",
+  "anon_id": "1001356492",
+  "composer": "Abel, Carl Friedrich (1723-1787)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001111292",
+    "incipit": "1.1.1 Sinfonia I. Allegro",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001110376",
+    "incipit": "1.1.1 Allegro",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "1001110376",
+    "incipit": "1.2.1 Andante",
+    "agree": 10
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001111292",
+    "incipit": "1.2.1 Andante",
+    "agree": 12
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "C",
+   "D"
+  ],
+  "unsure": [],
+  "reasons": {
+   "A": "C C h C~ | C C h C~ | C D. C D E G C E G, repeated Cs; anon C A B | A G C: different",
+   "B": "same repeated-C opening as A; different from anon",
+   "C": "C A B | A G C | F D C | (C) B h: same pitches, rhythm and octave; only the key signature differs (B vs Bb), likely a missing flat in anon",
+   "D": "C A B | A G C | F D C | (C) B h A | G h: identical through bar 5 except B natural vs Bb from the key signature"
+  },
+  "notes_agreeing": {
+   "C": 11,
+   "D": 13
+  }
+ },
+ {
+  "item": "KQCKW",
+  "kind": "movement-search",
+  "anon_id": "469303700",
+  "composer": "Seyffarth, Johann Gabriel (1711-1796)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Allegro.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "469295700",
+    "incipit": "1.1.1 Concerto. Allegro.",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "469295700",
+    "incipit": "1.3.1 Allegro.",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "469295700",
+    "incipit": "1.2.1 Adagio.",
+    "agree": 3
+   }
+  },
+  "outcome": "unsure",
+  "same": [],
+  "unsure": [
+   "B"
+  ],
+  "reasons": {
+   "A": "D q. C# B A B | A D -: anon D A F# | D x12 16ths: different after first note",
+   "B": "D A F# | D x12 16ths agree exactly (same octave, metre, key), but anon is only a descending triad plus repeated notes, so nothing beyond the generic figure to compare",
+   "C": "A G F E D | D Eb Gb~ G Bb | Db D: different"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "KWQVQ",
+  "kind": "movement-search",
+  "anon_id": "1001083393",
+  "composer": "Woelfl, Joseph (1773-1812)",
+  "expected": null,
+  "anon_incipit": "1.3.1 FINALE | ALLEGRO MODERATO",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "991007003",
+    "incipit": "1.2.1 Romanza. Andantino.",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "991007003",
+    "incipit": "1.1.1 Concerto Allegro moderato.",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "991007004",
+    "incipit": "1.1.1 CONCERTO ALLEGRO MODERATO.",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001088002",
+    "incipit": "1.1.1 Allegro Moderato",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon r... Bb4 | Bb4 Ab5 q G F Ab G F Eb | D Bb Bb Bb Bb Bb (3/4); A is Bb. A Bb C q D | Bb. A Bb C D, 6/8",
+   "B": "B is Eb q. D F Eb G Eb | Bb q. A C Bb Eb Bb | G G. G G Ab; anon Bb Ab G F Ab G F Eb D Bb Bb...",
+   "C": "identical to B; same reasons",
+   "D": "identical to B; same reasons"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "LBVMM",
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.7.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 5
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "B E | C C B A | B E; anon G C C D D | E rest B C E D. C | B A G",
+   "B": "E D C B A, E D C E D. C | C B; it shares only a short C E D. C cadential scrap with anon bar 2; the opening and text differ"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "LQRKW",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.7.1 Le Ninfe sono in cafenate al Carro Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 3
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon Bb q. F e | D6 q. Bb e | A Bb C Bb A Bb C A | Bb q. F; A is G F E F q F e turn figures in C",
+   "B": "B is E h F G A G | G~ G C B F D B; anon Bb F D Bb dotted-quarter arpeggio"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "LTVQX",
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.11.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon B C D C. B | C B - B E G F#. E | D# C# B; A opens E D C B A - E D C E D. C | C B: different contour from note 1, different text",
+   "B": "B E | C C B A | B E in half/quarter 6/4 against anon's eighth-note B C D C B C B line; different text"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "LVXSJ",
+  "kind": "movement-search",
+  "anon_id": "240007321",
+  "composer": "Conti, Francesco Bartolomeo (1681c-1732)",
+  "expected": null,
+  "anon_incipit": "1.2.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001284369",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001284367",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon is a descent Eb-D, B-C, A-Bb, G-A, Gb with quarter rests; A is D | G G G A Bb A A A Bb A, a different figure",
+   "B": "G G. GFEb D C Bb A | Bb G G G G A Bb F#; no rests, a different line"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "LWFVH",
+  "kind": "movement-search",
+  "anon_id": "552010264",
+  "composer": "Gelinek, Josef, SJ (1758-1825)",
+  "expected": null,
+  "anon_incipit": "1.5.1 Var 4 Minore.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.2.1 V[ariation] 1.",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.2.1 Var: I",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.1.1 Thema. Andantino",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.1.1 Andante",
+    "agree": 4
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon D | (C)Bb. A G (Bb)A. G F# | G. A Bb G D in dotted figures; A is D | B C C# D B G G# A B C A F# | A G F# G D B G, continuous semiquavers with chromatic rises",
+   "B": "same semiquaver line as A (B C C# D B G...), not anon's dotted Bb A G / A G F# figure",
+   "C": "B q B e A q A e | (A)G q. G e | D G E E | A; anon D | Bb. A G A. G F# | G. A Bb G; rhythm and pitches differ",
+   "D": "D | B q B e A q A e | G G - D | D B E E | A; anon D | Bb A G A G F# | G A Bb G D; dotted rhythm absent, line diverges"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "MCZDD",
+  "kind": "movement-search",
+  "anon_id": "250004185",
+  "composer": "Gyrowetz, Adalbert (1763-1850)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.2.1 Andantino",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.3.1 Minuetto Allegro assai",
+    "agree": 1
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.4.1 Finale Allegretto",
+    "agree": 4
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reasons": {
+   "A": "C C C (C/Bb) | A G | F F G Bb G E | F G A rest; the same rhythm an octave lower, with one note differing (the fourth note Bb, plus a grace)",
+   "B": "C C B C B | C G C in 3/4; unrelated",
+   "C": "C C C | C rest C | B C A | G in 3/4 quarters; the rhythm and continuation differ",
+   "D": "E E E G | E. D | C C C E | E D; a similar repeated-note idea but different pitches"
+  },
+  "notes_agreeing": {
+   "A": 14
+  }
+ },
+ {
+  "item": "MHRCQ",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.4.1 Balletto Vanorale Andantino grazioso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "G F E F F rest repeated in 4/4; anon D Eb | G F F G Eb | Eb D D Eb",
+   "B": "E(h) F G A G | G~G C B F D B; unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "NFKZC",
+  "kind": "movement-search",
+  "anon_id": "570005119",
+  "composer": "Naumann, Johann Gottlieb (1741-1801)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Minuetto.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001179385",
+    "incipit": "1.70.1 Coro. Scena 12 Allegro",
+    "agree": 4
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "270001204",
+    "incipit": "1.29.2",
+    "agree": 5
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "1001179385",
+    "incipit": "1.3.1 Allegro",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001179385",
+    "incipit": "1.28.2",
+    "agree": 5
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon F A C | C h D E | F q. G A; A is Bb D D D F F | F Bb Bb Bb D D | F q. G q. in 6/8 repeated-eighth arpeggio: only a rising triad in common",
+   "B": "G h. | A h B C D triplets | C B A | B h; anon F A C | C h D E | F q. G A: different contour and rhythm",
+   "C": "running 16ths Bb C D Bb C D Eb C ...; anon is quarter-note triad F A C: unrelated",
+   "D": "same music as B (G h. | A B C D | C B A | B); differs from anon as B does"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "NGGPX",
+  "kind": "movement-search",
+  "anon_id": "250004185",
+  "composer": "Gyrowetz, Adalbert (1763-1850)",
+  "expected": null,
+  "anon_incipit": "1.4.1 Finale. Allegretto",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.2.1 Andantino",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.3.1 Minuetto Allegro assai",
+    "agree": 1
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.4.1 Finale Allegretto",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon G5 | E C E G | C6 E6 G6 | B C | D (rising C arpeggio in eighths); A is C4 C C C | C - C | B C A | G, repeated notes then stepwise, 3/4",
+   "B": "B C C C Bb | A G | F F G Bb G E, descending line in F, no arpeggio",
+   "C": "C C B C B | C G C | E C E | G in 3/4 quarters; only a generic C-major arpeggio shape, rhythm and order differ (anon G E C E G C E G B C D)",
+   "D": "E E E G | E D | C C C E | E D, repeated-note figure, no relation to anon arpeggio"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "NGZHK",
+  "kind": "movement-search",
+  "anon_id": "1001214064",
+  "composer": "Farinel, Jean Baptiste (1655-1725c)",
+  "expected": null,
+  "anon_incipit": "1.1.2 Ouverture",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "450028011",
+    "incipit": "1.1.1 3.e Suitte / Ouverture.",
+    "agree": 6
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "bar 1 agrees (G q. D e G q A q, an octave up), then anon F# q G q B q. G e vs A F# h~ F# e G A F# | G q. A e B C; diverges after five notes"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "NNTXT",
+  "kind": "movement-search",
+  "anon_id": "240007366",
+  "composer": "Dieter, Christian Ludwig (1757-1822)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Adagio",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "250014266",
+    "incipit": "1.4.2",
+    "agree": 7
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "250014266",
+    "incipit": "1.4.1 Rondo.",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "250014266",
+    "incipit": "1.2.1 [Kopfsatz, Solo-Einsatz in Takt 40].",
+    "agree": 4
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "250014266",
+    "incipit": "1.1.1 [Kopfsatz, Tutti]. Allegro",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "F A C G repeated 2/4 figure; anon Bb h. | C h. | D h. | (F) Eb. D C Bb Bb Bb Bb: unrelated",
+   "B": "A C G C Bb | A C G: eighth-note figure; anon is rising whole-bar notes Bb C D: different",
+   "C": "C D E | F q. A C q. E: different",
+   "D": "F h. A Bb A G | F - C D C Bb A: anon rises Bb C D in dotted halves: different"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "NQHJV",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.6.1 Amoresi addormoita e sogna andante comodo",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 1
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon rests, G C C C C | B | G C C C C | B D G | C6 G E C6; A is E h F G A G | G~ G C B F D B, stepwise",
+   "B": "B is G F E F q F e repeated turn figures; anon G C C C C | B pickup with repeated Cs"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "NTXFS",
+  "kind": "movement-search",
+  "anon_id": "455018503",
+  "composer": "Canthal, August Martin (1804-1881)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Tempo di marcia",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "455002540",
+    "incipit": "1.1.1 N|o. 23. Andante sostenuto assai",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon repeated A q - A A then rising D F# A D F#; A is 12/8 flute A5 h.~ with turns in F major: unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "NVJNF",
+  "kind": "movement-search",
+  "anon_id": "455018503",
+  "composer": "Canthal, August Martin (1804-1881)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "455002540",
+    "incipit": "1.1.1 N|o. 23. Andante sostenuto assai",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon D5 h then broken D-major chord in 16ths, G#4 h, A4; A is a 12/8 flute line A5 h.~ with turns Bb A G A C Bb A G, F major: no common material"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "PBRKG",
+  "kind": "movement-search",
+  "anon_id": "1001220449",
+  "composer": "Pichl, Václav (1741-1805)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Menuetto",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001113755",
+    "incipit": "1.5.1 Finale. Presto.",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001113755",
+    "incipit": "1.3.1 Menuetto.",
+    "agree": 1
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "550248219",
+    "incipit": "1.4.1 Presto",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "550248220",
+    "incipit": "1.4.1 Finale. Presto",
+    "agree": 3
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reasons": {
+   "A": "3/8 A | A G | F# D A A; anon 3/4 D [F# D] [F# D] | D h C# B A G: different",
+   "B": "D D D | D h C# B A G | F# B B | B h A G F# E | D: identical to anon's top line (anon adds lower chord notes)",
+   "C": "same music as A (A | A G | F# D A A); different from anon",
+   "D": "same music as A; different from anon"
+  },
+  "notes_agreeing": {
+   "B": 17
+  }
+ },
+ {
+  "item": "PMDKP",
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.6.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon A | E. E F#. F# E q A q repeated; A is B h E q | C h C q B h A q: different rhythm and contour",
+   "B": "E D C B A - E D C E D. C | C B; anon A | E E F# F# E A: different"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "QFZVP",
+  "kind": "movement-search",
+  "anon_id": "840002835",
+  "composer": "Rameau, Jean-Philippe (1683-1764)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Gracieux",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840026887",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840017220",
+    "incipit": "1.2.1",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "840017220",
+    "incipit": "1.3.1",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "840017223",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon 3/4 F | A. G F | G C F | G G A Bb; A is 2/2 F D C | F. G F E | D C D C D E, a different contour and metre",
+   "B": "same as A: F D C | F. G F E; anon goes F A G F G C F",
+   "C": "C A Bb C D E F rising scale in 6/8 against anon F A. G F G C F",
+   "D": "F D C | F. G F E | D C ... does not match anon F | A. G F | G C F"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "QGLLT",
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.8.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon F Bb. D C F | D C D Bb (dotted, Bb major); A is B h E q | C C B A | B E in 6/4 half notes, different text and line",
+   "B": "B is E D C B A - E D C E D C | C B, descending semiquaver line; anon rises F Bb D then C F; different text"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "QNZXF",
+  "kind": "movement-search",
+  "anon_id": "540001081",
+  "composer": "Senfft, Giuseppe (18.sc)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Vivace",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "540001035",
+    "incipit": "1.1.1 Allegro moderato",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "540001035",
+    "incipit": "1.3.1 Vivace",
+    "agree": 0
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "540001035",
+    "incipit": "1.1.2",
+    "agree": 1
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "540001035",
+    "incipit": "1.1.3",
+    "agree": 1
+   }
+  },
+  "outcome": "unsure",
+  "same": [],
+  "unsure": [
+   "B"
+  ],
+  "reasons": {
+   "A": "G | C. EDC G. BAG; anon is repeated bass C eighths",
+   "B": "identical, but both are only repeated C eighths for three bars, a generic figure; nothing to compare beyond it",
+   "C": "C E D C B A G F descending; not repeated Cs",
+   "D": "G | C. E D C G. B A G melody; not repeated Cs"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "QPKVN",
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.5.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 4
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "B E | C C B A | B E; anon D# F# E D# C# | B B B C# D# E E",
+   "B": "E D C B A ... E D C E D. C; the anon has a different contour and rhythm, and the text differs"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "QSLGC",
+  "kind": "movement-search",
+  "anon_id": "402007148",
+  "composer": "Lortzing, Albert (1801-1851)",
+  "expected": null,
+  "anon_incipit": "1.2.1 N|o 1.6. Lied mit Chor. Allegretto",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001317046",
+    "incipit": "1.2.2",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "453500928",
+    "incipit": "1.1.1 Nr.1 Introduction. Allegro affettuoso",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "280001951",
+    "incipit": "1.2.1 Allegro affabile",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001317046",
+    "incipit": "1.2.1 1. Akt No. 1. Introduction Allegro affabile",
+    "agree": 3
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon G Gb G G Gb G G | Ab Bb C Ab F F E | F F E F Gb; A is tenor chorus D F# A F# E D F# A, D major: unrelated",
+   "B": "B is D q. then rising scale E F# G A B C# D, D major; anon is chromatic neighbour figure on G: unrelated",
+   "C": "same D major rising-scale opening as B; nothing in common with anon's G-Gb-G figure",
+   "D": "same D major rising-scale opening as B; nothing in common with anon"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "RFQTH",
+  "kind": "movement-search",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Introduction. Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 4
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "F F(h) | A A(h) | D D(h) octave leaps; anon C D. E | F, A Bb. C | G, C C. Bb",
+   "B": "F(h) G F E F G Bb A G A Bb | C.. D C ...; a different line and metre"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "RSZWX",
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.12.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 4
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "E D C B A ...; anon A. B C# B A | D D D D C# | B. A G# A B",
+   "B": "B E | C C B A in 6/4; a different contour and rhythm"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "SKLFH",
+  "kind": "movement-search",
+  "anon_id": "301002876",
+  "composer": "Dalayrac, Nicolas-Marie (1753-1809)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "990012077",
+    "incipit": "1.1.1 Ouverture. Larghetto",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon D5 h A4 h | F#4 h D4 q. r D5 | A# G | D A# | E C# | A# G (descending half-note arpeggios); A is [D4 D5] h D q. D e | D r r scale run | Bb3 Bb Bb Bb4, repeated notes and run"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "SSVZV",
+  "kind": "movement-search",
+  "anon_id": "540001102",
+  "composer": "Krommer, Franz (1759-1831)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Adagio",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "551002432",
+    "incipit": "1.2.1 Adagio",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "551002432",
+    "incipit": "1.1.1 Moderato",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "600026045",
+    "incipit": "1.1.1 Moderato",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "551002432",
+    "incipit": "1.3.1 Rondo",
+    "agree": 2
+   }
+  },
+  "outcome": "unsure",
+  "same": [],
+  "unsure": [
+   "A"
+  ],
+  "reasons": {
+   "A": "anon is only B4 q | E5 e r E4 E4 r E4 E4 r E4 E4 r E4 (bar under-filled, apparently a missing duration change); A has exactly B4 | E5 e r E4 s E4 e r E4 s ... and continues F# B5 B5 / B5 G# G#. All anon notes agree, but anon is entirely the generic upbeat + repeated-note figure, too short to go beyond it",
+   "B": "B is E4 | A q. C# e E q. C# e | D q. E D C# E F#, A-major arpeggio melody; anon B | E then repeated Es",
+   "C": "same opening as B (E | A C# E C#); unrelated to anon",
+   "D": "D is E5 | E F# E D# E A C# E | A C# E A C# E arpeggios in 6/8; anon B4 | E5 then repeated E4 with rests"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "TGTHF",
+  "kind": "movement-search",
+  "anon_id": "1001220449",
+  "composer": "Pichl, Václav (1741-1805)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001113755",
+    "incipit": "1.1.1 All[eg]ro assai.",
+    "agree": 7
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "455016140",
+    "incipit": "1.1.2",
+    "agree": 7
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "550248219",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 7
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "455016140",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 7
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "A",
+   "C",
+   "D"
+  ],
+  "unsure": [
+   "B"
+  ],
+  "reasons": {
+   "A": "F# D F# E G A C# | D A G E | F# then the triplet run D E F# E F# G A B C#; identical to the anon top line (the chords are the same notes)",
+   "B": "a bass part with the same runs an octave lower (D F# E G A C#; triplets D E F# E F# G A B C#), but they sit in bars 2 and 4 after D-rest bars, not aligned with the anon; possibly the same piece's bass or a variant layout",
+   "C": "F# D F# E G A C# | D A G E; identical to the anon's first two bars",
+   "D": "identical to A; the octave of the first triplets differs only in the decoding"
+  },
+  "notes_agreeing": {
+   "A": 21,
+   "C": 11,
+   "D": 21
+  }
+ },
+ {
+  "item": "TTVWJ",
+  "kind": "movement-search",
+  "anon_id": "240007379",
+  "composer": "Graun",
+  "expected": null,
+  "anon_incipit": "1.1.1 Concerto. Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "240007380",
+    "incipit": "1.1.1 Allegro",
+    "agree": 5
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "240007380",
+    "incipit": "1.3.1 Allegro assai",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "240007380",
+    "incipit": "1.2.1 Affectuoso",
+    "agree": 1
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon G q r G B q r B | D q r G B G D B (detached G-major arpeggio); A is G | B q. D e G q B q | A G r D | E. D C; shares only the generic G-major triad, rhythm and continuation differ",
+   "B": "B is D | G G A A | B C B A G G G#, stepwise; anon arpeggio with rests",
+   "C": "C is E B A | G F# E | A F# E D# in 3/4; unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "VPWSB",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Marcia",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon F h F q F. F | A A. A C C. C | F - A A. G, repeated dotted notes on triad; A is E h F G A G | G~ G C B F D B: different",
+   "B": "32nd turn G F E then F q F e repeated; anon is F h F F. F | A A. A C C. C: different rhythm and pitches"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "WMSCK",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.8.1 Marcia Maestosa",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon Eb | Eb Eb. Eb | (gr) F Bb F F. F | G Eb G G. G | Bb G F G G repeated-note dotted pattern; A is E h F G A G | G C B F D B",
+   "B": "B is G F E F turn figures; unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "XCDBL",
+  "kind": "movement-search",
+  "anon_id": "400007392",
+  "composer": "Toeschi, Carl Joseph (1731-1788)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Andante grazioso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "140044",
+    "incipit": "1.1.1 Allegro",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon E B G#. B | B. A G# E. C# | B C# (3/4); A is chord A, A. A A. A (B)A B | C# C#. C# A C# ..., c, A-major repeated notes then scale run"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "XMLLW",
+  "kind": "movement-search",
+  "anon_id": "280002277",
+  "composer": "Spohr, Louis (1784-1859)",
+  "expected": null,
+  "anon_incipit": "1.1.2 Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001244813",
+    "incipit": "1.1.1 Adagio",
+    "agree": 3
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon Bb | Eb G C | A Bb Eb F G | Bb Ab G Ab Bb | G in quarters; A has long Ab with 64th-note scale run to Ab5, then Ab G Gb G: different rhythm and contour"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "XQKPH",
+  "kind": "movement-search",
+  "anon_id": "552010264",
+  "composer": "Gelinek, Josef, SJ (1758-1825)",
+  "expected": null,
+  "anon_incipit": "1.6.1 Var 5.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.2.1 Var: I",
+    "agree": 4
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.1.1 Thema. Andantino",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.2.1 V[ariation] 1.",
+    "agree": 4
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "anon D | B G B G 32nds then D B G D B A G F# E D | C A C A F# C A F# C B A G F# E (broken arpeggio then descending scale); A is D | B C C# D B G G# A B C A F# | A G F# G D B G",
+   "B": "B q B e A q A e | G G D | D G E E | A; no figuration like anon",
+   "C": "same as A: B C C# D B G G# A...; anon B G B G D B G D B A G...",
+   "D": "D | B q B e A q A e | G G r D; unrelated to anon's semiquaver figuration"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "ZBLLH",
+  "kind": "movement-search",
+  "anon_id": "600236796",
+  "composer": "Heinichen, Johann David (1683-1729)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Affettuoso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "455002332",
+    "incipit": "1.2.1 Affettuoso",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "450002599",
+    "incipit": "1.1.1 Allegro",
+    "agree": 1
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "455002332",
+    "incipit": "1.1.1 Allegro",
+    "agree": 1
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "455002332",
+    "incipit": "1.3.1 Presto",
+    "agree": 2
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reasons": {
+   "A": "F# - D D(C#) - F# | D B - D E C# A A | F# D -: identical except anon D5 q vs C#5 q on beat 3 of bar 1; A continues beyond",
+   "B": "D A | F# E D A A in 2/2; anon F# - D D - F#: different",
+   "C": "same opening as B (D A | F# E D A A); different from anon",
+   "D": "3/8 descending 16th scales D C# B A G | F# E D C# B; anon F# - D D - F#: different"
+  },
+  "notes_agreeing": {
+   "A": 12
+  }
+ },
+ {
+  "item": "ZGDBF",
+  "kind": "movement-search",
+  "anon_id": "552010264",
+  "composer": "Gelinek, Josef, SJ (1758-1825)",
+  "expected": null,
+  "anon_incipit": "1.4.1 Var 3.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.2.1 Var: I",
+    "agree": 5
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.1.1 Thema. Andantino",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.2.1 V[ariation] 1.",
+    "agree": 5
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "reasons": {
+   "A": "D | B C C# D B G G# A B C A F# sixteenths; anon D | B B D C B A G F#, diverging at note 3",
+   "B": "B B A A | G. G rest D; anon B B then a D C B A G F# sixteenth descent, G G A B B",
+   "C": "the same as A, a chromatic sixteenth figure; diverges after D B",
+   "D": "D | B B A A | G G rest D | D B E E; anon D | B B D C B A G F# | G G A B B; they diverge after B B"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "ZGWJX",
+  "kind": "movement-search",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "expected": null,
+  "anon_incipit": "1.2.1 No.13. Final.. Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.2.1 Nro 1 Duetto. Allegretto",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.1.1 Ouverture. Allegro",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.11.1 Nro 8 Coro.",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.16.1 Nro 13 Finale. Andante",
+    "agree": 11
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reasons": {
+   "A": "A is D D Eb | G F F~ F D Eb C semiquavers; anon F q A e D | B C | rest C Bb A | G",
+   "B": "B is Bb | Eb Eb G G | C C Bb Ab C G in c/; unrelated to anon F A D B C",
+   "C": "vocal bass Bb Bb C Bb Bb C Bb | Bb Ab G F; anon F A D B C C Bb A G",
+   "D": "F q A e r D s | B C | r C q Bb A | G | r C Bb A: identical pitches and rhythm to anon throughout; only anon's natural B vs D's Bb in bar 2 differs"
+  },
+  "notes_agreeing": {
+   "D": 11
+  }
+ },
+ {
+  "item": "ZSSVJ",
+  "kind": "movement-search",
+  "anon_id": "201001727",
+  "composer": "Méhul, Etienne-Nicolas (1763-1817)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Allegro moderato",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "270001484",
+    "incipit": "1.6.1 Aria. Allegro moderato",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "301002828",
+    "incipit": "1.1.2 Allegro moderato",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "270001484",
+    "incipit": "1.5.2",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "301002827",
+    "incipit": "1.1.2 Allegro moderato",
+    "agree": 4
+   }
+  },
+  "outcome": "unsure",
+  "same": [],
+  "unsure": [
+   "B",
+   "D"
+  ],
+  "reasons": {
+   "A": "F | E F. F A F. F | D D5; anon is repeated E eighths with rests: different",
+   "B": "E - E - E - | E EE E E F F (and the repeat of those two bars) agree exactly in pitch, rhythm, key and metre, but the anon opening is nothing but this repeated-note accompaniment figure, so there is nothing beyond it to confirm",
+   "C": "bass solo E h.. C | A h. A | B h. C B | A: sustained vocal line, unrelated",
+   "D": "identical to B: matches anon's E - E - E - | E EE E E F F exactly, but the anon opening is only this repeated-note figure"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "ZWLQS",
+  "kind": "movement-search",
+  "anon_id": "850002402",
+  "composer": "Asplmayr, Franz (1728-1786)",
+  "expected": null,
+  "anon_incipit": "1.1.2 Allegro con spirito",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "450012685",
+    "incipit": "1.1.1 Sinfonia. Allegro con spirito",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001383008",
+    "incipit": "1.2.1 [No:] 1 Andantino",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "1001383008",
+    "incipit": "1.1.1 Allegro Con Spiritoso",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "450009049",
+    "incipit": "1.1.1 Overture. Vivace con spirito",
+    "agree": 1
+   }
+  },
+  "outcome": "unsure",
+  "same": [],
+  "unsure": [
+   "A",
+   "C",
+   "D"
+  ],
+  "reasons": {
+   "A": "bars 1-3 coincide as octave figures on D, A, F (anon bass D3-D4, A2-Bb3?, F2-F3; violin D4-D5, A3-A4, F4 h. E q), then anon D F A G vs violin D A: harmonically compatible but this is a bass part, not the same line, and A is only 4 bars",
+   "C": "bars 1-3 in octaves (D, A, F); after that the bass D F A G | F D C# A | D F A C does not follow the violin D A - C# | D A - F E A A G | F D - F# melodically, but fits it harmonically (A7 under violin C# in bar 4, A under E A A G in bar 5, D7 under violin F# in bar 6). Possibly the bass of the same movement, but the parts do not clearly move together and the D A F E unison opening is common",
+   "D": "same 4 bars as A plus C# on beat 4 (fits anon bass A G under it as A7); octave unison on D, A, F only; not the same line beyond that"
+  },
+  "notes_agreeing": {}
+ }
+]

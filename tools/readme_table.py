@@ -10,6 +10,17 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+
+
+def _prefix(label):
+    return label.split(" ")[0].rsplit(".", 1)[0]
+
+
+def movements_matched(lead):
+    """Same count as the site (docs/_build_site.py): distinct numbers on the anonymous or attributed side."""
+    hit = [p for p in lead.get("incipits", []) if p.get("counts")]
+    return max(len({_prefix(p["incipit"]) for p in hit}),
+               len({(p["match"]["source"], _prefix(p["match"]["incipit"])) for p in hit if p.get("match")}))
 GENRES = ["symphonies", "concertos", "operas", "overtures"]
 
 
@@ -29,7 +40,7 @@ def main():
             c["title"] += 1
         else:
             c["noted"] += 1
-        if len({i.split(" ")[0].rsplit(".", 1)[0] for i in lead.get("incipits_matched", [])}) >= 2:
+        if movements_matched(lead) >= 2:
             c["multi"] += 1
 
     def line(label, key):

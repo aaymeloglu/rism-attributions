@@ -1,0 +1,102 @@
+[
+{"item":"KWQNW","candidates":{
+ "A":{"verdict":"different","reason":"anon F | C C F F FGAF | CCCC; A is a half-note descending arpeggio A F C A in common time"},
+ "B":{"verdict":"different","reason":"C major E F G A G | G ... unrelated to anon F C C F F F G A F"},
+ "C":{"verdict":"different","reason":"vocal line in Eb, Bb G Eb ... no relation to anon"},
+ "D":{"verdict":"different","reason":"C A G F F with grace notes and dotted figures; anon F C C | F F F G A F"}}},
+{"item":"HKHJQ","candidates":{
+ "A":{"verdict":"same","notes_agreeing":29,"reason":"F - G - | Eb C D - F | Bb A C Bb D C Eb C | Bb C A - F | D C Eb D F Eb G Eb | D Eb C identical; only bar 2 Eb e C e vs dotted Eb C"},
+ "B":{"verdict":"different","reason":"vocal Eb D Eb | C Eb | B ... unrelated"},
+ "C":{"verdict":"different","reason":"C | F C D Bb | C A Bb G eighths, unrelated contour"},
+ "D":{"verdict":"different","reason":"A major E C# | B A - F# D ... unrelated"}}},
+{"item":"QVXZB","candidates":{
+ "A":{"verdict":"different","reason":"chorale-like vocal G B | B A G A | A G ... unrelated to anon C D C | E F C | Bb A"},
+ "B":{"verdict":"different","reason":"sixteenth-note scale run G F Eb D C ... against anon quarter-note C D C | E"},
+ "C":{"verdict":"different","reason":"2/4 vocal Bb Bb | C Bb | D Eb Bb, unrelated"},
+ "D":{"verdict":"different","reason":"G F | E C B A G F E sextuplets; anon C C D C | E F C; only a generic descending run shared"}}},
+{"item":"RXTKW","candidates":{
+ "A":{"verdict":"different","reason":"G A# B F# G E | C# eighth figure, unrelated to anon C Db Bb | E F | B C"},
+ "B":{"verdict":"different","reason":"cello chromatic eighth runs in common time, unrelated"},
+ "C":{"verdict":"different","reason":"F Eb | D F E F Bb D eighths; anon quarter/half line C Db Bb | E F"},
+ "D":{"verdict":"different","reason":"G | E E F D E C E | D G A B C D, unrelated"}}},
+{"item":"RVXBL","candidates":{
+ "A":{"verdict":"same","notes_agreeing":15,"reason":"G~ G G A B | A~ A F# B F# | G. G G. F# | E~ E identical; A continues B E B"},
+ "B":{"verdict":"different","reason":"A | D E | G F# E F# ... vocal line, unrelated"},
+ "C":{"verdict":"different","reason":"C major rest G C D E F | G G A A, unrelated"},
+ "D":{"verdict":"different","reason":"C | E G arpeggio wholes/halves, unrelated"}}},
+{"item":"HQKQW","candidates":{
+ "A":{"verdict":"different","reason":"harpsichord broken-chord eighths D B G D B G, unrelated"},
+ "B":{"verdict":"different","reason":"C | A F. C | A F. D: Lombard (short-long) rhythm on descending F-major triad vs anon dotted long-short E. C# A | E. C# A | F#. D# E; rhythm and contour differ"},
+ "C":{"verdict":"different","reason":"triple-time broken chords C A F C A F, unrelated"},
+ "D":{"verdict":"different","reason":"same Lombard C A F figure as B, then B C D C, Bb Bb C Bb runs; anon dotted E C# A | F# D# E differs in rhythm and continuation"}}},
+{"item":"VCPGJ","candidates":{
+ "A":{"verdict":"same","notes_agreeing":13,"reason":"A B C# | D - D E F# - F# G | A - - G F# E identical pitches; pickup to D/F# written as rest e + two 16ths instead of rest e. + two 32nds (abbreviation); A continues D | C# D E F#"},
+ "B":{"verdict":"different","reason":"continuous sixteenth scale Eb Bb C D ..., unrelated"},
+ "C":{"verdict":"same","notes_agreeing":13,"reason":"A B C# | D - D E F# - F# G | A - - G F# E identical in pitch and rhythm (viola part in unison), continues D | C# D E"},
+ "D":{"verdict":"different","reason":"grace-note C E halves, G, B D G F, unrelated"}}},
+{"item":"LVHDH","candidates":{
+ "A":{"verdict":"same","notes_agreeing":13,"reason":"G | C C C | G G G | E G. G | E C identical pitch and rhythm; text variant (Tuerken vs Mohren)"},
+ "B":{"verdict":"different","reason":"F Bb Bb Bb F eighths, different text and rhythm"},
+ "C":{"verdict":"different","reason":"Bb Eb Eb | Eb Bb quarters, different"},
+ "D":{"verdict":"different","reason":"A | D h D h | D h. A: upbeat-to-tonic shape only, rhythm differs from anon C h C q C q | G h G q G q"}}},
+{"item":"MBCGQ","candidates":{
+ "A":{"verdict":"same","notes_agreeing":11,"reason":"F | F Bb Bb | Bb D D | (D) C C Bb C identical; anon has an extra grace D before the C-Bb pair"},
+ "B":{"verdict":"same","notes_agreeing":10,"reason":"G | G C C | C E E | (E) D D C: same line a tone higher (Bb->C) with same grace-note D/E before the 2nd, matches for its whole length"},
+ "C":{"verdict":"different","reason":"contour G G C C C E E D C similar but dotted vocal rhythm (q.. s) against even quarters"},
+ "D":{"verdict":"different","reason":"Kyrie C. C C - F F F, unrelated"}}},
+{"item":"CPDQD","candidates":{
+ "A":{"verdict":"different","reason":"D~ D E F# G A B C# | D A D A F# in D major, unrelated"},
+ "B":{"verdict":"different","reason":"C - CDEF G - GAB | C C B A G: shares C-major scale material but different rhythm and figure"},
+ "C":{"verdict":"different","reason":"D - D C# D A D F# broken chords in D, unrelated"},
+ "D":{"verdict":"same","notes_agreeing":29,"reason":"C CC CC C CDE FGAB | C EFG AB CD E GAB CDEF identical, continues G CDE FGAB C"}}},
+{"item":"PHNGG","candidates":{
+ "A":{"verdict":"different","reason":"octave D6/D5 repeated chords in D, unrelated"},
+ "B":{"verdict":"same","notes_agreeing":21,"reason":"- A Bb - Eb G | - G C - G Ab | - B C - A Bb~ | Bb Ab G F Eb D C Bb A C A: anon a tone lower; only the first pair of bar 3 (B C, expected A Bb) differs"},
+ "C":{"verdict":"different","reason":"vocal E D | C# E B E D B G#, unrelated"},
+ "D":{"verdict":"different","reason":"G F# E | D A D E, unrelated"}}},
+{"item":"NDRNK","candidates":{
+ "A":{"verdict":"different","reason":"bass E F# G#. A B | C# B, unrelated"},
+ "B":{"verdict":"same","notes_agreeing":21,"reason":"Bb | Eb FG Eb FG | Eb Eb FG Eb Eb FG | Ab Ab Ab G G G: anon a tone lower, identical rhythm; continues"},
+ "C":{"verdict":"different","reason":"G F# E | D A D E, unrelated"},
+ "D":{"verdict":"different","reason":"G G A G | C C C D E D, unrelated"}}},
+{"item":"QWDJR","candidates":{
+ "A":{"verdict":"different","reason":"repeated B quarters/eighths, B D C B, unrelated"},
+ "B":{"verdict":"different","reason":"F# F F# A G | D E F#, unrelated"},
+ "C":{"verdict":"same","notes_agreeing":14,"reason":"E. B. | (C) B A B C B C B B B | C. G. identical; continues A G F# G ... in sequence"},
+ "D":{"verdict":"different","reason":"F-major arpeggio sixteenths, unrelated"}}},
+{"item":"XFCKK","candidates":{
+ "A":{"verdict":"different","reason":"Bb. C Bb A F, piano melody unrelated"},
+ "B":{"verdict":"same","notes_agreeing":20,"reason":"F Eb | D D - D D Bb Eb D | C C - Eb Eb C F Eb | D D identical, same text; F as q vs e. is an encoding slip"},
+ "C":{"verdict":"different","reason":"D - D C# D A D F# broken chords, unrelated"},
+ "D":{"verdict":"different","reason":"A | E. F# E D C# E - A, unrelated"}}},
+{"item":"NKTQR","candidates":{
+ "A":{"verdict":"different","reason":"viola Bb D repeated eighths, unrelated"},
+ "B":{"verdict":"different","reason":"G | B. D G B | A G - D, unrelated"},
+ "C":{"verdict":"same","notes_agreeing":10,"reason":"F# q D F# A D F# q D F# A D identical (whole anonymous bar), continues A F# G E F# D"},
+ "D":{"verdict":"different","reason":"C wholes/halves E G, unrelated"}}},
+{"item":"GBJLR","candidates":{
+ "A":{"verdict":"different","reason":"vocal chorale G B | B A G A, unrelated"},
+ "B":{"verdict":"different","reason":"F# G F# F#. F# repeated figure, unrelated"},
+ "C":{"verdict":"same","notes_agreeing":13,"reason":"F. D C D Bb Bb | D Eb D Eb C (Bb) A G F identical; continues F. D C D Bb Bb"},
+ "D":{"verdict":"different","reason":"C E G C arpeggio, A, unrelated"}}},
+{"item":"LKCWB","candidates":{
+ "A":{"verdict":"different","reason":"G. F Eb Eb F G | (G) F Eb F Eb, unrelated contour"},
+ "B":{"verdict":"different","reason":"Eb | Eb (Ab) G F G Ab Bb, unrelated"},
+ "C":{"verdict":"different","reason":"Bb Bb A Bb C Bb | repeated sixteenths, unrelated"},
+ "D":{"verdict":"same","notes_agreeing":11,"reason":"D. Eb | (G) F Eb D D D | D. Eb C identical, same text"}}},
+{"item":"QWHCQ","candidates":{
+ "A":{"verdict":"different","reason":"Ab~ fast 64th run, Ab G F# G, unrelated"},
+ "B":{"verdict":"different","reason":"Bb dotted repeated notes, triplet scale, unrelated"},
+ "C":{"verdict":"different","reason":"C - CDEF G - GAB | C C B A G: scale fragments in different rhythm"},
+ "D":{"verdict":"unsure","reason":"bar 1 C e D E F G A B C e D E F G A B identical, but that is a generic two-octave scale; bar 2 C C C C + C half vs anon eight C eighths; D ends there, too short to go beyond the scale and repeated-C figure"}}},
+{"item":"FPNQB","candidates":{
+ "A":{"verdict":"different","reason":"vocal G G Ab | Bb Eb | Ab G, unrelated"},
+ "B":{"verdict":"different","reason":"C Ab F | E. F G F, unrelated"},
+ "C":{"verdict":"same","notes_agreeing":10,"reason":"B. C D D | G. D D E. C | C. B B identical (whole anon), continues C. A | G D"},
+ "D":{"verdict":"different","reason":"Eb - Ab. C | Db Eb F, unrelated"}}},
+{"item":"BWZVL","candidates":{
+ "A":{"verdict":"different","reason":"repeated Ab triplets, unrelated"},
+ "B":{"verdict":"different","reason":"C | E C E | G E C, unrelated"},
+ "C":{"verdict":"different","reason":"D C | B G B B | C A C, unrelated"},
+ "D":{"verdict":"same","notes_agreeing":22,"reason":"F# A A G A F# A G A F# A E A | F# A A G A F# A G A identical (anon after 24 bars rest)"}}}
+]

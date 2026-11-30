@@ -71,7 +71,9 @@ def lead_detail(anon_src, lead):
     matched = [p["incipit"] for p in pairs if p["counts"]]
     copies = sorted({p["match"]["source"] for p in pairs if p["counts"] and p.get("match")}
                     | {w["source"] for p in pairs if p["counts"] for w in p.get("witnesses", []) if w.get("eligible")})
-    return {"incipits": pairs, "incipits_matched": matched, "agreeing_copies": copies,
+    # leads.py keeps at most 8 further witnesses per incipit; a full list means there may be more.
+    capped = any(len(p.get("witnesses", [])) >= 8 for p in pairs if p["counts"])
+    return {"incipits": pairs, "incipits_matched": matched, "agreeing_copies": copies, "copies_capped": capped,
             "sources": [{"id": cid, "label": rism.label(rism.source(cid))} for cid in lead["sources"][:12]]}
 
 
@@ -116,6 +118,8 @@ def concordance_candidates():
 def main():
     with open("data/literature.csv") as f:
         literature = {(r["anon_id"], r["composer"]): r["citation"] for r in csv.DictReader(f)}
+    with open("data/rism_updates.csv") as f:
+        updates = {r["anon_id"]: r for r in csv.DictReader(f)}
     with open("data/verdicts.csv") as f:
         verdicts = {(r["anon_id"], r["composer"]): r for r in csv.DictReader(f)}
     records = {}
@@ -137,7 +141,8 @@ def main():
             src = rism.source(lead["anon"])
             rec = records.setdefault(lead["anon"], {
                 "id": lead["anon"], "genre": slug, "label": rism.label(src),
-                "shelfmark": rism.label(src).split(";")[-1].strip(), "leads": []})
+                "shelfmark": rism.label(src).split(";")[-1].strip(), "leads": [],
+                "rism_update": updates.get(lead["anon"], {}).get("now", "")})
             if any(e["composer"] == lead["composer"] for e in rec["leads"]):
                 continue
             entry = {"composer": lead["composer"], "identity": v.get("identity", ""), "verdict": v["verdict"], "attribution": v["attribution"],

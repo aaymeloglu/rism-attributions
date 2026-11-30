@@ -354,6 +354,25 @@ def test_reviewed_incipits_point_at_real_pairs():
             assert r["outcome"] in ("same", "different"), r
 
 
+def test_blind_rows_match_the_archived_answers():
+    """Every blind row must be a pair a blind reviewer actually called the same, in the archived
+    round-2 packets (key + answers), so a row cannot be added by hand under a blind label."""
+    base = ROOT / "research" / "verification-2026-11-29" / "round2"
+    confirmed = set()
+    for sub in ("blind", "movement-search"):
+        for x in json.loads((base / sub / "scored.json").read_text()):
+            for c in x.get("same", []):
+                v = x["candidates"][c]
+                if x["kind"] in ("test", "movement") and c != x["expected"]:
+                    continue
+                confirmed.add((x["anon_id"], x["composer"], x["anon_incipit"], v["source"], v["incipit"]))
+    with open(ROOT / "data" / "reviewed_incipits.csv") as f:
+        for r in csv.DictReader(f):
+            if r["review"].startswith("blind"):
+                key = (r["anon_id"], r["composer"], r["incipit"], r["source"], r["source_incipit"])
+                assert key in confirmed, key
+
+
 def test_unqualified_new_matches_were_reread_blind():
     """The main statistic counts unqualified matches not noted in RISM. Each needs at least one
     incipit pair confirmed in a blind re-read, where the reviewer saw no names and chose among decoys."""

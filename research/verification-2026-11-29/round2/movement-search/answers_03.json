@@ -1,0 +1,80 @@
+[
+{"item":"NGGPX","candidates":{
+ "A":{"verdict":"different","reason":"anon G5 | E C E G | C6 E6 G6 | B C | D (rising C arpeggio in eighths); A is C4 C C C | C - C | B C A | G, repeated notes then stepwise, 3/4"},
+ "B":{"verdict":"different","reason":"B C C C Bb | A G | F F G Bb G E, descending line in F, no arpeggio"},
+ "C":{"verdict":"different","reason":"C C B C B | C G C | E C E | G in 3/4 quarters; only a generic C-major arpeggio shape, rhythm and order differ (anon G E C E G C E G B C D)"},
+ "D":{"verdict":"different","reason":"E E E G | E D | C C C E | E D, repeated-note figure, no relation to anon arpeggio"}}},
+{"item":"QGLLT","candidates":{
+ "A":{"verdict":"different","reason":"anon F Bb. D C F | D C D Bb (dotted, Bb major); A is B h E q | C C B A | B E in 6/4 half notes, different text and line"},
+ "B":{"verdict":"different","reason":"B is E D C B A - E D C E D C | C B, descending semiquaver line; anon rises F Bb D then C F; different text"}}},
+{"item":"GNWPP","candidates":{
+ "A":{"verdict":"different","reason":"anon D h F# q. G# e | B A A q. A B C# | D; A is E B A | G F# E | A F# E D#, 3/4 descending line"},
+ "B":{"verdict":"different","reason":"B is G | B. D G B | A G - D, G-major arpeggio; anon D F# G# B A rising scale-ish"},
+ "C":{"verdict":"different","reason":"C is D | G G A A | B C B A G; anon D h F# q. G# e B A; contour and rhythm differ"}}},
+{"item":"ZGWJX","candidates":{
+ "A":{"verdict":"different","reason":"A is D D Eb | G F F~ F D Eb C semiquavers; anon F q A e D | B C | rest C Bb A | G"},
+ "B":{"verdict":"different","reason":"B is Bb | Eb Eb G G | C C Bb Ab C G in c/; unrelated to anon F A D B C"},
+ "C":{"verdict":"different","reason":"vocal bass Bb Bb C Bb Bb C Bb | Bb Ab G F; anon F A D B C C Bb A G"},
+ "D":{"verdict":"same","notes_agreeing":11,"reason":"F q A e r D s | B C | r C q Bb A | G | r C Bb A: identical pitches and rhythm to anon throughout; only anon's natural B vs D's Bb in bar 2 differs"}}},
+{"item":"LWFVH","candidates":{
+ "A":{"verdict":"different","reason":"anon D | (C)Bb. A G (Bb)A. G F# | G. A Bb G D in dotted figures; A is D | B C C# D B G G# A B C A F# | A G F# G D B G, continuous semiquavers with chromatic rises"},
+ "B":{"verdict":"different","reason":"same semiquaver line as A (B C C# D B G...), not anon's dotted Bb A G / A G F# figure"},
+ "C":{"verdict":"different","reason":"B q B e A q A e | (A)G q. G e | D G E E | A; anon D | Bb. A G A. G F# | G. A Bb G; rhythm and pitches differ"},
+ "D":{"verdict":"different","reason":"D | B q B e A q A e | G G - D | D B E E | A; anon D | Bb A G A G F# | G A Bb G D; dotted rhythm absent, line diverges"}}},
+{"item":"FWXNS","candidates":{
+ "A":{"verdict":"different","reason":"anon G | C q C e C D E | F q F e F E D | B q B e B C D | E q E e E D C (q-e plus three-eighth run); A is D | B q B e A q A e | G q G e r D | D B E E | A, q-e q-e pattern, no runs"},
+ "B":{"verdict":"different","reason":"B is D | B C C# D B G G# A B C A F# semiquavers; anon is q-e plus eighth runs"},
+ "C":{"verdict":"different","reason":"same semiquaver line as B; unrelated to anon"},
+ "D":{"verdict":"different","reason":"B q B e A q A e | G q. G e r D | D G E E | A; anon C q C e C D E | F q F e F E D; rhythm and contour differ"}}},
+{"item":"NQHJV","candidates":{
+ "A":{"verdict":"different","reason":"anon rests, G C C C C | B | G C C C C | B D G | C6 G E C6; A is E h F G A G | G~ G C B F D B, stepwise"},
+ "B":{"verdict":"different","reason":"B is G F E F q F e repeated turn figures; anon G C C C C | B pickup with repeated Cs"}}},
+{"item":"XCDBL","candidates":{
+ "A":{"verdict":"different","reason":"anon E B G#. B | B. A G# E. C# | B C# (3/4); A is chord A, A. A A. A (B)A B | C# C#. C# A C# ..., c, A-major repeated notes then scale run"}}},
+{"item":"XQKPH","candidates":{
+ "A":{"verdict":"different","reason":"anon D | B G B G 32nds then D B G D B A G F# E D | C A C A F# C A F# C B A G F# E (broken arpeggio then descending scale); A is D | B C C# D B G G# A B C A F# | A G F# G D B G"},
+ "B":{"verdict":"different","reason":"B q B e A q A e | G G D | D G E E | A; no figuration like anon"},
+ "C":{"verdict":"different","reason":"same as A: B C C# D B G G# A...; anon B G B G D B G D B A G..."},
+ "D":{"verdict":"different","reason":"D | B q B e A q A e | G G r D; unrelated to anon's semiquaver figuration"}}},
+{"item":"NGZHK","candidates":{
+ "A":{"verdict":"different","reason":"bar 1 agrees (G q. D e G q A q, an octave up), then anon F# q G q B q. G e vs A F# h~ F# e G A F# | G q. A e B C; diverges after five notes"}}},
+{"item":"CSWWS","candidates":{
+ "A":{"verdict":"different","reason":"anon F5 E. F C. D | A. Bb C (dotted descent in F); A is B h E q | C C B A | B E, 6/4 halves, different text"},
+ "B":{"verdict":"different","reason":"B is E D C B A - E D C E D. C | C B; anon F E F C D A Bb C with dotted rhythm; different text"}}},
+{"item":"SKLFH","candidates":{
+ "A":{"verdict":"different","reason":"anon D5 h A4 h | F#4 h D4 q. r D5 | A# G | D A# | E C# | A# G (descending half-note arpeggios); A is [D4 D5] h D q. D e | D r r scale run | Bb3 Bb Bb Bb4, repeated notes and run"}}},
+{"item":"LQRKW","candidates":{
+ "A":{"verdict":"different","reason":"anon Bb q. F e | D6 q. Bb e | A Bb C Bb A Bb C A | Bb q. F; A is G F E F q F e turn figures in C"},
+ "B":{"verdict":"different","reason":"B is E h F G A G | G~ G C B F D B; anon Bb F D Bb dotted-quarter arpeggio"}}},
+{"item":"DJRFN","candidates":{
+ "A":{"verdict":"different","reason":"anon B E C B A G A | B B; A is E D C B A - E D C E D C | C B, starts descending from E, different text"},
+ "B":{"verdict":"different","reason":"B is B h E q | C h C q B h A q | B h E q (6/4): shares B E C opening but then C C B A B E vs anon C B A G A B B, rhythm entirely different, different text"}}},
+{"item":"WMSCK","candidates":{
+ "A":{"verdict":"different","reason":"anon Eb | Eb Eb. Eb | (gr) F Bb F F. F | G Eb G G. G | Bb G F G G repeated-note dotted pattern; A is E h F G A G | G C B F D B"},
+ "B":{"verdict":"different","reason":"B is G F E F turn figures; unrelated"}}},
+{"item":"GGTMX","candidates":{
+ "A":{"verdict":"different","reason":"A is Eb5 q Eb4 q r Bb G Eb | Ab F r Bb D; anon is two bars of C5/C6 octave semiquavers then C6 q"},
+ "B":{"verdict":"different","reason":"B is horn Bb D F D | Bb, plain arpeggio; anon octave tremolo"},
+ "C":{"verdict":"different","reason":"shares only the generic octave-tremolo figure (Bb4/Bb5 one bar vs anon C5/C6 two bars), then Bb q r F F F | Gb G G r Eb Eb Eb; anon has nothing after the tremolo but C6 q, and tremolo length differs"},
+ "D":{"verdict":"different","reason":"same as C: one bar of Bb octave semiquavers vs anon two bars of C octaves; only a generic tremolo figure in common"}}},
+{"item":"JBPNM","candidates":{
+ "A":{"verdict":"different","reason":"anon C D. E | F r F D. Bb | C r C | C. Bb A. G; A is F e.. F5 h | A A | D D | C# h., octave leaps with long notes"},
+ "B":{"verdict":"different","reason":"B is F h G F E F G Bb A G A Bb | C q.. D C ..., in c; anon 3/4 dotted bass line C D E F"}}},
+{"item":"FZDVX","candidates":{
+ "A":{"verdict":"different","reason":"anon Eb h G h | Bb h r G. F | Eb Eb Eb D. F | F Eb r Bb. Ab; A is G F E F turn figures"},
+ "B":{"verdict":"different","reason":"B is E h F G A G | G~ G C B F D B; anon rising Eb G Bb triad in halves then G F Eb Eb Eb; contour and rhythm differ"}}},
+{"item":"KWQVQ","candidates":{
+ "A":{"verdict":"different","reason":"anon r... Bb4 | Bb4 Ab5 q G F Ab G F Eb | D Bb Bb Bb Bb Bb (3/4); A is Bb. A Bb C q D | Bb. A Bb C D, 6/8"},
+ "B":{"verdict":"different","reason":"B is Eb q. D F Eb G Eb | Bb q. A C Bb Eb Bb | G G. G G Ab; anon Bb Ab G F Ab G F Eb D Bb Bb..."},
+ "C":{"verdict":"different","reason":"identical to B; same reasons"},
+ "D":{"verdict":"different","reason":"identical to B; same reasons"}}},
+{"item":"SSVZV","candidates":{
+ "A":{"verdict":"unsure","reason":"anon is only B4 q | E5 e r E4 E4 r E4 E4 r E4 E4 r E4 (bar under-filled, apparently a missing duration change); A has exactly B4 | E5 e r E4 s E4 e r E4 s ... and continues F# B5 B5 / B5 G# G#. All anon notes agree, but anon is entirely the generic upbeat + repeated-note figure, too short to go beyond it"},
+ "B":{"verdict":"different","reason":"B is E4 | A q. C# e E q. C# e | D q. E D C# E F#, A-major arpeggio melody; anon B | E then repeated Es"},
+ "C":{"verdict":"different","reason":"same opening as B (E | A C# E C#); unrelated to anon"},
+ "D":{"verdict":"different","reason":"D is E5 | E F# E D# E A C# E | A C# E A C# E arpeggios in 6/8; anon B4 | E5 then repeated E4 with rests"}}},
+{"item":"TTVWJ","candidates":{
+ "A":{"verdict":"different","reason":"anon G q r G B q r B | D q r G B G D B (detached G-major arpeggio); A is G | B q. D e G q B q | A G r D | E. D C; shares only the generic G-major triad, rhythm and continuation differ"},
+ "B":{"verdict":"different","reason":"B is D | G G A A | B C B A G G G#, stepwise; anon arpeggio with rests"},
+ "C":{"verdict":"different","reason":"C is E B A | G F# E | A F# E D# in 3/4; unrelated"}}}
+]

@@ -1,23 +1,38 @@
 """Blind re-read packets for confirmed identifications.
 
-Every verdict so far was made with the attributed copy in view. Each packet item gives a
-reviewer one anonymous opening and four lettered candidates with no composer, title or RISM
-number. For a test item one candidate is the copy the verdict matched and the others are
-decoys: a candidate that failed for this anonymous copy where one exists, plus openings in
-the same metre that do not agree. A control item comes from a copy whose leads were all
-rejected, so the expected answer there is that nothing matches.
+Every verdict was made with the attributed copy in view. A packet item gives a reviewer one
+anonymous opening and four lettered candidates, with no composer, title or RISM number, and an
+item ID that says nothing about its kind. Decoys are chosen to be hard:
 
-  python tools/blind.py build <outdir> [--batches N]   write batch_NN.json + key.json
-  python tools/blind.py movements <outdir> <pairs.json> blind items for movements the automatic
-                                                       comparison did not count, against the same-numbered
-                                                       incipit of the attributed copy (expected answer unknown)
-  python tools/blind.py score <outdir>                 compare answers_NN.json to key.json
+  1. rivals: other RISM incipits that RISM's own incipit search returns for the anonymous
+     opening (three and five bars, same key and metre), i.e. other music that starts the same
+     way, other composers first;
+  2. candidates that failed for this anonymous copy (rejected leads);
+  3. openings from the pool of compared incipits with the highest pitch agreement.
+
+Where the matched incipit's metre differs from the anonymous one, at least one decoy shares the
+matched incipit's metre, so metre does not single it out.
+
+Item kinds (in key.json only):
+  test      a counted match of a confirmed lead not noted in RISM; expected: the matched copy
+  movement  an encoded incipit of such a lead that did not count, against the best-agreeing incipit
+            of the composer's copies; expected: unknown (the review decides)
+  control   a copy whose leads were all rejected, against its failed candidate; expected: none
+
+  movement-search  (separate packet) an uncounted incipit against the four most similar incipits of
+            the composer's copies, ranked with and without key signatures, the same-numbered incipit of
+            the matched copy always included; no decoys, expected: unknown
+
+  python tools/blind.py build <outdir> [--batches N]
+  python tools/blind.py movements <outdir> [--batches N]
+  python tools/blind.py score <outdir>
 """
+import functools
 import json
 import os
 import random
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -29,9 +44,24 @@ ROOT = Path(__file__).resolve().parent.parent
 GENRES = ["symphonies", "concertos", "operas", "overtures"]
 
 
+@functools.lru_cache(maxsize=None)
+def _incipits(source_id):
+    return tuple(rism.incipits(rism.source(source_id)))
+
+
+@functools.lru_cache(maxsize=None)
+def _creator(source_id):
+    return rism.creator(rism.source(source_id))
+
+
+@functools.lru_cache(maxsize=None)
+def _pitches(data, keysig):
+    return tuple(pae.pitches(data, keysig))
+
+
 def incipit(source_id, label):
     """The incipit with this label (or, failing that, this number, e.g. '1.1.1') in a source."""
-    incs = rism.incipits(rism.source(source_id))
+    incs = _incipits(source_id)
     num = label.split(" ")[0]
     for i in [i for i in incs if i["inc"] == label] + [i for i in incs if i["inc"].split(" ")[0] == num]:
         return {**i, "_src": source_id}
@@ -48,120 +78,242 @@ def show(i):
 
 
 def agree(a, b):
-    return pae.anchored(pae.pitches(a["data"], a["keysig"]), pae.pitches(b["data"], b["keysig"]))[0]
+    return pae.anchored(list(_pitches(a["data"], a["keysig"])), list(_pitches(b["data"], b["keysig"])))[0]
 
 
-def build(outdir, batches=10, seed=20261129, pairs=None):
-    rnd = random.Random(seed)
-    rows = json.load(open(ROOT / "data" / "attributions.json"))
-    leads = {g: json.load(open(ROOT / "runs" / g / "leads.json")) for g in GENRES}
-    by_anon = defaultdict(list)
-    pool = {}  # (source, inc label) -> (genre, incipit)
-    for g, L in leads.items():
-        for e in L:
-            by_anon[e["anon"]].append(e)
-            for m in e["incipits"]:
-                if m.get("source") and m.get("source_inc"):
-                    pool.setdefault((m["source"], m["source_inc"]), g)
-    verdicts = {(r["id"], l["composer"]): (r, l) for r in rows for l in r["leads"]}
-
-    def decoys(anon_inc, exclude, genre, n, hard=()):
-        out = []
-        for src, lab in hard:
-            if src in exclude or len(out) >= n:
+def rivals(anon_id, a, exclude):
+    """Incipits RISM's incipit search returns for the first three and five bars of `a`."""
+    bars = [m for m in a["data"].split("/") if m.strip()]
+    seen, out = set(), []
+    for n in (3, 5):
+        if len(bars) < n and n == 5:
+            continue
+        try:
+            r = rism.search_incipit("/".join(bars[:n]), a["keysig"], a["timesig"])
+        except Exception:  # noqa: BLE001  (a failed search leaves the other decoy sources)
+            continue
+        for item in r.get("items", []):
+            src, _, num = item["id"].partition("/incipits/")
+            sid = rism.rid(src)
+            if sid == anon_id or sid in exclude or (sid, num) in seen:
                 continue
-            i = incipit(src, lab)
-            if i and agree(anon_inc, i) < 8:
+            seen.add((sid, num))
+            i = incipit(sid, num)
+            if i:
+                i["_creator"] = _creator(sid)
                 out.append(i)
-                exclude.add(src)
-        keys = list(pool)
-        rnd.shuffle(keys)
-        keys.sort(key=lambda k: pool[k] != genre)  # same genre first, otherwise random
-        for same_metre in (True, False):  # an unusual metre may have too few decoys of its own
-            for src, lab in keys:
-                if len(out) >= n:
-                    break
-                if src in exclude:
+    return out
+
+
+class Builder:
+    def __init__(self, seed):
+        self.rnd = random.Random(seed)
+        self.rows = json.load(open(ROOT / "data" / "attributions.json"))
+        self.leads = {}
+        self.by_anon = defaultdict(list)
+        self.pool = []
+        seen = set()
+        for g in GENRES:
+            for e in json.load(open(ROOT / "runs" / g / "leads.json")):
+                self.leads[(e["anon"], e["composer"])] = e
+                self.by_anon[e["anon"]].append(e)
+                for m in e["incipits"]:
+                    if m.get("source") and m.get("source_inc") and (m["source"], m["source_inc"]) not in seen:
+                        seen.add((m["source"], m["source_inc"]))
+                        self.pool.append((m["source"], m["source_inc"]))
+        self.verdict = {(r["id"], l["composer"]): l["verdict"] for r in self.rows for l in r["leads"]}
+        self.items, self.key = [], {}
+
+    def decoys(self, anon_id, a, true, exclude, composer):
+        """Up to three hard decoys; see the module docstring."""
+        cands = []
+        for i in rivals(anon_id, a, exclude):
+            other = i["_creator"] not in ("Anonymus", "") and i["_creator"].split(" (")[0] != composer.split(" (")[0]
+            cands.append((0 if other else 1, -agree(a, i), "rival", i))
+        for e in self.by_anon[anon_id]:
+            if self.verdict.get((anon_id, e["composer"])) != "rejected":
+                continue
+            for m in e["incipits"]:
+                if m.get("source_inc") and m["source"] not in exclude:
+                    i = incipit(m["source"], m["source_inc"])
+                    if i:
+                        cands.append((2, -agree(a, i), "rejected", i))
+        cands.sort(key=lambda c: (c[0], c[1]))
+        out, used = [], set(exclude)
+        for _, _, kind, i in cands:
+            if len(out) == 3:
+                break
+            if i["_src"] not in used:
+                out.append((kind, i))
+                used.add(i["_src"])
+        if len(out) < 3:
+            scored = []
+            for src, lab in self.pool:
+                if src in used:
                     continue
                 i = incipit(src, lab)
-                if not i or (same_metre and i["timesig"] != anon_inc["timesig"]) or agree(anon_inc, i) >= 5:
+                if i and i["timesig"] in {a["timesig"], (true or a)["timesig"]}:
+                    scored.append((-agree(a, i), src, i))
+            scored.sort(key=lambda x: (x[0], x[1]))
+            for _, src, i in scored:
+                if len(out) == 3:
+                    break
+                if src not in used:
+                    out.append(("pool", i))
+                    used.add(src)
+        # The matched incipit must not be the only one in its metre when that differs from the anonymous one.
+        if true and true["timesig"] != a["timesig"] and not any(i["timesig"] == true["timesig"] for _, i in out):
+            for src, lab in self.pool:
+                if src in used:
                     continue
-                out.append(i)
-                exclude.add(src)
+                i = incipit(src, lab)
+                if i and i["timesig"] == true["timesig"]:
+                    out[-1] = ("pool-metre", i)
+                    break
         return out
 
+    def add(self, kind, anon_id, a, true, exclude, composer, meta):
+        ds = self.decoys(anon_id, a, true, exclude, composer)
+        cands = ([("true", true)] if true else []) + ds
+        order = list(range(len(cands)))
+        self.rnd.shuffle(order)
+        letters = "ABCD"
+        iid = "".join(self.rnd.choice("BCDFGHJKLMNPQRSTVWXZ") for _ in range(5))
+        while iid in self.key:
+            iid = "".join(self.rnd.choice("BCDFGHJKLMNPQRSTVWXZ") for _ in range(5))
+        self.items.append({"item": iid, "anonymous": show(a),
+                           "candidates": {letters[k]: show(cands[j][1]) for k, j in enumerate(order)}})
+        expected = letters[order.index(0)] if true else None
+        if len(self.key) % 25 == 0:
+            print(len(self.key), "items", flush=True)
+        self.key[iid] = {"kind": kind, "anon_id": anon_id, "composer": composer, "expected": expected, **meta,
+                         "candidates": {letters[k]: {"role": cands[j][0], "source": cands[j][1]["_src"],
+                                                     "incipit": cands[j][1]["inc"], "agree": agree(a, cands[j][1])}
+                                        for k, j in enumerate(order)}}
+
+    def run(self):
+        for r in self.rows:
+            for l in r["leads"]:
+                if l["verdict"] != "confirmed" or l["prior"] != "new":
+                    continue
+                e = self.leads[(r["id"], l["composer"])]
+                exclude = {r["id"]} | set(e["sources"])
+                for p in l["incipits"]:
+                    exclude |= {w["source"] for w in p.get("witnesses", [])}
+                for p in l["incipits"]:
+                    a = incipit(r["id"], p["incipit"])
+                    if not a:
+                        continue
+                    if p.get("counts") and p.get("match"):
+                        true = incipit(p["match"]["source"], p["match"]["incipit"])
+                        self.add("test", r["id"], a, true, exclude, l["composer"],
+                                 {"anon_incipit": p["incipit"], "match_source": p["match"]["source"],
+                                  "match_incipit": p["match"]["incipit"]})
+                    else:
+                        best = None
+                        for cid in e["sources"]:
+                            for ci in _incipits(cid):
+                                n = agree(a, ci)
+                                if best is None or n > best[0]:
+                                    best = (n, cid, ci)
+                        if best and best[0] >= 3:
+                            true = {**best[2], "_src": best[1]}
+                            self.add("movement", r["id"], a, true, exclude, l["composer"],
+                                     {"anon_incipit": p["incipit"], "match_source": best[1], "match_incipit": best[2]["inc"]})
+        rejected_only = [r for r in self.rows if r["leads"] and all(l["verdict"] == "rejected" for l in r["leads"])]
+        self.rnd.shuffle(rejected_only)
+        n = 0
+        for r in rejected_only:
+            if n == 30:
+                break
+            cand = [(m["source"], m["source_inc"], m["inc"]) for e in self.by_anon[r["id"]] for m in e["incipits"] if m.get("source_inc")]
+            if not cand:
+                continue
+            src, lab, anon_lab = cand[0]
+            a, near = incipit(r["id"], anon_lab), incipit(src, lab)
+            if not a or not near:
+                continue
+            ds = self.decoys(r["id"], a, None, {r["id"], src}, r["leads"][0]["composer"])
+            cands = [("near-miss", near)] + ds
+            self.rnd.shuffle(cands)
+            iid = "".join(self.rnd.choice("BCDFGHJKLMNPQRSTVWXZ") for _ in range(5))
+            self.items.append({"item": iid, "anonymous": show(a),
+                               "candidates": {"ABCD"[k]: show(c[1]) for k, c in enumerate(cands)}})
+            self.key[iid] = {"kind": "control", "anon_id": r["id"], "composer": "", "expected": None, "anon_incipit": anon_lab,
+                             "candidates": {"ABCD"[k]: {"role": c[0], "source": c[1]["_src"], "incipit": c[1]["inc"],
+                                                        "agree": agree(a, c[1])} for k, c in enumerate(cands)}}
+            n += 1
+        self.rnd.shuffle(self.items)
+
+
+def loose_agree(a, b):
+    """Agreement with key signatures applied, or ignored (a copy may be encoded without one)."""
+    plain = pae.anchored(list(_pitches(a["data"], "")), list(_pitches(b["data"], "")))[0]
+    return max(agree(a, b), plain)
+
+
+def movements(outdir, batches=3, seed=20261201):
+    rnd = random.Random(seed)
+    b = Builder(seed)
     items, key = [], {}
-    if pairs is not None:
-        for anon_id, composer, anon_lab, comp, comp_lab in pairs:
-            anon_inc, cand = incipit(anon_id, anon_lab), incipit(comp, comp_lab)
-            if not anon_inc or not cand:
-                continue
-            genre = next(r["genre"] for r in rows if r["id"] == anon_id)
-            cands = [cand] + decoys(anon_inc, {anon_id, comp}, genre, 3)
-            order = list(range(len(cands)))
-            rnd.shuffle(order)
-            iid = f"M{len(items) + 1:03d}"
-            items.append({"item": iid, "anonymous": show(anon_inc),
-                          "candidates": {"ABCD"[k]: show(cands[j]) for k, j in enumerate(order)}})
-            key[iid] = {"kind": "movement", "anon_id": anon_id, "composer": composer, "genre": genre,
-                        "anon_incipit": anon_lab, "true": "ABCD"[order.index(0)], "match_source": comp, "match_incipit": comp_lab}
-        rows = []
-    for r in rows:
+    for r in b.rows:
         for l in r["leads"]:
-            if (l["verdict"], l["attribution"], l["prior"]) != ("confirmed", "secure", "new"):
+            if l["verdict"] != "confirmed" or l["prior"] != "new":
                 continue
-            witnesses = {w["source"] for i in l["incipits"] for w in i.get("witnesses", [])}
-            for inc in l["incipits"]:
-                if not inc.get("counts") or not inc.get("match"):
+            e = b.leads[(r["id"], l["composer"])]
+            matched = next((p["match"]["source"] for p in l["incipits"] if p.get("counts") and p.get("match")), None)
+            for p in l["incipits"]:
+                if p.get("counts"):
                     continue
-                anon_inc = incipit(r["id"], inc["incipit"])
-                true = incipit(inc["match"]["source"], inc["match"]["incipit"])
-                if not anon_inc or not true:
+                a = incipit(r["id"], p["incipit"])
+                if not a:
                     continue
-                hard = [(m["source"], m["source_inc"]) for e in by_anon[r["id"]] if verdicts.get((r["id"], e["composer"]), (0, {}))[1].get("verdict") == "rejected"
-                        for m in e["incipits"] if m.get("source_inc") and m["inc"] == inc["incipit"].split(" ")[0]]
-                exclude = {r["id"], inc["match"]["source"]} | witnesses
-                cands = [true] + decoys(anon_inc, exclude, r["genre"], 3, hard)
-                order = list(range(len(cands)))
-                rnd.shuffle(order)
-                iid = f"T{len(items) + 1:03d}"
-                items.append({"item": iid, "anonymous": show(anon_inc),
-                              "candidates": {"ABCD"[k]: show(cands[j]) for k, j in enumerate(order)}})
-                key[iid] = {"kind": "test", "anon_id": r["id"], "composer": l["composer"], "genre": r["genre"],
-                            "anon_incipit": inc["incipit"], "true": "ABCD"[order.index(0)],
-                            "sources": {"ABCD"[k]: (cands[j].get("_src") or "") for k, j in enumerate(order)},
-                            "match_source": inc["match"]["source"], "match_incipit": inc["match"]["incipit"]}
-    # Controls: anonymous copies whose every lead was rejected.
-    rejected_only = [] if pairs is not None else [r for r in rows if r["leads"] and all(l["verdict"] == "rejected" for l in r["leads"])]
-    rnd.shuffle(rejected_only)
-    for r in rejected_only[:30]:
-        es = by_anon[r["id"]]
-        cand = [(m["source"], m["source_inc"], m["inc"]) for e in es for m in e["incipits"] if m.get("source_inc")]
-        if not cand:
-            continue
-        src, lab, anon_lab = cand[0]
-        anon_inc, near = incipit(r["id"], anon_lab), incipit(src, lab)
-        if not anon_inc or not near:
-            continue
-        cands = [near] + decoys(anon_inc, {r["id"], src}, r["genre"], 3)
-        rnd.shuffle(cands)
-        iid = f"T{len(items) + 1:03d}"
-        items.append({"item": iid, "anonymous": show(anon_inc),
-                      "candidates": {"ABCD"[k]: show(c) for k, c in enumerate(cands)}})
-        key[iid] = {"kind": "control", "anon_id": r["id"], "genre": r["genre"], "anon_incipit": anon_lab,
-                    "true": None, "near_miss_source": src, "near_miss_incipit": lab}
+                scored = sorted(((loose_agree(a, ci), cid, ci) for cid in e["sources"] for ci in _incipits(cid)),
+                                key=lambda x: (-x[0], x[1], x[2]["inc"]))
+                picks, seen = [], set()
+                same_no = [(0, matched, ci) for ci in (_incipits(matched) if matched else ())
+                           if ci["inc"].split(" ")[0] == p["incipit"].split(" ")[0]]
+                for n, cid, ci in same_no[:1] + scored:
+                    if (cid, ci["inc"]) in seen or len(picks) == 4:
+                        continue
+                    seen.add((cid, ci["inc"]))
+                    picks.append({**ci, "_src": cid})
+                if not picks:
+                    continue
+                rnd.shuffle(picks)
+                iid = "".join(rnd.choice("BCDFGHJKLMNPQRSTVWXZ") for _ in range(5))
+                items.append({"item": iid, "anonymous": show(a), "candidates": {"ABCD"[k]: show(c) for k, c in enumerate(picks)}})
+                key[iid] = {"kind": "movement-search", "anon_id": r["id"], "composer": l["composer"], "expected": None,
+                            "anon_incipit": p["incipit"],
+                            "candidates": {"ABCD"[k]: {"role": "composer-copy", "source": c["_src"], "incipit": c["inc"],
+                                                       "agree": loose_agree(a, c)} for k, c in enumerate(picks)}}
     rnd.shuffle(items)
     os.makedirs(outdir, exist_ok=True)
     size = -(-len(items) // batches)
-    for b in range(batches):
-        chunk = items[b * size:(b + 1) * size]
+    for k in range(batches):
+        chunk = items[k * size:(k + 1) * size]
         if chunk:
-            json.dump(chunk, open(os.path.join(outdir, f"batch_{b + 1:02d}.json"), "w"), ensure_ascii=False, indent=1)
+            json.dump(chunk, open(os.path.join(outdir, f"batch_{k + 1:02d}.json"), "w"), ensure_ascii=False, indent=1)
     json.dump(key, open(os.path.join(outdir, "key.json"), "w"), ensure_ascii=False, indent=1)
-    kinds = defaultdict(int)
-    for v in key.values():
-        kinds[v["kind"]] += 1
-    print(len(items), "items", dict(kinds), "in", batches, "batches")
+    print(len(items), "movement-search items")
+
+
+def build(outdir, batches=12, seed=20261130):
+    b = Builder(seed)
+    b.run()
+    os.makedirs(outdir, exist_ok=True)
+    size = -(-len(b.items) // batches)
+    for k in range(batches):
+        chunk = b.items[k * size:(k + 1) * size]
+        if chunk:
+            json.dump(chunk, open(os.path.join(outdir, f"batch_{k + 1:02d}.json"), "w"), ensure_ascii=False, indent=1)
+    json.dump(b.key, open(os.path.join(outdir, "key.json"), "w"), ensure_ascii=False, indent=1)
+    kinds = Counter(v["kind"] for v in b.key.values())
+    hard = sum(1 for v in b.key.values() if v["kind"] == "test" and v["expected"]
+               and max(c["agree"] for l, c in v["candidates"].items() if l != v["expected"]) >= v["candidates"][v["expected"]]["agree"])
+    rival = sum(1 for v in b.key.values() if v["kind"] == "test" and any(c["role"] == "rival" for c in v["candidates"].values()))
+    print(len(b.items), "items", dict(kinds), "| tests with a RISM-search rival:", rival,
+          "| tests where a decoy agrees on as many pitches as the match:", hard)
 
 
 def score(outdir):
@@ -176,29 +328,31 @@ def score(outdir):
         if not a:
             report.append({"item": iid, **k, "outcome": "missing"})
             continue
-        same = sorted(c for c, v in a["candidates"].items() if v["verdict"] == "same")
-        unsure = sorted(c for c, v in a["candidates"].items() if v["verdict"] == "unsure")
-        if k["kind"] in ("test", "movement"):
-            outcome = ("agree" if same == [k["true"]] else
-                       "agree+extra" if k["true"] in same else
-                       "unsure" if k["true"] in unsure else "disagree")
+        v = {c: x["verdict"] for c, x in a["candidates"].items()}
+        same = sorted(c for c, x in v.items() if x == "same")
+        unsure = sorted(c for c, x in v.items() if x == "unsure")
+        exp = k["expected"]
+        if k["kind"] == "control":
+            outcome = "same-found" if same else "unsure" if unsure else "none"
+        elif k["kind"] == "movement-search":
+            outcome = "same-found" if same else "unsure" if unsure else "none"
+        elif exp in same:
+            outcome = "same" if same == [exp] else "same+decoy"
+        elif exp in unsure:
+            outcome = "unsure"
         else:
-            outcome = "agree" if not same else "false-positive"
+            outcome = "different"
         report.append({"item": iid, **k, "outcome": outcome, "same": same, "unsure": unsure,
-                       "reason": a["candidates"].get(k["true"] or "", {}).get("reason", "") if k["true"] else
-                       "; ".join(f"{c}: {v['reason']}" for c, v in a["candidates"].items() if v["verdict"] == "same")})
+                       "reasons": {c: x.get("reason", "") for c, x in a["candidates"].items()},
+                       "notes_agreeing": {c: x.get("notes_agreeing") for c, x in a["candidates"].items() if x["verdict"] == "same"}})
     json.dump(report, open(os.path.join(outdir, "scored.json"), "w"), ensure_ascii=False, indent=1)
-    tally = defaultdict(int)
-    for x in report:
-        tally[(x["kind"], x["outcome"])] += 1
-    print(dict(tally))
+    print(dict(Counter((x["kind"], x["outcome"]) for x in report)))
 
 
 if __name__ == "__main__":
     if sys.argv[1] == "build":
-        n = int(sys.argv[sys.argv.index("--batches") + 1]) if "--batches" in sys.argv else 10
-        build(sys.argv[2], n)
+        build(sys.argv[2], int(sys.argv[sys.argv.index("--batches") + 1]) if "--batches" in sys.argv else 12)
     elif sys.argv[1] == "movements":
-        build(sys.argv[2], 2, pairs=json.load(open(sys.argv[3])))
+        movements(sys.argv[2], int(sys.argv[sys.argv.index("--batches") + 1]) if "--batches" in sys.argv else 3)
     else:
         score(sys.argv[2])

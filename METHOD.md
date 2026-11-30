@@ -47,16 +47,19 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
 3. **Review** (`tools/review.py <slug>` prints each lead's incipits side by side with its flags;
    `tools/verdict.py` records verdicts in `data/verdicts.csv`, checking the vocabulary). Every candidate is judged incipit by incipit: same notes
    in the same order beyond the opening figure, compatible rhythm, and a plausible relationship.
-4. **Blind re-read** (`tools/blind.py build <dir>`, then `score <dir>`). Every confirmed,
-   unqualified match not noted in RISM is re-read by a reviewer who sees no composer, title or
-   RISM number: one anonymous incipit and four lettered candidates (the matched copy, a
-   candidate that failed for that copy where one exists, and decoys in the same metre), with the
-   notes decoded bar by bar, rhythm included, by Verovio (`tools/notation.py`). Control items
-   from copies whose leads were all rejected, where nothing should match, check that the reviewer
-   does not simply pick something. `tools/blind.py movements` does the same for encoded movements
-   the automatic comparison did not count. Confirmed pairs go in `data/reviewed_incipits.csv`,
-   which overrides the automatic count in both directions; a test requires a blind confirmation
-   for every unqualified new match.
+4. **Blind re-read** (`tools/blind.py build <dir>`, then `score <dir>`). Every incipit of a
+   confirmed match not noted in RISM is re-read by a reviewer who sees no composer, title or
+   RISM number, under an item ID that does not reveal the item's kind. The reviewer gets one
+   anonymous incipit and four lettered candidates, with the notes decoded bar by bar, rhythm and
+   tuplets included, by Verovio (`tools/notation.py`). Decoys are chosen to be hard: other incipits
+   RISM's own incipit search returns for the same opening, candidates that failed for that copy,
+   then the most similar incipits in the compared pool. Where the matched incipit's metre differs
+   from the anonymous one, a decoy shares it. Counted matches are tested against the copy they
+   matched. Uncounted incipits are tested against the best-agreeing incipit of the composer's
+   copies, and the review decides whether they count. Controls from copies whose leads were all
+   rejected check that the reviewer does not simply pick something. Confirmed pairs go in
+   `data/reviewed_incipits.csv`, which sets the count in both directions; a test requires a
+   blind confirmation for every unqualified new match.
 5. **Literature check.** Each attribution is checked against the composer's thematic catalogue
    and other literature reachable through Google Books, Internet Archive full text and library
    catalogues. A conflicting attribution that the literature leaves open makes the attribution

@@ -1,0 +1,134 @@
+[
+{"item": "GHQCJ", "candidates": {
+  "A": {"verdict": "different", "reason": "vocal line after rests C5 Eb5 Eb5 C5 D5 D5 G4; nothing like the G A B upbeat into C4 C4 C4 then high note"},
+  "B": {"verdict": "different", "reason": "G | C D E F D ... G C B C D C B; stepwise eighths, no triplet upbeat and repeated C4s"},
+  "C": {"verdict": "unsure", "reason": "same rhythm and same G A B | C C. C figure twice, but the peak notes are swapped: anonymous C5 then E5, candidate E5 then C6; everything else is a generic fanfare figure, so the two distinguishing notes disagree"},
+  "D": {"verdict": "same", "notes_agreeing": 16, "reason": "G A B | C4 C4. C4 | C5 h. | G A B | C4 C4. C4 | E5 h. identical pitches and rhythm (upbeat in 16ths vs triplet 32nds is a copying difference), then continues G A B C"}
+}},
+{"item": "ZLBQX", "candidates": {
+  "A": {"verdict": "different", "reason": "mensural Kyrie E G A G B B C ...; unrelated"},
+  "B": {"verdict": "same", "notes_agreeing": 16, "reason": "Bb q. C D Eb D | G F Eb | C q. Eb D Bb F D | C q. Eb identical, then repeats the bar"},
+  "C": {"verdict": "different", "reason": "G F# G A B C B A | B D E F# G B; different contour and key"},
+  "D": {"verdict": "different", "reason": "A C D E E F E F E D C D in minims; unrelated"}
+}},
+{"item": "KRPTP", "candidates": {
+  "A": {"verdict": "different", "reason": "B A | G. G F# G E D | C# D E D A C B A in G major; anonymous is A. C B E | E D C B..."},
+  "B": {"verdict": "different", "reason": "entry E5 D5 C5 B4 A4 rest E D C E D. C | C B; anonymous enters A4. C5 B4 E4 then rest E5 D5 C5 B4 B C D G# B A B; rhythm and contour differ, different text"},
+  "C": {"verdict": "different", "reason": "F# rest F# E rest D | C# C# D D E F# F# F#; repeated-note accompaniment figure"},
+  "D": {"verdict": "different", "reason": "D rest D C# D A D F# broken-chord figure; unrelated"}
+}},
+{"item": "VQDZW", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 13, "reason": "E | C# D E D E F# E A | B G# A A5 identical for its whole length"},
+  "B": {"verdict": "same", "notes_agreeing": 17, "reason": "E | C# D E D E F# E A | B G# A A5 | B G# A A5 identical for four bars"},
+  "C": {"verdict": "different", "reason": "G5 A5 | B5 rest B5 | A D B A G; different contour and rhythm"},
+  "D": {"verdict": "different", "reason": "Bb C D Bb C D Eb C sixteenth scale run; unrelated"}
+}},
+{"item": "FQGCP", "candidates": {
+  "A": {"verdict": "different", "reason": "A | E. F# E D C# E rest A | G# B A C# ...; different figure and key"},
+  "B": {"verdict": "different", "reason": "G G | C h B C B C | G h G F D F; no repeated-note eighth/sixteenth figure"},
+  "C": {"verdict": "same", "notes_agreeing": 18, "reason": "G GG G G G Bb A F# | Bb BbBb Bb Bb Bb D C A identical pitches and rhythm"},
+  "D": {"verdict": "different", "reason": "after rests E G | E D C D B | C B A G in quarters; unrelated"}
+}},
+{"item": "RHZMW", "candidates": {
+  "A": {"verdict": "different", "reason": "3/4 horn G rest G | G rest G | Eb. F G C | Bb rest F; some shared pitches (Eb F G C Bb F) but metre, rhythm and the opening repeated Gs disagree with Eb h F h | G h rest C Bb | F F F F"},
+  "B": {"verdict": "different", "reason": "Eb q. F G F Eb D C | C h B q; scalar descent, unrelated"},
+  "C": {"verdict": "different", "reason": "A w A w Bb w in F/D minor; unrelated"},
+  "D": {"verdict": "different", "reason": "vocal C5 Eb5 Eb5 C5 D5 D5 G4; unrelated"}
+}},
+{"item": "ZBBWN", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 35, "reason": "Ab4 q. with 64th run to Ab5 Ab5 | Ab G Gb G G | Eb4 q. run to Eb5 D C C Bb Ab G | G F E F identical throughout"},
+  "B": {"verdict": "different", "reason": "D4 h with run D E F# G A B C# | D A D A F#; D major, different shape"},
+  "C": {"verdict": "different", "reason": "C rest C D E F G rest G A B | C C B A G; unrelated"},
+  "D": {"verdict": "different", "reason": "two scale runs C-B, C-B then C6 repeated; generic scale"}
+}},
+{"item": "JCMNV", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 18, "reason": "D | (G) F# E F# G A rest (G) F# E F# G | A D B C# D D F# G identical (c/ vs c only), then repeats the figure"},
+  "B": {"verdict": "different", "reason": "A C# B C# D E A A F# | F# E; different opening and key"},
+  "C": {"verdict": "different", "reason": "A | D C# D. repeated four times | F# G F# E F# G A; different"},
+  "D": {"verdict": "different", "reason": "F# A G F# E D A | F# D E F# G A A; different"}
+}},
+{"item": "BPRFC", "candidates": {
+  "A": {"verdict": "different", "reason": "D6 h. A5 | A5 h G F# E D; unrelated"},
+  "B": {"verdict": "different", "reason": "F A rest C (G) F E F A F; unrelated"},
+  "C": {"verdict": "different", "reason": "Eb Bb. Ab G F. Eb Bb. A Bb; dotted figure in Eb, unrelated"},
+  "D": {"verdict": "same", "notes_agreeing": 17, "reason": "G G D C B A G | B D G F# G D C B A G identical, then continues B D G A B C D B G"}
+}},
+{"item": "HWKSD", "candidates": {
+  "A": {"verdict": "different", "reason": "6/8 G A G | F# G A B; unrelated"},
+  "B": {"verdict": "different", "reason": "G. A B C D | D C B A G D; unrelated"},
+  "C": {"verdict": "different", "reason": "sixteenth run Eb Bb C D Eb F G Ab Bb Ab G F G F Eb D contains the anonymous pitches Eb F G Ab Bb Ab G F G F Eb D, but in sixteenths against eighths and with a different start; a generic scale up-and-down"},
+  "D": {"verdict": "different", "reason": "same sixteenth scale figure as C repeated; generic scale, rhythm disagrees"}
+}},
+{"item": "KHTHK", "candidates": {
+  "A": {"verdict": "different", "reason": "(D) C. B | C h (D) C. B; unrelated"},
+  "B": {"verdict": "different", "reason": "D | G h. | B h D | G h A G; unrelated"},
+  "C": {"verdict": "same", "notes_agreeing": 12, "reason": "C q C B C B | C G C | E C E | G h identical an octave lower"},
+  "D": {"verdict": "different", "reason": "F. E F A F E D | C Bb h A; unrelated"}
+}},
+{"item": "DNPKD", "candidates": {
+  "A": {"verdict": "different", "reason": "after 35 bars rest G h. | A h B C D | C B A; unrelated"},
+  "B": {"verdict": "different", "reason": "C | F A C | C q D E F G | A h: same pitches F A C C D E F G A but rhythm differs (C q and running eighths to A h vs C h D E | F q. G A q); a generic arpeggio and scale"},
+  "C": {"verdict": "different", "reason": "D D F# A A B C# D E | F#; different rhythm and figure"},
+  "D": {"verdict": "different", "reason": "chorale D | D h F# h | A h. A | B C# D E; similar arpeggio-plus-scale contour transposed but duple metre and rhythm disagree"}
+}},
+{"item": "FSQXS", "candidates": {
+  "A": {"verdict": "different", "reason": "rest C D E F G | A (turn) G A Bb (turn) A Bb | D rest C; scalar upbeat and different continuation"},
+  "B": {"verdict": "different", "reason": "vocal Ab G F Eb | D D Eb D C D; unrelated"},
+  "C": {"verdict": "different", "reason": "C#. C# D C# B C# D. D E D C# D; different figure and key"},
+  "D": {"verdict": "unsure", "reason": "A q A e A e | A. (Bb A) G rest A | Bb h | Bb. (C Bb) A C F A: skeleton A A A | A G A | Bb | Bb A resembles A A Bb | A G A | Bb Bb C | Bb A but bar 1 and bar 3 differ and rhythm is ornamented; could be a varied copy"}
+}},
+{"item": "VGFRK", "candidates": {
+  "A": {"verdict": "different", "reason": "vocal C E F | Db C rest Ab F Eb; unrelated"},
+  "B": {"verdict": "same", "notes_agreeing": 9, "reason": "(D) D5 w | (A) A4 w | F h. E | D A rest C# identical for all four bars"},
+  "C": {"verdict": "different", "reason": "B. A G F# | G F# E; unrelated"},
+  "D": {"verdict": "different", "reason": "F h F h | F h E D | C h. F; unrelated"}
+}},
+{"item": "ZVNLX", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 15, "reason": "C h C C | E C E G | C rest C B A G. G G | C; identical except C q C q for C q. C e"},
+  "B": {"verdict": "different", "reason": "F | Bb A G F repeated sixteenths; unrelated"},
+  "C": {"verdict": "same", "notes_agreeing": 17, "reason": "C h C q. C e | E C E G | C rest C B A G. G G | C rest C identical"},
+  "D": {"verdict": "different", "reason": "C | E h C E | G h E C | A F D G; arpeggio in different rhythm, no repeated C opening"}
+}},
+{"item": "LTXTG", "candidates": {
+  "A": {"verdict": "different", "reason": "G F Eb D C Bb A G A Bb C D Eb F# G; unrelated"},
+  "B": {"verdict": "same", "notes_agreeing": 26, "reason": "F G F Eb | D F D Bb F | F Bb F D Bb | A Bb C Bb A G F Eb D C Bb A identical"},
+  "C": {"verdict": "different", "reason": "rest A Bb | A Bb C Bb A G F; unrelated"},
+  "D": {"verdict": "same", "notes_agreeing": 14, "reason": "F G F Eb | D F D Bb F | F Bb F D Bb identical for its whole length"}
+}},
+{"item": "ZLDPJ", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 22, "reason": "G. A | B D C B C D C C rest C D E | F# A G F# G A G G is A. B | C# E D C# D E D D rest D E F# | G# B A G# A B A A a tone lower; nearly the same text"},
+  "B": {"verdict": "different", "reason": "A w A w Bb w; unrelated"},
+  "C": {"verdict": "different", "reason": "C Eb Eb C D D G; unrelated"},
+  "D": {"verdict": "different", "reason": "Eb. D C Bb Bb Bb. D C Bb; unrelated"}
+}},
+{"item": "HFGZW", "candidates": {
+  "A": {"verdict": "different", "reason": "rest Bb. A Bb rest | rest D. C D; unrelated"},
+  "B": {"verdict": "same", "notes_agreeing": 13, "reason": "C (F) E D E F G. C E. G | C C C h identical"},
+  "C": {"verdict": "different", "reason": "A | D C# D. repeated; unrelated"},
+  "D": {"verdict": "different", "reason": "A C# B C# D E A A F#; unrelated"}
+}},
+{"item": "NWCDH", "candidates": {
+  "A": {"verdict": "different", "reason": "C6 q. Bb | A A G F | G C F. F; unrelated"},
+  "B": {"verdict": "different", "reason": "bass Bb Bb | Bb. Ab G F | Eb rest F G; unrelated"},
+  "C": {"verdict": "different", "reason": "D D rest D repeated-note eighths; unrelated"},
+  "D": {"verdict": "different", "reason": "G h B E | C# D h B; unrelated"}
+}},
+{"item": "DKFDT", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 11, "reason": "F | D Bb F D | Bb F D Bb | A C identical, then continues C Eb"},
+  "B": {"verdict": "different", "reason": "same broken-chord shape transposed (C | A F C A F C A F) but that is a generic arpeggio; it then goes F q. E G q in c/ against the anonymous eighths A C (E G in this key), rhythm disagrees"},
+  "C": {"verdict": "different", "reason": "identical to B: generic arpeggio then F q. E G q, rhythm disagrees"},
+  "D": {"verdict": "unsure", "reason": "C | A F C A | F C A F matches the anonymous arpeggio transposed in the same 2/4 eighths, then E E E E against the anonymous A C (= E G here): first note after the arpeggio agrees, second differs; anonymous too short to go past the generic arpeggio"}
+}},
+{"item": "TVWCP", "candidates": {
+  "A": {"verdict": "different", "reason": "F# D F# A D F# arpeggios; unrelated"},
+  "B": {"verdict": "different", "reason": "G | C C D E F G | E. D C G; unrelated"},
+  "C": {"verdict": "different", "reason": "F G F Eb | D F Bb F D Bb sixteenths; unrelated"},
+  "D": {"verdict": "different", "reason": "Bb Bb Bb h D Eb C D; unrelated"}
+}},
+{"item": "WHBBD", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 14, "reason": "D Eb | F F Eb Eb | D D C C | Bb C D Eb is G Ab | Bb Bb Ab Ab | G G F F | Eb F G Ab a fifth lower, same rhythm; nearly the same text"},
+  "B": {"verdict": "different", "reason": "3/4 F#. G | A rest A | G rest G | F# rest F#; descending pairs with rests, rhythm differs"},
+  "C": {"verdict": "same", "notes_agreeing": 14, "reason": "A Bb | C C Bb Bb | A A G G | F G A Bb | G is G Ab | Bb Bb Ab Ab | G G F F | Eb F G Ab | F a tone higher, note values halved proportionally (2/4 vs c/)"},
+  "D": {"verdict": "different", "reason": "3/4 D. Eb F F Eb Eb | D D C C Bb q | C. D Eb Eb D D: shares the falling repeated-note pairs but dotted pickups, triple grouping and a sequence restart instead of the rising Eb F G Ab line; rhythm disagrees"}
+}}
+]

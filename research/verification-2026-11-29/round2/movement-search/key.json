@@ -1,0 +1,1685 @@
+{
+ "KJHDD": {
+  "kind": "movement-search",
+  "anon_id": "1001356492",
+  "composer": "Abel, Carl Friedrich (1723-1787)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001111292",
+    "incipit": "1.1.1 Sinfonia I. Allegro",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001110376",
+    "incipit": "1.1.1 Allegro",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "1001110376",
+    "incipit": "1.2.1 Andante",
+    "agree": 10
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001111292",
+    "incipit": "1.2.1 Andante",
+    "agree": 12
+   }
+  }
+ },
+ "CSHZF": {
+  "kind": "movement-search",
+  "anon_id": "600236792",
+  "composer": "Alberti, Giuseppe Matteo (1685-1751)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Grave e spicco",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "212001450",
+    "incipit": "1.1.1 all:[egr]|o",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "212001450",
+    "incipit": "1.2.1 ad.[agi]|o",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "1001244317",
+    "incipit": "1.2.1 Adagio",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001244317",
+    "incipit": "1.1.1 Allegro",
+    "agree": 2
+   }
+  }
+ },
+ "ZWLQS": {
+  "kind": "movement-search",
+  "anon_id": "850002402",
+  "composer": "Asplmayr, Franz (1728-1786)",
+  "expected": null,
+  "anon_incipit": "1.1.2 Allegro con spirito",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "450012685",
+    "incipit": "1.1.1 Sinfonia. Allegro con spirito",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001383008",
+    "incipit": "1.2.1 [No:] 1 Andantino",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "1001383008",
+    "incipit": "1.1.1 Allegro Con Spiritoso",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "450009049",
+    "incipit": "1.1.1 Overture. Vivace con spirito",
+    "agree": 1
+   }
+  }
+ },
+ "VPWSB": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Marcia",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   }
+  }
+ },
+ "MHRCQ": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.4.1 Balletto Vanorale Andantino grazioso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 2
+   }
+  }
+ },
+ "HMTFG": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.5.1 Le Ninfe Scacciate Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   }
+  }
+ },
+ "NQHJV": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.6.1 Amoresi addormoita e sogna andante comodo",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 1
+   }
+  }
+ },
+ "LQRKW": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.7.1 Le Ninfe sono in cafenate al Carro Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 3
+   }
+  }
+ },
+ "WMSCK": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.8.1 Marcia Maestosa",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   }
+  }
+ },
+ "FZDVX": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.9.1 Andante Maestoso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 1
+   }
+  }
+ },
+ "NVJNF": {
+  "kind": "movement-search",
+  "anon_id": "455018503",
+  "composer": "Canthal, August Martin (1804-1881)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "455002540",
+    "incipit": "1.1.1 N|o. 23. Andante sostenuto assai",
+    "agree": 2
+   }
+  }
+ },
+ "NTXFS": {
+  "kind": "movement-search",
+  "anon_id": "455018503",
+  "composer": "Canthal, August Martin (1804-1881)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Tempo di marcia",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "455002540",
+    "incipit": "1.1.1 N|o. 23. Andante sostenuto assai",
+    "agree": 2
+   }
+  }
+ },
+ "LVXSJ": {
+  "kind": "movement-search",
+  "anon_id": "240007321",
+  "composer": "Conti, Francesco Bartolomeo (1681c-1732)",
+  "expected": null,
+  "anon_incipit": "1.2.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001284369",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001284367",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  }
+ },
+ "SKLFH": {
+  "kind": "movement-search",
+  "anon_id": "301002876",
+  "composer": "Dalayrac, Nicolas-Marie (1753-1809)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "990012077",
+    "incipit": "1.1.1 Ouverture. Larghetto",
+    "agree": 2
+   }
+  }
+ },
+ "FTBJR": {
+  "kind": "movement-search",
+  "anon_id": "1001220251",
+  "composer": "Desmarets, Henri (1661-1741)",
+  "expected": null,
+  "anon_incipit": "1.1.2 Ouverture",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "116794",
+    "incipit": "1.1.1 Ouverture. Lentement",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840011874",
+    "incipit": "1.3.1",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "840011874",
+    "incipit": "1.2.1",
+    "agree": 1
+   }
+  }
+ },
+ "NNTXT": {
+  "kind": "movement-search",
+  "anon_id": "240007366",
+  "composer": "Dieter, Christian Ludwig (1757-1822)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Adagio",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "250014266",
+    "incipit": "1.4.2",
+    "agree": 7
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "250014266",
+    "incipit": "1.4.1 Rondo.",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "250014266",
+    "incipit": "1.2.1 [Kopfsatz, Solo-Einsatz in Takt 40].",
+    "agree": 4
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "250014266",
+    "incipit": "1.1.1 [Kopfsatz, Tutti]. Allegro",
+    "agree": 2
+   }
+  }
+ },
+ "NGZHK": {
+  "kind": "movement-search",
+  "anon_id": "1001214064",
+  "composer": "Farinel, Jean Baptiste (1655-1725c)",
+  "expected": null,
+  "anon_incipit": "1.1.2 Ouverture",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "450028011",
+    "incipit": "1.1.1 3.e Suitte / Ouverture.",
+    "agree": 6
+   }
+  }
+ },
+ "DMDWT": {
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.2.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 4
+   }
+  }
+ },
+ "CSWWS": {
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.3.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  }
+ },
+ "CRJRK": {
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.4.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  }
+ },
+ "QPKVN": {
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.5.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 4
+   }
+  }
+ },
+ "PMDKP": {
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.6.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  }
+ },
+ "LBVMM": {
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.7.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 5
+   }
+  }
+ },
+ "QGLLT": {
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.8.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  }
+ },
+ "DJRFN": {
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.9.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 5
+   }
+  }
+ },
+ "LTVQX": {
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.11.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  }
+ },
+ "RSZWX": {
+  "kind": "movement-search",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "expected": null,
+  "anon_incipit": "1.12.1",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840023080",
+    "incipit": "1.1.1",
+    "agree": 4
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840023074",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  }
+ },
+ "ZGDBF": {
+  "kind": "movement-search",
+  "anon_id": "552010264",
+  "composer": "Gelinek, Josef, SJ (1758-1825)",
+  "expected": null,
+  "anon_incipit": "1.4.1 Var 3.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.2.1 Var: I",
+    "agree": 5
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.1.1 Thema. Andantino",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.2.1 V[ariation] 1.",
+    "agree": 5
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   }
+  }
+ },
+ "LWFVH": {
+  "kind": "movement-search",
+  "anon_id": "552010264",
+  "composer": "Gelinek, Josef, SJ (1758-1825)",
+  "expected": null,
+  "anon_incipit": "1.5.1 Var 4 Minore.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.2.1 V[ariation] 1.",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.2.1 Var: I",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.1.1 Thema. Andantino",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.1.1 Andante",
+    "agree": 4
+   }
+  }
+ },
+ "XQKPH": {
+  "kind": "movement-search",
+  "anon_id": "552010264",
+  "composer": "Gelinek, Josef, SJ (1758-1825)",
+  "expected": null,
+  "anon_incipit": "1.6.1 Var 5.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.2.1 Var: I",
+    "agree": 4
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.1.1 Thema. Andantino",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.2.1 V[ariation] 1.",
+    "agree": 4
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   }
+  }
+ },
+ "FWXNS": {
+  "kind": "movement-search",
+  "anon_id": "552010264",
+  "composer": "Gelinek, Josef, SJ (1758-1825)",
+  "expected": null,
+  "anon_incipit": "1.7.1 Var 6. Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.2.1 V[ariation] 1.",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "220039395",
+    "incipit": "1.2.1 Var: I",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "900008474",
+    "incipit": "1.1.1 Thema. Andantino",
+    "agree": 3
+   }
+  }
+ },
+ "TTVWJ": {
+  "kind": "movement-search",
+  "anon_id": "240007379",
+  "composer": "Graun",
+  "expected": null,
+  "anon_incipit": "1.1.1 Concerto. Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "240007380",
+    "incipit": "1.1.1 Allegro",
+    "agree": 5
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "240007380",
+    "incipit": "1.3.1 Allegro assai",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "240007380",
+    "incipit": "1.2.1 Affectuoso",
+    "agree": 1
+   }
+  }
+ },
+ "GNWPP": {
+  "kind": "movement-search",
+  "anon_id": "240007379",
+  "composer": "Graun",
+  "expected": null,
+  "anon_incipit": "1.2.1 Romance.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "240007380",
+    "incipit": "1.2.1 Affectuoso",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "240007380",
+    "incipit": "1.1.1 Allegro",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "240007380",
+    "incipit": "1.3.1 Allegro assai",
+    "agree": 1
+   }
+  }
+ },
+ "CPZHJ": {
+  "kind": "movement-search",
+  "anon_id": "301002142",
+  "composer": "Graun, Carl Heinrich (1704-1759)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001054467",
+    "incipit": "1.1.1 Sinfonia. Allegro",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "212002696",
+    "incipit": "1.2.1 Andante",
+    "agree": 5
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "107640",
+    "incipit": "1.3.2 Allegro",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "107640",
+    "incipit": "1.1.1 Sinfonia. Allegro",
+    "agree": 3
+   }
+  }
+ },
+ "GDJMM": {
+  "kind": "movement-search",
+  "anon_id": "301002142",
+  "composer": "Graun, Carl Heinrich (1704-1759)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Presto",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "107640",
+    "incipit": "1.1.1 Sinfonia. Allegro",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001054467",
+    "incipit": "1.1.1 Sinfonia. Allegro",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "107640",
+    "incipit": "1.2.1 Recitativo.",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001054467",
+    "incipit": "1.3.1 Allegro",
+    "agree": 1
+   }
+  }
+ },
+ "HZWXM": {
+  "kind": "movement-search",
+  "anon_id": "250004185",
+  "composer": "Gyrowetz, Adalbert (1763-1850)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.2.1 Andantino",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.4.1 Finale Allegretto",
+    "agree": 1
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.3.1 Minuetto Allegro assai",
+    "agree": 4
+   }
+  }
+ },
+ "MCZDD": {
+  "kind": "movement-search",
+  "anon_id": "250004185",
+  "composer": "Gyrowetz, Adalbert (1763-1850)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.2.1 Andantino",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.3.1 Minuetto Allegro assai",
+    "agree": 1
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.4.1 Finale Allegretto",
+    "agree": 4
+   }
+  }
+ },
+ "NGGPX": {
+  "kind": "movement-search",
+  "anon_id": "250004185",
+  "composer": "Gyrowetz, Adalbert (1763-1850)",
+  "expected": null,
+  "anon_incipit": "1.4.1 Finale. Allegretto",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.2.1 Andantino",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.3.1 Minuetto Allegro assai",
+    "agree": 1
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "990024171",
+    "incipit": "1.4.1 Finale Allegretto",
+    "agree": 2
+   }
+  }
+ },
+ "ZBLLH": {
+  "kind": "movement-search",
+  "anon_id": "600236796",
+  "composer": "Heinichen, Johann David (1683-1729)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Affettuoso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "455002332",
+    "incipit": "1.2.1 Affettuoso",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "450002599",
+    "incipit": "1.1.1 Allegro",
+    "agree": 1
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "455002332",
+    "incipit": "1.1.1 Allegro",
+    "agree": 1
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "455002332",
+    "incipit": "1.3.1 Presto",
+    "agree": 2
+   }
+  }
+ },
+ "ZGWJX": {
+  "kind": "movement-search",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "expected": null,
+  "anon_incipit": "1.2.1 No.13. Final.. Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.2.1 Nro 1 Duetto. Allegretto",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.1.1 Ouverture. Allegro",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.11.1 Nro 8 Coro.",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.16.1 Nro 13 Finale. Andante",
+    "agree": 11
+   }
+  }
+ },
+ "JKGWZ": {
+  "kind": "movement-search",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "expected": null,
+  "anon_incipit": "1.2.2 Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.16.2",
+    "agree": 16
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.17.1 Atto 3|t|i|o: / Nro 14. Aria. Allegro assai",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.2.2",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.21.2",
+    "agree": 5
+   }
+  }
+ },
+ "BTVQN": {
+  "kind": "movement-search",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "expected": null,
+  "anon_incipit": "1.7.2 Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.7.2",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.16.2",
+    "agree": 5
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.21.2",
+    "agree": 6
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "301006668",
+    "incipit": "1.17.1 Atto 3|t|i|o: / Nro 14. Aria. Allegro assai",
+    "agree": 4
+   }
+  }
+ },
+ "SSVZV": {
+  "kind": "movement-search",
+  "anon_id": "540001102",
+  "composer": "Krommer, Franz (1759-1831)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Adagio",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "551002432",
+    "incipit": "1.2.1 Adagio",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "551002432",
+    "incipit": "1.1.1 Moderato",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "600026045",
+    "incipit": "1.1.1 Moderato",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "551002432",
+    "incipit": "1.3.1 Rondo",
+    "agree": 2
+   }
+  }
+ },
+ "QSLGC": {
+  "kind": "movement-search",
+  "anon_id": "402007148",
+  "composer": "Lortzing, Albert (1801-1851)",
+  "expected": null,
+  "anon_incipit": "1.2.1 N|o 1.6. Lied mit Chor. Allegretto",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001317046",
+    "incipit": "1.2.2",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "453500928",
+    "incipit": "1.1.1 Nr.1 Introduction. Allegro affettuoso",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "280001951",
+    "incipit": "1.2.1 Allegro affabile",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001317046",
+    "incipit": "1.2.1 1. Akt No. 1. Introduction Allegro affabile",
+    "agree": 3
+   }
+  }
+ },
+ "HPHWV": {
+  "kind": "movement-search",
+  "anon_id": "402007148",
+  "composer": "Lortzing, Albert (1801-1851)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "453500928",
+    "incipit": "1.1.1 Nr.1 Introduction. Allegro affettuoso",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "280001951",
+    "incipit": "1.2.1 Allegro affabile",
+    "agree": 3
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "1001317046",
+    "incipit": "1.2.1 1. Akt No. 1. Introduction Allegro affabile",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001317046",
+    "incipit": "1.1.1 Ouverture Andante con moto",
+    "agree": 2
+   }
+  }
+ },
+ "RFQTH": {
+  "kind": "movement-search",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Introduction. Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 4
+   }
+  }
+ },
+ "JBPNM": {
+  "kind": "movement-search",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "expected": null,
+  "anon_incipit": "1.1.2",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 4
+   }
+  }
+ },
+ "ZSSVJ": {
+  "kind": "movement-search",
+  "anon_id": "201001727",
+  "composer": "Méhul, Etienne-Nicolas (1763-1817)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Allegro moderato",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "270001484",
+    "incipit": "1.6.1 Aria. Allegro moderato",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "301002828",
+    "incipit": "1.1.2 Allegro moderato",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "270001484",
+    "incipit": "1.5.2",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "301002827",
+    "incipit": "1.1.2 Allegro moderato",
+    "agree": 4
+   }
+  }
+ },
+ "GGTMX": {
+  "kind": "movement-search",
+  "anon_id": "570005119",
+  "composer": "Naumann, Johann Gottlieb (1741-1801)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001179385",
+    "incipit": "1.38.1 Aria Andante",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001179385",
+    "incipit": "1.1.1 Ouverture Allegro con spirito",
+    "agree": 1
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "230006006",
+    "incipit": "1.1.1 Allegro con spirito",
+    "agree": 8
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001179385",
+    "incipit": "1.1.2",
+    "agree": 16
+   }
+  }
+ },
+ "NFKZC": {
+  "kind": "movement-search",
+  "anon_id": "570005119",
+  "composer": "Naumann, Johann Gottlieb (1741-1801)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Minuetto.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001179385",
+    "incipit": "1.70.1 Coro. Scena 12 Allegro",
+    "agree": 4
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "270001204",
+    "incipit": "1.29.2",
+    "agree": 5
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "1001179385",
+    "incipit": "1.3.1 Allegro",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001179385",
+    "incipit": "1.28.2",
+    "agree": 5
+   }
+  }
+ },
+ "HBGLS": {
+  "kind": "movement-search",
+  "anon_id": "410006475",
+  "composer": "Paër, Ferdinando (1771-1839)",
+  "expected": null,
+  "anon_incipit": "1.1.2 Allegro.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "452521240",
+    "incipit": "1.1.1 Ouverture. Andante sostenuto",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "452521240",
+    "incipit": "1.2.1 N|o 1. Introduction. Allegro vivace",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "452521240",
+    "incipit": "1.2.2",
+    "agree": 1
+   }
+  }
+ },
+ "TGTHF": {
+  "kind": "movement-search",
+  "anon_id": "1001220449",
+  "composer": "Pichl, Václav (1741-1805)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001113755",
+    "incipit": "1.1.1 All[eg]ro assai.",
+    "agree": 7
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "455016140",
+    "incipit": "1.1.2",
+    "agree": 7
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "550248219",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 7
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "455016140",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 7
+   }
+  }
+ },
+ "PBRKG": {
+  "kind": "movement-search",
+  "anon_id": "1001220449",
+  "composer": "Pichl, Václav (1741-1805)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Menuetto",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001113755",
+    "incipit": "1.5.1 Finale. Presto.",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001113755",
+    "incipit": "1.3.1 Menuetto.",
+    "agree": 1
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "550248219",
+    "incipit": "1.4.1 Presto",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "550248220",
+    "incipit": "1.4.1 Finale. Presto",
+    "agree": 3
+   }
+  }
+ },
+ "QFZVP": {
+  "kind": "movement-search",
+  "anon_id": "840002835",
+  "composer": "Rameau, Jean-Philippe (1683-1764)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Gracieux",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840026887",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840017220",
+    "incipit": "1.2.1",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "840017220",
+    "incipit": "1.3.1",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "840017223",
+    "incipit": "1.1.1",
+    "agree": 2
+   }
+  }
+ },
+ "DCWDJ": {
+  "kind": "movement-search",
+  "anon_id": "840002835",
+  "composer": "Rameau, Jean-Philippe (1683-1764)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Vivement",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "840017220",
+    "incipit": "1.3.1",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "840017223",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "840026887",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "840017220",
+    "incipit": "1.2.1",
+    "agree": 2
+   }
+  }
+ },
+ "QNZXF": {
+  "kind": "movement-search",
+  "anon_id": "540001081",
+  "composer": "Senfft, Giuseppe (18.sc)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Vivace",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "540001035",
+    "incipit": "1.1.1 Allegro moderato",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "540001035",
+    "incipit": "1.3.1 Vivace",
+    "agree": 0
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "540001035",
+    "incipit": "1.1.2",
+    "agree": 1
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "540001035",
+    "incipit": "1.1.3",
+    "agree": 1
+   }
+  }
+ },
+ "KQCKW": {
+  "kind": "movement-search",
+  "anon_id": "469303700",
+  "composer": "Seyffarth, Johann Gabriel (1711-1796)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Allegro.",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "469295700",
+    "incipit": "1.1.1 Concerto. Allegro.",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "469295700",
+    "incipit": "1.3.1 Allegro.",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "469295700",
+    "incipit": "1.2.1 Adagio.",
+    "agree": 3
+   }
+  }
+ },
+ "XMLLW": {
+  "kind": "movement-search",
+  "anon_id": "280002277",
+  "composer": "Spohr, Louis (1784-1859)",
+  "expected": null,
+  "anon_incipit": "1.1.2 Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001244813",
+    "incipit": "1.1.1 Adagio",
+    "agree": 3
+   }
+  }
+ },
+ "XCDBL": {
+  "kind": "movement-search",
+  "anon_id": "400007392",
+  "composer": "Toeschi, Carl Joseph (1731-1788)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Andante grazioso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "140044",
+    "incipit": "1.1.1 Allegro",
+    "agree": 2
+   }
+  }
+ },
+ "KHSRQ": {
+  "kind": "movement-search",
+  "anon_id": "400007392",
+  "composer": "Toeschi, Carl Joseph (1731-1788)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Presto",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "140044",
+    "incipit": "1.1.1 Allegro",
+    "agree": 2
+   }
+  }
+ },
+ "GHBSC": {
+  "kind": "movement-search",
+  "anon_id": "1001150759",
+  "composer": "Weber, Carl Maria von (1786-1826)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001090507",
+    "incipit": "1.1.1 Adagio ma non troppo",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001010113",
+    "incipit": "1.1.1 Adagio ma non troppo",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "1001010113",
+    "incipit": "1.3.1 cl solo",
+    "agree": 7
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001010113",
+    "incipit": "1.2.1 Andante",
+    "agree": 2
+   }
+  }
+ },
+ "KDRQM": {
+  "kind": "movement-search",
+  "anon_id": "1001083393",
+  "composer": "Woelfl, Joseph (1773-1812)",
+  "expected": null,
+  "anon_incipit": "1.2.1 ROMANCE | ANDANTINO",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "991007004",
+    "incipit": "1.3.1 FINALE ALLEGRO MODERATO",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "991007003",
+    "incipit": "1.2.1 Romanza. Andantino.",
+    "agree": 4
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "991007003",
+    "incipit": "1.3.1 Finale. Allegro moderato.",
+    "agree": 3
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "991007004",
+    "incipit": "1.2.1 ROMANCE. ANDANTINO.",
+    "agree": 4
+   }
+  }
+ },
+ "KWQVQ": {
+  "kind": "movement-search",
+  "anon_id": "1001083393",
+  "composer": "Woelfl, Joseph (1773-1812)",
+  "expected": null,
+  "anon_incipit": "1.3.1 FINALE | ALLEGRO MODERATO",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "991007003",
+    "incipit": "1.2.1 Romanza. Andantino.",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "991007003",
+    "incipit": "1.1.1 Concerto Allegro moderato.",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "991007004",
+    "incipit": "1.1.1 CONCERTO ALLEGRO MODERATO.",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "1001088002",
+    "incipit": "1.1.1 Allegro Moderato",
+    "agree": 2
+   }
+  }
+ }
+}
