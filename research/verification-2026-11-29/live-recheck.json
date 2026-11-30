@@ -1596,31 +1596,6 @@
   }
  },
  {
-  "id": "240007711",
-  "genre": "operas",
-  "composer": "Hasse, Johann Adolf (1699-1783)",
-  "verdict": "confirmed",
-  "attribution": "uncertain",
-  "comparators": [
-   "452511831",
-   "455036554"
-  ],
-  "error": null,
-  "flags": [],
-  "live_creator": "Anonymus",
-  "anon_changed_fields": [
-   "incipits"
-  ],
-  "comparator_changed_fields": {
-   "452511831": [
-    "incipits"
-   ],
-   "455036554": [
-    "incipits"
-   ]
-  }
- },
- {
   "id": "550282790",
   "genre": "operas",
   "composer": "Hasse, Johann Adolf (1699-1783)",
@@ -1704,7 +1679,7 @@
   "genre": "operas",
   "composer": "Henneberg, Johann Baptist (1768-1822)",
   "verdict": "confirmed",
-  "attribution": "secure",
+  "attribution": "shared",
   "comparators": [
    "301006668"
   ],
@@ -2084,6 +2059,7 @@
    "270001484",
    "280000181",
    "300000839",
+   "301002827",
    "310000108",
    "400066061",
    "400090381"
@@ -2112,6 +2088,9 @@
     "incipits"
    ],
    "300000839": [
+    "incipits"
+   ],
+   "301002827": [
     "incipits"
    ],
    "310000108": [
@@ -2519,7 +2498,7 @@
   "genre": "symphonies",
   "composer": "Pokorný, Franz Xaver (1729-1794)",
   "verdict": "confirmed",
-  "attribution": "secure",
+  "attribution": "disputed",
   "comparators": [
    "450010621"
   ],
@@ -3053,7 +3032,7 @@
   "genre": "operas",
   "composer": "Scarlatti, Alessandro (1660-1725)",
   "verdict": "confirmed",
-  "attribution": "uncertain",
+  "attribution": "secure",
   "comparators": [
    "806154808",
    "840028796"
@@ -3500,7 +3479,7 @@
   "genre": "operas",
   "composer": "Vanhal, Johann Baptist (1739-1813)",
   "verdict": "confirmed",
-  "attribution": "secure",
+  "attribution": "disputed",
   "comparators": [
    "1001106012",
    "1001358183",
@@ -3975,7 +3954,7 @@
   "genre": "operas",
   "composer": "Diabelli, Anton (1781-1858)",
   "verdict": "probable",
-  "attribution": "secure",
+  "attribution": "uncertain",
   "comparators": [
    "570010205"
   ],
@@ -4365,6 +4344,31 @@
   ],
   "comparator_changed_fields": {
    "270000644": [
+    "incipits"
+   ]
+  }
+ },
+ {
+  "id": "240007711",
+  "genre": "operas",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "verdict": "probable",
+  "attribution": "uncertain",
+  "comparators": [
+   "452511831",
+   "455036554"
+  ],
+  "error": null,
+  "flags": [],
+  "live_creator": "Anonymus",
+  "anon_changed_fields": [
+   "incipits"
+  ],
+  "comparator_changed_fields": {
+   "452511831": [
+    "incipits"
+   ],
+   "455036554": [
     "incipits"
    ]
   }

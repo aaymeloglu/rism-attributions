@@ -14,16 +14,16 @@ The results, with each anonymous copy's movements rendered next to the attribute
 |---|---|---|---|---|
 | Anonymous sources with incipits searched | 878 | 899 | 1,771 | 329 |
 | Anonymous sources with a lead, reviewed | 119 | 97 | 174 | 45 |
-| Same music as an attributed copy | 66 | 40 | 83 | 24 |
-| of which new, with a single unqualified attribution | 49 | 26 | 22 | 17 |
-| of which new, but the composer is disputed, uncertain, shared, a bare surname, a modern copy or a compilation | 9 | 3 | 7 | 3 |
+| Same music as an attributed copy | 66 | 40 | 82 | 24 |
+| of which new, with a single unqualified attribution | 50 | 26 | 21 | 18 |
+| of which new, but the composer is disputed, uncertain, shared, a bare surname, a modern copy or a compilation | 8 | 3 | 7 | 2 |
 | of which the anonymous title already names the work (one known composer) | 0 | 0 | 33 | 1 |
 | of which already noted in RISM | 8 | 11 | 21 | 3 |
 | Probably the same music (transposed, arranged, partial, or part of a vocal work) | 17 | 14 | 25 | 6 |
 | Unresolved | 5 | 4 | 5 | 4 |
-| Rejected | 31 | 39 | 61 | 11 |
+| Rejected | 31 | 39 | 62 | 11 |
 
-A source with leads in more than one genre is counted once, under the genre searched first. 15 symphony, 9 concerto, 16 opera and 4 overture
+A source with leads in more than one genre is counted once, under the genre searched first. 15 symphony, 8 concerto, 15 opera and 3 overture
 matches agree in two or more movements or numbers; the others agree in one, sometimes
 in more than one part of it. Many
 anonymous "symphonies" turn out to be opera overtures (Galuppi, Sacchini, Mysliveček, Cimarosa,

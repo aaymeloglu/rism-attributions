@@ -82,8 +82,8 @@
        "data": "''C'AB/AG''C/'F''DC/qC2'B4A/2'G4A/"
       },
       "notes": 13,
-      "overlap": 0,
-      "from_start": 0,
+      "overlap": 2,
+      "from_start": 2,
       "counts": true,
       "review": {
        "outcome": "same",
@@ -91,19 +91,19 @@
        "note": ""
       },
       "match": {
-       "source": "1001111292",
+       "source": "1001110376",
        "incipit": "1.2.1 Andante",
-       "voice": "vl",
+       "voice": "vl 1",
        "text": "",
        "offset": [
         0,
         0
        ],
-       "first": true,
+       "first": false,
        "clef": "G-2",
        "keysig": "bB",
        "timesig": "3/4",
-       "data": "''4C'AB/AG''C/'F''DC/qC2'B4A/2G"
+       "data": "''4C'AB/AG''C/'F''DC/qC2'B"
       }
      },
      {
@@ -168,7 +168,6 @@
      "1001110376",
      "1001111292"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001110376",
@@ -426,7 +425,6 @@
      "190009385",
      "190009386"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001057046",
@@ -537,8 +535,8 @@
        "data": "8-6-{''bE8.E6E}2E/8-6-{bE8.E6D}2D/"
       },
       "notes": 2,
-      "overlap": 0,
-      "from_start": 0,
+      "overlap": 2,
+      "from_start": 2,
       "counts": true,
       "review": {
        "outcome": "same",
@@ -546,19 +544,19 @@
        "note": ""
       },
       "match": {
-       "source": "212001450",
-       "incipit": "1.2.1 ad.[agi]|o",
-       "voice": "vl obl",
+       "source": "1001244317",
+       "incipit": "1.2.1 Adagio",
+       "voice": "vl 1",
        "text": "",
        "offset": [
         0,
         0
        ],
-       "first": true,
+       "first": false,
        "clef": "G-2",
        "keysig": "n",
        "timesig": "c",
-       "data": "6-''b{E8.E6E}2E/8-6-{bE8.E6D}2D/8-6-{C8.C6'B}2B/"
+       "data": "6-''bE{8.E6E}2E/8-6-bE{8.E6D}2D/8-6-C{8.C6'bB}2B/"
       }
      },
      {
@@ -623,7 +621,6 @@
      "1001244317",
      "212001450"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001244317",
@@ -765,7 +762,6 @@
      "453011435",
      "650002015"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "150201388",
@@ -797,7 +793,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "new",
-    "note": "All four encoded bars of Agamemnon vengé agree, grace notes included; the comparator encodes nothing further. Most literature gives the ballet to Aspelmayr (MGG; Noverre's ballet lists), but Sonneck (1914) and a 2005 study name Joseph Starzer, perhaps confusing it with Starzer's own Agamemnon ballet of 1771.",
+    "note": "The opening agrees with Agamemnon vengé, grace notes included: four bars in the Regensburg copy (RISM 450009049), six in the Český Krumlov copy (RISM 1001383008), where the anonymous violin line is in places an octave lower. Most literature gives the ballet to Aspelmayr (MGG; Noverre's ballet lists), but Sonneck (1914) and a 2005 study name Joseph Starzer, perhaps confusing it with Starzer's own Agamemnon ballet of 1771.",
     "class": "good",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -880,7 +876,6 @@
      "450009049",
      "450012685"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001383008",
@@ -963,7 +958,6 @@
     "agreeing_copies": [
      "1001290294"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001290294",
@@ -1216,7 +1210,6 @@
      "225001606",
      "301009643"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001239711",
@@ -1434,7 +1427,6 @@
      "600055142",
      "850005023"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001075342",
@@ -1622,7 +1614,6 @@
      "603000040",
      "603000041"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "190009634",
@@ -1809,7 +1800,6 @@
     "agreeing_copies": [
      "990004179"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "990004179",
@@ -1914,7 +1904,6 @@
     "agreeing_copies": [
      "990004179"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "990004179",
@@ -2148,7 +2137,6 @@
      "550280026",
      "551002424"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "550280025",
@@ -2231,7 +2219,6 @@
     "agreeing_copies": [
      "190009831"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "190009831",
@@ -2303,7 +2290,6 @@
     "agreeing_copies": [
      "1001186685"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001186685",
@@ -2468,7 +2454,6 @@
      "450059585",
      "850509124"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001100739",
@@ -2559,7 +2544,6 @@
     "agreeing_copies": [
      "850604079"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850604079",
@@ -2648,7 +2632,6 @@
      "850601928",
      "850605404"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850601928",
@@ -2744,7 +2727,6 @@
      "850601928",
      "850605404"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850601928",
@@ -2897,7 +2879,6 @@
     "agreeing_copies": [
      "212002745"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "212002745",
@@ -3130,7 +3111,6 @@
     "agreeing_copies": [
      "1001318302"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001318302",
@@ -3221,7 +3201,6 @@
     "agreeing_copies": [
      "170000057"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "170000057",
@@ -3308,7 +3287,6 @@
      "410005029",
      "603000933"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "410005029",
@@ -3404,7 +3382,6 @@
      "500052593",
      "850007012"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "500052593",
@@ -3500,7 +3477,6 @@
      "500052593",
      "850007012"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "500052593",
@@ -3596,7 +3572,6 @@
      "104650",
      "990008137"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "104650",
@@ -3670,123 +3645,10 @@
     "agreeing_copies": [
      "704003649"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "704003649",
       "label": "Iphigénie en Tauride (Excerpts); Manuscript copy; B-Bc 27732"
-     }
-    ]
-   }
-  ],
-  "rism_update": "",
-  "verdict": "confirmed"
- },
- {
-  "id": "455018503",
-  "genre": "operas",
-  "label": "Fantasies; Manuscript copy; D-Tu Mk 90 A 19",
-  "shelfmark": "D-Tu Mk 90 A 19",
-  "leads": [
-   {
-    "composer": "Canthal, August Martin (1804-1881)",
-    "identity": "",
-    "verdict": "confirmed",
-    "attribution": "disputed",
-    "prior": "new",
-    "note": "The Larghetto (incipit 1.2.1) matches no. 23 (incipit 1.1.1) of Canthal's fantasies over 25 pitches. The anonymous record notes attributions to Johann Anton André (Bopp 1930) and others.",
-    "class": "plausible",
-    "prior_documentation": [],
-    "attribution_flags": [
-     "455002540: cross-reference to Bellini, Vincenzo (1801-1835) (Ascertained)"
-    ],
-    "internal_matches": [
-     "1.2.1 Larghetto con moto -> 455002540 1.1.1 N|o. 23. Andante sostenuto assai"
-    ],
-    "anonymous_record_authorship": [
-     "cross-reference to Bellini, Vincenzo (1801-1835) (Ascertained)",
-     "In BoppB 1930 ist das Stück Johann Anton André zugeschrieben, in ConstapelA 1998 jedoch August André mit der Verlagsnummer 6296 für Klavier und Violine"
-    ],
-    "literature": "",
-    "incipits": [
-     {
-      "incipit": "1.1.1 Allegro",
-      "voice": "pf",
-      "text": "",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "xFC",
-       "timesig": "c",
-       "data": "2''D8-{6'''D''A}{FD'AF}/4D-2xG/4A-2-/A8-{6''AE}{C'AEC}/4,A-2'C/4D-2-/"
-      },
-      "notes": 19,
-      "overlap": 0,
-      "from_start": 0,
-      "counts": false
-     },
-     {
-      "incipit": "1.2.1 Larghetto con moto",
-      "voice": "vl",
-      "text": "",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "bB",
-       "timesig": "12/8",
-       "data": "2.''A+{8.A3BA6GA}{8.'''C6''BAG}/4.G+{8.G6FAG}4F8-4F+{6FG}/4A8-4F+{6FG}4.A4'''D8C/4D8C{C''BA}4.B+8B-"
-      },
-      "notes": 25,
-      "overlap": 25,
-      "from_start": 25,
-      "counts": true,
-      "match": {
-       "source": "455002540",
-       "incipit": "1.1.1 N|o. 23. Andante sostenuto assai",
-       "voice": "fl",
-       "text": "",
-       "offset": [
-        0,
-        0
-       ],
-       "first": true,
-       "clef": "G-2",
-       "keysig": "bB",
-       "timesig": "12/8",
-       "data": "2.''A+{8.A3BA}{6GA}{8.'''C6''BAG}/4.G+{8.G6FAG}4F8-4F+{6FG}/4A8-4F+{6FG}4.A4'''D8C/4D+{6DC}gD{8C''BA}4.B4-8-/"
-      },
-      "witnesses": [],
-      "review": {
-       "outcome": "same",
-       "by": "blind-2026-11-30",
-       "note": ""
-      }
-     },
-     {
-      "incipit": "1.3.1 Tempo di marcia",
-      "voice": "pf",
-      "text": "[Norma viene]",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "xFC",
-       "timesig": "c",
-       "data": "!4'A8-{6AA}!f/48.6A{AA}A{''DF}//:A{FA}'''D{''A'''D}/2F8D-{8.6EF}/"
-      },
-      "notes": 13,
-      "overlap": 0,
-      "from_start": 0,
-      "counts": false
-     }
-    ],
-    "incipits_matched": [
-     "1.2.1 Larghetto con moto"
-    ],
-    "agreeing_copies": [
-     "455002540"
-    ],
-    "copies_capped": false,
-    "sources": [
-     {
-      "id": "455002540",
-      "label": "Fantasies–C major; Manuscript copy; D-F Mus Hs 2625"
      }
     ]
    }
@@ -3857,7 +3719,6 @@
     "agreeing_copies": [
      "850611268"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850611268",
@@ -3974,7 +3835,6 @@
      "1001283299",
      "270001412"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001283299",
@@ -4053,7 +3913,6 @@
     "agreeing_copies": [
      "400006391"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400006391",
@@ -4128,7 +3987,6 @@
     "agreeing_copies": [
      "850008027"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850008027",
@@ -4243,7 +4101,6 @@
     "agreeing_copies": [
      "858000106"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "858000106",
@@ -4265,9 +4122,9 @@
     "composer": "Cimarosa, Domenico (1749-1801)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "disputed",
+    "attribution": "secure",
     "prior": "new",
-    "note": "All three encoded incipits (Allegro assai, Andantino, Allegro con spirito) match the Sinfonia of Cimarosa's L'amor costante in the Dresden score of the same library (Mus.3556-F-512, given as Giulietta e Armidoro in 1790); copies of Il ritorno di Don Calandrino and L'Armida immaginaria open with the same Allegro. The anonymous record names Cimarosa only as the composer of L'infedeltà fedele, into whose overture this sinfonia is bound as a Dresden alternative. A keyboard copy at Savona (I-SSVcap Ms 397, RISM 850694288) has the same opening Allegro a tone lower under Paisiello's name.",
+    "note": "All three encoded incipits (Allegro assai, Andantino, Allegro con spirito) match the Sinfonia of Cimarosa's L'amor costante in the Dresden score of the same library (Mus.3556-F-512, given as Giulietta e Armidoro in 1790); copies of Il ritorno di Don Calandrino and L'Armida immaginaria open with the same Allegro. The anonymous record names Cimarosa only as the composer of L'infedeltà fedele, into whose overture this sinfonia is bound as a Dresden alternative. A keyboard symphony at Savona under Paisiello's name (RISM 850694288) shares the opening four bars a tone lower, then continues differently.",
     "class": "known",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -4521,7 +4378,6 @@
      "858000054",
      "858000096"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "270001302",
@@ -4645,7 +4501,6 @@
      "850008382",
      "858000080"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850008382",
@@ -4724,7 +4579,6 @@
     "agreeing_copies": [
      "850008353"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850008353",
@@ -4864,7 +4718,6 @@
      "270002403",
      "270002405"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "270002403",
@@ -4959,7 +4812,6 @@
      "126255",
      "800070483"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "126255",
@@ -5052,7 +4904,6 @@
      "126255",
      "800070483"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "126255",
@@ -5186,7 +5037,6 @@
      "1001284367",
      "1001284369"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001284367",
@@ -5282,7 +5132,6 @@
      "131526",
      "450012798"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "131526",
@@ -5376,7 +5225,6 @@
     "agreeing_copies": [
      "990012077"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "990012077",
@@ -5451,7 +5299,6 @@
     "agreeing_copies": [
      "551005225"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "551005225",
@@ -5561,7 +5408,6 @@
      "1001381603",
      "201001936"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001348967",
@@ -5741,7 +5587,6 @@
      "400011783",
      "551005498"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001348889",
@@ -5872,7 +5717,6 @@
      "116794",
      "840011874"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "116794",
@@ -5963,7 +5807,6 @@
      "1001369932",
      "551005419"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001369932",
@@ -6037,7 +5880,6 @@
     "agreeing_copies": [
      "806930493"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "806930493",
@@ -6131,7 +5973,6 @@
     "agreeing_copies": [
      "250014266"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "250014266",
@@ -6206,7 +6047,6 @@
     "agreeing_copies": [
      "840011592"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "840011592",
@@ -6409,7 +6249,6 @@
      "551001555",
      "650002241"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001369353",
@@ -6675,7 +6514,6 @@
      "453006570",
      "453600457"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001008849",
@@ -6847,7 +6685,6 @@
      "1001138033",
      "301009943"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001075381",
@@ -6990,7 +6827,6 @@
      "702006052",
      "800070098"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001126122",
@@ -7114,7 +6950,6 @@
     "agreeing_copies": [
      "450028011"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450028011",
@@ -7191,7 +7026,6 @@
     "agreeing_copies": [
      "500239835"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "500239835",
@@ -7301,7 +7135,6 @@
      "850033517",
      "850610816"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "840015171",
@@ -7383,7 +7216,6 @@
     "agreeing_copies": [
      "1001238515"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001238515",
@@ -7488,7 +7320,6 @@
      "450016732",
      "450019664"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "124413",
@@ -7588,7 +7419,6 @@
      "850779164",
      "850779176"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850779164",
@@ -7669,7 +7499,6 @@
     "agreeing_copies": [
      "400004036"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400004036",
@@ -7739,7 +7568,6 @@
     "agreeing_copies": [
      "850025410"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850025410",
@@ -7761,9 +7589,9 @@
     "composer": "Freschi, Domenico (1634-1710)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "disputed",
+    "attribution": "secure",
     "prior": "new",
-    "note": "'Crudo tiranno Amor' matches, with the same words and transposed, an excerpt from Olimpia vendicata attributed to Freschi, which cross-references Sabadini; this names Freschi's setting.",
+    "note": "'Crudo tiranno Amor' matches, with the same words and transposed, an excerpt from Freschi's Olimpia vendicata (Venice 1682), identifying Freschi's setting of the libretto. A Venetian copy of 1682 (RISM 850024859, I-Vqs) is headed 'Dell'Opera dell'Olimpia vendicata del Sig.r D. Domenico Freschi in S. Angelo 1682', and the words are in the 1682 libretto; the comparator's cross-reference to Sabadini concerns the Parma reworking of 1687.",
     "class": "plausible",
     "prior_documentation": [],
     "attribution_flags": [
@@ -7816,7 +7644,6 @@
     "agreeing_copies": [
      "850014180"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850014180",
@@ -7838,9 +7665,9 @@
     "composer": "Fritz, Gaspard (1716-1783)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "modern-copy",
+    "attribution": "secure",
     "prior": "new",
-    "note": "All three movements match a C-major sonata for the same four string parts, but that copy was made and edited by Eugen Huber (1909-2004). The Fritz attribution needs its period source.",
+    "note": "All three movements match a C-major sonata for the same four string parts in a score made by Eugen Huber (1909-2004), which RISM says was set from Fritz's printed Sei sonate a quatro stromenti, op. 1 (London, Walsh, 1742; RISM 990019160).",
     "class": "strong",
     "prior_documentation": [],
     "attribution_flags": [
@@ -7967,7 +7794,6 @@
     "agreeing_copies": [
      "404000219"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "404000219",
@@ -8047,7 +7873,6 @@
     "agreeing_copies": [
      "400006437"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400006437",
@@ -8253,7 +8078,6 @@
      "466000315",
      "530011562"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001102886",
@@ -8594,7 +8418,6 @@
      "840023074",
      "840023080"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "840023074",
@@ -8668,7 +8491,6 @@
     "agreeing_copies": [
      "455025142"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "455025142",
@@ -8917,7 +8739,6 @@
      "220039395",
      "900008474"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "220039395",
@@ -9057,7 +8878,6 @@
     "agreeing_copies": [
      "1001284143"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001284143",
@@ -9182,7 +9002,6 @@
      "140005",
      "452025089"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "120749",
@@ -9269,7 +9088,6 @@
     "agreeing_copies": [
      "703004085"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "703004085",
@@ -9392,7 +9210,6 @@
     "agreeing_copies": [
      "240007380"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "240007380",
@@ -9539,7 +9356,7 @@
       "review": {
        "outcome": "same",
        "by": "blind-2026-11-30",
-       "note": ""
+       "note": "same in 2 blind readings"
       }
      },
      {
@@ -9553,8 +9370,8 @@
        "data": "{''8ADC}/q8C4'B8A/{8G''DE}/q8'G4F8G/"
       },
       "notes": 10,
-      "overlap": 0,
-      "from_start": 0,
+      "overlap": 1,
+      "from_start": 1,
       "counts": true,
       "review": {
        "outcome": "same",
@@ -9570,7 +9387,7 @@
         0,
         0
        ],
-       "first": true,
+       "first": false,
        "clef": "G-2",
        "keysig": "xF",
        "timesig": "3/8",
@@ -9589,7 +9406,6 @@
      "212002696",
      "450060908"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001054467",
@@ -9676,7 +9492,6 @@
     "agreeing_copies": [
      "452019425"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "452019425",
@@ -9700,7 +9515,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "new",
-    "note": "The matching copies attribute the work to Graun only conjecturally, and one is headed 'Sinfonie del Sigre Giuseppe Rainino'.",
+    "note": "The matching copies attribute the work to Graun only conjecturally; one Stockholm copy is headed 'Sinfonie del Sigre Giuseppe Rainino', and a Prague copy (CZ-Pnm XXXIV B 219) 'Sinfonia Del Sigre Gan Batta Lampugnani'.",
     "class": "good",
     "prior_documentation": [],
     "attribution_flags": [
@@ -9804,7 +9619,6 @@
      "190010955",
      "450016845"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "190010953",
@@ -9959,7 +9773,6 @@
     "agreeing_copies": [
      "230008400"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "230008400",
@@ -10131,7 +9944,6 @@
      "280001854",
      "550401388"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001010927",
@@ -10246,7 +10058,6 @@
     "agreeing_copies": [
      "400006481"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400006481",
@@ -10323,7 +10134,6 @@
     "agreeing_copies": [
      "990022922"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "990022922",
@@ -10449,7 +10259,6 @@
      "455034741",
      "840016153"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001022421",
@@ -10569,7 +10378,6 @@
      "706000009",
      "850002132"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "453011452",
@@ -10735,7 +10543,6 @@
      "280001849",
      "990024170"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001036367",
@@ -10798,13 +10605,13 @@
        "data": "''4CCC/C-'''C/''B'''C''B/G--/"
       },
       "notes": 6,
-      "overlap": 0,
-      "from_start": 0,
+      "overlap": 4,
+      "from_start": 4,
       "counts": true,
       "review": {
        "outcome": "same",
        "by": "blind-2026-11-30",
-       "note": ""
+       "note": "same in 2 blind readings"
       },
       "match": {
        "source": "990024171",
@@ -10833,7 +10640,7 @@
        "data": "'''{8CCCC}/4''AG/{8FF}{6GBGE}/{8FGA}-/"
       },
       "notes": 11,
-      "overlap": 0,
+      "overlap": 2,
       "from_start": 0,
       "counts": true,
       "review": {
@@ -10848,9 +10655,9 @@
        "text": "",
        "offset": [
         0,
-        0
+        6
        ],
-       "first": true,
+       "first": false,
        "clef": "G-2",
        "keysig": "bB",
        "timesig": "2/4",
@@ -10917,7 +10724,6 @@
     "agreeing_copies": [
      "990024171"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "990024171",
@@ -10941,7 +10747,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "new",
-    "note": "The Hasse copy (D-Bsa SA 2219) qualifies its attribution as alleged; the same symphony is attributed to Johann Christian Röllig in D-Bsa SA 3212 and D-Ju.",
+    "note": "The Hasse copy (D-Bsa SA 2219) qualifies its attribution as alleged; the same symphony is attributed to Johann Christian Röllig in D-Bsa SA 3212 and D-Ju. The Hasse name is a single addition in another hand, while Breitkopf's 1762 catalogue lists the symphony among 'VI. Sinfonie del ROELLIG, Musico in Dresda'.",
     "class": "strong",
     "prior_documentation": [],
     "attribution_flags": [
@@ -11068,7 +10874,6 @@
     "agreeing_copies": [
      "469221900"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "469221900",
@@ -11082,7 +10887,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "new",
-    "note": "Also attributed to Hasse (D-Bsa SA 2219, qualified as alleged). The Röllig copies cross-reference Johann Georg Röllig; RISM 469143100 sets out why the Dresden 'Roellig jun.' material belongs to Johann Christian.",
+    "note": "Also attributed to Hasse (D-Bsa SA 2219, qualified as alleged). The Röllig copies cross-reference Johann Georg Röllig; RISM 469143100 sets out why the Dresden 'Roellig jun.' material belongs to Johann Christian. Breitkopf's 1762 catalogue lists the symphony among 'VI. Sinfonie del ROELLIG, Musico in Dresda'.",
     "class": "strong",
     "prior_documentation": [],
     "attribution_flags": [
@@ -11243,7 +11048,6 @@
      "1001287072",
      "469321200"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001287072",
@@ -11393,7 +11197,6 @@
     "agreeing_copies": [
      "450055162"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450055162",
@@ -11463,7 +11266,6 @@
     "agreeing_copies": [
      "701001563"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "701001563",
@@ -11813,7 +11615,6 @@
      "852022211",
      "852022276"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "201004134",
@@ -12013,7 +11814,6 @@
      "840018321",
      "840018322"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001260893",
@@ -12116,8 +11916,8 @@
        "data": "'4F8-''D4D8-F/{D'B}-''D{EC'A''A}/{FD}-"
       },
       "notes": 12,
-      "overlap": 0,
-      "from_start": 0,
+      "overlap": 2,
+      "from_start": 2,
       "counts": true,
       "review": {
        "outcome": "same",
@@ -12133,7 +11933,7 @@
         0,
         0
        ],
-       "first": true,
+       "first": false,
        "clef": "G-2",
        "keysig": "xFC",
        "timesig": "c",
@@ -12186,7 +11986,6 @@
      "450002599",
      "455002332"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450002599",
@@ -12212,9 +12011,9 @@
     "composer": "Henneberg, Johann Baptist (1768-1822)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "secure",
+    "attribution": "shared",
     "prior": "new",
-    "note": "Numbers match Henneberg's Die Waldmänner with the same words: the No. 13 finale (1.2.1, 1.2.2 as 1.16.1, 1.16.2), the aria (1.3.1, 1.3.2 as 1.17.1, 1.17.2), Duetto (1.4.1 as 1.18.1), Septetto (1.5.1, 1.5.2 as 1.19.1, 1.19.2), aria (1.6.1 as 1.20.1), recitative and its continuation (1.7.1, 1.7.2 as 1.21.1, 1.21.2) and chorus (1.8.1 as 1.22.2). One text differs ('Bleibt zurück ihr feinen Liebchen' against 'Bleibt zurück liebe Weibchen'). The aria No. 17 'Schön ist der Abend' (1.6.1, as 1.20.1) is Mozart's 'Non più di fiori' from La clemenza di Tito with German words; three Clemenza arrangements in RISM have the same music.",
+    "note": "Numbers match Henneberg's Die Waldmänner: the No. 13 finale (1.2.1, 1.2.2 as 1.16.1, 1.16.2), the aria (1.3.1, 1.3.2 as 1.17.1, 1.17.2), Duetto (1.4.1 as 1.18.1), Septetto (1.5.1, 1.5.2 as 1.19.1, 1.19.2), aria (1.6.1 as 1.20.1), recitative and its continuation (1.7.1, 1.7.2 as 1.21.1, 1.21.2) and chorus (1.8.1 as 1.22.2). The words mostly agree; they differ in No. 14 ('Mohren' for 'Türken'), No. 16 ('ihr feinen Liebchen' for 'liebe Weibchen') and No. 18 ('beendigt ist die Krise' for 'die Reise'), and the Duetto No. 15 has other words ('Freund benutze jede Stunde' for 'Liebe nur bereitet Wonne'). Not all the music is Henneberg's: No. 17, 'Schön ist der Abend', is Mozart's 'Non più di fiori' from La clemenza di Tito with German words, and the Septetto's vocal opening also appears in a Sperger autograph of arrangements of his own partitas (RISM 240004597), the direction of borrowing open.",
     "class": "strong",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -12242,8 +12041,8 @@
        "data": "'4F{8A6-''D}/'8{nB''C}4-/8-4C{'6BA}/8G-4-/8-4''C'{6BA}/8G-4-/"
       },
       "notes": 12,
-      "overlap": 0,
-      "from_start": 0,
+      "overlap": 3,
+      "from_start": 3,
       "counts": true,
       "review": {
        "outcome": "same",
@@ -12259,7 +12058,7 @@
         0,
         0
        ],
-       "first": true,
+       "first": false,
        "clef": "G-2",
        "keysig": "bB",
        "timesig": "2/4",
@@ -12277,8 +12076,8 @@
        "data": "=12/4-6-,FAnB/8'C,CC{6DE}/q8G4F8-A/'6{C,B}-G{BA}{GF}/8AG4-/"
       },
       "notes": 18,
-      "overlap": 5,
-      "from_start": 1,
+      "overlap": 2,
+      "from_start": 2,
       "counts": true,
       "match": {
        "source": "301006668",
@@ -12289,7 +12088,7 @@
         0,
         0
        ],
-       "first": true,
+       "first": false,
        "clef": "F-4",
        "keysig": "bB",
        "timesig": "2/4",
@@ -12314,7 +12113,7 @@
       "notes": 31,
       "overlap": 15,
       "from_start": 15,
-      "counts": true,
+      "counts": false,
       "match": {
        "source": "301006668",
        "incipit": "1.17.1 Atto 3|t|i|o: / Nro 14. Aria. Allegro assai",
@@ -12330,7 +12129,12 @@
        "timesig": "c",
        "data": "'{8C6DE}{FGAB}''{8C6DE}{6FGAB}/'''{8CCCC}2C/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "unsure",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      },
      {
       "incipit": "1.3.2 Allegro assai",
@@ -12612,7 +12416,7 @@
       "review": {
        "outcome": "same",
        "by": "blind-2026-11-30",
-       "note": ""
+       "note": "same in 2 blind readings"
       }
      },
      {
@@ -12655,7 +12459,6 @@
     "incipits_matched": [
      "1.2.1 No.13. Final.. Andante",
      "1.2.2 Andante",
-     "1.3.1 Atto.3. No. 14.. Allegro assai",
      "1.3.2 Allegro assai",
      "1.4.1 Duetto No. 15.. Allegretto",
      "1.5.1 Septetto No.16..",
@@ -12668,7 +12471,6 @@
     "agreeing_copies": [
      "301006668"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "301006668",
@@ -12817,7 +12619,6 @@
     "agreeing_copies": [
      "990029378"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "990029378",
@@ -12912,7 +12713,6 @@
     "agreeing_copies": [
      "550500620"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "550500620",
@@ -12984,7 +12784,6 @@
     "agreeing_copies": [
      "806251971"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "806251971",
@@ -13063,7 +12862,6 @@
     "agreeing_copies": [
      "453011722"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "453011722",
@@ -13136,7 +12934,6 @@
     "agreeing_copies": [
      "452014247"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "452014247",
@@ -13255,7 +13052,6 @@
      "452504070",
      "852028876"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001209695",
@@ -13342,7 +13138,6 @@
     "agreeing_copies": [
      "806533277"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "806533277",
@@ -13478,7 +13273,6 @@
      "450065556",
      "551007752"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001023033",
@@ -13586,7 +13380,6 @@
      "450012267",
      "990034157"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450012267",
@@ -13682,7 +13475,6 @@
      "210045950",
      "450013478"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "210045950",
@@ -13710,7 +13502,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "Both encoded movements match a Krommer concerto in A (RISM 551002432): the Allegro, whose turn in bar 2 the comparator writes as grace notes, and the Adagio.",
+    "note": "The Allegro matches a Krommer concerto in A (RISM 551002432), which writes the turn in bar 2 as grace notes. The short encoded Adagio agrees in pitch and rest pattern but was judged same in one blind reading and unsure in another, so it is not counted.",
     "class": "good",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -13781,13 +13573,13 @@
        "data": "'4B/''{8E6-'EE6-E}{E-EE-E}/"
       },
       "notes": 3,
-      "overlap": 0,
-      "from_start": 0,
-      "counts": true,
+      "overlap": 3,
+      "from_start": 3,
+      "counts": false,
       "review": {
-       "outcome": "same",
+       "outcome": "unsure",
        "by": "blind-2026-11-30",
-       "note": ""
+       "note": "judgments: same, unsure"
       },
       "match": {
        "source": "551002432",
@@ -13798,7 +13590,7 @@
         0,
         0
        ],
-       "first": true,
+       "first": false,
        "clef": "G-2",
        "keysig": "xF",
        "timesig": "c/",
@@ -13807,14 +13599,12 @@
      }
     ],
     "incipits_matched": [
-     "1.1.1 Concerto. Allegro",
-     "1.2.1 Adagio"
+     "1.1.1 Concerto. Allegro"
     ],
     "agreeing_copies": [
      "551002432",
      "600026045"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "551002432",
@@ -13921,7 +13711,6 @@
      "452028889",
      "452502333"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "451024831",
@@ -14008,7 +13797,6 @@
     "agreeing_copies": [
      "1001059901"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001059901",
@@ -14211,7 +13999,6 @@
      "1001074840",
      "1001383642"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001074840",
@@ -14292,7 +14079,6 @@
     "agreeing_copies": [
      "1001059800"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001059800",
@@ -14501,7 +14287,6 @@
      "280001951",
      "453500928"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001317046",
@@ -14851,7 +14636,6 @@
      "900020531",
      "900020885"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001149837",
@@ -14962,7 +14746,6 @@
     "agreeing_copies": [
      "990038698"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "990038698",
@@ -15034,7 +14817,6 @@
     "agreeing_copies": [
      "1001057900"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001057900",
@@ -15205,7 +14987,6 @@
      "450001406",
      "806435672"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450001406",
@@ -15281,7 +15062,6 @@
     "agreeing_copies": [
      "551005992"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "551005992",
@@ -15351,7 +15131,6 @@
     "agreeing_copies": [
      "101483"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "101483",
@@ -15510,7 +15289,6 @@
      "270001790",
      "455001012"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "270001790",
@@ -15842,7 +15620,6 @@
      "250015926",
      "455003763"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001010648",
@@ -15938,7 +15715,6 @@
     "agreeing_copies": [
      "270002074"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "270002074",
@@ -16057,7 +15833,6 @@
      "850779716",
      "850808246"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001141113",
@@ -16146,7 +15921,6 @@
     "agreeing_copies": [
      "852031371"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "852031371",
@@ -16253,7 +16027,6 @@
     "agreeing_copies": [
      "550281812"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "550281812",
@@ -16408,7 +16181,6 @@
      "138989",
      "450301210"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001101488",
@@ -16495,7 +16267,6 @@
     "agreeing_copies": [
      "651004152"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "651004152",
@@ -16694,7 +16465,6 @@
      "500027820",
      "650007549"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "230007315",
@@ -16854,7 +16624,6 @@
      "551001167",
      "600503137"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "211010918",
@@ -16978,7 +16747,6 @@
      "400012586",
      "850008755"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400004242",
@@ -17094,7 +16862,6 @@
      "400012586",
      "850008755"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400004242",
@@ -17126,7 +16893,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The slow introduction matches the overture to Méhul's Les Deux Aveugles de Tolède in several piano arrangements, rhythm included, and the Allegro moderato's accompaniment matches the same overture's Allegro moderato as encoded in RISM 301002827 (1.1.2).",
+    "note": "The slow introduction matches the overture to Méhul's Les Deux Aveugles de Tolède in several piano arrangements, rhythm included. The anonymous Allegro moderato's accompaniment resembles the same overture's Allegro moderato as encoded in RISM 301002827 (1.1.2), but blind readings disagreed (same, unsure), so it is not counted.",
     "class": "good",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -17302,13 +17069,13 @@
        "data": "!8'E-E-E-/{E6EE}{8EEFF}/!f8E-4--/"
       },
       "notes": 5,
-      "overlap": 0,
-      "from_start": 0,
-      "counts": true,
+      "overlap": 4,
+      "from_start": 4,
+      "counts": false,
       "review": {
-       "outcome": "same",
+       "outcome": "unsure",
        "by": "blind-2026-11-30",
-       "note": ""
+       "note": "judgments: same, unsure"
       },
       "match": {
        "source": "301002827",
@@ -17319,7 +17086,7 @@
         0,
         0
        ],
-       "first": true,
+       "first": false,
        "clef": "G-2",
        "keysig": "n",
        "timesig": "3/4",
@@ -17328,8 +17095,7 @@
      }
     ],
     "incipits_matched": [
-     "1.1.1 Moderato",
-     "1.2.1 Allegro moderato"
+     "1.1.1 Moderato"
     ],
     "agreeing_copies": [
      "1001010010",
@@ -17338,12 +17104,10 @@
      "270001484",
      "280000181",
      "300000839",
-     "301002827",
      "310000108",
      "400066061",
      "400090381"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001010010",
@@ -17457,7 +17221,6 @@
     "agreeing_copies": [
      "450056213"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450056213",
@@ -17577,7 +17340,6 @@
     "agreeing_copies": [
      "850601495"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850601495",
@@ -17862,7 +17624,6 @@
      "230006006",
      "270001204"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001179385",
@@ -17977,7 +17738,6 @@
      "454005920",
      "454013250"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "453004877",
@@ -18295,7 +18055,6 @@
     "agreeing_copies": [
      "270001995"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "270001995",
@@ -18389,7 +18148,6 @@
     "agreeing_copies": [
      "852029682"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "852029682",
@@ -18593,7 +18351,6 @@
      "852029667",
      "853000289"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "806435695",
@@ -18695,7 +18452,6 @@
     "agreeing_copies": [
      "850025379"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850025379",
@@ -18785,7 +18541,6 @@
     "agreeing_copies": [
      "452521240"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "452521240",
@@ -18860,7 +18615,6 @@
     "agreeing_copies": [
      "850604019"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850604019",
@@ -18935,7 +18689,6 @@
     "agreeing_copies": [
      "858000019"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "858000019",
@@ -19010,7 +18763,6 @@
     "agreeing_copies": [
      "500052924"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "500052924",
@@ -19125,7 +18877,6 @@
     "agreeing_copies": [
      "456010318"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "456010318",
@@ -19200,7 +18951,6 @@
     "agreeing_copies": [
      "850777130"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850777130",
@@ -19303,7 +19053,6 @@
     "agreeing_copies": [
      "270002585"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "270002585",
@@ -19378,7 +19127,6 @@
     "agreeing_copies": [
      "450010294"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450010294",
@@ -20872,7 +20620,6 @@
      "400006576",
      "400006579"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001263265",
@@ -21331,7 +21078,6 @@
      "1001091677",
      "450203565"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001091677",
@@ -21400,7 +21146,7 @@
       "review": {
        "outcome": "same",
        "by": "blind-2026-11-30",
-       "note": ""
+       "note": "same in 2 blind readings"
       }
      },
      {
@@ -21481,8 +21227,8 @@
        "data": "4'DF^''D'F^''D/'2F^''D{6C'BAG}/4'FD^'B'D^'B/'2D^'B{6AGFE}/4D"
       },
       "notes": 13,
-      "overlap": 0,
-      "from_start": 0,
+      "overlap": 1,
+      "from_start": 1,
       "counts": true,
       "review": {
        "outcome": "same",
@@ -21498,7 +21244,7 @@
         0,
         0
        ],
-       "first": true,
+       "first": false,
        "clef": "G-2",
        "keysig": "xFC",
        "timesig": "3/4",
@@ -21585,7 +21331,6 @@
      "551007385",
      "570002761"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001113755",
@@ -21797,7 +21542,6 @@
      "550500664",
      "551005012"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001302071",
@@ -21933,7 +21677,6 @@
      "550270761",
      "551007628"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "550248218",
@@ -22060,7 +21803,6 @@
     "agreeing_copies": [
      "212003237"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "212003237",
@@ -22137,7 +21879,6 @@
     "agreeing_copies": [
      "450010621"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450010621",
@@ -22209,7 +21950,6 @@
     "agreeing_copies": [
      "400006585"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400006585",
@@ -22284,7 +22024,6 @@
     "agreeing_copies": [
      "1001248421"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001248421",
@@ -22357,7 +22096,6 @@
     "agreeing_copies": [
      "850746381"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850746381",
@@ -22434,7 +22172,6 @@
     "agreeing_copies": [
      "840026983"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "840026983",
@@ -22574,7 +22311,6 @@
      "840017223",
      "840026887"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "840017220",
@@ -22674,7 +22410,6 @@
      "400012916",
      "550040745"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400012916",
@@ -22748,7 +22483,6 @@
     "agreeing_copies": [
      "452500237"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "452500237",
@@ -22953,7 +22687,6 @@
     "agreeing_copies": [
      "450002659"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450002659",
@@ -23028,7 +22761,6 @@
     "agreeing_copies": [
      "603000365"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "603000365",
@@ -23103,7 +22835,6 @@
     "agreeing_copies": [
      "850002239"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850002239",
@@ -23178,7 +22909,6 @@
     "agreeing_copies": [
      "800159233"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "800159233",
@@ -23253,7 +22983,6 @@
     "agreeing_copies": [
      "851002700"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "851002700",
@@ -23445,7 +23174,6 @@
     "agreeing_copies": [
      "570004449"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "570004449",
@@ -23643,7 +23371,6 @@
      "211007199",
      "552000409"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "211007199",
@@ -23770,7 +23497,6 @@
     "agreeing_copies": [
      "270001178"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "270001178",
@@ -23974,7 +23700,6 @@
      "800159227",
      "858000503"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "104771",
@@ -24215,7 +23940,6 @@
      "450055313",
      "455024112"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001017015",
@@ -24348,7 +24072,6 @@
      "225003076",
      "270001340"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "225003076",
@@ -24460,7 +24183,6 @@
      "150201617",
      "190019057"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "116305",
@@ -24560,7 +24282,6 @@
      "800190014",
      "800226002"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "800190014",
@@ -24656,7 +24377,6 @@
      "800190015",
      "800226003"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "800190015",
@@ -24752,7 +24472,6 @@
      "800190017",
      "800226005"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "800190017",
@@ -24848,7 +24567,6 @@
      "800190023",
      "800226011"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "800190023",
@@ -25076,7 +24794,6 @@
      "201009311",
      "852032532"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001252828",
@@ -25231,7 +24948,6 @@
     "agreeing_copies": [
      "990057406"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "990057406",
@@ -25323,7 +25039,6 @@
      "806154808",
      "840028796"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "806154808",
@@ -25468,7 +25183,6 @@
     "agreeing_copies": [
      "701003291"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "701003291",
@@ -25547,7 +25261,6 @@
     "agreeing_copies": [
      "270001062"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "270001062",
@@ -25624,7 +25337,6 @@
     "agreeing_copies": [
      "400187377"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400187377",
@@ -25751,7 +25463,6 @@
      "450066806",
      "452503744"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001295610",
@@ -25871,7 +25582,6 @@
      "850779832",
      "850782549"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400004943",
@@ -26035,7 +25745,6 @@
      "530004386",
      "850780933"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "124898",
@@ -26147,7 +25856,6 @@
      "211008487",
      "270001259"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "211008487",
@@ -26245,7 +25953,6 @@
      "212009106",
      "469250400"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "212009106",
@@ -26378,7 +26085,6 @@
     "agreeing_copies": [
      "540001035"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "540001035",
@@ -26402,7 +26108,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The Allegro and Adagio incipits match Seyffarth's concerto in D-Bsa SA 2957. A manuscript check on 27 September 2026 found agreement through longer passages in both movements and later in the finale, in the first concertante violin part; SA 2957's title wrapper names Seyffarth. The five-bar search also finds the stock opening figure under other composers. The finale incipits (1.3.1 Allegro) agree as well.",
+    "note": "The Allegro and Adagio incipits match Seyffarth's concerto in D-Bsa SA 2957. A manuscript check on 27 September 2026 found agreement through longer passages in both movements and later in the finale, in the first concertante violin part; SA 2957's title wrapper names Seyffarth. The five-bar search also finds the stock opening figure under other composers. The finale incipits (1.3.1) agree, but they end on a generic repeated-note figure and blind readings disagreed (same, unsure), so they are not counted; the finale's agreement rests on the manuscript check.",
     "class": "strong",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -26493,13 +26199,13 @@
        "data": "4''D'AF/{6DDDD}{DDDD}{DDDD}/"
       },
       "notes": 4,
-      "overlap": 0,
-      "from_start": 0,
-      "counts": true,
+      "overlap": 4,
+      "from_start": 4,
+      "counts": false,
       "review": {
-       "outcome": "same",
+       "outcome": "unsure",
        "by": "blind-2026-11-30",
-       "note": ""
+       "note": "judgments: same, unsure"
       },
       "match": {
        "source": "469295700",
@@ -26510,7 +26216,7 @@
         0,
         0
        ],
-       "first": true,
+       "first": false,
        "clef": "G-2",
        "keysig": "xFC",
        "timesig": "3/4",
@@ -26520,13 +26226,11 @@
     ],
     "incipits_matched": [
      "1.1.1 Concerto. Allegro.",
-     "1.2.1 Adagio.",
-     "1.3.1 Allegro."
+     "1.2.1 Adagio."
     ],
     "agreeing_copies": [
      "469295700"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "469295700",
@@ -26616,7 +26320,6 @@
     "agreeing_copies": [
      "1001244813"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001244813",
@@ -26696,7 +26399,6 @@
     "agreeing_copies": [
      "650002967"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "650002967",
@@ -26801,7 +26503,6 @@
      "190007059",
      "500027563"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001198035",
@@ -26879,7 +26580,6 @@
     "agreeing_copies": [
      "400013124"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400013124",
@@ -26954,7 +26654,6 @@
     "agreeing_copies": [
      "990062058"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "451018280",
@@ -27037,7 +26736,6 @@
     "agreeing_copies": [
      "530003761"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "530003761",
@@ -27131,7 +26829,6 @@
      "1001152132",
      "806550013"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001152132",
@@ -27210,7 +26907,6 @@
     "agreeing_copies": [
      "452513485"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "452513485",
@@ -27315,7 +27011,6 @@
     "agreeing_copies": [
      "140044"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "140044",
@@ -27439,7 +27134,6 @@
      "190024271",
      "400006746"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "150203709",
@@ -27543,7 +27237,6 @@
      "212001333",
      "212001742"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "212001333",
@@ -27571,7 +27264,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The one encoded movement matches: Symphonies–D major (RISM 280002186, 1.1.1 Allegro con brio). Bryan's Vanhal catalogue (D3) records a Munich copy attributed to Joseph Haydn and keeps the symphony as Vanhal's.",
+    "note": "The one encoded movement matches: Symphonies–D major (RISM 280002186, 1.1.1 Allegro con brio). Bryan's Vanhal catalogue (D3) records a Munich copy attributed to Joseph Haydn and keeps the symphony as Vanhal's. The Rudolstadt copy's first-hand oboe part is titled 'Del Sigl Vanhall'.",
     "class": "good",
     "prior_documentation": [],
     "attribution_flags": [],
@@ -27703,7 +27396,6 @@
      "550248285",
      "551007540"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "240005219",
@@ -27745,9 +27437,9 @@
     "composer": "Vanhal, Johann Baptist (1739-1813)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "secure",
+    "attribution": "disputed",
     "prior": "new",
-    "note": "The theme and variations 1-2 (incipits 1.1.1-1.3.1) match Vanhal's variations in two copies; the anonymous 'Var. 2.' is 'Var.3.' (incipit 1.4.1) of the print.",
+    "note": "The theme and variations 1-2 (incipits 1.1.1-1.3.1) match Vanhal's variations in two copies; the anonymous 'Var. 2.' is 'Var.3.' (incipit 1.4.1) of the print. Variation I also matches, for its whole encoded length, a four-hand set 'Variations sur un thême de l'Opera die Schweizerfamilie von Weigl, composées par W. M. G.' (RISM 450067070), so the variations are also credited to an unidentified W. M. G.",
     "class": "strong",
     "prior_documentation": [],
     "attribution_flags": [
@@ -27973,7 +27665,6 @@
      "1001358183",
      "990065803"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001106012",
@@ -28051,7 +27742,6 @@
     "agreeing_copies": [
      "850025580"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850025580",
@@ -28126,7 +27816,6 @@
     "agreeing_copies": [
      "451511750"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "451511750",
@@ -28265,7 +27954,6 @@
      "455016164",
      "455016167"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001386832",
@@ -28352,7 +28040,6 @@
     "agreeing_copies": [
      "850030009"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850030009",
@@ -28432,7 +28119,6 @@
     "agreeing_copies": [
      "190021287"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "190021287",
@@ -28504,7 +28190,6 @@
     "agreeing_copies": [
      "1001044250"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001044250",
@@ -28657,7 +28342,6 @@
      "400110847",
      "402009894"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001044250",
@@ -28744,7 +28428,6 @@
     "agreeing_copies": [
      "706000763"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "706000763",
@@ -29053,7 +28736,6 @@
      "450036362",
      "455022446"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001021122",
@@ -29145,7 +28827,6 @@
     "agreeing_copies": [
      "452518759"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "452518759",
@@ -29329,7 +29010,7 @@
       "review": {
        "outcome": "same",
        "by": "blind-2026-11-30",
-       "note": ""
+       "note": "same in 2 blind readings"
       }
      }
     ],
@@ -29344,7 +29025,6 @@
      "1001254592",
      "550504372"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001010113",
@@ -29481,7 +29161,6 @@
      "1001087919",
      "400057094"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001074001",
@@ -29559,7 +29238,6 @@
     "agreeing_copies": [
      "240005358"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "240005358",
@@ -29646,7 +29324,6 @@
      "450000625",
      "850777862"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450000625",
@@ -29788,7 +29465,6 @@
      "991007003",
      "991007004"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001088002",
@@ -29945,7 +29621,6 @@
     "agreeing_copies": [
      "280000015"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "280000015",
@@ -30094,7 +29769,6 @@
     "agreeing_copies": [
      "280002206"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "270003031",
@@ -30168,7 +29842,6 @@
     "agreeing_copies": [
      "850025396"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850025396",
@@ -30270,7 +29943,6 @@
      "212008306",
      "451513302"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "212008306",
@@ -30346,7 +30018,6 @@
     "agreeing_copies": [
      "455040018"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "455040018",
@@ -30543,7 +30214,6 @@
      "550266258",
      "650002015"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "150201388",
@@ -30641,7 +30311,6 @@
     "agreeing_copies": [
      "201007161"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "201007161",
@@ -30713,7 +30382,6 @@
     "agreeing_copies": [
      "703000219"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "703000219",
@@ -30800,7 +30468,6 @@
      "1001343886",
      "452004508"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001343886",
@@ -30874,7 +30541,6 @@
     "agreeing_copies": [
      "850610123"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850610123",
@@ -30946,7 +30612,6 @@
     "agreeing_copies": [
      "270001185"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "270001185",
@@ -31016,7 +30681,6 @@
     "agreeing_copies": [
      "114061"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "114061",
@@ -31118,7 +30782,6 @@
     "agreeing_copies": [
      "650004773"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "650004773",
@@ -31317,7 +30980,6 @@
      "452504394",
      "600502792"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001223112",
@@ -31433,7 +31095,6 @@
     "agreeing_copies": [
      "452015393"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "452015393",
@@ -31455,9 +31116,9 @@
     "composer": "Diabelli, Anton (1781-1858)",
     "identity": "",
     "verdict": "probable",
-    "attribution": "secure",
+    "attribution": "uncertain",
     "prior": "new",
-    "note": "The Andante maestoso introduction (incipit 1.1.1) is the same as the opening of Diabelli's Drittes Potpourri (RISM 570010205), the only incipit that copy encodes: the same tremolo (written as eight notes against sixteen) and the same dotted continuation. Both are potpourris on Donizetti themes; this copy's heading names Lucia di Lammermoor. The automatic comparison set the match aside as figuration; a blind re-read found it.",
+    "note": "The Andante maestoso introduction matches the opening of Diabelli's Drittes Potpourri (RISM 570010205), the only incipit that copy encodes: the same tremolo (written as eight notes against sixteen) and dotted continuation, in the treble (1.1.1) and doubled in the bass (1.1.2). Both are potpourris on Donizetti themes; this copy's heading names Lucia di Lammermoor. Whether the introduction is Diabelli's own or Donizetti's music is not shown by the incipits, so the match may identify the theme rather than the arranger. The automatic comparison set the match aside as figuration.",
     "class": "weak",
     "prior_documentation": [],
     "attribution_flags": [
@@ -31518,7 +31179,7 @@
       "notes": 12,
       "overlap": 12,
       "from_start": 1,
-      "counts": false,
+      "counts": true,
       "match": {
        "source": "570010205",
        "incipit": "1.1.1 Andante maestoso",
@@ -31534,7 +31195,12 @@
        "timesig": "c",
        "data": "!{3'''D''D'''D''D}!fff8'''D6-''D{8.D6E}/4..F6'F2(F)/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "hand-2026-11-30",
+       "note": "the bass doubles the opening of 1.1.1 in octaves, tremolo and dotted continuation included"
+      }
      },
      {
       "incipit": "1.2.1 Andante",
@@ -31568,12 +31234,12 @@
      }
     ],
     "incipits_matched": [
-     "1.1.1 Andante maestoso"
+     "1.1.1 Andante maestoso",
+     "1.1.2"
     ],
     "agreeing_copies": [
      "570010205"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "570010205",
@@ -31838,7 +31504,6 @@
      "603000076",
      "850028982"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "211007144",
@@ -32065,7 +31730,6 @@
      "600171915",
      "600502590"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001034975",
@@ -32205,7 +31869,6 @@
     "agreeing_copies": [
      "450116933"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450116933",
@@ -32324,7 +31987,6 @@
     "agreeing_copies": [
      "800265562"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "800265562",
@@ -32561,7 +32223,6 @@
     "agreeing_copies": [
      "456008961"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "456008961",
@@ -32663,7 +32324,6 @@
      "452017272",
      "840026405"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "452017272",
@@ -32757,7 +32417,6 @@
     "agreeing_copies": [
      "900011017"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "900011017",
@@ -32848,7 +32507,6 @@
      "1001138783",
      "552002016"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001138783",
@@ -33051,7 +32709,6 @@
      "550031893",
      "990021534"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001381475",
@@ -33133,7 +32790,6 @@
     "agreeing_copies": [
      "469103502"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "469103502",
@@ -33203,7 +32859,6 @@
     "agreeing_copies": [
      "854004388"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "854004388",
@@ -33273,7 +32928,6 @@
     "agreeing_copies": [
      "452022045"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "452022045",
@@ -33410,7 +33064,6 @@
      "240001884",
      "850611577"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "240001884",
@@ -33534,7 +33187,6 @@
     "agreeing_copies": [
      "550505066"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "550505066",
@@ -33735,7 +33387,6 @@
      "600172810",
      "850611515"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001004676",
@@ -33863,7 +33514,6 @@
     "agreeing_copies": [
      "270000644"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "270000644",
@@ -33887,7 +33537,7 @@
     "verdict": "probable",
     "attribution": "uncertain",
     "prior": "new",
-    "note": "The Polonoise from this Solimano arrangement shares the opening run and D-major fanfare pitches with an 'Elephanten-Marsch' attributed to Hasse only conjecturally (RISM 452511831), but not its rhythm; an anonymous concerto (RISM 250006372) has the Polonoise's version exactly. Solimano was set by several composers, so the match would name Hasse's setting only if both the march attribution and the identity hold.",
+    "note": "The Polonoise from this Solimano arrangement shares the opening run and D-major fanfare pitches with an 'Elephanten-Marsch' attributed to Hasse only conjecturally (RISM 452511831), but not its rhythm; an anonymous concerto (RISM 250006372) has the Polonoise's opening in the Polonoise's rhythm. Solimano was set by several composers, so the match would name Hasse's setting only if both the march attribution and the identity hold.",
     "class": "good",
     "prior_documentation": [],
     "attribution_flags": [
@@ -33910,7 +33560,7 @@
       "notes": 10,
       "overlap": 10,
       "from_start": 10,
-      "counts": true,
+      "counts": false,
       "match": {
        "source": "452511831",
        "incipit": "1.1.1",
@@ -33942,17 +33592,16 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "different",
+       "by": "blind-2026-11-30",
+       "note": ""
+      }
      }
     ],
-    "incipits_matched": [
-     "1.1.1 Polonoise."
-    ],
-    "agreeing_copies": [
-     "452511831",
-     "455036554"
-    ],
-    "copies_capped": false,
+    "incipits_matched": [],
+    "agreeing_copies": [],
     "sources": [
      {
       "id": "452511831",
@@ -34061,7 +33710,6 @@
     "agreeing_copies": [
      "1001083400"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001083400",
@@ -34131,7 +33779,6 @@
     "agreeing_copies": [
      "400173224"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400173224",
@@ -34392,7 +34039,6 @@
      "201009379",
      "800262206"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001225573",
@@ -34611,7 +34257,6 @@
      "452024199",
      "850008601"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400012344",
@@ -34710,7 +34355,6 @@
      "210045950",
      "450013478"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "210045950",
@@ -34835,7 +34479,6 @@
      "1001188686",
      "450119185"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001119855",
@@ -34998,7 +34641,6 @@
      "900020642",
      "900021171"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001154660",
@@ -35203,7 +34845,6 @@
      "551005992",
      "858000048"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001261009",
@@ -35318,7 +34959,6 @@
      "452010711",
      "452010725"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "452010711",
@@ -35462,7 +35102,6 @@
     "agreeing_copies": [
      "800159655"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "800159655",
@@ -35612,7 +35251,6 @@
      "455013156",
      "659000817"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450064032",
@@ -35740,7 +35378,6 @@
      "990043815",
      "990043817"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001301831",
@@ -35818,7 +35455,6 @@
     "agreeing_copies": [
      "141483"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "141483",
@@ -36025,7 +35661,6 @@
     "agreeing_copies": [
      "850012018"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850012018",
@@ -36110,7 +35745,6 @@
     "agreeing_copies": [
      "850808124"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850808124",
@@ -36261,7 +35895,6 @@
      "455016639",
      "551005015"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "455016633",
@@ -36468,7 +36101,6 @@
      "450034846",
      "456010364"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001098193",
@@ -36986,7 +36618,6 @@
      "840026871",
      "850041517"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "126696",
@@ -37096,7 +36727,6 @@
     "agreeing_copies": [
      "550506707"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "550506707",
@@ -37294,7 +36924,6 @@
      "220033542",
      "450007399"
     ],
-    "copies_capped": true,
     "sources": [
      {
       "id": "1001017015",
@@ -37457,7 +37086,6 @@
      "132189",
      "455027523"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001244108",
@@ -37662,7 +37290,6 @@
     "agreeing_copies": [
      "840022068"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "840022068",
@@ -37732,7 +37359,6 @@
     "agreeing_copies": [
      "454000360"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "454000360",
@@ -37869,7 +37495,6 @@
      "702001747",
      "858000134"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001093964",
@@ -37951,7 +37576,6 @@
     ],
     "incipits_matched": [],
     "agreeing_copies": [],
-    "copies_capped": false,
     "sources": [
      {
       "id": "138045",
@@ -38055,7 +37679,6 @@
     "agreeing_copies": [
      "190019232"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "190019232",
@@ -38143,7 +37766,6 @@
     "agreeing_copies": [
      "170000080"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "170000080",
@@ -38245,7 +37867,6 @@
     "agreeing_copies": [
      "136107"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "136107",
@@ -38311,7 +37932,6 @@
     ],
     "incipits_matched": [],
     "agreeing_copies": [],
-    "copies_capped": false,
     "sources": [
      {
       "id": "806549972",
@@ -38414,7 +38034,6 @@
      "452504412",
      "452515086"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "119908",
@@ -38512,7 +38131,6 @@
     "agreeing_copies": [
      "1001360842"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001360842",
@@ -38586,7 +38204,6 @@
     "agreeing_copies": [
      "1001171239"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001171239",
@@ -38658,7 +38275,6 @@
     "agreeing_copies": [
      "1001025319"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001025319",
@@ -38746,7 +38362,6 @@
     "agreeing_copies": [
      "1001056315"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001056315",
@@ -38816,7 +38431,6 @@
     "agreeing_copies": [
      "850032622"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850032622",
@@ -38886,7 +38500,6 @@
     "agreeing_copies": [
      "990002094"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "990002094",
@@ -39576,7 +39189,6 @@
      "1001239303",
      "1001242602"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001238475",
@@ -39751,7 +39363,6 @@
     "agreeing_copies": [
      "190004524"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "190004524",
@@ -39840,7 +39451,6 @@
      "1001238264",
      "450114457"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001238264",
@@ -39910,7 +39520,6 @@
     ],
     "incipits_matched": [],
     "agreeing_copies": [],
-    "copies_capped": false,
     "sources": [
      {
       "id": "400012564",
@@ -39976,7 +39585,6 @@
     ],
     "incipits_matched": [],
     "agreeing_copies": [],
-    "copies_capped": false,
     "sources": [
      {
       "id": "301000539",
@@ -40079,7 +39687,6 @@
      "530002776",
      "600033684"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "201008913",
@@ -40174,7 +39781,6 @@
     "agreeing_copies": [
      "1001352962"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001352962",
@@ -40296,7 +39902,6 @@
      "452507441",
      "850710766"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "452507441",
@@ -40414,7 +40019,6 @@
      "450025734",
      "655000353"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "450025734",
@@ -40567,7 +40171,6 @@
      "1001031724",
      "1001031795"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001031724",
@@ -40657,7 +40260,6 @@
     "agreeing_copies": [
      "1001384292"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "1001384292",
@@ -40753,7 +40355,6 @@
     ],
     "incipits_matched": [],
     "agreeing_copies": [],
-    "copies_capped": false,
     "sources": [
      {
       "id": "212008859",
@@ -40859,7 +40460,6 @@
     "agreeing_copies": [
      "990064682"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "990064682",
@@ -40929,7 +40529,6 @@
     "agreeing_copies": [
      "850009190"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "850009190",
@@ -41001,7 +40600,6 @@
     "agreeing_copies": [
      "452514585"
     ],
-    "copies_capped": false,
     "sources": [
      {
       "id": "452514585",
@@ -42253,6 +41851,37 @@
      "1.2.2 -> 201009258 1.70.2"
     ],
     "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected"
+ },
+ {
+  "id": "455018503",
+  "genre": "operas",
+  "label": "Fantasies; Manuscript copy; D-Tu Mk 90 A 19",
+  "shelfmark": "D-Tu Mk 90 A 19",
+  "leads": [
+   {
+    "composer": "Canthal, August Martin (1804-1881)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "The shared Larghetto is 'Casta diva', Bellini's own melody, which both Norma fantasies arrange, so the match does not identify the arranger; the anonymous copy's cover names André ('arrang. v. Andre').",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "455002540: cross-reference to Bellini, Vincenzo (1801-1835) (Ascertained)"
+    ],
+    "internal_matches": [
+     "1.2.1 Larghetto con moto -> 455002540 1.1.1 N|o. 23. Andante sostenuto assai"
+    ],
+    "anonymous_record_authorship": [
+     "cross-reference to Bellini, Vincenzo (1801-1835) (Ascertained)",
+     "In BoppB 1930 ist das Stück Johann Anton André zugeschrieben, in ConstapelA 1998 jedoch August André mit der Verlagsnummer 6296 für Klavier und Violine"
+    ],
     "literature": ""
    }
   ],

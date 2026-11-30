@@ -1,0 +1,21 @@
+[
+ {"item": "VKWKB", "candidates": {
+  "A": {"verdict": "different", "reason": "anon 6/8: D5 Eb5 | G5 F5 F5 G5 Eb5 | Eb5 D5 D5 Eb5 | G5 F5 F5 Eb5 D5 | C5; A: common time grace G F E onto repeated F5, then G5"},
+  "B": {"verdict": "different", "reason": "B: E4 h F G A G | G C B F D B; contour and metre differ from anon's D Eb | G F"}}},
+ {"item": "LRPQZ", "candidates": {
+  "A": {"verdict": "unsure", "reason": "anon is one bar after the upbeat: B4 | E5, then E4 repeated (rest-sixteenth pattern, 8th durations apparently dropped in its pae). A matches all of it: B4 | E5 rest E4 E4 rest E4 ... same pitches and the same {E-EE-E} grouping. But the whole anon is just this upbeat plus repeated-note figure, so it cannot be checked beyond the opening figure (A then goes F#4/B5, G#4)"},
+  "B": {"verdict": "different", "reason": "B: E4 | A4 q. C#5 e E5 q. C#5 e | D5; anon: B4 | E5 then repeated E4; different pitches and rhythm"},
+  "C": {"verdict": "different", "reason": "same opening as B: E4 | A4 q. C#5 E5 q. C#5 | D5; does not match anon's B4 | E5 E4 E4 E4"},
+  "D": {"verdict": "different", "reason": "D 6/8: E5 | E F# E D# E A C# E | A4 C#5 E4 ...; anon: B4 | E5 then repeated E4 in common time"}}},
+ {"item": "NKDFL", "candidates": {
+  "A": {"verdict": "different", "reason": "anon: Eb4 h G4 h | Bb4 h, G5 F5 | Eb5 Eb5 Eb5 D5 F5 | F5 Eb5; A: grace G F E onto repeated F5, then G5"},
+  "B": {"verdict": "different", "reason": "B: E4 h F G A G | G C B F D B; anon's opening is a half-note triad Eb G Bb followed by repeated Eb5 quarters"}}},
+ {"item": "NMPTR", "candidates": {
+  "A": {"verdict": "same", "notes_agreeing": 12, "reason": "anon: F#4 q, D5 e, D5 q, F#5 e | D5 B4, D5 E5 C#5 A4 A5 | F#5 D5; A: F#4 q, D5 e, C#5 q, F#5 e | D5 B4, D5 E5 C#5 A4 A5 | F#5 D5 ... identical pitches and rhythm throughout except the 3rd note (D5 vs C#5)"},
+  "B": {"verdict": "different", "reason": "B: D5 q A4 q | F#4 E4 D4 A4 A4; anon starts F#4 q rest D5 D5 q rest F#5; different contour and rhythm"},
+  "C": {"verdict": "different", "reason": "C begins like B: D5 A4 | F# E D A A | D5 A4 ...; not anon's F#4, D5, D5, F#5 | D5 B4 ..."},
+  "D": {"verdict": "different", "reason": "D 3/8: D5 C#5 B4 A4 G4 | F#5 E5 D5 C#5 B4 descending scales; unrelated to anon"}}},
+ {"item": "QTHPJ", "candidates": {
+  "A": {"verdict": "different", "reason": "anon: Eb4 h | Eb4 q Eb Eb | (D Eb) F4 Bb3 F4 F F | (Eb F) G4 Eb4 G5 G G | Bb5 G5 F5; A: E4 h F G A G | G C B F D B stepwise eighths"},
+  "B": {"verdict": "different", "reason": "B: grace G F E onto repeated F5 q F5 e with rests; no Eb-F-G repeated-note dotted figure"}}}
+]

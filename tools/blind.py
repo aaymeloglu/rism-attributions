@@ -25,7 +25,15 @@ Item kinds (in key.json only):
 
   python tools/blind.py build <outdir> [--batches N]
   python tools/blind.py movements <outdir> [--batches N]
+  python tools/blind.py reread <srcdir> <outdir> <items.json>   re-issue items (same candidates, re-rendered
+                                                                 notes, new IDs), e.g. after a decoder fix
   python tools/blind.py score <outdir>
+  python tools/blind.py csv <scored dir> [<scored dir> ...]   rebuild data/reviewed_incipits.csv
+
+The CSV holds one row per anonymous incipit. A pair counts ("same") only when every blind
+judgment of that exact pair was "same"; a counted pair, or one some reading called the same,
+that was judged "unsure" or "different" anywhere is recorded as such and does not count. A re-issued item (reread) replaces the item it re-issues.
+Rows reviewed by hand (review starting "hand") are kept as they are.
 """
 import functools
 import json
@@ -316,9 +324,39 @@ def build(outdir, batches=12, seed=20261130):
           "| tests where a decoy agrees on as many pitches as the match:", hard)
 
 
+def reread(srcdir, outdir, ids, batches=2, seed=20261202):
+    rnd = random.Random(seed)
+    key = json.load(open(os.path.join(srcdir, "key.json")))
+    items = [it for p in sorted(Path(srcdir).glob("batch_*.json")) for it in json.load(open(p)) if it["item"] in ids]
+    seen, out, newkey = set(), [], {}
+    for it in items:
+        if it["item"] in seen:
+            continue
+        seen.add(it["item"])
+        def again(v):
+            ks = "" if v["key_signature"] == "none" else v["key_signature"]
+            w = dict(v)
+            w["notes"] = notation.readable(v["clef"], ks, v["time_signature"], v["pae"])
+            return w
+        iid = "".join(rnd.choice("BCDFGHJKLMNPQRSTVWXZ") for _ in range(5))
+        out.append({"item": iid, "anonymous": again(it["anonymous"]),
+                    "candidates": {c: again(v) for c, v in it["candidates"].items()}})
+        newkey[iid] = {**key[it["item"]], "reissue_of": it["item"]}
+    rnd.shuffle(out)
+    os.makedirs(outdir, exist_ok=True)
+    size = -(-len(out) // batches)
+    for k in range(batches):
+        chunk = out[k * size:(k + 1) * size]
+        if chunk:
+            json.dump(chunk, open(os.path.join(outdir, f"batch_{k + 1:02d}.json"), "w"), ensure_ascii=False, indent=1)
+    json.dump(newkey, open(os.path.join(outdir, "key.json"), "w"), ensure_ascii=False, indent=1)
+    print(len(out), "items re-issued")
+
+
 def score(outdir):
     key = json.load(open(os.path.join(outdir, "key.json")))
     answers = {}
+    packets = {it["item"]: it for p in sorted(Path(outdir).glob("batch_*.json")) for it in json.load(open(p))}
     for p in sorted(Path(outdir).glob("answers_*.json")):
         for a in json.load(open(p)):
             answers[a["item"]] = a
@@ -329,6 +367,7 @@ def score(outdir):
             report.append({"item": iid, **k, "outcome": "missing"})
             continue
         v = {c: x["verdict"] for c, x in a["candidates"].items()}
+        unanswered = sorted(set(packets.get(iid, {}).get("candidates", {})) - set(v))
         same = sorted(c for c, x in v.items() if x == "same")
         unsure = sorted(c for c, x in v.items() if x == "unsure")
         exp = k["expected"]
@@ -342,17 +381,79 @@ def score(outdir):
             outcome = "unsure"
         else:
             outcome = "different"
-        report.append({"item": iid, **k, "outcome": outcome, "same": same, "unsure": unsure,
+        report.append({"item": iid, **k, "outcome": outcome, "same": same, "unsure": unsure, "unanswered": unanswered,
                        "reasons": {c: x.get("reason", "") for c, x in a["candidates"].items()},
                        "notes_agreeing": {c: x.get("notes_agreeing") for c, x in a["candidates"].items() if x["verdict"] == "same"}})
     json.dump(report, open(os.path.join(outdir, "scored.json"), "w"), ensure_ascii=False, indent=1)
     print(dict(Counter((x["kind"], x["outcome"]) for x in report)))
 
 
+def to_csv(dirs, path=ROOT / "data" / "reviewed_incipits.csv"):
+    import csv
+    reports = [x for d in dirs for x in json.load(open(os.path.join(d, "scored.json")))]
+    superseded = {x["reissue_of"] for x in reports if x.get("reissue_of")}
+    pairs = defaultdict(list)  # (anon, composer, anon incipit) -> [(source, incipit, verdict, review)]
+    for x in reports:
+        if x["item"] in superseded or x["kind"] == "control" or x["outcome"] == "missing":
+            continue
+        verdicts = {c: ("same" if c in x["same"] else "unsure" if c in x["unsure"] else "different") for c in x["candidates"]}
+        for c in x.get("unanswered", []):
+            verdicts.pop(c, None)
+        for c, v in verdicts.items():
+            cand = x["candidates"][c]
+            if x["kind"] in ("test", "movement") and c != x["expected"]:
+                continue  # decoys: a "same" here is information about the decoy, not this pair
+            if x["kind"] == "movement-search" and v == "different":
+                continue  # one of several candidates; not a judgment on the anonymous incipit's match
+            pairs[(x["anon_id"], x["composer"], x["anon_incipit"])].append((cand["source"], cand["incipit"], v, x["kind"]))
+    with open(path) as f:
+        hand = [r for r in csv.DictReader(f) if r["review"].startswith("hand")]
+    handkeys = {(r["anon_id"], r["composer"], r["incipit"]) for r in hand}
+    # Copies the lead's counted incipits matched: preferred when two copies are both judged the same.
+    main = defaultdict(set)
+    for (a, comp, inc), js in pairs.items():
+        for src, sinc, v, kind in js:
+            if kind == "test" and v == "same":
+                main[(a, comp)].add(src)
+    rows = []
+    for (a, comp, inc), js in sorted(pairs.items()):
+        if (a, comp, inc) in handkeys:
+            continue
+        by_pair = defaultdict(list)
+        tested = {(src, sinc) for src, sinc, v, kind in js if kind == "test"}
+        for src, sinc, v, kind in js:
+            by_pair[(src, sinc)].append(v)
+        clean = [(p, vs) for p, vs in by_pair.items() if all(v == "same" for v in vs)]
+        if clean:
+            (src, sinc), vs = max(clean, key=lambda pv: (len(pv[1]), pv[0][0] in main[(a, comp)]))
+            rows.append({"anon_id": a, "composer": comp, "incipit": inc, "source": src, "source_incipit": sinc,
+                         "outcome": "same", "review": "blind-2026-11-30",
+                         "note": "" if len(vs) == 1 else f"same in {len(vs)} blind readings"})
+        else:
+            (src, sinc), vs = max(by_pair.items(), key=lambda pv: pv[1].count("same"))
+            # Record a failure only for a pair the method had counted (a test) or one some reading
+            # called the same; a candidate that was merely the closest other incipit is not shown.
+            if (src, sinc) not in tested and "same" not in vs:
+                continue
+            worst = "different" if "different" in vs else "unsure"
+            rows.append({"anon_id": a, "composer": comp, "incipit": inc, "source": src, "source_incipit": sinc,
+                         "outcome": worst, "review": "blind-2026-11-30",
+                         "note": "judgments: " + ", ".join(vs) if len(set(vs)) > 1 else ""})
+    with open(path, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=["anon_id", "composer", "incipit", "source", "source_incipit", "outcome", "review", "note"])
+        w.writeheader()
+        w.writerows(hand + rows)
+    print(len(hand), "hand rows,", Counter(r["outcome"] for r in rows), "blind rows")
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "build":
         build(sys.argv[2], int(sys.argv[sys.argv.index("--batches") + 1]) if "--batches" in sys.argv else 12)
+    elif sys.argv[1] == "reread":
+        reread(sys.argv[2], sys.argv[3], set(json.load(open(sys.argv[4]))))
     elif sys.argv[1] == "movements":
         movements(sys.argv[2], int(sys.argv[sys.argv.index("--batches") + 1]) if "--batches" in sys.argv else 3)
+    elif sys.argv[1] == "csv":
+        to_csv(sys.argv[2:])
     else:
         score(sys.argv[2])

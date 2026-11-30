@@ -63,17 +63,23 @@ def lead_detail(anon_src, lead):
             pair["counts"] = rv["outcome"] == "same"
             if rv["source"] and (not pair.get("match") or pair["match"]["source"] != rv["source"]
                                  or pair["match"]["incipit"] != rv["source_incipit"]):
-                ci = {x["inc"]: x for x in rism.incipits(rism.source(rv["source"]))}[rv["source_incipit"]]
+                cincs = rism.incipits(rism.source(rv["source"]))
+                k = next(n for n, x in enumerate(cincs) if x["inc"] == rv["source_incipit"])
+                ci = cincs[k]
+                n, i, j = anchored(pitches(a["data"], a["keysig"]), pitches(ci["data"], ci["keysig"]))
+                pair["overlap"], pair["from_start"] = n, n if not (i or j) else 0
                 pair["match"] = {"source": rv["source"], "incipit": rv["source_incipit"], "voice": ci["voice"], "text": ci["text"],
-                                 "offset": [0, 0], "first": True, **pae(ci)}
+                                 "offset": [i, j], "first": k == 0, **pae(ci)}
                 pair.pop("witnesses", None)
         pairs.append(pair)
     matched = [p["incipit"] for p in pairs if p["counts"]]
+    # Attributed copies known to agree on a counted incipit: the shown match, the automatic
+    # witnesses (leads.py keeps at most eight per incipit) and reviewed pairs. A lower bound.
     copies = sorted({p["match"]["source"] for p in pairs if p["counts"] and p.get("match")}
-                    | {w["source"] for p in pairs if p["counts"] for w in p.get("witnesses", []) if w.get("eligible")})
-    # leads.py keeps at most 8 further witnesses per incipit; a full list means there may be more.
-    capped = any(len(p.get("witnesses", [])) >= 8 for p in pairs if p["counts"])
-    return {"incipits": pairs, "incipits_matched": matched, "agreeing_copies": copies, "copies_capped": capped,
+                    | {w["source"] for p in pairs if p["counts"] for w in p.get("witnesses", []) if w.get("eligible")}
+                    | {r["source"] for (a_, c_, _), r in REVIEWED.items()
+                       if a_ == lead["anon"] and c_ == lead["composer"] and r["outcome"] == "same" and r["source"]})
+    return {"incipits": pairs, "incipits_matched": matched, "agreeing_copies": copies,
             "sources": [{"id": cid, "label": rism.label(rism.source(cid))} for cid in lead["sources"][:12]]}
 
 

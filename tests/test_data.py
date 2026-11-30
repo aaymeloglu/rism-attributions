@@ -351,7 +351,7 @@ def test_reviewed_incipits_point_at_real_pairs():
             e = L.get((r["anon_id"], r["composer"]))
             assert e, (r["anon_id"], r["composer"], "no such lead")
             assert any(m["inc"] == r["incipit"] for m in e["incipits"]), (r["anon_id"], r["incipit"])
-            assert r["outcome"] in ("same", "different"), r
+            assert r["outcome"] in ("same", "different", "unsure"), r
 
 
 def test_blind_rows_match_the_archived_answers():
@@ -359,7 +359,7 @@ def test_blind_rows_match_the_archived_answers():
     round-2 packets (key + answers), so a row cannot be added by hand under a blind label."""
     base = ROOT / "research" / "verification-2026-11-29" / "round2"
     confirmed = set()
-    for sub in ("blind", "movement-search"):
+    for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search"):
         for x in json.loads((base / sub / "scored.json").read_text()):
             for c in x.get("same", []):
                 v = x["candidates"][c]
@@ -368,9 +368,20 @@ def test_blind_rows_match_the_archived_answers():
                 confirmed.add((x["anon_id"], x["composer"], x["anon_incipit"], v["source"], v["incipit"]))
     with open(ROOT / "data" / "reviewed_incipits.csv") as f:
         for r in csv.DictReader(f):
-            if r["review"].startswith("blind"):
+            if r["review"].startswith("blind") and r["outcome"] == "same":
                 key = (r["anon_id"], r["composer"], r["incipit"], r["source"], r["source_incipit"])
                 assert key in confirmed, key
+
+
+def test_blind_answers_are_complete():
+    """Every candidate of every archived item has a verdict, or the scorer lists it as unanswered."""
+    base = ROOT / "research" / "verification-2026-11-29" / "round2"
+    for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search"):
+        packets = {it["item"]: it for p in (base / sub).glob("batch_*.json") for it in json.loads(p.read_text())}
+        for x in json.loads((base / sub / "scored.json").read_text()):
+            if x.get("outcome") == "missing":
+                continue
+            assert set(packets[x["item"]]["candidates"]) <= set(x["reasons"]) | set(x.get("unanswered", [])), (sub, x["item"])
 
 
 def test_unqualified_new_matches_were_reread_blind():

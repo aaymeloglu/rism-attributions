@@ -1,0 +1,268 @@
+{
+ "HZMBG": {
+  "kind": "movement-search",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Introduction. Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 4
+   }
+  },
+  "reissue_of": "RFQTH"
+ },
+ "VKWKB": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.4.1 Balletto Vanorale Andantino grazioso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 2
+   }
+  },
+  "reissue_of": "MHRCQ"
+ },
+ "MTWCN": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.5.1 Le Ninfe Scacciate Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   }
+  },
+  "reissue_of": "HMTFG"
+ },
+ "GGDWD": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Marcia",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   }
+  },
+  "reissue_of": "VPWSB"
+ },
+ "NMPTR": {
+  "kind": "movement-search",
+  "anon_id": "600236796",
+  "composer": "Heinichen, Johann David (1683-1729)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Affettuoso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "455002332",
+    "incipit": "1.2.1 Affettuoso",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "450002599",
+    "incipit": "1.1.1 Allegro",
+    "agree": 1
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "455002332",
+    "incipit": "1.1.1 Allegro",
+    "agree": 1
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "455002332",
+    "incipit": "1.3.1 Presto",
+    "agree": 2
+   }
+  },
+  "reissue_of": "ZBLLH"
+ },
+ "KSWMR": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.6.1 Amoresi addormoita e sogna andante comodo",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 1
+   }
+  },
+  "reissue_of": "NQHJV"
+ },
+ "FQWXG": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.7.1 Le Ninfe sono in cafenate al Carro Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 3
+   }
+  },
+  "reissue_of": "LQRKW"
+ },
+ "QTHPJ": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.8.1 Marcia Maestosa",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   }
+  },
+  "reissue_of": "WMSCK"
+ },
+ "LTTJR": {
+  "kind": "movement-search",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "expected": null,
+  "anon_incipit": "1.1.2",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 4
+   }
+  },
+  "reissue_of": "JBPNM"
+ },
+ "NKDFL": {
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.9.1 Andante Maestoso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 1
+   }
+  },
+  "reissue_of": "FZDVX"
+ },
+ "LRPQZ": {
+  "kind": "movement-search",
+  "anon_id": "540001102",
+  "composer": "Krommer, Franz (1759-1831)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Adagio",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "551002432",
+    "incipit": "1.2.1 Adagio",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "551002432",
+    "incipit": "1.1.1 Moderato",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "600026045",
+    "incipit": "1.1.1 Moderato",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "551002432",
+    "incipit": "1.3.1 Rondo",
+    "agree": 2
+   }
+  },
+  "reissue_of": "SSVZV"
+ }
+}

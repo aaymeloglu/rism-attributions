@@ -5,6 +5,7 @@ and grace notes, so this renders each incipit through Verovio (the same engine t
 and lists the sounding notes bar by bar, e.g. "| C4 q  C4 h  C4 q~ | C4 h ...".
 """
 import json
+import re
 import xml.etree.ElementTree as ET
 
 import verovio
@@ -37,16 +38,49 @@ def _dur(el, inherit=None):
     return DUR.get(d, d) + "." * int(el.get("dots") or 0)
 
 
+OCTAVE = re.compile(r"('+|,+)")
+DURATION = re.compile(r"(?<![xbn])([0-9]\.*)(?=[{(]*[',A-G\-qg^]|[{(]*[0-9]?[A-G])")
+
+
+def expand_repeats(data):
+    """Write out `i` (repeat the previous bar). Verovio replays the bar with the octave and
+    duration in force at the end of the previous bar, not at its start; prefix both."""
+    bars = data.split("/")
+    out = []
+    for k, bar in enumerate(bars):
+        if bar.strip() == "i" and out:
+            prev = out[-1]
+            before = "/".join(out[:-1])
+            octs = OCTAVE.findall(before)
+            durs = DURATION.findall(before)
+            prefix = ""
+            if not re.match(r"\s*[{(]*('+|,+)", prev) and octs:
+                prefix += octs[-1]
+            if not re.match(r"\s*[{(]*[0-9]", prev) and durs:
+                prefix = durs[-1] + prefix
+            out.append(prefix + prev)
+        else:
+            out.append(bar)
+    return "/".join(out)
+
+
 def readable(clef, keysig, timesig, data):
     """'| C4 q  C4 h ... |' for one incipit. Pitches are sounding pitches (key signature and
     accidentals applied); chords are [A4 C5]; (g) marks a grace note; ~ a tie into the next note;
     (3:2) marks a note inside a tuplet (three in the time of two)."""
     tk = _toolkit()
-    tk.loadData(json.dumps({"clef": clef, "keysig": keysig, "timesig": timesig, "data": data}))
+    tk.loadData(json.dumps({"clef": clef, "keysig": keysig, "timesig": timesig, "data": expand_repeats(data)}))
     tk.renderToMIDI()
     root = ET.fromstring(tk.getMEI())
     flats = (keysig or "").startswith("b")
     parent = {child: p for p in root.iter() for child in p}
+
+    def in_grace_group(el):
+        while el is not None:
+            if el.tag == MEI + "graceGrp":
+                return True
+            el = parent.get(el)
+        return False
 
     def tuplet(el):
         while el is not None:
@@ -64,7 +98,7 @@ def readable(clef, keysig, timesig, data):
                 if tag == "note" and el.get("_inchord") is None:
                     pitch = tk.getMIDIValuesForElement(el.get(XMLID)).get("pitch")
                     tok = (name(pitch, flats) if pitch else "?") + " " + _dur(el) + tuplet(el)
-                    if el.get("grace"):
+                    if el.get("grace") or in_grace_group(el):
                         tok += "(g)"
                     if el.get(XMLID) in tied:
                         tok += "~"

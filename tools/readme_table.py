@@ -17,10 +17,13 @@ def _prefix(label):
 
 
 def movements_matched(lead):
-    """Same count as the site (docs/_build_site.py): distinct numbers on the anonymous or attributed side."""
+    """Same count as the site (docs/_build_site.py)."""
     hit = [p for p in lead.get("incipits", []) if p.get("counts")]
-    return max(len({_prefix(p["incipit"]) for p in hit}),
-               len({(p["match"]["source"], _prefix(p["match"]["incipit"])) for p in hit if p.get("match")}))
+    per_copy = {}
+    for p in hit:
+        if p.get("match"):
+            per_copy.setdefault(p["match"]["source"], set()).add(_prefix(p["match"]["incipit"]))
+    return max([len({_prefix(p["incipit"]) for p in hit})] + [len(v) for v in per_copy.values()])
 GENRES = ["symphonies", "concertos", "operas", "overtures"]
 
 

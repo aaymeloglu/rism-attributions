@@ -88,12 +88,16 @@ def _prefix(label):
 
 def movements_matched(lead):
     """How many different movements or numbers agree. RISM numbers a movement's parts 1.2.1, 1.2.2
-    (one movement), but some records number movements 1.1.1-1.1.4, so count distinct numbers on
-    whichever side, anonymous or attributed, separates them more."""
+    (one movement), but some records number movements 1.1.1-1.1.4, so count distinct numbers on the
+    anonymous side, or within any one attributed copy, whichever separates them more. Matches of one
+    number in two different copies (a trumpet and a cornet part, say) are not two movements."""
     hit = [p for p in lead.get("incipits", []) if p.get("counts")]
     anon = {_prefix(p["incipit"]) for p in hit}
-    comp = {(p["match"]["source"], _prefix(p["match"]["incipit"])) for p in hit if p.get("match")}
-    return max(len(anon), len(comp))
+    per_copy = {}
+    for p in hit:
+        if p.get("match"):
+            per_copy.setdefault(p["match"]["source"], set()).add(_prefix(p["match"]["incipit"]))
+    return max([len(anon)] + [len(v) for v in per_copy.values()])
 
 
 def evidence_level(lead):
@@ -142,8 +146,7 @@ def evidence(lead, compact=False):
     if compact:
         if "incipits" not in lead:
             return "Not scored"
-        more = "+" if lead.get("copies_capped") else ""
-        extra = f'<small class="copies">{copies}{more} attributed cop{"ies" if copies != 1 or more else "y"}</small>' if copies else ""
+        extra = f'<small class="copies">at least {copies} attributed cop{"ies" if copies != 1 else "y"}</small>' if copies else ""
         return f"{len(hit)} of {len(inc)}{extra}"
     return f"{len(hit)} of {len(inc)} encoded incipit{'s' if len(inc) != 1 else ''}"
 
@@ -360,7 +363,7 @@ def build():
         f'<li>Of the {count["confirmed"]} matches above, {multi} agree in two or more movements or numbers; {count["confirmed"] - multi} in one. '
         'Automatic matching uses pitch contour, ignoring rhythm; candidates are then reviewed against the incipit notation.</li>'
         '<li>Every incipit of a match not noted in RISM was also re-read blind: a reviewer shown no names, titles or RISM numbers '
-        'judged it against four candidates, chosen where possible from other music that RISM\'s own search finds starting the same way. '
+        'judged it against up to four candidates, chosen where possible from other music that RISM\'s own search finds starting the same way. '
         'Incipit counts show the reviewed result, which can differ from the automatic one. '
         'Attributions were then checked against composers\' thematic catalogues and other literature where these were reachable.</li></ul>'
         f'<p>Research by Claude; reviewed by Codex. See the <a href="{REPO}/blob/main/METHOD.md">method</a>, '

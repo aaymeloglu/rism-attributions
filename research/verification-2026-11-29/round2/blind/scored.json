@@ -35,6 +35,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "soprano after 43 bars rest, F | F Eb D | D C Bb; not the repeated-eighth descending pairs",
    "B": "G G5 G5 leaps then Ab~ G Ab G figures; different",
@@ -83,6 +84,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F# A G F# E D A | F# D E F# G A; unrelated",
    "B": "Whole-note vocal line A A Bb A Bb; unrelated",
@@ -134,6 +136,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C6 h. G5 q | G5 h F E D C | repeated = anon D6 h. A5 q | A5 h G F# E D | repeated, a tone lower with identical rhythm for the whole anon opening",
    "B": "6/8 vocal D | B C D D D G D | D C B A G; unrelated",
@@ -185,6 +188,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D6 h. A5 | A5 h G F# E D; unrelated",
    "B": "F A rest C (G) F E F A F; unrelated",
@@ -235,6 +239,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F major C | C Bb A C Bb A Bb G; unrelated",
    "B": "Eb D F Eb G Eb | Bb A C Bb; unrelated",
@@ -283,6 +288,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "E h F G A G | G C B F D B; anon rest | rest G C C C C | B rest",
    "B": "Bb | Eb q. Eb e Eb q Eb q | D h Bb = degrees 5 1 1 1 1 7 like anon G C C C C B, but only that generic repeated-tonic figure, and rhythm differs (dotted quarters/quarters vs even eighths)",
@@ -331,6 +337,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C G E C C B C D C | C rest E D E F E in C major; anon D | G F# G F# G D B G",
    "B": "bass vocal G G | D C B C D C B C | C G; no match",
@@ -381,6 +388,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "tenor E E E E E | D C# D E in sharp key; unrelated",
    "B": "Eb q. Bb G Ab F | Eb Eb G Bb D F | Eb q. Bb G Ab F identical, continues",
@@ -431,6 +439,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "repeated Ab triplets, unrelated",
    "B": "C | E C E | G E C, unrelated",
@@ -481,6 +490,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C q C h C q tied repeated notes, then D C D E; unrelated",
    "B": "E F G C C C B C D C rest C | C D E~E F E same pitches; only the grace-like pickups are 32nds instead of 16ths and last C tied",
@@ -531,6 +541,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G4 | C5 C5 G4 G4 sixteenth repeated-note accompaniment; unrelated",
    "B": "Eb5 h Bb4 rest G5 | G5 h C5 rest F5 | Bb4 Bb5 q. Ab5 F5 D5 | Eb5 q. G5 Bb4 B4 C5 D5: same line a tone lower",
@@ -581,6 +592,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "B5 q. G5 D5 G5 D5 B4 in G; unrelated rhythm and pitches",
    "B": "G5 e. F#5 G5 D5 G5 repeated dotted figure in G; unrelated",
@@ -631,6 +643,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C5 q rest C5 D5 E5 F5 G5 sextuplet run | F5 E5 E5 D5 in C major; unrelated",
    "B": "bass C4 x4 | B3 x4 | A3 x4 repeated eighths; unrelated",
@@ -681,6 +694,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Bb4 Bb3 C D Eb F in Bb; unrelated",
    "B": "Eb5 G5 Eb5 rest | Eb4 x6 F G Ab F | Eb4 x6 F G Ab F | Eb4 identical; candidate adds Eb Eb Bb",
@@ -731,6 +745,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C C C | C e. G E C G in C; unrelated",
    "B": "D h~ D A F# | D h~; shares D and A but rhythm and line differ",
@@ -781,6 +796,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "rest C#5 B4 A4 C#5 B4 A4 E5 F#5 vocal; unrelated",
    "B": "tenor C#4 D4 | E4 C#4 E4 D4 C#4 B3; unrelated",
@@ -831,6 +847,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G | G q, 32nd G F Eb, D q, C Bb A | Bb G matches anon pitch for pitch and rhythm (C e vs e. minor difference), then continues",
    "B": "E E | E D C B A G F# | G E is the same descending scale pitches transposed but in even quarters/eighths, no rest or 32nd tirata; generic scale, rhythm disagrees",
@@ -881,6 +898,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F# F# F# (A) G F# G | A F#; unrelated",
    "B": "C C C held notes | D C D E; unrelated",
@@ -931,6 +949,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F#5 F#5 F#5 D C# D A D F# A | F# F# F#; anon is D rest D C# D A D F# | D rest F# E F# D F# A",
    "B": "bar 1 D rest D C# D A D F# agrees, but bar 2 repeats it (D C# D A D F#) where anon rises to F# E F# D F# A, and bar 3 goes to E not F#",
@@ -981,6 +1000,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D~ D E F# G A B C# | D A D A F# in D major, unrelated",
    "B": "C - CDEF G - GAB | C C B A G: shares C-major scale material but different rhythm and figure",
@@ -1031,6 +1051,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F# A G F# E D A | F# D E; unrelated",
    "B": "Pitches D A A D F# E C# coincide but in 3/8 with even eighths and a rest (D A rest | A D F#) against anon D q A e. A s D q.; rhythm disagrees and text differs",
@@ -1081,6 +1102,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C# D | F# E D C# B A G#: descending ornamented line in A, unrelated",
    "B": "F# (rest) E F# G A G F# E | repeated | D: same pitches; F# lengthened to a quarter and the E F# G pickup written as triplet 32nds instead of 16ths",
@@ -1131,6 +1153,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "E E q | E D (D) C# C# | D E F# C# B | C# (B) A identical",
    "B": "rest-separated E G# F#, 32nd turn E D# E F#; unrelated",
@@ -1181,6 +1204,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "vocal E E E E E | D C# D E rest A; anon A G F E D | D Eb Gb | Gb G Bb",
    "B": "C D E F G A F | D rest D F D F D; anon descends A (G) F (E) D then chromatic D Eb Gb",
@@ -1231,6 +1255,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "half notes Bb C | D C | Eb D in 4/4; different rhythm and contour",
    "B": "G F | Ab G | F Eb | C Bb | Ab G | F Eb = anon A G | Bb A | G F | D C | Bb A | G F a tone lower, same q-e rhythm in 3/8; intervals match throughout",
@@ -1281,6 +1306,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G-major D E F# | G B D B detached arpeggio; anon is A B C# | D F# C# D | E",
    "B": "vocal G A B C D E C, unrelated contour",
@@ -1331,6 +1357,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C Bb Ab G F Db C in Ab/f minor; anon is G G | C h B C B C | G h G F D F",
    "B": "D | G F# G repeated figure, A B A G F# E D C B A G; anon C h B C B C | G h",
@@ -1383,6 +1410,7 @@
   "unsure": [
    "D"
   ],
+  "unanswered": [],
   "reasons": {
    "A": "F | D Bb F D | Bb F D Bb | A C identical, then continues C Eb",
    "B": "same broken-chord shape transposed (C | A F C A F C A F) but that is a generic arpeggio; it then goes F q. E G q in c/ against the anonymous eighths A C (E G in this key), rhythm disagrees",
@@ -1431,6 +1459,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "E D | C B A rest E D C E D. C | C B; shares only the C E D. C figure; anon G C C D D | E rest B C E D. C | B A G",
    "B": "Ornamented keyboard F rest A G F E D C; unrelated",
@@ -1479,6 +1508,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D | G F# G repeated triplet figure; anon A h. tied then ornamented descent",
    "B": "D | G q G G A Bb A q; anon begins A5 h. tied",
@@ -1529,6 +1559,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "descending dotted pairs D C# B A; anon has rising repeated sixteenths Bb A Bb C D Eb D C",
    "B": "identical Bb5 Bb A Bb C Bb | BBBB AAAA BBBB CCCC | DDDD EbEbEbEb DDDD CCCC | Bb D C D Eb D; Bb h vs Bb q + rest",
@@ -1579,6 +1610,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G F Eb D C Bb A sixteenth runs; different",
    "B": "identical A | A A G F E | D A A | Bb h. | A h A, then repeats",
@@ -1627,6 +1659,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "after 35 bars rest G h. | A h B C D | C B A; unrelated",
    "B": "C | F A C | C q D E F G | A h: same pitches F A C C D E F G A but rhythm differs (C q and running eighths to A h vs C h D E | F q. G A q); a generic arpeggio and scale",
@@ -1675,6 +1708,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D5 C#5 D5 C#5 D5 F#5 repeated bar in D; unrelated",
    "B": "E-F trill-like sixteenths; unrelated",
@@ -1725,6 +1759,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F | Bb A Bb Bb A Bb repeated neighbour figure; anon C q C e | F E F F E D",
    "B": "E | A G# A A G# A | B C D C D B; anon C C | F E F F E D | C A C C",
@@ -1775,6 +1810,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D D E F G A dotted with 32nds; unrelated",
    "B": "tenor C# D E C# E D; unrelated",
@@ -1826,6 +1862,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "E F E D E G F E D C in C major with grace notes; anon F# A G F# E D A | F# D E F# G A",
    "B": "F#5 A5 G F# E D A4 | F#4 D E F# G A A3 rest A identical to anon bars 1-2 (last A an octave lower)",
@@ -1877,6 +1914,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D5 | G5 G5 G5 A5 Bb5 A5 in G minor; unrelated",
    "B": "C5 G4 E4 C4 | C5 G5 C6 G5 E5 C5 | A5 F5 D5 B4 D5 G5 E5 D5 C5 identical",
@@ -1927,6 +1965,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G | C D E F D q rest G; unrelated",
    "B": "E h F G A G | G~ C B F D B; unrelated",
@@ -1977,6 +2016,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G e. F# G D G x2 | F# G A A h. | A e. G A D A x2 identical, continues",
    "B": "D q. D C# D E D E C# | D q. F#...; different rhythm and line",
@@ -2028,6 +2068,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F# A G F# E D A | F# D E F# G A A rest A | D A A A... identical top line",
    "B": "F# A G F# E D A | F# D E F# G A A rest A identical; last A an octave lower",
@@ -2079,6 +2120,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Bb5 q then Bb A Bb C Bb h and repeated sixteenths; anon has dotted 32nd figure Bb | Bb Bb A Bb C ... no match in rhythm",
    "B": "D major D q. D C# D E D E C#; unrelated to anon Bb Bb Bb A Bb C",
@@ -2129,6 +2171,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F Eb | D Bb F Bb2 then scale runs in Bb; unrelated",
    "B": "D q D C# D E D D | D A D F# E G: shares the D A D F# arpeggio start of bar 2 but bar 1 is ornamented and bar 2 goes E G where anon goes A F#; then F# sequence",
@@ -2182,6 +2225,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D | B B A A | G G ... | D B E E | A; same tune (bar 2 rhythm altered: G q G q rest G e vs anon G q G e G q D e)",
    "B": "D | B q B e A q A e | G G G D | D B E E identical",
@@ -2231,6 +2275,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C C C C | C rest G A B | C; generic tonic + 5-6-7 upbeat, then C G A G F D B, not anon's Eb Eb D Eb F G Ab",
    "B": "pitch pattern D, A B C#, D, A B C# | D D C# D E F# G matches anon's degrees, but in common time with 32nd-note slides in 2-beat units vs anon's 3/4 eighth-note upbeats; rhythm and metre disagree for the main motif; the tonic-plus-scale upbeat is generic",
@@ -2279,6 +2324,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "after rests D | G B A G G B A G | A B C D C in G major eighths; anon Bb | Eb G F Eb Eb | Eb F G Ab Bb D",
    "B": "C q then sextuplet scale C-G, F E E D; no match",
@@ -2327,6 +2373,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Bass vocal Bb Bb | Bb. Ab G F | Eb F G; unrelated",
    "B": "C h Bb A G F | D C E | F G A. C | C Bb A; only the cadence figure matches anon C A B | A G C | F D C | B A",
@@ -2375,6 +2422,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "vocal G G Ab | Bb Eb | Ab G, unrelated",
    "B": "C Ab F | E. F G F, unrelated",
@@ -2425,6 +2473,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A | E. F# E D C# E rest A | G# B A C# ...; different figure and key",
    "B": "G G | C h B C B C | G h G F D F; no repeated-note eighth/sixteenth figure",
@@ -2473,6 +2522,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A G# F# | G# E F# G# | A C# B A | B G# A B = anon C B A | B G A B | C E D C | D B C D transposed, same sixteenth rhythm (first note an eighth)",
    "B": "same pitch line C B A | B G A B | C E D C | D B C D but in half/quarter notes (C h B q A q); rhythm disagrees with the sixteenths",
@@ -2523,6 +2573,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "vocal after rests C5 | A4 F4 C5 A4 F4 D5 in F major with different text; unrelated",
    "B": "A4 | D5 h D5 h D5 w in D major; unrelated",
@@ -2573,6 +2624,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D A | F# E D D D D D D D | F# G A A A F# G A A A | F# identical, continues",
    "B": "E C# | D E D C# E; unrelated",
@@ -2619,6 +2671,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "same pitches F#5 A5 F#5 D5 A4 F#4 | G5 B5 G5 D5 B4 G4 but these are only descending D- and G-major arpeggios, and rhythm disagrees (F#5 quarter + rest in 4/4 against even eighths in 3/8)",
    "B": "G5 F#5 A5 G5 dotted quarters; unrelated",
@@ -2665,6 +2718,7 @@
   "unsure": [
    "D"
   ],
+  "unanswered": [],
   "reasons": {
    "A": "rest C D E F G | A (turn) G A Bb (turn) A Bb | D rest C; scalar upbeat and different continuation",
    "B": "vocal Ab G F Eb | D D Eb D C D; unrelated",
@@ -2713,6 +2767,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "cello D G | Eb C | C D Eb F G A | Bb A in G minor 3/4; no match",
    "B": "same cello line as A, D G Eb C; no match",
@@ -2761,6 +2816,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "E5 D5 | C5 B4 A4 rest E5 D5 C5 E5 D5 C5; anonymous B4 C5 D5 C5 B4 | C5 B4 rest B4 E5 G5 F#5 E5; contours diverge, different text",
    "B": "D4 rest D4 C#4 D4 A3 D4 F#4 in D major; unrelated",
@@ -2805,6 +2861,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A | D A D A | E A rest A; unrelated",
    "B": "G A | B rest B | A D B A G; anon D G | E D B G | E D B G",
@@ -2853,6 +2910,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Ab4 repeated triplet sixteenths; unrelated",
    "B": "Eb4 q. F G F Eb D C | C B; anonymous is Eb5 q. D5 F5 Eb5 G5 Eb5",
@@ -2903,6 +2961,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C C C | C rest C | B C A | G rest rest = anon C C C | C rest C | B C B | G an octave lower; one note (A vs B) differs",
    "B": "F q F. F F F | F h F E F E in c/; repeated-note opening only",
@@ -2953,6 +3012,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "vocal chorale G B | B A G A, unrelated",
    "B": "F# G F# F#. F# repeated figure, unrelated",
@@ -3005,6 +3065,7 @@
   "unsure": [
    "C"
   ],
+  "unanswered": [],
   "reasons": {
    "A": "vocal line after rests C5 Eb5 Eb5 C5 D5 D5 G4; nothing like the G A B upbeat into C4 C4 C4 then high note",
    "B": "G | C D E F D ... G C B C D C B; stepwise eighths, no triplet upbeat and repeated C4s",
@@ -3055,6 +3116,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F F F F A A C | Bb A F D vocal; unrelated",
    "B": "F | Bb (C) Bb A Bb C Bb Bb D F | F Eb Eb~ Eb D C | C Bb Bb: identical",
@@ -3108,6 +3170,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G F | E G F# G C E | G C E G | B A G F | E C G: anon a tone higher; only bar 2 rhythm differs (q. e e e vs q e e q)",
    "B": "Bb Ab | G Bb A Bb Eb G | Bb Eb G Bb | D C Bb Ab | G Eb Bb: anon a fourth higher; same bar-2 rhythm variant as A",
@@ -3161,6 +3224,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D(g) C e. B s | C h repeated sigh figure; unrelated",
    "B": "G F Eb D C Bb A G descending sixteenth scale; anon C q rest run C D Eb F G Eb | D Ab",
@@ -3211,6 +3275,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "B. C D D | G. D D E. C | C. B B identical, same text; A continues",
    "B": "Eb rest Ab. C | Db Eb F h; unrelated",
@@ -3261,6 +3326,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G | D E D C | B A B G A B dotted; anon A | D D D E D C# D | E E E E",
    "B": "identical: A | D D D E D C# D | E E E E A | E E E F# E D E | F# D D",
@@ -3311,6 +3377,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G q. F Eb Eb F G | (g)F Eb F Eb; different contour and text-less",
    "B": "C# D E D C# C# | - C# D E D C# | C# - E E D D C#: same, same text; last D dotted in B",
@@ -3361,6 +3428,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "vocal F F F F G A | G G G A Bb; anon is C h rest C C | C B C C C B C D | E F",
    "B": "G F# G A B C ... scalar sixteenths; anon is C held then C B C C C B C D",
@@ -3411,6 +3479,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G | C C D E F G | E. D C G; anon D | D rest A A rest D | D h D q scale to D6",
    "B": "D | D rest A A rest D | D h D q D E F# G A B C# | D6 q. D e D q. D e identical; ties where anon re-strikes D5",
@@ -3461,6 +3530,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C q then sextuplet scale C D E F G; unrelated",
    "B": "Eb Bb Eb Bb | Eb Bb | Bb C Bb Ab; unrelated",
@@ -3511,6 +3581,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "rest Bb. A Bb rest | rest D. C D; unrelated",
    "B": "C (F) E D E F G. C E. G | C C C h identical",
@@ -3561,6 +3632,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "4/4 vocal C C C | E E E | E E E E E; repeated notes only, different rhythm",
    "B": "E rest E rest E rest | E E E E E F F | E identical, continues",
@@ -3609,6 +3681,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "vocal A.. Bb C C D C A F; anon Bb C D Eb F G F E | F F Bb D",
    "B": "Bb | Bb rest Bb Bb. A Bb C dotted figure; unrelated",
@@ -3657,6 +3730,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A. Bb | C. C C. D C Bb; unrelated",
    "B": "Eb q. F G F Eb D C; unrelated",
@@ -3707,6 +3781,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F - G - | Eb C D - F | Bb A C Bb D C Eb C | Bb C A - F | D C Eb D F Eb G Eb | D Eb C identical; only bar 2 Eb e C e vs dotted Eb C",
    "B": "vocal Eb D Eb | C Eb | B ... unrelated",
@@ -3753,6 +3828,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G. B C D G | A D rest D D E F#; does not have anon's G D B | G D6 C6 B leaps",
    "B": "C C. G E. C arpeggio in C; unrelated",
@@ -3801,6 +3877,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F. Eb | D Bb F q; unrelated",
    "B": "G | E q E F D E C E | D G A B C D; unrelated",
@@ -3851,6 +3928,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C#. C# D C# B C# figures; unrelated",
    "B": "C | G Ab q G | G E (E) F q G | G B B D D F F Ab identical, then continues",
@@ -3901,6 +3979,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "B | (A) G# F# E G# A# | B B3 q C# D# identical, continues E E E E",
    "B": "B A | G G A G F# G; unrelated",
@@ -3947,6 +4026,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "harpsichord broken-chord eighths D B G D B G, unrelated",
    "B": "C | A F. C | A F. D: Lombard (short-long) rhythm on descending F-major triad vs anon dotted long-short E. C# A | E. C# A | F#. D# E; rhythm and contour differ",
@@ -3991,6 +4071,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "6/8 G A G | F# G A B; unrelated",
    "B": "G. A B C D | D C B A G D; unrelated",
@@ -4035,6 +4116,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "pitch degrees A A(G#A) B B(AB) C# D C# B A B mirror C C(BC) D D(CD) E F E D C D, but 3-time with dotted-quarter turns against 4/4 quarter + dotted-eighth turns; rhythm disagrees throughout and the figure is generic",
    "B": "16th oscillations F G F G A Bb; unrelated",
@@ -4083,6 +4165,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D | (G) F# E F# G A rest (G) F# E F# G | A D B C# D D F# G identical (c/ vs c only), then repeats the figure",
    "B": "A C# B C# D E A A F# | F# E; different opening and key",
@@ -4129,6 +4212,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G q F# G A B C q.; anon sixteenth pattern Eb D Eb F G D Eb F",
    "B": "F# q rest F# E q rest D, then repeated eighths; unrelated",
@@ -4177,6 +4261,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "rest then D5 e. D5 s G5 h. C6 B5 A5 B5; dotted pickup and long notes against the anonymous D-rest-turn figure",
    "B": "D5 rest (E) D C# D E D A D4 rest | F#5 rest (G) F# E F# G F# D D4 rest identical",
@@ -4227,6 +4312,7 @@
   "unsure": [
    "B"
   ],
+  "unanswered": [],
   "reasons": {
    "A": "F rest C F rest C | A D Bb in F major 2/4; no match to anon B E C B A G A",
    "B": "B B(s) E C B A G A | B B. B q D: pitches B E C B A G A B B agree with anon's one phrase (an extra B sixteenth), but anon rests where B continues B q D D C D, text differs, and the shared line is a short leap-then-stepwise-descent; cannot tell from 9 notes whether it is a contrafactum",
@@ -4275,6 +4361,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "rest C C D E rest E E E E F | A G | (F for G) G D G B D rest G G G F D | C; same rhythm and pitches, one note differs and one D lengthened; text is a variant of the same line",
    "B": "D E F# | G rest B rest D rest B rest | G rest D rest; anon is C C D E E E E E F | A G",
@@ -4325,6 +4412,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "mensural soprano A A A G A C Bb A D F E D; no match",
    "B": "D E F# | G rest B rest D rest B rest, detached arpeggio in G; no match",
@@ -4375,6 +4463,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F Eb D C Bb | G Bb Eb G in C metre; nothing like A | D A F# | F# D# E syncopated 2/4 line",
    "B": "A | D A F#~ | F# D# E~ | E B G~ | G F F#: identical pitches, rhythm and ties throughout",
@@ -4421,6 +4510,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A q A h | B q. A B C# q; anon rest F# D | E E q. D",
    "B": "G Bb Eb tied triplet figure in c; unrelated",
@@ -4469,6 +4559,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Eb Bb C D running sixteenths; unrelated",
    "B": "Bb | Eb h Eb F G; unrelated",
@@ -4522,6 +4613,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A C F | E F | G A Bb | G | A C F identical an octave higher (second G replaced by rest)",
    "B": "A C F | E F | G A Bb | G G | A C F | Bb. C D C | F A. Bb G. A | F identical",
@@ -4575,6 +4667,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A h~ A A# A A# A G | F~; vocal descending sequence, unrelated",
    "B": "C - C D E F G - G A B: 32nd scale runs like the anon but separated by rests, then C C B A G; different pitches and continuation",
@@ -4625,6 +4718,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Bb q. C Bb A - F - | C Bb A Bb D G F; unrelated",
    "B": "whole-note alto A A Bb A Bb; unrelated",
@@ -4671,6 +4765,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C C6 G E C D B | C G q F; unrelated",
    "B": "German text; C q. C E q. E | E E G. F F q E q: even-eighth anon rhythm disagrees, and after C C E E E E G F F E it goes F F E E where anon (transposed) goes E D D D E",
@@ -4719,6 +4814,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Eb. F G F Eb D C | C h B; unrelated",
    "B": "Short anacrusis runs A B C# | D rest; shares the D C# D E F# G scale in bar 2 only",
@@ -4767,6 +4863,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "rest rest G F# q E | D A D; unrelated",
    "B": "2/4 C | F. F F G A; unrelated",
@@ -4809,6 +4906,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "vocal Ab~ Ab Bb Ab G Ab C Bb | Ab G; unrelated",
    "B": "Bb | Bb G Bb C D Eb | Bb Bb G Bb ... G | G C Bb G (Bb) Ab F | G: same line after rests; anon's last group's durations look mis-encoded",
@@ -4858,6 +4956,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "(D) C. B | C h (D) C. B; unrelated",
    "B": "D | G h. | B h D | G h A G; unrelated",
@@ -4908,6 +5007,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "bass D D | G A B C. A; unrelated",
    "B": "C | C G Eb | D F D F; unrelated",
@@ -4956,6 +5056,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "B A | G. G F# G E D | C# D E D A C B A in G major; anonymous is A. C B E | E D C B...",
    "B": "entry E5 D5 C5 B4 A4 rest E D C E D. C | C B; anonymous enters A4. C5 B4 E4 then rest E5 D5 C5 B4 B C D G# B A B; rhythm and contour differ, different text",
@@ -5004,6 +5105,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "E B C | B A | G F# | E E F# ...; anon descends in sequence D C# B A G | F# E D C# B | A G F# E D",
    "B": "D C# B A G | F# E D C# B | A G F# E D | C# A identical for all four anon bars",
@@ -5052,6 +5154,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "anon F | C C F F FGAF | CCCC; A is a half-note descending arpeggio A F C A in common time",
    "B": "C major E F G A G | G ... unrelated to anon F C C F F F G A F",
@@ -5100,6 +5203,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C e. B A G A ... ornamental figures in C; unrelated",
    "B": "A Bb | C F E D C D in F; unrelated",
@@ -5150,6 +5254,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C G E in 4/4 as h q. e then repeated eighths; anon is D A F# as even quarters in 3/4 then sixteenths. Only the generic falling triad plus repeated tonic is shared, and the rhythm differs",
    "B": "G D B quarters then repeated G eighths and quarters; same falling-triad/repeated-tonic scheme as anon D A F# | D x12 sixteenths but only that generic figure, and bar 2 rhythm differs (eighths vs sixteenths)",
@@ -5200,6 +5305,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "repeated C C G G sixteenth accompaniment in C major; anon D | D rest A D A D A | D rest A B C# D E F# G | A",
    "B": "D | D q rest A3 D e. A D e. A | D rest A B C# D E F# G | A identical (only rest notation e+s vs e.)",
@@ -5250,6 +5356,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "B4 C#5 B4 E5 dotted sixteenths in E; unrelated",
    "B": "C5 | F5 C5 D5 Bb4 | C5 A4 Bb4 G4 | A4 F4 G4 F4 E4 | F4 identical (anonymous adds grace A4)",
@@ -5300,6 +5407,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Bb | Eb h Eb F G | G F Eb D Eb; different contour and rhythm",
    "B": "C# D | F# E D C# B A G# ... dotted sixteenths and grace figures; does not follow anon's F# E | D. D C# D B A",
@@ -5350,6 +5458,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G e. G s | C C rests | E E; dotted pickups and rests, not F F | Bb Bb F F | D D F F",
    "B": "6/8 G G C C G | E E; different metre and line",
@@ -5400,6 +5509,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G D G B A G F# E D D6 in eighths: same opening pitches but in diminution, then leaps to D6 where anon goes C C B - B | A C B",
    "B": "Bb repeated eighths, Bb q. A G | F F F F; unrelated",
@@ -5450,6 +5560,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D~ scale run | D A D6 A F#; unrelated",
    "B": "Eb D F Eb G Eb | Bb A; unrelated",
@@ -5500,6 +5611,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G. F Eb Eb F G | (G) F Eb F Eb, unrelated contour",
    "B": "Eb | Eb (Ab) G F G Ab Bb, unrelated",
@@ -5552,6 +5664,7 @@
   "unsure": [
    "D"
   ],
+  "unanswered": [],
   "reasons": {
    "A": "6/8 G | C G E D C | G G: same 1-5-3-2-1 contour shape but different metre and rhythm; generic triadic figure",
    "B": "D A | F# E D A A | D A | F# E D A: identical",
@@ -5602,6 +5715,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Ab4 q.~ with 64th run to Ab5 in Ab/F minor; different rhythm and contour",
    "B": "[A4 E4 A3] A4 A4 A3 A4 (C#5) B4 in A major; unrelated",
@@ -5653,6 +5767,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D | B C C# D B G G# A B C A F# | A G F# G D B identical; ends with rest where anon has G",
    "B": "rest A Bb rest Eb G off-beat pairs; unrelated",
@@ -5704,6 +5819,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "identical: C C C F C Ab C Db C Db Db | F Eb Db Db Db Bb Db Db Db Db C Db",
    "B": "vocal whole notes A A Bb A Bb",
@@ -5755,6 +5871,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C5 C6 G5 E5 C5 D5 B4 | C5 G4 F4 | E4 C6 G5 E5 C5 D5 B4 identical in pitch and rhythm for all three anonymous bars",
    "B": "Bb4 Bb5 F5 D5 Bb4 C5 A4 | Bb4 F4 Eb4 | D4 Bb5 F5 D5 Bb4 C5 A4: same line and rhythm a tone lower",
@@ -5804,6 +5921,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Bb5 A5 Bb5 C6 D6 dotted figure; unrelated to repeated F4 then arpeggio",
    "B": "A4 C#5 E5 F#5 A5 F#5 broken chords in A; unrelated",
@@ -5852,6 +5970,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "E | C# D E D E F# E A in A major; unrelated",
    "B": "A D | rest | D A A | A F# arpeggio vocal line; unrelated",
@@ -5902,6 +6021,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "E h F G A G | G~ C B F D B | C h D E F E | E h F h identical, then continues",
    "B": "vocal F# F# F# E D | G F# G; unrelated",
@@ -5953,6 +6073,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F#5 D4 F#4 E4 G4 A3 C#4 | D4 A5 G5 E5 | F#5 + triplets D E F# E F# G A B C# identical (top note of chords); candidate adds a bar",
    "B": "vocal line D5 E5 F#5 E5 sixteenths after 7 bars rest; no relation to the D-A-G-E skeleton",
@@ -6004,6 +6125,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D A B C# D E F# G A D C# running sixteenths; anon C h. (E) D C Bb | A rest G rest A rest Bb rest",
    "B": "vocal rest D h B | B C D G G G; anon C h. E D C Bb | A G A Bb detached",
@@ -6055,6 +6177,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G F Eb D C Bb A G A Bb C D Eb F# G; unrelated",
    "B": "F G F Eb | D F D Bb F | F Bb F D Bb | A Bb C Bb A G F Eb D C Bb A identical",
@@ -6106,6 +6229,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G | G q. G F Eb D C Bb A | Bb G G G A Bb F#; anon D5 h D4 q. D | D rest rest scale D C Bb A G F E D C | Bb Bb Bb Bb4",
    "B": "D5 (with D4 chord) h D4 q. D | D rest rest D C Bb A G F E D C | Bb3 Bb Bb Bb4 identical",
@@ -6156,6 +6280,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G | C C C | G G G | E G. G | E C identical pitch and rhythm; text variant (Tuerken vs Mohren)",
    "B": "F Bb Bb Bb F eighths, different text and rhythm",
@@ -6207,6 +6332,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F | F Bb Bb | Bb D D | (D) C C Bb C identical; anon has an extra grace D before the C-Bb pair",
    "B": "G | G C C | C E E | (E) D D C: same line a tone higher (Bb->C) with same grace-note D/E before the 2nd, matches for its whole length",
@@ -6258,6 +6384,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A4 | A4 q. B4 C#5 D5 | C#5 B4 in A; unrelated",
    "B": "F#5 G5 F#5 F#5 q. F#5 repeated; unrelated",
@@ -6304,6 +6431,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Eb4 Bb3 G4 F4 Eb4 | D4 C4 Bb3: contour E-E-D-D-C not matched; leap down a fifth at the start",
    "B": "common time, G4 q. F4 Eb4 Eb4 F4 G4 | (G) F Eb F Eb h; only a vague stepwise descent, rhythm and metre differ",
@@ -6352,6 +6480,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A | B e. B s E | C# e. E s A | B C# D identical",
    "B": "Bb D C | Bb F D arpeggios in eighths; unrelated",
@@ -6402,6 +6531,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G5 | E5 G5 F5 A5 | (g)G A5 G5 rest C6 | C6 B5 A5 (g)A G5 F5 E5 F5 F5 identical; only the bar-2 figure is a third higher (G5~G5 B5 C6 G5 vs E5~E5 G5 A5 E5)",
    "B": "bass G3 C4 | B A G F E F G A scale runs; unrelated",
@@ -6450,6 +6580,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C# D E D C# C# vocal line in C metre; unrelated",
    "B": "E h F G A G | G C B F D B; unrelated",
@@ -6498,6 +6629,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A B C# | D F# | E D quarter-note melody against anon's running sixteenth sequence C D E C | D E F D",
    "B": "C q then sextuplet scale C-G, F E E D; anon is a sixteenth sequence C D E C D E F D, rhythm and contour differ",
@@ -6548,6 +6680,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "organ bass C E F G G# A G | F G G C G C; no match to anon F | Bb D Eb F F F F",
    "B": "F | Bb D Eb F F F F rest | G Bb C = anon (s s vs s. 32nd copying difference), then continues D D",
@@ -6596,6 +6729,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F. E F A F E D | C Bb A in 3/4; anon G Gb G G Gb G G | Ab Bb C Ab F F E",
    "B": "E. F# E E E E | ornamented F# E D#; different pitches and rhythm",
@@ -6644,6 +6778,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G | G q. G F Eb D C Bb A; unrelated",
    "B": "C Bb Ab G F Db C organ figure; unrelated",
@@ -6694,6 +6829,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A5 F5 | C6 A5 F5 C6 dotted figure; unrelated",
    "B": "A4 B4 C#5 | D5 D5 C#5 C#5 descending dotted pairs in D; unrelated",
@@ -6744,6 +6880,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G h. | A h B C D; unrelated",
    "B": "B e. C D F# | G e. A B D upper melody, not the G A B | D E F# bass",
@@ -6794,6 +6931,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C Ab F | E F G F | Db C Db Eb Db | B C C identical in pitch and rhythm",
    "B": "E q. F# E | E E D in sharp key; contour unrelated to C Ab F",
@@ -6844,6 +6982,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "E E E E E E | E D# E D# E | D F# G# A G# F# E D: same line with grace notes added; second note F# for E",
    "B": "bass repeated eighths C C C C B B B B A A A A",
@@ -6895,6 +7034,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "rest D G C C Eb D C Bb G rest rest D G identical (barline missing in encoding); same text",
    "B": "rest D G C C Eb D C | Bb G rest rest D G identical, continues; same text",
@@ -6947,6 +7087,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "64th run D-C#, then D e D s D s D e D e D e A F# D | A A A A D A q.; even diminished rhythm against anon's D q D e. D s D q D q, and continuation repeats As rather than matching; only the generic run and repeated D's shared",
    "B": "32nd run D E F# G A B C# | D q D e. D s D q D q | D A F# identical to anon, then continues",
@@ -6998,6 +7139,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "bass E F# G#. A B | C# B, unrelated",
    "B": "Bb | Eb FG Eb FG | Eb Eb FG Eb Eb FG | Ab Ab Ab G G G: anon a tone lower, identical rhythm; continues",
@@ -7044,6 +7186,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "9/8 vocal Ab4 q. Ab4 q Bb4 Ab4 G4 Ab4 C5; unrelated",
    "B": "(D) C5 e. B4 s | C5 h repeated; the anonymous line is B B B | C~ C D E F | G~; no match",
@@ -7090,6 +7233,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F# rest G A | B B B B | B B B B | D; repeated eighths but different pitches and contour",
    "B": "E C# | B A rest F# D | C# B rest; unrelated",
@@ -7138,6 +7282,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C rest C C | C rest C C | C rest (A)G F G E | (A)G F G E (A)G F G E identical",
    "B": "B | B q. C# D C# B; unrelated",
@@ -7184,6 +7329,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C4 G3 C4 C4 D4 E4 tenor; unrelated",
    "B": "A5 F5 C6 dotted figure in F; unrelated",
@@ -7232,6 +7378,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "viola Bb D repeated eighths, unrelated",
    "B": "G | B. D G B | A G - D, unrelated",
@@ -7282,6 +7429,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "concertino part enters after a rest with continuous sixteenths F E F C F A ...; no G q G e G A Bb A q figure",
    "B": "opens with a held A5 h. then A Bb A G A C Bb A G; contour and rhythm unlike D | G q G e G A Bb A q A e A Bb A",
@@ -7332,6 +7480,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A E h F# E D C# | B rest C# rest; anon G h A G F E | D D h E",
    "B": "Long-note sacred vocal line G G A B A D; unrelated",
@@ -7382,6 +7531,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D major, dotted-quarter D5 then a 64th turn and running eighths D E D E C#; nothing like the repeated C4 q h q syncopation of the anonymous line",
    "B": "C q C h C q | C q C h C q | C q D e. C 32nd D 32nd E q G3 C E G s | (g)G F q. G F s: identical pitches and rhythm; only a tie at the end of bar 2 and the grace-note value differ; B stops earlier",
@@ -7432,6 +7582,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "B | E5 rest E4 E4 rest E4 ... same pitches and rest pattern; anonymous encodes the repeated Es as 16ths (bar incomplete), candidate as 8ths, an encoding slip",
    "B": "choral G h rest | D h rest; unrelated",
@@ -7480,6 +7631,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G major arpeggio G B D B with rests; unrelated",
    "B": "A4 q. D5 D5 C#5 D5 in D major Credo; unrelated",
@@ -7528,6 +7680,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G | C D E F D rest G | C B C D C B; unrelated",
    "B": "Dotted repeated-note descending scale D D C# C# B B; unrelated",
@@ -7574,6 +7727,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C6 q. Bb | A A G F | G C F. F; unrelated",
    "B": "bass Bb Bb | Bb. Ab G F | Eb rest F G; unrelated",
@@ -7620,6 +7774,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "2/4 dotted F F F G A | C Bb Bb; anon 6/8 G | C q C e C D E | F q F e F E D sequence",
    "B": "G F# E | D A D E | F# E G F# E: descending line, not the repeated-note sequence",
@@ -7668,6 +7823,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G4 | C5 Eb5 C5 G4 Eb4 D4 C4 C5 agrees in pitch; only Eb4 e. D4 s versus Eb4 e D4 e differs (dotting)",
    "B": "bass G3 C4 | B3 A3 G3 F3 sixteenth scales in C major; unrelated",
@@ -7718,6 +7874,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F#5 A5 G5 F#5 E5 D5 A4 in D; unrelated",
    "B": "G3 A3 B3 | C4 h C4 q. C4; unrelated",
@@ -7768,6 +7925,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "octave D6/D5 repeated chords in D, unrelated",
    "B": "- A Bb - Eb G | - G C - G Ab | - B C - A Bb~ | Bb Ab G F Eb D C Bb A C A: anon a tone lower; only the first pair of bar 3 (B C, expected A Bb) differs",
@@ -7818,6 +7976,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D E G | G F# h G; anon F E F | Bb h D",
    "B": "F. Eb | D F E F Bb D; anon F E F | Bb h D q | Bb D F",
@@ -7868,6 +8027,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "continuous sixteenth alternations E F E F...; unrelated",
    "B": "D D (E) D C# D. D D (E) D C# D. | A q. F# A q. F# identical; grace notation only",
@@ -7918,6 +8078,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F G F G A A# A A# C D C D sixteenth oscillation; anon is G G A B | B C B C D | D A",
    "B": "G e. F# G D G dotted figures; no match to anon G G A B rest B C B C D",
@@ -7970,6 +8131,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Mensural B B B C B C B A G A; unrelated",
    "B": "Bb rest F rest | Bb rest Bb Eb D D D | G F F F A Bb Bb Bb | A identical",
@@ -8022,6 +8184,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C q C e. G s E e. C s | G q G e. E s C e. G s | E q E e. C s G e. E s: identical",
    "B": "Ab h Eb q | C q.. Ab s Eb e. C s: broken chords in Ab but different rhythm and pattern",
@@ -8070,6 +8233,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "vocal Eb5 h~ Eb5 Eb5 F5 G5 | G5 F5 F5; unrelated",
    "B": "3/8 G4 q G4 A4 B4 triplet | (B) A4 A4 B4 C5; unrelated",
@@ -8119,6 +8283,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D D C# D E D D | D A D F# E G | F# F# E F# G F# F# identical; A continues",
    "B": "C | F. A G Bb | A G F A G Bb; unrelated",
@@ -8170,6 +8335,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C G C G E C E C D G sixteenth arpeggios; anon D h rest F#. D | A A A F#. D | A A A A",
    "B": "G | C C G G repeated sixteenths; anon D h rest F# e. D s | A q A A",
@@ -8216,6 +8382,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D | G rest B e. A | G rest G q. F#; rests and contour differ from E e. E E q | F# E D#",
    "B": "4/4 D D | G G G B B D D; unrelated",
@@ -8264,6 +8431,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "vocal rest... A Bb C~ C D C A F; unrelated",
    "B": "G G A G E | C C C D D D | E C G G A G E identical",
@@ -8314,6 +8482,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D6 h A q. F# e | D q D A F# q A F# | D w | (g)G F# E F#: same; small rhythm variants (D e A e for D e. A s; F# e. E 32 F# 32)",
    "B": "D4 q - D C# D A D F#; begins low with turn figure, no descending D major arpeggio in long notes",
@@ -8366,6 +8535,7 @@
   "unsure": [
    "C"
   ],
+  "unanswered": [],
   "reasons": {
    "A": "Eb Bb C D Eb F G Ab running sixteenths; unrelated",
    "B": "D D D D then D A B C# D E F# G; anon F# A F# then A B C# D figures",
@@ -8416,6 +8586,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D5 h B4 q. A4 | G major half-note line; unrelated",
    "B": "D4 rest D C# D A D F# broken-chord figure in D; unrelated",
@@ -8466,6 +8637,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D | D rest A D A D A | D 32nd run A B C# D E F# G | A in D major; anon F rest F F A Bb G",
    "B": "G | C C G G repeated sixteenth figures; no match",
@@ -8516,6 +8688,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D q - D C# D A D F#: similar texture (quarter, rest, 16ths, eighths) but contour differs",
    "B": "G B G B alternating eighths throughout; shares only the G B G B figure",
@@ -8562,6 +8735,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "chorale-like vocal G B | B A G A | A G ... unrelated to anon C D C | E F C | Bb A",
    "B": "sixteenth-note scale run G F Eb D C ... against anon quarter-note C D C | E",
@@ -8610,6 +8784,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "repeated B quarters/eighths, B D C B, unrelated",
    "B": "F# F F# A G | D E F#, unrelated",
@@ -8660,6 +8835,7 @@
   "unsure": [
    "D"
   ],
+  "unanswered": [],
   "reasons": {
    "A": "Ab~ fast 64th run, Ab G F# G, unrelated",
    "B": "Bb dotted repeated notes, triplet scale, unrelated",
@@ -8708,6 +8884,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C. C | D C Bb A G; unrelated",
    "B": "G F Eb D C Bb A G sixteenth scale runs; anon octave-leap eighths G G F# E D C#",
@@ -8759,6 +8936,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F major C q A F C q A F repeated; anon D h. A F# with long tonic",
    "B": "C h. G E | C h. G E | C h (g) B A B D | C h. = anon D h. A F# | D h. A F# | D h (g) C# B C# E | D a tone lower; only the dotted e.+s vs even eighths differs",
@@ -8810,6 +8988,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Eb q. F G F Eb D C | C h B q; anon starts after rests with E D C B A",
    "B": "D rest D C# D A D F# arpeggio figure; unrelated",
@@ -8856,6 +9035,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "3/4 horn G rest G | G rest G | Eb. F G C | Bb rest F; some shared pitches (Eb F G C Bb F) but metre, rhythm and the opening repeated Gs disagree with Eb h F h | G h rest C Bb | F F F F",
    "B": "Eb q. F G F Eb D C | C h B q; scalar descent, unrelated",
@@ -8902,6 +9082,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "whole notes G B E C# | D h D q C B A; anon F A rest D | B C rest | C Bb A | G",
    "B": "whole notes G B E C# D; no relation to anon F A D B C",
@@ -8950,6 +9131,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C6 h C5 C5 | C5 G4 C5 C5 | D5 Eb5 E5 F5 Ab5 | C4 B3 identical for the four bars A gives",
    "B": "F5 C5 F5 dotted sixteenth figures in F major; unrelated",
@@ -9000,6 +9182,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "pitch skeleton D, scale E..C#, D, D E F#, F# G A is similar but in 4/4 with D held a whole bar, 32nd run and long rests between; rhythm and metre disagree with anon 3/4 D q. + sixteenth run, D e D-E F# e F#-G A e",
    "B": "same as A (adds D6): stretched 4/4 version, rhythm disagrees",
@@ -9046,6 +9229,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D5 w D5 h D D D D | E5 w F#5 w Gloria in D; unrelated",
    "B": "D4 | A4 A4 A4 A4 repeated in 2/4; unrelated",
@@ -9096,6 +9280,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "after rests G q Ab e | C A C Bb q rest Bb Bb G F | Eb D F Ab q. identical an octave lower (tenor)",
    "B": "G# A | C# A# C# B ... B B G# F# | E D# F# A = anon G Ab | C A C Bb ... Bb Bb G F | Eb D F Ab a semitone higher, 12/8 written as triplets in c; rest replaced by tie",
@@ -9148,6 +9333,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F E F C F A sixteenth figure; unrelated",
    "B": "G G G A B C B q. B G F# | G A B C D E = anon G G G A B C C q. B G F# | G A B C D E; one note (C vs B) differs",
@@ -9198,6 +9384,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G | C D E F D | C B C D C B; unrelated",
    "B": "E h F G A G | G q~ ...; unrelated",
@@ -9248,6 +9435,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G~ G G A B | A~ A F# B F# | G. G G. F# | E~ E identical; A continues B E B",
    "B": "A | D E | G F# E F# ... vocal line, unrelated",
@@ -9296,6 +9484,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D4 rest D C# D A D F# broken chords; unrelated",
    "B": "E5 D5 C5 B4 A4 in A minor; unrelated",
@@ -9344,6 +9533,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D q. | G F# B A detached eighths | D q. | E D E C# | D q. identical",
    "B": "mensural soprano A A A G A C Bb A D; unrelated",
@@ -9390,6 +9580,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G A# B F# G E | C# eighth figure, unrelated to anon C Db Bb | E F | B C",
    "B": "cello chromatic eighth runs in common time, unrelated",
@@ -9439,6 +9630,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "running Bb-major sixteenths Bb C D Bb C D Eb C; anon is E | C# D E D E F# E A in A major with 32nd figures",
    "B": "G A | B rest B | A D B A G quarters/eighths; no match to anon E | C# D E D E F# E A | B G# A A",
@@ -9490,6 +9682,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "B | D# E B B | D# E B G | F# E F# G A F# G E identical pitches and rhythm through all of A's bars",
    "B": "F E D E F | G F G A A in C major; no D# E B figure",
@@ -9536,6 +9729,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F#5 rest A5 F#5 in D; unrelated",
    "B": "F5 | Bb5 A5 G5 F5 descending sixteenths; unrelated",
@@ -9584,6 +9778,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Bb Bb Bb rest then Bb-major arpeggio eighth+sixteenths; four repeated quarters only",
    "B": "D E F# | G rest B rest D rest B rest in G major; unrelated",
@@ -9634,6 +9829,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D rest D C# D A D F#; unrelated",
    "B": "A B C# | D rest A B C#; unrelated",
@@ -9682,6 +9878,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C D E | F q. A C q. E in F major 4/4; anon Bb h. C h. D h. | Eb D C Bb Bb Bb Bb",
    "B": "C rest C-F 32nds G rest G-B | C C B A G; no match",
@@ -9730,6 +9927,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G rest G F# G G3 B D | E rest G F# G; no match to anon G. Bb | A C. C C",
    "B": "vocal Bb Bb Bb | A F F G F G A; no match",
@@ -9778,6 +9976,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "bass Bb Bb | Bb. Ab G F | Eb rest F G; different text and line",
    "B": "D rest D C# D A D F# arpeggio figures; no match to anon D# F# E D# C# | B B B C# D# E E",
@@ -9826,6 +10025,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D q rest, sextuplet D C# B A G, F# e. D s E e. F# s | G q rest B A G F# E D, C# e. A s B e. C# s same, an octave higher (bass line doubled in vl 1)",
    "B": "D q rest D C# D A D F# broken chord; no sextuplet run or dotted figure",
@@ -9877,6 +10077,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A F# | D x6 | D F# A D q F# D identical for all of A's bars",
    "B": "rests then D6/D5 octave repeated notes, C# B A; unrelated",
@@ -9928,6 +10129,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G G D C B A G | B D G F# G; unrelated",
    "B": "C q. C D E F G q. E | C q. D C B A G q. B A G F: identical",
@@ -9979,6 +10181,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C | E h C E | G h E C6 | A F D G; shares only the C-E-G arpeggio, rhythm differs and no C6 rest C6 B A G figure",
    "B": "F | Bb A G F sixteenth descents; unrelated",
@@ -10030,6 +10233,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F# rest A G F# F# F# E | F# rest A G F# F# F# C# | D identical, then F# G",
    "B": "mensural vocal A A A G A C Bb A D; anon F# rest A G F# F# F# E",
@@ -10080,6 +10284,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G q. G F Eb D C Bb A; unrelated",
    "B": "G D G B A G F# E D D6 | repeated: identical",
@@ -10130,6 +10335,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "octave Ds repeated, D C# B A; unrelated",
    "B": "F major broken-chord 16ths; unrelated",
@@ -10183,6 +10389,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D | B B A A | G rest D | D G E E | A (tied instead of rest) A | B B C B C | D octave higher, continues",
    "B": "G | E E D D | C rest G | G C A A | D rest D | E E F F: same line transposed down a fifth; last bar rhythm q e q e vs q e e e e",
@@ -10236,6 +10443,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "rest | A4 Bb4 Bb4 A4 A4 Ab4 Ab4 A4 | A4 F5 F5 E5 E5 D5 Db5 D5 identical (G# vs Ab spelling)",
    "B": "A4 w A4 w Bb4 w vocal; unrelated",
@@ -10286,6 +10494,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C h. D C Bb | A rest G rest; unrelated",
    "B": "F-C double stops and 16th runs; unrelated",
@@ -10332,6 +10541,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F# D F# A D F# arpeggios; unrelated",
    "B": "G | C C D E F G | E. D C G; unrelated",
@@ -10380,6 +10590,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F D C | F q. G F E | D C D C D E | F C identical",
    "B": "G A | B A B C | D A B C rising quarters; unrelated",
@@ -10430,6 +10641,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "vl 2 repeated-sixteenth figuration C C G G, E E C C; does not follow C G E B | C C C E G rest G#",
    "B": "C q. G E q. B | C C C E G rest G# | A q. E identical, then continues",
@@ -10478,6 +10690,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D C# D E D D | D A D F# E G in D major; anon Bb Eb G C | A Bb Eb F G",
    "B": "tenor C# D | E C# D C# B | A A A... ornamented, no leaps Bb Eb G C",
@@ -10527,6 +10740,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A B C# | D - D E F# - F# G | A - - G F# E identical pitches; pickup to D/F# written as rest e + two 16ths instead of rest e. + two 32nds (abbreviation); A continues D | C# D E F#",
    "B": "continuous sixteenth scale Eb Bb C D ..., unrelated",
@@ -10576,6 +10790,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "rests then G4 G4 G4 C5 q. C5 | B4 B4 B4 C5 C5 D5 | E5 E5; unrelated",
    "B": "C4 G4 Eb4 then D4 F4 tremolo; unrelated",
@@ -10624,6 +10839,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "vocal C E F | Db C rest Ab F Eb; unrelated",
    "B": "(D) D5 w | (A) A4 w | F h. E | D A rest C# identical for all four bars",
@@ -10670,6 +10886,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G A B C D E F# G D B scale run; unrelated",
    "B": "Bars 1-2 (C. G D. G | E C rest C D E) match anon (F. C G. C | A F rest F G A) a fourth lower, but bar 3 diverges (D. A C B A B vs anon A Bb Bb rest E F G) and bar 4 too; pickup also differs",
@@ -10718,6 +10935,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C#5 C#5 D5 C#5 B4 C#5 turn figures in A/D; unrelated",
    "B": "E5 (tie vs repeat) E5 F5 E5 D5 E5 | G5 F5 rest D5 E5 F5 | A G E G F D F E C E D B | C rest E rest C rest G4 | G5 G5 F#5 G5 A5 G5 identical; triplet marking omitted",
@@ -10768,6 +10986,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D. C | B A G F# | E D C B | A C B A C E E D C B A G triplets identical",
    "B": "descending scale G F E D C B A in long mensural values; generic scale, rhythm differs",
@@ -10818,6 +11037,7 @@
   "unsure": [
    "C"
   ],
+  "unanswered": [],
   "reasons": {
    "A": "G4/G3 octave 32nds starting on the upper note, then G4 q and G4 Bb4 A4 G4; shares only a generic octave tremolo on another degree",
    "B": "Bb4/Bb5 octave sixteenths for one bar, then Bb5 q rest F5 F5 F5; anonymous continues the tremolo a second bar",
@@ -10866,6 +11086,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Eb Eb F F | G G F h | F F G G | Ab Ab G h identical",
    "B": "rest h D D | rest h E E | rest h F# F#; similar rising repeated pairs but with rests, different rhythm; generic",
@@ -10917,6 +11138,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "E | C# D E D E F# E A | B G# A A5 identical for its whole length",
    "B": "E | C# D E D E F# E A | B G# A A5 | B G# A A5 identical for four bars",
@@ -10970,6 +11192,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "broken-chord accompaniment A C F A F C in sixteenths; anon is A F# | D x6 | D F# A D F# D",
    "B": "A F# | D D D D D D | D F# A D5 q F#5 D5 identical to anon's first three bars (all of B)",
@@ -11022,6 +11245,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C B D | C - | E D F | E shares the -1/+2 sequence contour of G F# A G B A C B but in 2/4 q e e q rest rhythm vs one dotted quarter per bar; generic sequence",
    "B": "G | F# | A | G | B | A | C | B | D B A B C identical",
@@ -11072,6 +11296,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A | D A F# ~ | F# D# E ~ suspension chain; anon G | D B F# G G3 | E C F# G G3",
    "B": "G | D B F# G G3 | E C F# G G3 | D B F# G identical; last note G3 vs anon A3",
@@ -11120,6 +11345,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "3/8 A A A | A C# B A E; unrelated",
    "B": "3/8 A | A q G | F# D A A; anon D [F# D] [F# D] | [F# D] h C# B A G",
@@ -11168,6 +11394,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "broken thirds Bb D Bb D | A C A C; unrelated",
    "B": "broken thirds G B G B; unrelated",
@@ -11216,6 +11443,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "rest D h B q | rest B C D G G; shares only a rising B C D step; anon F Bb Bb Bb Bb",
    "B": "G A B C D E C | D G rest A B C C C C; unrelated",
@@ -11265,6 +11493,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D Eb | F F Eb Eb | D D C C | Bb C D Eb is G Ab | Bb Bb Ab Ab | G G F F | Eb F G Ab a fifth lower, same rhythm; nearly the same text",
    "B": "3/4 F#. G | A rest A | G rest G | F# rest F#; descending pairs with rests, rhythm differs",
@@ -11312,6 +11541,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "B3 q. A3 G3 F#3 | G3 F#3 E3 in E minor; unrelated",
    "B": "F4 h F4 h | F4 h E4 D4 | C4 h. in F; unrelated",
@@ -11356,6 +11586,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Bb5 Bb5 Bb5 then broken chords; unrelated",
    "B": "B3 | E4 B3 E4 G#4 | B4 A#4 B4 C#5 B4 B4: transposed it would be A | D A D F# against anonymous A | D F# A F# | D F# E D#; contour differs",
@@ -11404,6 +11635,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D D | D w. C B | C, cut-time Miserere; anon is E E | E D C# | D E F# C# B in 3/8",
    "B": "E E | E D C# C# | D E F# C# B | C# B A, same pitches and rhythm; only grace notes and tie vs written-out differ",
@@ -11452,6 +11684,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "octave D's repeated, D C# B A | B repeated, B A G F# in D major; anon D | B B D C B A G F# | G G A B B",
    "B": "D | B C C# D B G G# A B C A F# | A G F# G D B G: chromatic sixteenths, diverges from note 3 and rhythm differs",
@@ -11500,6 +11733,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "grace notes into C4 h E4 h | G4 h. in C major; unrelated",
    "B": "Eb4 Bb3 C4 D4 Eb4 F4 G4 Ab4 sixteenth runs in Eb; unrelated",
@@ -11550,6 +11784,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "E | A q. C# E q. C# arpeggio; unrelated",
    "B": "A Bb | C C C D C Bb dotted; unrelated",
@@ -11600,6 +11835,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D4 q. E4 F#4 G4 A4 B4 C#5 | D5 rest D5 E5 F#5 in D; unrelated",
    "B": "rest F#4 G4 A4 B4 C#5 | D5 D5 D5 D5 in D; unrelated",
@@ -11650,6 +11886,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Bb. C Bb A F, piano melody unrelated",
    "B": "F Eb | D D - D D Bb Eb D | C C - Eb Eb C F Eb | D D identical, same text; F as q vs e. is an encoding slip",
@@ -11700,6 +11937,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G A B | C h C. C | C h.; unrelated",
    "B": "G | G rest Bb Bb rest D E F# | G rest D E F# identical; B continues",
@@ -11748,6 +11986,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G A B | C h C q. C | C5 h. ...; anon C D E | F rest F D Bb | C rest C | C Bb A G",
    "B": "F h then sixteenth turns G F E F G Bb A G A Bb; unrelated",
@@ -11796,6 +12035,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "violin C5 C4 - G | C Eb C G shares the head pitches but C4 is an eighth and bar placement differs; continues Ab C Ab Eb where the alto (B) continues Eb D C D; different text",
    "B": "same text and identical C5 C4 G | C Eb C G after rests",
@@ -11846,6 +12086,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "sixteenth trill-like F G F G A Bb A Bb C D C D; anon F A | eight repeated C eighths",
    "B": "C q C h C q tied repeated notes in long values; rhythm differs",
@@ -11896,6 +12137,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G4 G4 | C5 h B4 C5 B4 C5 | G5 h; no repeated-eighth figure",
    "B": "E5 F5 sixteenth trills, F5 G5, G5 A5; unrelated",
@@ -11944,6 +12186,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "organ whole notes D A D E C# D; anon G q. D G A | F# G B q. G",
    "B": "C | C G Eb | D F repeated eighths; no match",
@@ -11988,6 +12231,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "rests then F5 Eb5 D5 D5 triplet sighs; unrelated",
    "B": "pitches Eb Bb G F Eb D C Bb Eb F G Ab agree but rhythm disagrees: 3/4 Eb q Bb e G e F e Eb e | D q C q Bb q against 2/4 Eb q. Bb e | G e. F s (Eb grace) D e C s Bb s; it then continues Bb Bb where anonymous goes to F; descending tonic arpeggio plus rising scale is a stock figure",
@@ -12036,6 +12280,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Ab4 q. with 64th run to Ab5 Ab5 | Ab G Gb G G | Eb4 q. run to Eb5 D C C Bb Ab G | G F E F identical throughout",
    "B": "D4 h with run D E F# G A B C# | D A D A F#; D major, different shape",
@@ -12087,6 +12332,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "F h then 16th runs G F E F G Bb; unrelated",
    "B": "C D E | F rest A Bb C | G rest C C Bb | A G F E identical, continues",
@@ -12138,6 +12384,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "viola Bb3 D4 broken-third eighths in Bb; unrelated",
    "B": "mensural vocal E4 G4 A4 G4 B4 Kyrie; unrelated",
@@ -12186,6 +12433,7 @@
   "outcome": "different",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "D F# A D | F# D in plain quarters, D major; anon is G (rest) G B (rest) B | D (rest) G B G D B with rests",
    "B": "F# q then 16th arpeggios D F# A D F#; different rhythm and key",
@@ -12234,6 +12482,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C Bb Ab G F Db C in minor 16ths; no G C opening leap",
    "B": "F# rest F# E rest D | C# C# D D; unrelated",
@@ -12280,6 +12529,7 @@
   "outcome": "none",
   "same": [],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "degrees 3 5 4 6 5 (B D C E D) match anon's opening A C Bb D C in F, but then D s E s (E) D q D e A B diverges from anon's C rest C D q D q (C Bb) A q.; rhythm of bar 2 disagrees and A has a G E pickup where anon rests",
    "B": "same as A: shares the dotted rising-third figure B D C E D (anon A C Bb D C) then rhythm and line diverge (D s E s D q vs anon rest C D D); G D pickup absent in anon",
@@ -12328,6 +12578,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "chorale-like G B | B h (B) A G A | A G B D; anon C e. C | (Db) D q C Bb A G | C q. D C Bb A G F",
    "B": "C e. C | (Db) D q C Bb A G | C D C Bb A G F same pitches; B's C is a quarter where anon has dotted quarter (missing dot)",
@@ -12378,6 +12629,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "mensural Kyrie E G A G B B C ...; unrelated",
    "B": "Bb q. C D Eb D | G F Eb | C q. Eb D Bb F D | C q. Eb identical, then repeats the bar",
@@ -12428,6 +12680,7 @@
    "A"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "G. A | B D C B C D C C rest C D E | F# A G F# G A G G is A. B | C# E D C# D E D D rest D E F# | G# B A G# A B A A a tone lower; nearly the same text",
    "B": "A w A w Bb w; unrelated",
@@ -12478,6 +12731,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A D | F# F# G | A h B C# | D C# B; different rhythm and contour",
    "B": "D Eb F | G G. A Bb A | G F Eb D Eb F | Eb Eb. C identical an octave higher; tie vs repeat",
@@ -12528,6 +12782,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "Bb Bb Bb Bb Bb q. A G | F F F F; unrelated",
    "B": "G A B | C6 repeated; unrelated",
@@ -12578,6 +12833,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C C6 E C G C E G arpeggios in C major; anon E | A C# E C# | D E D C# E F# E D C#",
    "B": "E | A. C# E. C# | D E D C# E F# E D C# identical; only D q vs D q. differs, and B continues",
@@ -12626,6 +12882,7 @@
   "unsure": [
    "C"
   ],
+  "unanswered": [],
   "reasons": {
    "A": "C F A C arpeggio, Bb A G F E F G F sixteenths; anon C C C q. D C B A | G G G q. A G F E",
    "B": "D D D D 32nds | D q. E D C# B A q rest; anon C e C e C q. D s C s B e A e | G G G q.; rhythm and continuation differ",
@@ -12674,6 +12931,7 @@
    "D"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "tenor G C C E C | B B D E F F F G after long rests; no D q D h F# D pattern",
    "B": "D q rest D C# D A D F# broken-chord figure vs anon A | D q D h F# D",
@@ -12724,6 +12982,7 @@
    "B"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "A3 A3 Bb3 C4 F4 in F major; unrelated",
    "B": "G4 G4 Ab4 | Bb4 h Eb5 | Ab4 h G4 | F4 h identical, same text",
@@ -12775,6 +13034,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "C h C C | E C E G | C rest C B A G. G G | C; identical except C q C q for C q. C e",
    "B": "F | Bb A G F repeated sixteenths; unrelated",
@@ -12826,6 +13086,7 @@
    "C"
   ],
   "unsure": [],
+  "unanswered": [],
   "reasons": {
    "A": "grace D C B | C h, different figure in C",
    "B": "D E F# G detached, B D B G; unrelated",
