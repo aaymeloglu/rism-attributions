@@ -15,8 +15,8 @@ The results, with each anonymous copy's movements rendered next to the attribute
 | Anonymous sources with incipits searched | 878 | 899 | 1,771 | 329 |
 | Anonymous sources with a lead, reviewed | 119 | 97 | 174 | 45 |
 | Same music as an attributed copy | 66 | 40 | 82 | 24 |
-| of which new, with a single unqualified attribution | 50 | 26 | 21 | 18 |
-| of which new, but the composer is disputed, uncertain, shared, a bare surname, a modern copy or a compilation | 8 | 3 | 7 | 2 |
+| of which new, composer identified | 50 | 26 | 21 | 18 |
+| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 8 | 3 | 7 | 2 |
 | of which the anonymous title already names the work (one known composer) | 0 | 0 | 33 | 1 |
 | of which already noted in RISM | 8 | 11 | 21 | 3 |
 | Probably the same music (transposed, arranged, partial, or part of a vocal work) | 17 | 14 | 25 | 6 |
@@ -44,7 +44,7 @@ the pairs; four have no explicit concordance found in the checked records. They 
 [anonymous concordances](https://aaymeloglu.github.io/rism-attributions/concordances.html).
 
 A match means RISM holds an attributed copy of the same music. It does not settle a disputed
-authorship. Every unqualified new match was re-read blind and checked against the composers'
+authorship. Every new match was re-read blind and checked against the composers'
 thematic catalogues where these could be reached ([verification report](research/verification-2026-11-29.md));
 three turned out to be identified in print already, and catalogues that could not be read may list others.
 Nothing has been reported to RISM yet. See [METHOD.md](METHOD.md) for the pipeline, what each
@@ -55,6 +55,12 @@ A [first manuscript and catalogue check](research/source-check-2026-09-27.md) su
 Seyffarth identification with longer passages in both manuscripts. Benda and Rosetti received
 more limited checks; unavailable images and thematic-catalogue source lists are recorded there.
 
+## Continuing the work
+
+To continue or fork the work with an AI coding agent (Claude Code, Codex and the like), start
+from [AGENTS.md](AGENTS.md): setup, where each kind of task begins, and the rules earlier mistakes
+taught. Its pipeline runs on any machine with network access to rism.online.
+
 ## Layout
 
 ```
@@ -63,14 +69,21 @@ data/attribution_resolutions.csv  written reasons why a flagged attribution is s
 data/prior_resolutions.csv        written reasons why an anonymous record that mentions the composer does not document the match
 data/concordance_verdicts.csv     verdict for every automatic anonymous-to-anonymous candidate
 data/work_aliases.csv             sourced alternative titles (Rosalieb = Le petit chaperon rouge) for the title check
+data/reviewed_incipits.csv        blind and hand reviews of single incipit pairs; they set the published incipit counts
+data/literature.csv               copies already identified in print
+data/rism_updates.csv             anonymous records RISM has changed since they were reviewed
 data/attributions.json            generated: verdicts joined with RISM records and incipits (what the site shows)
 data/anonymous_concordances.json  generated: anonymous copies matching each other on 2+ movements
 data/genres.json                  burndown: anonymous sources with incipits per RISM subject
 runs/<genre>/results.json         search hits per anonymous source
 runs/<genre>/leads.json           graded leads with evidence
 tools/                            rism.py (cached API client), pae.py (Plaine & Easie pitches), context.py (catalogue checks),
-                                  discover/leads/export/genres (pipeline), review.py and verdict.py (reviewing leads)
-docs/                             the site; python3 docs/_build_site.py regenerates it (stdlib only)
+                                  discover/leads/export/genres (pipeline), review.py and verdict.py (reviewing leads),
+                                  blind.py and notation.py (blind re-read), literature.py and searchd.py (literature check),
+                                  recheck.py (live RISM comparison), readme_table.py (README results table)
+prompts/                          instructions for blind readers and literature-check agents
+research/                         reports of each check, with their raw evidence
+docs/                             the site; uv run python docs/_build_site.py regenerates it
 tests/                            verdicts vs catalogue flags, parser, data/site consistency; CI fails if docs/ is stale
 ```
 

@@ -77,7 +77,7 @@ ATTRIBUTION = {"secure": "", "shared": "Work by several composers", "disputed": 
 PRIOR = {"new": "", "anonymous-record": "Already named in the record", "comparator-record": "Already noted by RISM",
          "title-names-work": "Title already names the work"}
 SHOWN = ("confirmed", "probable", "unresolved")
-AUTHOR_FILTERS = {"secure": "Unqualified", "disputed": "Disputed", "uncertain": "Uncertain",
+AUTHOR_FILTERS = {"secure": "Composer identified", "disputed": "Disputed", "uncertain": "Uncertain",
                   "name-only": "Surname only", "modern-copy": "Modern copy", "work-only": "Work only",
                   "shared": "Shared", "": "Not assessed"}
 PRIOR_FILTERS = {"new": "Not noted", "anonymous-record": "Names composer", "comparator-record": "Cites copy",
@@ -351,9 +351,9 @@ def build():
         'with attributed copies in <a href="https://rism.online/">RISM</a>.</p>'
         f'<p class="summary-line"><strong>{count["confirmed"]} musical matches</strong> with no prior identification found in RISM.</p>'
         '<ul class="stats">'
-        f'<li><strong>{new_secure}</strong><span>Unqualified attribution</span><small>No prior link found in RISM'
+        f'<li><strong>{new_secure}</strong><span>Composer identified</span><small>The attributed copies name one composer; no prior link found in RISM'
         + (f'; {in_print} already identified in print' if in_print else '') + '</small></li>'
-        f'<li><strong>{qualified}</strong><span>Qualified attribution</span><small>No prior link found; authorship needs care</small></li></ul>'
+        f'<li><strong>{qualified}</strong><span>Identified, composer uncertain</span><small>The music matches, but who wrote it is disputed or unclear; each note says why</small></li></ul>'
         f'<a class="documented-link" href="documented.html"><strong>{documented}</strong><span>Already documented<small>View separate table &rarr;</small></span></a>'
         f'<p class="summary-line secondary">Also reviewed: <b>{count["probable"]}</b> probable matches, '
         f'<b>{count["unresolved"]}</b> unresolved copies, and <b>{count["rejected"]}</b> copies with rejected leads.</p>'
@@ -363,8 +363,9 @@ def build():
         'these may represent movements, sections, or instrumental parts.</li>'
         '<li><b>Same music</b> means a reviewed concordance with an attributed copy. <b>Probable</b> means a likely match; '
         '<b>Unresolved</b> needs more evidence; <b>Rejected</b> means the candidate match did not hold up.</li>'
-        '<li><b>Authorship</b> records the strength of the attribution. “Unqualified” means a single, unqualified composer attribution '
-        'in the reviewed evidence. <b>RISM record</b> says whether the work was already named or linked there. '
+        '<li><b>Authorship</b> says how settled the composer is. “Composer identified” means the attributed copies name one composer, '
+        'with no conflicting attribution found; the other labels (disputed, uncertain, surname only, several composers, modern copy, '
+        'work only) say what is unsettled. <b>RISM record</b> says whether the work was already named or linked there. '
         '“Not noted” does not mean unknown to scholars; printed thematic catalogues may already list the copy.</li>'
         f'<li>Of the {count["confirmed"]} matches above, {multi} agree in two or more movements or numbers; {count["confirmed"] - multi} in one. '
         'Automatic matching uses pitch contour, ignoring rhythm; candidates are then reviewed against the incipit notation.</li>'
