@@ -1,0 +1,85 @@
+[
+{"item":"LTVQX","candidates":{
+ "A":{"verdict":"different","reason":"anon B C D C. B | C B - B E G F#. E | D# C# B; A opens E D C B A - E D C E D. C | C B: different contour from note 1, different text"},
+ "B":{"verdict":"different","reason":"B E | C C B A | B E in half/quarter 6/4 against anon's eighth-note B C D C B C B line; different text"}}},
+{"item":"NVJNF","candidates":{
+ "A":{"verdict":"different","reason":"anon D5 h then broken D-major chord in 16ths, G#4 h, A4; A is a 12/8 flute line A5 h.~ with turns Bb A G A C Bb A G, F major: no common material"}}},
+{"item":"QSLGC","candidates":{
+ "A":{"verdict":"different","reason":"anon G Gb G G Gb G G | Ab Bb C Ab F F E | F F E F Gb; A is tenor chorus D F# A F# E D F# A, D major: unrelated"},
+ "B":{"verdict":"different","reason":"B is D q. then rising scale E F# G A B C# D, D major; anon is chromatic neighbour figure on G: unrelated"},
+ "C":{"verdict":"different","reason":"same D major rising-scale opening as B; nothing in common with anon's G-Gb-G figure"},
+ "D":{"verdict":"different","reason":"same D major rising-scale opening as B; nothing in common with anon"}}},
+{"item":"XMLLW","candidates":{
+ "A":{"verdict":"different","reason":"anon Bb | Eb G C | A Bb Eb F G | Bb Ab G Ab Bb | G in quarters; A has long Ab with 64th-note scale run to Ab5, then Ab G Gb G: different rhythm and contour"}}},
+{"item":"NFKZC","candidates":{
+ "A":{"verdict":"different","reason":"anon F A C | C h D E | F q. G A; A is Bb D D D F F | F Bb Bb Bb D D | F q. G q. in 6/8 repeated-eighth arpeggio: only a rising triad in common"},
+ "B":{"verdict":"different","reason":"G h. | A h B C D triplets | C B A | B h; anon F A C | C h D E | F q. G A: different contour and rhythm"},
+ "C":{"verdict":"different","reason":"running 16ths Bb C D Bb C D Eb C ...; anon is quarter-note triad F A C: unrelated"},
+ "D":{"verdict":"different","reason":"same music as B (G h. | A B C D | C B A | B); differs from anon as B does"}}},
+{"item":"ZWLQS","candidates":{
+ "A":{"verdict":"unsure","reason":"bars 1-3 coincide as octave figures on D, A, F (anon bass D3-D4, A2-Bb3?, F2-F3; violin D4-D5, A3-A4, F4 h. E q), then anon D F A G vs violin D A: harmonically compatible but this is a bass part, not the same line, and A is only 4 bars"},
+ "C":{"verdict":"unsure","reason":"bars 1-3 in octaves (D, A, F); after that the bass D F A G | F D C# A | D F A C does not follow the violin D A - C# | D A - F E A A G | F D - F# melodically, but fits it harmonically (A7 under violin C# in bar 4, A under E A A G in bar 5, D7 under violin F# in bar 6). Possibly the bass of the same movement, but the parts do not clearly move together and the D A F E unison opening is common"},
+ "D":{"verdict":"unsure","reason":"same 4 bars as A plus C# on beat 4 (fits anon bass A G under it as A7); octave unison on D, A, F only; not the same line beyond that"}}},
+{"item":"FTBJR","candidates":{
+ "A":{"verdict":"different","reason":"anon bass E q. B e E q. E e | E h D# h | E h~ E B E B | C C B A G# h; dessus G h~ G G A B | A h~ A F# B F# | G q. G G q. F# | E h~ E B E B. Shares the E~E B E B figure but in a different bar, and the lines are not the same or moving together (anon bar 1 E B E E vs G h~ G G A B)"},
+ "B":{"verdict":"different","reason":"G G G C q. C | B B B C C D | E E, entering after rests: unrelated to anon's E B E E | E D#"},
+ "C":{"verdict":"different","reason":"same music as A (G h~ G G A B | A h~ A F# B F# | G q. G G q. F# | E); different from anon as A is"}}},
+{"item":"VPWSB","candidates":{
+ "A":{"verdict":"different","reason":"anon F h F q F. F | A A. A C C. C | F - A A. G, repeated dotted notes on triad; A is E h F G A G | G~ G C B F D B: different"},
+ "B":{"verdict":"different","reason":"32nd turn G F E then F q F e repeated; anon is F h F F. F | A A. A C C. C: different rhythm and pitches"}}},
+{"item":"HPHWV","candidates":{
+ "A":{"verdict":"different","reason":"anon B | B C# D# | D# C# C# | C# D# E | E D# D# D# D#, stepwise quarters around B-E; A is D q. then 16th scale E F# G A B C# D: unrelated"},
+ "B":{"verdict":"different","reason":"same D q. + rising 16th scale as A; unrelated to anon"},
+ "C":{"verdict":"different","reason":"same D q. + rising 16th scale as A; unrelated to anon"},
+ "D":{"verdict":"different","reason":"Bb Bb Bb - D | F - Bb - G | A - Bb, detached chord tones in Eb/Bb; anon B B C# D# stepwise quarters: unrelated"}}},
+{"item":"KHSRQ","candidates":{
+ "A":{"verdict":"different","reason":"anon A q E A | C# D B G# | A q E C# | E F# D B | C#; A has chord A then A e. A s A3 e. A s B A B | C# chord C#. C# A3 C# D C# D: dotted repeated-note rhythm, different contour after first note"}}},
+{"item":"GDJMM","candidates":{
+ "A":{"verdict":"different","reason":"anon A D C | (C) B q A | G D E | (G) F# q G in 3/8; A is G e. F# G D G repeated, F# G A A h.: different contour and rhythm"},
+ "B":{"verdict":"different","reason":"same music as A (G e. F# G D G | F# G A A h.); unrelated to anon"},
+ "C":{"verdict":"different","reason":"G C - C C G | D D - D D G C C, syllabic repeated notes; anon A D C B A G D E: different"},
+ "D":{"verdict":"different","reason":"E q. E q. | C A E E F E 6/8; anon A D C | B q A: different"}}},
+{"item":"NTXFS","candidates":{
+ "A":{"verdict":"different","reason":"anon repeated A q - A A then rising D F# A D F#; A is 12/8 flute A5 h.~ with turns in F major: unrelated"}}},
+{"item":"PMDKP","candidates":{
+ "A":{"verdict":"different","reason":"anon A | E. E F#. F# E q A q repeated; A is B h E q | C h C q B h A q: different rhythm and contour"},
+ "B":{"verdict":"different","reason":"E D C B A - E D C E D. C | C B; anon A | E E F# F# E A: different"}}},
+{"item":"ZSSVJ","candidates":{
+ "A":{"verdict":"different","reason":"F | E F. F A F. F | D D5; anon is repeated E eighths with rests: different"},
+ "B":{"verdict":"unsure","reason":"E - E - E - | E EE E E F F (and the repeat of those two bars) agree exactly in pitch, rhythm, key and metre, but the anon opening is nothing but this repeated-note accompaniment figure, so there is nothing beyond it to confirm"},
+ "C":{"verdict":"different","reason":"bass solo E h.. C | A h. A | B h. C B | A: sustained vocal line, unrelated"},
+ "D":{"verdict":"unsure","reason":"identical to B: matches anon's E - E - E - | E EE E E F F exactly, but the anon opening is only this repeated-note figure"}}},
+{"item":"KJHDD","candidates":{
+ "A":{"verdict":"different","reason":"C C h C~ | C C h C~ | C D. C D E G C E G, repeated Cs; anon C A B | A G C: different"},
+ "B":{"verdict":"different","reason":"same repeated-C opening as A; different from anon"},
+ "C":{"verdict":"same","notes_agreeing":11,"reason":"C A B | A G C | F D C | (C) B h: same pitches, rhythm and octave; only the key signature differs (B vs Bb), likely a missing flat in anon"},
+ "D":{"verdict":"same","notes_agreeing":13,"reason":"C A B | A G C | F D C | (C) B h A | G h: identical through bar 5 except B natural vs Bb from the key signature"}}},
+{"item":"HZWXM","candidates":{
+ "A":{"verdict":"different","reason":"2/4 C C C Bb | A G | F F G Bb G E; anon 3/4 C C C | C - C(8va) | B C B | G: different metre and contour after the repeated Cs"},
+ "B":{"verdict":"same","notes_agreeing":8,"reason":"C C C | C - C(8va) | B C A | G - -: same rhythm and contour an octave lower; one note differs (A for anon's last B in bar 3)"},
+ "C":{"verdict":"different","reason":"E E E G | E q. D | C C C E | E D in 2/4: only repeated notes in common"},
+ "D":{"verdict":"different","reason":"C C B C B | C G C | E C E | G: diverges from note 2"}}},
+{"item":"HBGLS","candidates":{
+ "A":{"verdict":"different","reason":"dotted-figure Bb - Bb Bb. A Bb C q | C - C C. Bb C D; anon Bb C D Eb F G F E | F F Bb D: different"},
+ "B":{"verdict":"different","reason":"D6 h. | D Db alternating 16ths | D F A arpeggio; unrelated to anon's rising scale"},
+ "C":{"verdict":"different","reason":"tenor chorus F h.~ | F h. | D h: long notes, unrelated"}}},
+{"item":"ZBLLH","candidates":{
+ "A":{"verdict":"same","notes_agreeing":12,"reason":"F# - D D(C#) - F# | D B - D E C# A A | F# D -: identical except anon D5 q vs C#5 q on beat 3 of bar 1; A continues beyond"},
+ "B":{"verdict":"different","reason":"D A | F# E D A A in 2/2; anon F# - D D - F#: different"},
+ "C":{"verdict":"different","reason":"same opening as B (D A | F# E D A A); different from anon"},
+ "D":{"verdict":"different","reason":"3/8 descending 16th scales D C# B A G | F# E D C# B; anon F# - D D - F#: different"}}},
+{"item":"NNTXT","candidates":{
+ "A":{"verdict":"different","reason":"F A C G repeated 2/4 figure; anon Bb h. | C h. | D h. | (F) Eb. D C Bb Bb Bb Bb: unrelated"},
+ "B":{"verdict":"different","reason":"A C G C Bb | A C G: eighth-note figure; anon is rising whole-bar notes Bb C D: different"},
+ "C":{"verdict":"different","reason":"C D E | F q. A C q. E: different"},
+ "D":{"verdict":"different","reason":"F h. A Bb A G | F - C D C Bb A: anon rises Bb C D in dotted halves: different"}}},
+{"item":"KQCKW","candidates":{
+ "A":{"verdict":"different","reason":"D q. C# B A B | A D -: anon D A F# | D x12 16ths: different after first note"},
+ "B":{"verdict":"unsure","reason":"D A F# | D x12 16ths agree exactly (same octave, metre, key), but anon is only a descending triad plus repeated notes, so nothing beyond the generic figure to compare"},
+ "C":{"verdict":"different","reason":"A G F E D | D Eb Gb~ G Bb | Db D: different"}}},
+{"item":"PBRKG","candidates":{
+ "A":{"verdict":"different","reason":"3/8 A | A G | F# D A A; anon 3/4 D [F# D] [F# D] | D h C# B A G: different"},
+ "B":{"verdict":"same","notes_agreeing":17,"reason":"D D D | D h C# B A G | F# B B | B h A G F# E | D: identical to anon's top line (anon adds lower chord notes)"},
+ "C":{"verdict":"different","reason":"same music as A (A | A G | F# D A A); different from anon"},
+ "D":{"verdict":"different","reason":"same music as A; different from anon"}}}
+]

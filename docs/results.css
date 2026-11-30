@@ -47,6 +47,7 @@ button:focus-visible, a:focus-visible, .scroll:focus-visible { outline:2px solid
 .work-title { display:block; font-size:12px; line-height:1.45; color:var(--muted); margin-top:4px; }
 .genre { color:var(--muted); font-size:13px; }
 .incipit-count { font-variant-numeric:tabular-nums; white-space:nowrap; color:var(--muted); }
+.incipit-count small.copies { display:block; font-size:12px; }
 .explanation { color:var(--muted); overflow-wrap:anywhere; }
 .lead-block + .lead-block { margin-top:10px; }
 .qualification { display:block; color:var(--muted); font-size:12px; line-height:1.4; margin-top:5px; }

@@ -47,7 +47,26 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
 3. **Review** (`tools/review.py <slug>` prints each lead's incipits side by side with its flags;
    `tools/verdict.py` records verdicts in `data/verdicts.csv`, checking the vocabulary). Every candidate is judged incipit by incipit: same notes
    in the same order beyond the opening figure, compatible rhythm, and a plausible relationship.
-4. **Export and build** (`tools/export.py`, `python3 docs/_build_site.py`). Joins verdicts
+4. **Blind re-read** (`tools/blind.py build <dir>`, then `score <dir>`). Every incipit of a
+   confirmed match not noted in RISM is re-read by a reviewer who sees no composer, title or
+   RISM number, under an item ID that does not reveal the item's kind. The reviewer gets one
+   anonymous incipit and up to four lettered candidates, with the notes decoded bar by bar, rhythm and
+   tuplets included, by Verovio (`tools/notation.py`). Decoys are chosen to be hard: other incipits
+   RISM's own incipit search returns for the same opening, candidates that failed for that copy,
+   then the most similar incipits in the compared pool. Where the matched incipit's metre differs
+   from the anonymous one, a decoy shares it where the pool allows. Counted matches are tested against the copy they
+   matched. Uncounted incipits are tested against the best-agreeing incipit of the composer's
+   copies, and the review decides whether they count. Controls from copies whose leads were all
+   rejected check that the reviewer does not simply pick something. `tools/blind.py csv` builds
+   `data/reviewed_incipits.csv`: a pair counts only if every blind reading of it was "same", and the
+   file sets the count in both directions. Tests require a blind confirmation for every unqualified
+   new match and trace every blind row to the archived answers.
+5. **Literature check.** Each attribution is checked against the composer's thematic catalogue
+   and other literature reachable through Google Books, Internet Archive full text and library
+   catalogues. A conflicting attribution that the literature leaves open makes the attribution
+   disputed or uncertain; one the standard catalogue considers and rejects is cited in the note.
+   A copy already identified in print goes in `data/literature.csv` and is labelled on the site.
+6. **Export and build** (`tools/export.py`, `python3 docs/_build_site.py`, `tools/readme_table.py` for the README table). Joins verdicts
    with the evidence into `data/attributions.json` and builds the site. A source with leads in
    several genres (an anonymous "overture" that is also an opera excerpt) appears once, under
    the genre searched first, and its verdict is shared.
@@ -140,9 +159,10 @@ concordance; abbreviated or ambiguous references still need review.
 - Only music with an attributed copy in RISM can be found this way. Most anonymous sources have
   none; the composers' printed thematic catalogues are the next place to look.
 - "Not noted in RISM" is not "unknown to scholars": a thematic catalogue may already list a
-  copy. Check before reporting.
+  copy. The literature check covers what is reachable online; many catalogues are visible only as
+  snippets or not at all (see the [verification report](research/verification-2026-11-29.md)).
 - Unencoded movements and sections are neither matches nor mismatches; the site reports
-  matches as "k of n encoded incipits".
+  matches as "k of n encoded incipits", after review, with the number of attributed copies that agree.
 - The research and incipit comparison were done by Claude (an LLM). Successive reviews by
   Codex (another LLM) led to the three-part verdict, the catalogue checks,
   the incipit-label descriptions and the parser fixes. A first, limited

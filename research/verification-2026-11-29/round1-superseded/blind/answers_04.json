@@ -1,0 +1,107 @@
+[
+{"item":"T142","candidates":{
+ "A":{"verdict":"different","reason":"C q then C D E F G scale run, C major; anon F | Bb (C)Bb A Bb C Bb Bb D F, no agreement"},
+ "B":{"verdict":"different","reason":"vocal D major: D | E D C# D ... A D F#; anon F | Bb C Bb A Bb; contour and rhythm differ"},
+ "C":{"verdict":"different","reason":"Bb F D D D Bb F F | F A A Bb; anon F | Bb (g)C Bb A Bb C ...; different figure"},
+ "D":{"verdict":"same","notes_agreeing":16,"reason":"F | Bb (C)Bb A Bb C Bb Bb D F | F Eb Eb~Eb D C | C Bb Bb: identical"}}},
+{"item":"T076","candidates":{
+ "A":{"verdict":"different","reason":"C q C B C B | C G C | E C E | G; anon G G F# E D C# | D E D C B A"},
+ "B":{"verdict":"different","reason":"F5/F4 octave tremolo, C6/C5; anon descending eighths G G F# E D C#"},
+ "C":{"verdict":"same","notes_agreeing":24,"reason":"G G F# E D C# | D E D C B A x2: identical"},
+ "D":{"verdict":"different","reason":"Eb q. Bb G Ab F | Eb Eb G Bb D F; anon G G F# E D C#; different"}}},
+{"item":"T108","candidates":{
+ "A":{"verdict":"different","reason":"C# s. C# D C# B C# D s. D E D C# D | F# E E q D C#; anon E e. E E E E E | E D# E D# E q | D F# G# A; different figure"},
+ "B":{"verdict":"same","notes_agreeing":17,"reason":"E e. (F# vs E) E E E E | E D# E D# E q (graces added) | D F# G# A G# F# E D identical"},
+ "C":{"verdict":"different","reason":"E e E q A e | F E E q A; C major; anon repeated E 16ths then E D# E D#"},
+ "D":{"verdict":"different","reason":"B q A E C A | G q A G F# G | A B C D; anon E e. E E E E E; different"}}},
+{"item":"T090","candidates":{
+ "A":{"verdict":"different","reason":"Bb q Bb5 h G q | A(g) G F; anon D e. Eb s | G(g) F q Eb D D q D q; different start and rhythm"},
+ "B":{"verdict":"different","reason":"G major, D q G G | G G G D G A B; different text and music"},
+ "C":{"verdict":"different","reason":"A A q C# B A E E q E | A G# F# E D C#; different text and music"},
+ "D":{"verdict":"same","notes_agreeing":11,"reason":"D e. Eb s | (G)F q Eb D D q D q | D e. Eb s C q: identical, same text"}}},
+{"item":"T051","candidates":{
+ "A":{"verdict":"same","notes_agreeing":12,"reason":"G G A B | B C B C D | D A: identical pitches/rhythm and text"},
+ "B":{"verdict":"different","reason":"D | G F# G G F# G ... A B A G F# E D C; anon G G A B B C B C D D A"},
+ "C":{"verdict":"different","reason":"oboe repeated-note 32nd triplets Bb Bb Bb, G G G; no melodic agreement"},
+ "D":{"verdict":"different","reason":"D6/D5 tremolo, D e. E s | F# q..; anon G G A B; different"}}},
+{"item":"T009","candidates":{
+ "A":{"verdict":"different","reason":"G G G G G G Bb A F# | Bb repeated; anon D q. C# e D E F# G | A q. B A G F# E"},
+ "B":{"verdict":"different","reason":"C q. C e C q F q | Bb q. Bb Bb C G; anon D q. C# D E F# G; rhythm of bar 1 similar start but pitches diverge at note 2"},
+ "C":{"verdict":"same","notes_agreeing":17,"reason":"D q. C# D E F# G | A q. B A G F# E | D F# E F# G C#: identical"},
+ "D":{"verdict":"different","reason":"repeated Ab s triplets and quarters accompaniment; no agreement"}}},
+{"item":"T074","candidates":{
+ "A":{"verdict":"same","notes_agreeing":30,"reason":"rest C C C C C (D)C B C | B F F F F F (G)F E F | E C C C C C (D)C B C: identical"},
+ "B":{"verdict":"different","reason":"vocal C C C F C Db C | Db C Db ...; Db major dotted figures; anon repeated eighths with turn"},
+ "C":{"verdict":"different","reason":"half notes Eb Eb Eb | Bb C D | Eb D C | Bb w; anon repeated eighths"},
+ "D":{"verdict":"different","reason":"F q A Bb C q F C | Bb A G A G F; anon rest C C C C C (D)C B C"}}},
+{"item":"T019","candidates":{
+ "A":{"verdict":"different","reason":"bass C C4 B C | C3 D E | F F2 F G A B; anon E h F G A G | G~ C B F D B"},
+ "B":{"verdict":"different","reason":"D6 h. A5 q | A5 h G F# E D; anon E h F G A G; different"},
+ "C":{"verdict":"same","notes_agreeing":19,"reason":"E h F G A G | G~ C B F D B | C h D E F E | E h F h: identical, plus extension"},
+ "D":{"verdict":"different","reason":"repeated Ab accompaniment figure; no agreement"}}},
+{"item":"T122","candidates":{
+ "A":{"verdict":"same","notes_agreeing":13,"reason":"(G) F E F | Bb h D q | Bb D F | C Eb A | Bb: identical with grace note added"},
+ "B":{"verdict":"different","reason":"F# G F# F# q. ... D major; anon F E F | Bb h D q | Bb D F"},
+ "C":{"verdict":"different","reason":"D Eb F | G G. A Bb A | G F Eb D Eb F; anon F E F | Bb h D q; different"},
+ "D":{"verdict":"different","reason":"F | Bb h A q | G F Eb | D Eb F; anon F E F | Bb h D q | Bb D F | C Eb A; diverges at note 3"}}},
+{"item":"T145","candidates":{
+ "A":{"verdict":"different","reason":"A h B h | C# A D B E h; anon C E D C B A G F"},
+ "B":{"verdict":"different","reason":"C q (F) E D E F G. C E. G | C C C h; anon descending eighths C E D C B A G F"},
+ "C":{"verdict":"different","reason":"C e E s F s G G# A q G q | F q G G C G C; anon C E4 D C B A G F | E C D E F# G D B G"},
+ "D":{"verdict":"same","notes_agreeing":17,"reason":"C E D C B A G F | E C D E F# G D B G: identical"}}},
+{"item":"T133","candidates":{
+ "A":{"verdict":"different","reason":"C6 A F | (F) E q F | C G Bb A; F major; anon A | B. B E | C#. E A | B C# D"},
+ "B":{"verdict":"different","reason":"D C# B A G | F# E D C# B descending scales; anon A | B e. B s E | C# e. E s A"},
+ "C":{"verdict":"different","reason":"A C# | E E F# | E C# C# E | D B B D; anon A | B. B E | C#. E A | B C# D; dotted rhythm and pitches differ"},
+ "D":{"verdict":"same","notes_agreeing":10,"reason":"A | B e. B s E | C# e. E s A | B C# D: identical"}}},
+{"item":"T124","candidates":{
+ "A":{"verdict":"different","reason":"A A A A F# h~ | F# E E D C# h; anon F A | C x8 repeated eighths"},
+ "B":{"verdict":"different","reason":"D E F E D E F G A F E D C# E E G 16ths; anon F A | C C C C C C C C"},
+ "C":{"verdict":"different","reason":"F# A F# A broken thirds eighths; anon F A | C x8 | C q. D C C C D E"},
+ "D":{"verdict":"same","notes_agreeing":17,"reason":"a whole step lower: Eb G | Bb x8 | Bb q. (D) C Bb Bb Bb C D | Eb = anon F A | C x8 | C q. D C C C D E | F; grace note added"}}},
+{"item":"T105","candidates":{
+ "A":{"verdict":"different","reason":"tenor C C C Ab q. F e | F h E q; different text; anon D q A e. A s D q. F# s | E C#"},
+ "B":{"verdict":"different","reason":"repeated D6 16ths and arpeggio D A F# A; no agreement"},
+ "C":{"verdict":"different","reason":"B | E B E G# | B A# B C# B B; anon D q A e. A s D q. F# E C#"},
+ "D":{"verdict":"same","notes_agreeing":7,"reason":"D q A e. A s D q. rest F# s | E C# (+A): identical, same text"}}},
+{"item":"T116","candidates":{
+ "A":{"verdict":"different","reason":"C h. (E) D C Bb | A G A Bb with rests; anon C e C s C s C C C C D E F G A B"},
+ "B":{"verdict":"same","notes_agreeing":28,"reason":"C C C C C C C D E F G A B | C E F G A B C D E G A B C D E F: identical, plus extension"},
+ "C":{"verdict":"different","reason":"F# q rest A F# q rest A | F# D. E D F#. G; anon repeated C then scale"},
+ "D":{"verdict":"different","reason":"C# s. D | (F#) E D C# (C#) B A G#; anon C C C C C scale up"}}},
+{"item":"T194","candidates":{
+ "A":{"verdict":"different","reason":"2/4: D q rest D C# | D D F# D | A q rest D E | D D F# D; anon D h F# q. D e | A h rest D | E D D F# | E D D F#; shares a D-F#-D-A outline but rhythm and bars 3-4 differ"},
+ "B":{"verdict":"different","reason":"G h~ G G A B | A h~ A F# B F#; anon D h F# q. D | A h"},
+ "C":{"verdict":"different","reason":"tenor C q G C. C D. E | E A; anon D h F# q. D e | A h"},
+ "D":{"verdict":"different","reason":"C h rest C C | C B C C C B C D | E F; anon D h F# q. D | A h rest D | E D D F#"}}},
+{"item":"T144","candidates":{
+ "A":{"verdict":"same","notes_agreeing":20,"reason":"G D G B A G F# E D D6 x2: identical"},
+ "B":{"verdict":"different","reason":"F# q rest A F# q rest A | F# D. E D; anon G D G B A G F# E D D6"},
+ "C":{"verdict":"different","reason":"G A B | C h E G | A h; anon G D G B A G F# E"},
+ "D":{"verdict":"different","reason":"C q C h C q~ repeated C; anon G D G B A G F# E D D"}}},
+{"item":"T012","candidates":{
+ "A":{"verdict":"different","reason":"G | C B C C B C x4 | D F Ab~ Ab G F Eb D C; anon rest G q Ab | C A C Bb q rest Bb Bb G F"},
+ "B":{"verdict":"same","notes_agreeing":15,"reason":"octave lower: G q Ab e | C A C Bb q rest Bb Bb G F | Eb D F Ab q.: identical pitches and rhythm"},
+ "C":{"verdict":"different","reason":"D | [G B] q rest repeated chords, F# repeated; anon G Ab | C A C Bb"},
+ "D":{"verdict":"different","reason":"D | G F# G x4 | A G A A G A B A B G q D; anon G Ab | C A C Bb"}}},
+{"item":"T198","candidates":{
+ "A":{"verdict":"different","reason":"Bb s. C C e. Bb C | D Eb (Eb) F. A | Bb F; anon C e. D s E e | A A q G#. F# E"},
+ "B":{"verdict":"different","reason":"E B C | B q A | G q F# | E E F#; anon C. D E | A A q G#"},
+ "C":{"verdict":"different","reason":"4/4 bass G G Gb E D Bb C D eighths; anon 3/8 C. D E | A A q"},
+ "D":{"verdict":"different","reason":"G C B C D | Eb D rest | F Eb rest; anon C e. D s E e | A A q G#"}}},
+{"item":"T164","candidates":{
+ "A":{"verdict":"same","notes_agreeing":19,"reason":"whole step lower: Eb h Bb rest G q | G h C rest F q | Bb Bb q. Ab F D | Eb q. G Bb B C D = anon F h C A | A h D G | C C q. Bb G E | F q. A C Db D E"},
+ "B":{"verdict":"different","reason":"A B C# | D. D C#. C# B. B A. A dotted descending scale; anon F h C A q"},
+ "C":{"verdict":"different","reason":"G E G | C q. G D q. G | E C; anon F h C e rest A q | A h D G"},
+ "D":{"verdict":"different","reason":"bass rest Ab A B Db D E Db chromatic eighths; anon F h C A q"}}},
+{"item":"T096","candidates":{
+ "A":{"verdict":"different","reason":"A A A | A C# B A E | D C# B; anon A q G e | Bb q A e | G q F e"},
+ "B":{"verdict":"different","reason":"Bb D C | Bb F D | D F Eb | D Bb F eighths; anon A q G | Bb q A | G q F | D6 q C"},
+ "C":{"verdict":"same","notes_agreeing":12,"reason":"whole step lower: G F | Ab G | F Eb | C6 Bb | Ab G | F Eb = anon A G | Bb A | G F | D6 C | Bb A | G F, same q+e rhythm"},
+ "D":{"verdict":"different","reason":"dotted quarters G | F# | A | G | B | A rising; anon q+e pairs A G | Bb A | G F | D C"}}},
+{"item":"T115","candidates":{
+ "A":{"verdict":"different","reason":"D h rest F#. D | A A A F#. D; anon F# q rest A F# q rest A | F# D. E D F#. G"},
+ "B":{"verdict":"different","reason":"D6 h~ D A B A A | A A q. B A G F#; anon F# q rest A F# q rest A"},
+ "C":{"verdict":"same","notes_agreeing":14,"reason":"F# rest A F# rest A | F# D. E D F#. G F# A. B A F#: identical"},
+ "D":{"verdict":"different","reason":"C q rest C D E F G q rest G A B | C C B A G; C major; anon F# q rest A F# q rest A"}}}
+]

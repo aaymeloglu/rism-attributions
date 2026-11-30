@@ -12,7 +12,11 @@ rendered in the browser by Verovio from the Plaine & Easie code stored in the da
 """
 import html
 import json
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+from pae import expand_repeats  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -78,6 +82,34 @@ AUTHOR_FILTERS = {"secure": "Unqualified", "disputed": "Disputed", "uncertain": 
                   "shared": "Shared", "": "Not assessed"}
 PRIOR_FILTERS = {"new": "Not noted", "anonymous-record": "Names composer", "comparator-record": "Cites copy",
                  "title-names-work": "Names work", "": "Not assessed"}
+EVIDENCE_FILTERS = {"several": "Two or more movements or numbers", "one": "One movement or number",
+                    "none": "No counted incipit", "": "Not scored"}
+
+
+def _prefix(label):
+    return label.split(" ")[0].rsplit(".", 1)[0]
+
+
+def movements_matched(lead):
+    """How many different movements or numbers agree. RISM numbers a movement's parts 1.2.1, 1.2.2
+    (one movement), but some records number movements 1.1.1-1.1.4, so count distinct numbers on the
+    anonymous side, or within any one attributed copy, whichever separates them more. Matches of one
+    number in two different copies (a trumpet and a cornet part, say) are not two movements."""
+    hit = [p for p in lead.get("incipits", []) if p.get("counts")]
+    anon = {_prefix(p["incipit"]) for p in hit}
+    per_copy = {}
+    for p in hit:
+        if p.get("match"):
+            per_copy.setdefault(p["match"]["source"], set()).add(_prefix(p["match"]["incipit"]))
+    return max([len(anon)] + [len(v) for v in per_copy.values()])
+
+
+def evidence_level(lead):
+    if "incipits" not in lead:
+        return ""
+    if not lead.get("incipits_matched"):
+        return "none"
+    return "several" if movements_matched(lead) >= 2 else "one"
 
 
 def page(title, body, crumbs="", depth=0, results=False):
@@ -105,7 +137,9 @@ def badges(lead):
 
 
 def pae_string(p):
-    return f"@clef:{p['clef']}\n@keysig:{p['keysig']}\n@timesig:{p['timesig']}\n@data:{p['data']}"
+    # Repeated bars written out first: Verovio replays an `i` bar with the octave in force at the
+    # end of the previous bar (see tools/notation.py).
+    return f"@clef:{p['clef']}\n@keysig:{p['keysig']}\n@timesig:{p['timesig']}\n@data:{expand_repeats(p['data'])}"
 
 
 def score(p):
@@ -114,8 +148,12 @@ def score(p):
 
 def evidence(lead, compact=False):
     inc, hit = lead.get("incipits", []), lead.get("incipits_matched", [])
+    copies = len(lead.get("agreeing_manuscripts", lead.get("agreeing_copies", [])))
     if compact:
-        return f"{len(hit)} of {len(inc)}" if "incipits" in lead else "Not scored"
+        if "incipits" not in lead:
+            return "Not scored"
+        extra = f'<small class="copies">at least {copies} attributed cop{"ies" if copies != 1 else "y"}</small>' if copies else ""
+        return f"{len(hit)} of {len(inc)}{extra}"
     return f"{len(hit)} of {len(inc)} encoded incipit{'s' if len(inc) != 1 else ''}"
 
 
@@ -137,14 +175,21 @@ def pair_caption(p):
         where = f", starting {m['offset'][1]} pitches into the attributed incipit"
     elif m["offset"][0]:
         where = f", the attributed incipit starting {m['offset'][0]} pitches into this one"
+    rv = p.get("review")
+    if rv:
+        said = {"same": "same music", "different": "different music"}.get(rv["outcome"], rv["outcome"])
+        how = "re-read blind" if rv["by"].startswith("blind") else "reviewed by hand"
+        return f"{how}: {said}" + (f"; {rv['note']}" if rv.get("note") else "")
     verdict = "" if p["counts"] else " (too short to count)"
     return f"{p['overlap']} of {p['notes']} pitches agree{where}{verdict}"
 
 
 def record_page(r):
     parts = [f"<h1>{html.escape(r['shelfmark'])}</h1>",
-             f'<p class="lede">Catalogued in RISM as “{html.escape(r["label"])}” by Anonymus. '
-             f'<a href="{RISM}{r["id"]}">RISM {r["id"]}</a></p>']
+             (f'<p class="lede">Catalogued in RISM as “{html.escape(r["label"])}” by Anonymus when reviewed. '
+              f'{html.escape(r["rism_update"])} <a href="{RISM}{r["id"]}">RISM {r["id"]}</a></p>' if r.get("rism_update") else
+              f'<p class="lede">Catalogued in RISM as “{html.escape(r["label"])}” by Anonymus. '
+              f'<a href="{RISM}{r["id"]}">RISM {r["id"]}</a></p>')]
     for lead in r["leads"]:
         if lead["verdict"] not in SHOWN:
             continue
@@ -152,6 +197,8 @@ def record_page(r):
         if lead.get("identity"):
             heading += f" <span class='where'>(RISM heading: {html.escape(lead['composer'])})</span>"
         parts.append(f"<h2>{heading}</h2><p>{badges(lead)}</p><p>{html.escape(lead['note'])}</p>")
+        if lead.get("literature"):
+            parts.append(f"<p class='where'>Already identified in print: {html.escape(lead['literature'])}</p>")
         flags = [f"Already noted in RISM {html.escape(d['source'])}" for d in lead["prior_documentation"]]
         flags += [html.escape(f) for f in lead["attribution_flags"]]
         flags += [f"Anonymous record: {html.escape(f)}" for f in lead.get("anonymous_record_authorship", [])]
@@ -196,7 +243,8 @@ def filter_group(key, title, options, data, selected=None):
         if key in ("verdict", "genre"):
             count = sum(r[key] == value for r in data)
         else:
-            count = sum(any(lead[key] == value for lead in primary_leads(r)) for r in data)
+            get = evidence_level if key == "evidence" else (lambda lead: lead[key])
+            count = sum(any(get(lead) == value for lead in primary_leads(r)) for r in data)
         active = selected is None or value in selected
         buttons.append(f'<button type="button" class="chip {value}" data-value="{value}" '
                        f'aria-pressed="{str(active).lower()}">{html.escape(label)} <span class="chip-count">{count}</span></button>')
@@ -216,18 +264,21 @@ def results_row(r, genre_labels):
         work = matched_work(lead)
         composers.append(f'<div class="lead-block"><strong title="{html.escape(name)}">{html.escape(short_name)}</strong>'
                          + (f'<span class="work-title">{html.escape(work["label"].split(";")[0])}</span>' if work else "") + '</div>')
-        flags = [text for text in (ATTRIBUTION.get(lead["attribution"]), PRIOR.get(lead["prior"])) if text]
+        flags = [text for text in (ATTRIBUTION.get(lead["attribution"]), PRIOR.get(lead["prior"]),
+                                   "Identified in print" if lead.get("literature") else "") if text]
         prefix = f'<b>{html.escape(short_name.split(",")[0])}:</b> ' if len(displayed) > 1 else ""
         statuses.append('<div class="lead-block">' + (f'<span class="qualification">{prefix}</span>' if prefix and flags else "")
                         + ''.join(f'<span class="qualification">{html.escape(text)}</span>' for text in flags) + '</div>')
-        notes.append(f'<div class="lead-block">{prefix}{html.escape(lead["note"])}</div>')
+        lit = f' <span class="where">In print: {html.escape(lead["literature"])}</span>' if lead.get("literature") else ""
+        notes.append(f'<div class="lead-block">{prefix}{html.escape(lead["note"])}{lit}</div>')
         counts.append(f'<div class="lead-block">' + (f'<span class="qualification">{prefix}</span>' if prefix else "")
                       + f'{evidence(lead, compact=True)}</div>')
     if len(leads) > len(displayed):
         composers.append(f'<span class="where">+ {len(leads) - 1} other rejected candidates</span>')
         notes.append(f'<details><summary>Other rejected candidates ({len(leads) - 1})</summary><ul>'
                      + ''.join(f'<li><b>{html.escape(x.get("identity") or x["composer"])}</b>: {html.escape(x["note"])}</li>' for x in leads[1:]) + '</ul></details>')
-    lead_filters = html.escape(json.dumps([{key: lead[key] for key in ("attribution", "prior")} for lead in leads]))
+    lead_filters = html.escape(json.dumps([{"attribution": lead["attribution"], "prior": lead["prior"],
+                                            "evidence": evidence_level(lead)} for lead in leads]))
     local = f'r/{r["id"]}.html' if r["verdict"] in SHOWN else RISM + r["id"]
     return (f'<tr data-verdict="{r["verdict"]}" data-genre="{r["genre"]}" data-leads="{lead_filters}">'
             f'<td class="rism-id" data-sort="{r["id"]}"><a href="{RISM}{r["id"]}">{r["id"]}</a></td>'
@@ -245,7 +296,8 @@ def results_section(data, genre_labels):
     filters = (filter_group("verdict", "Verdict", LABELS, data, {"confirmed"})
                + filter_group("genre", "Genre", available_genres, data)
                + filter_group("attribution", "Authorship", AUTHOR_FILTERS, data)
-               + filter_group("prior", "RISM record", PRIOR_FILTERS, data))
+               + filter_group("prior", "RISM record", PRIOR_FILTERS, data)
+               + filter_group("evidence", "Evidence", EVIDENCE_FILTERS, data))
     rows = [results_row(r, genre_labels) for r in data]
     return (
         '<section aria-labelledby="results-title"><div class="results-heading"><h2 id="results-title">Results</h2>'
@@ -258,7 +310,7 @@ def results_section(data, genre_labels):
         '<col class="col-match"><col class="col-incipits"><col class="col-verdict"><col class="col-note"></colgroup>'
         '<thead><tr><th scope="col" data-col="0" data-type="number">RISM ID</th><th scope="col" data-col="1">Anonymous copy</th>'
         '<th scope="col" data-col="2" title="RISM search category; the matched work may have a different genre">Genre</th><th scope="col" data-col="3">Matches</th>'
-        '<th scope="col" title="Matching openings out of all encoded openings">Incipits</th>'
+        '<th scope="col" title="Reviewed matching openings out of all encoded openings, and how many attributed copies agree">Incipits</th>'
         '<th scope="col" data-col="5" data-type="number">Verdict</th><th scope="col">Explanation</th></tr></thead><tbody>'
         + "".join(rows) + '</tbody></table></div>'
         '<p id="no-results" hidden>No copies match these filters. Select another bubble or reset the filters.</p></section>')
@@ -281,8 +333,9 @@ def build():
     count = {v: sum(1 for r in main_data if r["verdict"] == v) for v in LABELS}
     same = [r["leads"][0] for r in shown if r["verdict"] == "confirmed"]
     new_secure = sum(1 for x in same if x["attribution"] == "secure" and x["prior"] == "new")
+    in_print = sum(1 for x in same if x["attribution"] == "secure" and x["prior"] == "new" and x.get("literature"))
     documented = len(documented_data)
-    multi = sum(1 for x in same if len({i.split(" ")[0].rsplit(".", 1)[0] for i in x.get("incipits_matched", [])}) >= 2)
+    multi = sum(1 for x in same if movements_matched(x) >= 2)
     qualified = sum(1 for x in same if x["prior"] == "new" and x["attribution"] != "secure")
     burn = []
     for g in genres:
@@ -298,7 +351,8 @@ def build():
         'with attributed copies in <a href="https://rism.online/">RISM</a>.</p>'
         f'<p class="summary-line"><strong>{count["confirmed"]} musical matches</strong> with no prior identification found in RISM.</p>'
         '<ul class="stats">'
-        f'<li><strong>{new_secure}</strong><span>Unqualified attribution</span><small>No prior link found in RISM</small></li>'
+        f'<li><strong>{new_secure}</strong><span>Unqualified attribution</span><small>No prior link found in RISM'
+        + (f'; {in_print} already identified in print' if in_print else '') + '</small></li>'
         f'<li><strong>{qualified}</strong><span>Qualified attribution</span><small>No prior link found; authorship needs care</small></li></ul>'
         f'<a class="documented-link" href="documented.html"><strong>{documented}</strong><span>Already documented<small>View separate table &rarr;</small></span></a>'
         f'<p class="summary-line secondary">Also reviewed: <b>{count["probable"]}</b> probable matches, '
@@ -312,10 +366,15 @@ def build():
         '<li><b>Authorship</b> records the strength of the attribution. “Unqualified” means a single, unqualified composer attribution '
         'in the reviewed evidence. <b>RISM record</b> says whether the work was already named or linked there. '
         '“Not noted” does not mean unknown to scholars; printed thematic catalogues may already list the copy.</li>'
-        f'<li>Of the {count["confirmed"]} matches above, {multi} have two or more differently numbered incipits; {count["confirmed"] - multi} have one. '
-        'Automatic matching uses pitch contour, ignoring rhythm; candidates are then reviewed against the incipit notation.</li></ul>'
-        f'<p>Research by Claude; reviewed by Codex. See the <a href="{REPO}/blob/main/METHOD.md">method</a> '
-        f'and <a href="{REPO}/blob/main/research/source-check-2026-09-27.md">selected manuscript checks</a>.</p></details></header>'
+        f'<li>Of the {count["confirmed"]} matches above, {multi} agree in two or more movements or numbers; {count["confirmed"] - multi} in one. '
+        'Automatic matching uses pitch contour, ignoring rhythm; candidates are then reviewed against the incipit notation.</li>'
+        '<li>Every incipit of a match not noted in RISM was also re-read blind: a reviewer shown no names, titles or RISM numbers '
+        'judged it against up to four candidates, chosen where possible from other music that RISM\'s own search finds starting the same way. '
+        'Incipit counts show the reviewed result, which can differ from the automatic one. '
+        'Attributions were then checked against composers\' thematic catalogues and other literature where these were reachable.</li></ul>'
+        f'<p>Research by Claude; reviewed by Codex. See the <a href="{REPO}/blob/main/METHOD.md">method</a>, '
+        f'<a href="{REPO}/blob/main/research/source-check-2026-09-27.md">selected manuscript checks</a> and the '
+        f'<a href="{REPO}/blob/main/research/verification-2026-11-29.md">blind re-read and literature check</a>.</p></details></header>'
         + results_section(main_data, genre_labels) +
         "<h2>Search progress</h2>"
         '<p class="lede">Anonymous RISM sources with incipits, by subject heading. Genres with several movements went first '

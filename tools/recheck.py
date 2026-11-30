@@ -5,7 +5,8 @@ For each anonymous source with a confirmed/probable lead whose prior is "new":
   - is the main creator still Anonymus?
   - does the live record now mention the composer's surname or the comparator ID
     where the cached copy did not?
-  - does any matched comparator record now mention the anonymous source ID?
+  - does any attributed copy the lead compared or cites (matched, witnesses, reviewed pairs, the
+    composer's compared copies, RISM numbers in the note) now mention it?
 
 Usage: python3 tools/recheck.py [out.json]
 """
@@ -17,6 +18,7 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import context  # noqa: E402
@@ -77,6 +79,12 @@ def surname(composer):
 def main():
     out_path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "recheck.json")
     rows = json.load(open(os.path.join(ROOT, "data", "attributions.json")))
+    import csv
+    reviewed = defaultdict(set)
+    with open(os.path.join(ROOT, "data", "reviewed_incipits.csv")) as f:
+        for r in csv.DictReader(f):
+            if r["outcome"] == "same" and r["source"]:
+                reviewed[(r["anon_id"], r["composer"])].add(r["source"])
     results = []
     fetched = {}
 
@@ -92,7 +100,11 @@ def main():
             if lead["verdict"] not in ("confirmed", "probable") or lead.get("prior") != "new":
                 continue
             name = surname(lead.get("identity") or lead["composer"])
-            comps = sorted({i["match"]["source"] for i in lead.get("incipits", []) if i.get("match")})
+            comps = sorted({i["match"]["source"] for i in lead.get("incipits", []) if i.get("match")}
+                           | {w["source"] for i in lead.get("incipits", []) for w in i.get("witnesses", []) if w.get("eligible")}
+                           | reviewed[(r["id"], lead["composer"])]
+                           | {x["id"] for x in lead.get("sources", [])}
+                           | (set(re.findall(r"(?<!\d)\d{6,10}(?!\d)", lead.get("note", ""))) - {r["id"]}))
             old, new, err = get_pair(r["id"])
             res = {"id": r["id"], "genre": r["genre"], "composer": lead["composer"],
                    "verdict": lead["verdict"], "attribution": lead.get("attribution"),
@@ -144,7 +156,9 @@ def main():
     from collections import Counter
     fc = Counter(f for x in results for f in x.get("anon_changed_fields", []))
     cc = Counter(f for x in results for v in x.get("comparator_changed_fields", {}).values() for f in v)
-    print(f"\n{n} leads checked; {len(flagged)} flagged; {len(changed)} anon records differ from cache")
+    distinct_c = {c for x in results for c in x["comparators"]}
+    print(f"\n{n} leads checked ({len({x['id'] for x in results})} anonymous records, {len(distinct_c)} distinct attributed copies); "
+          f"{len(flagged)} flagged; {len(changed)} anon records differ from cache")
     print("anon changed fields:", dict(fc))
     print("comparator changed fields:", dict(cc))
 

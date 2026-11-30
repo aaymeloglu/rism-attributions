@@ -1,0 +1,388 @@
+[
+ {
+  "item": "FQWXG",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.7.1 Le Ninfe sono in cafenate al Carro Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 3
+   }
+  },
+  "reissue_of": "LQRKW",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon: Bb q. F e | D6 q. Bb e | A Bb C Bb A Bb C A | Bb; A: grace-note G F E onto repeated F5, then G5; different pitches and rhythm",
+   "B": "B: E4 h F G A G | G C B F D B ...; contour and rhythm unrelated to anon's dotted-quarter Bb F | D Bb"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "GGDWD",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.3.1 Marcia",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   }
+  },
+  "reissue_of": "VPWSB",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon: repeated-note dotted figure F F F F | A A A C C C | F, A A G | F F G F G A; A: E4 h F G A G | G C B F D B stepwise eighths",
+   "B": "B: grace G F E onto repeated F5 with rests; no rising F-A-C-F repeated-note arpeggio"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "HZMBG",
+  "kind": "movement-search",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "expected": null,
+  "anon_incipit": "1.1.1 Introduction. Andante",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 4
+   }
+  },
+  "reissue_of": "RFQTH",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon: C6 D6 E6 | F6, A4 Bb4 C5 | G4, C5 C6 Bb5 | A5 G5 F5 E5; A: F4 F5 F5 | A4 A5 A5 | D5 D6 D6 | Db6, octave-leap figure",
+   "B": "B: F4 h then sixteenth turns G F E F G, A G A Bb | C6 D6 C6; no C D E | F pickup and different metre"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "KSWMR",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.6.1 Amoresi addormoita e sogna andante comodo",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 1
+   }
+  },
+  "reissue_of": "NQHJV",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon: rests, then G4 C5 C5 C5 C5 | B4, repeated, then C6 h. G5 | E5 h. C6; A: E4 h F G A G | G C B F D B, stepwise half-note line, no repeated-note pickup figure",
+   "B": "B: grace G F E onto repeated F5 q F5 e with rests, then G5; nothing like anon's G C C C C | B pattern"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "LRPQZ",
+  "kind": "movement-search",
+  "anon_id": "540001102",
+  "composer": "Krommer, Franz (1759-1831)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Adagio",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "551002432",
+    "incipit": "1.2.1 Adagio",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "551002432",
+    "incipit": "1.1.1 Moderato",
+    "agree": 2
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "600026045",
+    "incipit": "1.1.1 Moderato",
+    "agree": 2
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "551002432",
+    "incipit": "1.3.1 Rondo",
+    "agree": 2
+   }
+  },
+  "reissue_of": "SSVZV",
+  "outcome": "unsure",
+  "same": [],
+  "unsure": [
+   "A"
+  ],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon is one bar after the upbeat: B4 | E5, then E4 repeated (rest-sixteenth pattern, 8th durations apparently dropped in its pae). A matches all of it: B4 | E5 rest E4 E4 rest E4 ... same pitches and the same {E-EE-E} grouping. But the whole anon is just this upbeat plus repeated-note figure, so it cannot be checked beyond the opening figure (A then goes F#4/B5, G#4)",
+   "B": "B: E4 | A4 q. C#5 e E5 q. C#5 e | D5; anon: B4 | E5 then repeated E4; different pitches and rhythm",
+   "C": "same opening as B: E4 | A4 q. C#5 E5 q. C#5 | D5; does not match anon's B4 | E5 E4 E4 E4",
+   "D": "D 6/8: E5 | E F# E D# E A C# E | A4 C#5 E4 ...; anon: B4 | E5 then repeated E4 in common time"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "LTTJR",
+  "kind": "movement-search",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "expected": null,
+  "anon_incipit": "1.1.2",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.1.1 Andante",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 4
+   }
+  },
+  "reissue_of": "JBPNM",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon: C D E | F, F D Bb | C, C | C Bb A G in dotted rhythms; A: F4 F5 F5 | A4 A5 A5 | D5 D6 D6 | Db6, octave leaps, different contour and rhythm",
+   "B": "B in common time: F4 h then ornamental sixteenth turns G F E F G, A G A Bb | C6 D C; no C D E | F upbeat figure"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "MTWCN",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.5.1 Le Ninfe Scacciate Allegro",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 3
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   }
+  },
+  "reissue_of": "HMTFG",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon 2/4: F4 q C5 C5 | F5 F5 F G A F | C C C C | A A A Bb C A; A: E4 h F G A G | G C B F D B in common time",
+   "B": "B: grace G F E onto F5 q F5 e rest, repeated, then G5; no F C C | F F FGAF pattern"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "NKDFL",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.9.1 Andante Maestoso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 1
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 1
+   }
+  },
+  "reissue_of": "FZDVX",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon: Eb4 h G4 h | Bb4 h, G5 F5 | Eb5 Eb5 Eb5 D5 F5 | F5 Eb5; A: grace G F E onto repeated F5, then G5",
+   "B": "B: E4 h F G A G | G C B F D B; anon's opening is a half-note triad Eb G Bb followed by repeated Eb5 quarters"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "NMPTR",
+  "kind": "movement-search",
+  "anon_id": "600236796",
+  "composer": "Heinichen, Johann David (1683-1729)",
+  "expected": null,
+  "anon_incipit": "1.2.1 Affettuoso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "455002332",
+    "incipit": "1.2.1 Affettuoso",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "450002599",
+    "incipit": "1.1.1 Allegro",
+    "agree": 1
+   },
+   "C": {
+    "role": "composer-copy",
+    "source": "455002332",
+    "incipit": "1.1.1 Allegro",
+    "agree": 1
+   },
+   "D": {
+    "role": "composer-copy",
+    "source": "455002332",
+    "incipit": "1.3.1 Presto",
+    "agree": 2
+   }
+  },
+  "reissue_of": "ZBLLH",
+  "outcome": "same-found",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon: F#4 q, D5 e, D5 q, F#5 e | D5 B4, D5 E5 C#5 A4 A5 | F#5 D5; A: F#4 q, D5 e, C#5 q, F#5 e | D5 B4, D5 E5 C#5 A4 A5 | F#5 D5 ... identical pitches and rhythm throughout except the 3rd note (D5 vs C#5)",
+   "B": "B: D5 q A4 q | F#4 E4 D4 A4 A4; anon starts F#4 q rest D5 D5 q rest F#5; different contour and rhythm",
+   "C": "C begins like B: D5 A4 | F# E D A A | D5 A4 ...; not anon's F#4, D5, D5, F#5 | D5 B4 ...",
+   "D": "D 3/8: D5 C#5 B4 A4 G4 | F#5 E5 D5 C#5 B4 descending scales; unrelated to anon"
+  },
+  "notes_agreeing": {
+   "A": 12
+  }
+ },
+ {
+  "item": "QTHPJ",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.8.1 Marcia Maestosa",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   }
+  },
+  "reissue_of": "WMSCK",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon: Eb4 h | Eb4 q Eb Eb | (D Eb) F4 Bb3 F4 F F | (Eb F) G4 Eb4 G5 G G | Bb5 G5 F5; A: E4 h F G A G | G C B F D B stepwise eighths",
+   "B": "B: grace G F E onto repeated F5 q F5 e with rests; no Eb-F-G repeated-note dotted figure"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "VKWKB",
+  "kind": "movement-search",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": null,
+  "anon_incipit": "1.4.1 Balletto Vanorale Andantino grazioso",
+  "candidates": {
+   "A": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   },
+   "B": {
+    "role": "composer-copy",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 2
+   }
+  },
+  "reissue_of": "MHRCQ",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon 6/8: D5 Eb5 | G5 F5 F5 G5 Eb5 | Eb5 D5 D5 Eb5 | G5 F5 F5 Eb5 D5 | C5; A: common time grace G F E onto repeated F5, then G5",
+   "B": "B: E4 h F G A G | G C B F D B; contour and metre differ from anon's D Eb | G F"
+  },
+  "notes_agreeing": {}
+ }
+]

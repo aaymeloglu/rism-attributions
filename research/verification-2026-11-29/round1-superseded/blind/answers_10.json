@@ -1,0 +1,62 @@
+[
+{"item": "T043", "candidates": {
+ "A": {"verdict": "different", "reason": "G major vocal, D D | G G G B B D D; anon C C. D E F F F F; no agreement"},
+ "B": {"verdict": "different", "reason": "Eb. D C Bb Bb dotted figures in Eb; anon C C. D E F F F F"},
+ "C": {"verdict": "different", "reason": "A B | C# A D B E; anon C C. D E F F F F; different contour and rhythm"},
+ "D": {"verdict": "same", "notes_agreeing": 18, "reason": "C | C. D E F F F F | E F G F A r D | D. E F#: identical pitches and rhythm an octave lower"}}},
+{"item": "T197", "candidates": {
+ "A": {"verdict": "different", "reason": "C C | F. F F. A | G C; anon Bb h. Bb e A G | G F r F"},
+ "B": {"verdict": "different", "reason": "F | Bb A G F sixteenth runs; anon Bb4 h. Bb5 A G | G F"},
+ "C": {"verdict": "unsure", "reason": "pitches Bb4 Bb5 A G | G F r F4 identical, but bar 1 rhythm differs (Bb4 q Bb5 h vs Bb4 h. Bb5 e A s G s) and F4 entry is s not q; too short to settle"},
+ "D": {"verdict": "different", "reason": "Eb Bb. Ab G F. Eb dotted figures; anon Bb h. Bb A G | G F"}}},
+{"item": "T111", "candidates": {
+ "A": {"verdict": "same", "notes_agreeing": 15, "reason": "F h C D | A. Bb C r D | C Bb A Bb G C | A. Bb C: identical pitches and rhythm (c vs c/ only)"},
+ "B": {"verdict": "different", "reason": "G | C D E D | C G A B C D, C major; anon F h C D | A. Bb C"},
+ "C": {"verdict": "different", "reason": "G | E G F A G~ G B C G; anon F h C D | A. Bb C"},
+ "D": {"verdict": "different", "reason": "Bb. C D Eb D | G F Eb; anon F h C D | A. Bb C r D"}}},
+{"item": "T150", "candidates": {
+ "A": {"verdict": "same", "notes_agreeing": 13, "reason": "C h r C C | C B C C C B C D | E F r | D h: identical pitches and rhythm, then continues"},
+ "B": {"verdict": "different", "reason": "G h~ G G A B | A h~ A F# B F#; anon C h r C C | C B C C"},
+ "C": {"verdict": "different", "reason": "C r G C. C D. E | E A; dotted vocal rhythm, anon C h r C C | C B C C C B C D"},
+ "D": {"verdict": "different", "reason": "Bb r F r | Bb r Bb Eb D D D; anon C h r C C | C B C C"}}},
+{"item": "T156", "candidates": {
+ "A": {"verdict": "different", "reason": "C. G E. B | C C C E G; anon A | D q D h F# D | G q G h"},
+ "B": {"verdict": "different", "reason": "A | C# B C# D E A A F#; anon A | D q D h F# D; diverges at note 2"},
+ "C": {"verdict": "different", "reason": "D | D r F# F# r D-C# scale | D F# E C#; anon A | D q D h F# D"},
+ "D": {"verdict": "same", "notes_agreeing": 13, "reason": "A | D q D h F# D | G q G h E C# | D q D h F# D: identical pitches and rhythm"}}},
+{"item": "T139", "candidates": {
+ "A": {"verdict": "different", "reason": "C. E D C G F E D C triplet scale; anon r D G C C Eb D C | Bb G"},
+ "B": {"verdict": "different", "reason": "C#. D | E. C# D C# B | A A A; different text, anon D G C C Eb D C"},
+ "C": {"verdict": "same", "notes_agreeing": 10, "reason": "r D G C C Eb D C | Bb G r r D G: identical pitches, rhythm and text"},
+ "D": {"verdict": "different", "reason": "D F# G A D A D-C#-D figures; anon D G C C Eb D C"}}},
+{"item": "T181", "candidates": {
+ "A": {"verdict": "different", "reason": "E D# D# C# C# B B sixteenths; anon D D | F# F# F# F# | A G G F#"},
+ "B": {"verdict": "different", "reason": "D G B | D r D r | E D C# D; anon D D | F# F# F# F#"},
+ "C": {"verdict": "different", "reason": "G#. A | B B C# D# E D#. C#; anon D D | F# F# F# F#"},
+ "D": {"verdict": "different", "reason": "C C E E E E G F F E matches a step lower for 10 pitches but rhythm disagrees (dotted 4/4 vs even 2/4 eighths), diverges after (F F E vs E D D D), different text; repeated-note pattern generic"}}},
+{"item": "T187", "candidates": {
+ "A": {"verdict": "different", "reason": "A | D-C#-D repeated figures, F#-E-F#; anon A. C Bb. D | C r C D D"},
+ "B": {"verdict": "different", "reason": "F F C A | A. G F r C E; anon A. C Bb. D | C r C D D; different text"},
+ "C": {"verdict": "different", "reason": "D Eb | F F Eb Eb | D D C C even quarters; anon A. C Bb. D | C r C D D"},
+ "D": {"verdict": "different", "reason": "G D | B. D C. E D D E | D; shares only a rising-third dotted figure, 2/4, different text"}}},
+{"item": "T182", "candidates": {
+ "A": {"verdict": "different", "reason": "Bb | Eb h Eb F G | G F Eb D Eb in common time; anon C D E E D C B | C G | A G"},
+ "B": {"verdict": "different", "reason": "G C B C D | E D r | F E r; anon C D E E D C B | C G | A G r"},
+ "C": {"verdict": "different", "reason": "B A B | C B | A G F# | G G; anon C D E E D C B | C G"},
+ "D": {"verdict": "different", "reason": "r E r G# r F# | E D# E F# E G# E B; anon C D E E D C B | C G"}}},
+{"item": "T087", "candidates": {
+ "A": {"verdict": "different", "reason": "Eb Bb C D Eb F G Ab sixteenth scales; anon Bb | Bb q. G q Bb C D Eb"},
+ "B": {"verdict": "different", "reason": "F. E G | F. D. D A. Bb | C h.; anon Bb | Bb q. G q Bb C D Eb"},
+ "C": {"verdict": "different", "reason": "Ab q.~ Ab q Bb Ab G Ab C Bb | Ab. G.; anon Bb | Bb q. G q Bb C D Eb"},
+ "D": {"verdict": "same", "notes_agreeing": 15, "reason": "Bb | Bb q. G q Bb C D Eb | Bb q Bb s G s Bb q r G | G~ C Bb G Ab F: identical pitches and rhythm after rests"}}},
+{"item": "T061", "candidates": {
+ "A": {"verdict": "same", "notes_agreeing": 13, "reason": "E E | E D (D) C# C# | D E F# C# B | C# (B) A: identical pitches, rhythm and graces"},
+ "B": {"verdict": "different", "reason": "C F | F E | Bb C D C Bb | Bb A; anon E E | E D C# C#"},
+ "C": {"verdict": "different", "reason": "D F# | A. | D D D | C# A; anon E E | E D C# C# | D E F#"},
+ "D": {"verdict": "different", "reason": "A C F | E F | G A Bb | G; anon E E | E D C# C#"}}},
+{"item": "T159", "candidates": {
+ "A": {"verdict": "same", "notes_agreeing": 25, "reason": "F. Eb | D Bb F Bb2 | F D Bb Bb2 | r F-G-A-Bb-C-D-Eb-F-G-A | Bb F Bb D F: identical (only barline placement differs)"},
+ "B": {"verdict": "different", "reason": "C h C | B B D | C C C, choral; anon F. Eb | D Bb F"},
+ "C": {"verdict": "different", "reason": "D.. B B | B.. A A G; anon F. Eb | D Bb F Bb2"},
+ "D": {"verdict": "different", "reason": "C. Eb Eb. F | G G. F Eb; anon F. Eb | D Bb F | F D Bb"}}}
+]

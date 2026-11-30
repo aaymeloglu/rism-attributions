@@ -8,24 +8,24 @@ those incipits against the attributed ones and compares every candidate incipit 
 The results, with each anonymous copy's movements rendered next to the attributed copy's, are at
 **https://aaymeloglu.github.io/rism-attributions/**.
 
-## Results so far (3 October 2026)
+## Results so far (29 November 2026)
 
 | | Symphonies | Concertos | Operas | Overtures |
 |---|---|---|---|---|
 | Anonymous sources with incipits searched | 878 | 899 | 1,771 | 329 |
 | Anonymous sources with a lead, reviewed | 119 | 97 | 174 | 45 |
-| Same music as an attributed copy | 66 | 39 | 84 | 24 |
-| of which new, with a single unqualified attribution | 52 | 29 | 27 | 19 |
-| of which new, but the composer is disputed, uncertain, shared, a bare surname, a modern copy or a compilation | 6 | 2 | 4 | 1 |
+| Same music as an attributed copy | 66 | 40 | 82 | 24 |
+| of which new, with a single unqualified attribution | 50 | 26 | 21 | 18 |
+| of which new, but the composer is disputed, uncertain, shared, a bare surname, a modern copy or a compilation | 8 | 3 | 7 | 2 |
 | of which the anonymous title already names the work (one known composer) | 0 | 0 | 33 | 1 |
-| of which already noted in RISM | 8 | 8 | 20 | 3 |
-| Probably the same music (transposed, arranged, partial, or part of a vocal work) | 17 | 15 | 23 | 6 |
+| of which already noted in RISM | 8 | 11 | 21 | 3 |
+| Probably the same music (transposed, arranged, partial, or part of a vocal work) | 17 | 14 | 25 | 6 |
 | Unresolved | 5 | 4 | 5 | 4 |
 | Rejected | 31 | 39 | 62 | 11 |
 
-A source with leads in more than one genre is counted once, under the genre searched first. 12 symphony, 8 concerto, 15 opera and 3 overture
-matches agree on two or more incipits that RISM numbers differently; the others rest on a
-single encoded incipit. Many
+A source with leads in more than one genre is counted once, under the genre searched first. 15 symphony, 8 concerto, 15 opera and 3 overture
+matches agree in two or more movements or numbers; the others agree in one, sometimes
+in more than one part of it. Many
 anonymous "symphonies" turn out to be opera overtures (Galuppi, Sacchini, Mysliveček, Cimarosa,
 Paisiello, Naumann's *La clemenza di Tito*), single movements of larger works, or arrangements.
 The concertos include Weber's Clarinet Concertino and Rosetti's clarinet concerto MurR C62 (both
@@ -37,14 +37,16 @@ a Hasse aria with the Latin words "Veni mi Jesu care"), or arias a composer reus
 Cambridge set of arrangements (GB-Cmc F.4.35) are French overtures, one from Desmarest's *Circé* and two
 from suites attributed to Farinel; a sinfonia Dresden bound into Cimarosa's *L'infedeltà fedele* is the one
 from his *L'amor costante*; and others come from Conti's *Clotilde*, Rameau's *La naissance d'Osiris* and
-Handel's music for *The Alchemist* (drawn from *Rodrigo*). Twenty-eight pairs
+Handel's *Rodrigo* overture, in an anonymous arrangement for *The Alchemist*. Twenty-eight pairs
 of anonymous copies agree with each other from the start of two or more differently numbered
 incipits; each was compared by eye (25 same music, 3 probable). RISM already documents 24 of
 the pairs; four have no explicit concordance found in the checked records. They are listed as
 [anonymous concordances](https://aaymeloglu.github.io/rism-attributions/concordances.html).
 
 A match means RISM holds an attributed copy of the same music. It does not settle a disputed
-authorship, and composers' printed thematic catalogues may already list some of these copies.
+authorship. Every unqualified new match was re-read blind and checked against the composers'
+thematic catalogues where these could be reached ([verification report](research/verification-2026-11-29.md));
+three turned out to be identified in print already, and catalogues that could not be read may list others.
 Nothing has been reported to RISM yet. See [METHOD.md](METHOD.md) for the pipeline, what each
 verdict means, the checks, and the limits. The research was done by Claude (an LLM); successive
 reviews by Codex (another LLM) led to the current verdicts, checks and descriptions.

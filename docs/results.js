@@ -21,7 +21,8 @@
     let visible = 0;
     rows.forEach(row => {
       const matches = selected.verdict.has(row.dataset.verdict) && selected.genre.has(row.dataset.genre)
-        && leads.get(row).some(lead => selected.attribution.has(lead.attribution) && selected.prior.has(lead.prior));
+        && leads.get(row).some(lead => selected.attribution.has(lead.attribution) && selected.prior.has(lead.prior)
+          && selected.evidence.has(lead.evidence));
       row.hidden = !matches;
       if (matches) visible++;
     });

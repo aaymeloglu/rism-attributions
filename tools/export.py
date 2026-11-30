@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import context  # noqa: E402
 import rism  # noqa: E402
 from leads import matches  # noqa: E402
-from pae import anchored, pitches  # noqa: E402
+from pae import anchored, pitches, sim  # noqa: E402
 
 VERDICTS = ["confirmed", "probable", "unresolved", "rejected"]
 SHOWN = {"confirmed", "probable", "unresolved"}
@@ -28,7 +28,24 @@ def pae(inc):
     return {k: inc[k] for k in ("clef", "keysig", "timesig", "data")}
 
 
+def reviewed_incipits():
+    """data/reviewed_incipits.csv: hand or blind review of single incipit pairs. It overrides the
+    automatic count in both directions: pitch-contour matching misses a copy encoded without its
+    key signature and cannot see rhythm."""
+    out = {}
+    with open("data/reviewed_incipits.csv") as f:
+        for r in csv.DictReader(f):
+            out[(r["anon_id"], r["composer"], r["incipit"])] = r
+    return out
+
+
+REVIEWED = None
+
+
 def lead_detail(anon_src, lead):
+    global REVIEWED
+    if REVIEWED is None:
+        REVIEWED = reviewed_incipits()
     anon = {i["inc"]: i for i in rism.incipits(anon_src)}
     pairs = []
     for m in lead["incipits"]:
@@ -40,8 +57,35 @@ def lead_detail(anon_src, lead):
             pair["match"] = {"source": m["source"], "incipit": m["source_inc"], "voice": ci["voice"], "text": ci["text"],
                              "offset": m["offset"], "first": m["source_first"], **pae(ci)}
             pair["witnesses"] = m.get("witnesses", [])
+        rv = REVIEWED.get((lead["anon"], lead["composer"], m["inc"]))
+        if rv:
+            pair["review"] = {"outcome": rv["outcome"], "by": rv["review"], "note": rv["note"]}
+            pair["counts"] = rv["outcome"] == "same"
+            if rv["source"] and (not pair.get("match") or pair["match"]["source"] != rv["source"]
+                                 or pair["match"]["incipit"] != rv["source_incipit"]):
+                cincs = rism.incipits(rism.source(rv["source"]))
+                k = next(n for n, x in enumerate(cincs) if x["inc"] == rv["source_incipit"])
+                ci = cincs[k]
+                # As leads.compare: grace notes dropped and kept, the better reading wins.
+                best = max((anchored(pitches(a["data"], a["keysig"], g), pitches(ci["data"], ci["keysig"], g)), g) for g in (False, True))
+                (n, i, j), g = best
+                pair["overlap"] = n
+                pair["from_start"] = sim(pitches(a["data"], a["keysig"], g), pitches(ci["data"], ci["keysig"], g))
+                pair["match"] = {"source": rv["source"], "incipit": rv["source_incipit"], "voice": ci["voice"], "text": ci["text"],
+                                 "offset": [i, j], "first": k == 0, **pae(ci)}
+                pair.pop("witnesses", None)
         pairs.append(pair)
-    return {"incipits": pairs, "incipits_matched": lead["incipits_matched"],
+    matched = [p["incipit"] for p in pairs if p["counts"]]
+    # Attributed copies known to agree on a counted incipit: the shown match, the automatic
+    # witnesses (leads.py keeps at most eight per incipit) and reviewed pairs. A lower bound.
+    copies = sorted({p["match"]["source"] for p in pairs if p["counts"] and p.get("match")}
+                    | {w["source"] for p in pairs if p["counts"] for w in p.get("witnesses", []) if w.get("eligible")}
+                    | {r["source"] for (a_, c_, _), r in REVIEWED.items()
+                       if a_ == lead["anon"] and c_ == lead["composer"] and r["outcome"] == "same" and r["source"]})
+    # Several RISM records can describe one manuscript (items of a collection, or a duplicate
+    # record): count distinct shelfmarks.
+    manuscripts = sorted({rism.label(rism.source(c)).split(";")[-1].strip() for c in copies})
+    return {"incipits": pairs, "incipits_matched": matched, "agreeing_copies": copies, "agreeing_manuscripts": manuscripts,
             "sources": [{"id": cid, "label": rism.label(rism.source(cid))} for cid in lead["sources"][:12]]}
 
 
@@ -84,6 +128,10 @@ def concordance_candidates():
 
 
 def main():
+    with open("data/literature.csv") as f:
+        literature = {(r["anon_id"], r["composer"]): r["citation"] for r in csv.DictReader(f)}
+    with open("data/rism_updates.csv") as f:
+        updates = {r["anon_id"]: r for r in csv.DictReader(f)}
     with open("data/verdicts.csv") as f:
         verdicts = {(r["anon_id"], r["composer"]): r for r in csv.DictReader(f)}
     records = {}
@@ -105,14 +153,16 @@ def main():
             src = rism.source(lead["anon"])
             rec = records.setdefault(lead["anon"], {
                 "id": lead["anon"], "genre": slug, "label": rism.label(src),
-                "shelfmark": rism.label(src).split(";")[-1].strip(), "leads": []})
+                "shelfmark": rism.label(src).split(";")[-1].strip(), "leads": [],
+                "rism_update": updates.get(lead["anon"], {}).get("now", "")})
             if any(e["composer"] == lead["composer"] for e in rec["leads"]):
                 continue
             entry = {"composer": lead["composer"], "identity": v.get("identity", ""), "verdict": v["verdict"], "attribution": v["attribution"],
                      "prior": v["prior"], "note": v["note"], "class": lead["class"],
                      "prior_documentation": lead["prior_documentation"], "attribution_flags": lead["attribution_flags"],
                      "internal_matches": lead["internal_matches"],
-                     "anonymous_record_authorship": lead["anonymous_record_authorship"]}
+                     "anonymous_record_authorship": lead["anonymous_record_authorship"],
+                     "literature": literature.get((lead["anon"], lead["composer"]), "")}
             if v["verdict"] in SHOWN:
                 entry.update(lead_detail(src, lead))
             rec["leads"].append(entry)

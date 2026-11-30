@@ -1,0 +1,97 @@
+[
+{"item":"MJZSM","candidates":{
+ "A":{"verdict":"different","reason":"A B C# | D F# | E D quarter-note melody against anon's running sixteenth sequence C D E C | D E F D"},
+ "B":{"verdict":"different","reason":"C q then sextuplet scale C-G, F E E D; anon is a sixteenth sequence C D E C D E F D, rhythm and contour differ"},
+ "C":{"verdict":"same","notes_agreeing":20,"reason":"Bb C D Bb C D Eb C | D Eb F D Eb F G A | Bb F G G = anon C D E C D E F D | E F G E F G A B | C G A A a tone lower, identical rhythm"},
+ "D":{"verdict":"different","reason":"G# A | B B C# D# E D# C# dotted figures in E major; no match to anon's sixteenth sequence"}}},
+{"item":"VVMKT","candidates":{
+ "A":{"verdict":"different","reason":"broken-chord accompaniment A C F A F C in sixteenths; anon is A F# | D x6 | D F# A D F# D"},
+ "B":{"verdict":"same","notes_agreeing":14,"reason":"A F# | D D D D D D | D F# A D5 q F#5 D5 identical to anon's first three bars (all of B)"},
+ "C":{"verdict":"same","notes_agreeing":14,"reason":"identical A F# | D x6 | D F# A D F# D; bar 4 F#5 q F#5 D5 runs a third below anon's A5 q A5 F#5, vl 2 in parallel"},
+ "D":{"verdict":"same","notes_agreeing":14,"reason":"A F# | D x6 | D F# A D5 F#5 D5 identical to anon's first three bars"}}},
+{"item":"DVVNN","candidates":{
+ "A":{"verdict":"different","reason":"E F E D E G F E D C in C major with grace notes; anon F# A G F# E D A | F# D E F# G A"},
+ "B":{"verdict":"same","notes_agreeing":15,"reason":"F#5 A5 G F# E D A4 | F#4 D E F# G A A3 rest A identical to anon bars 1-2 (last A an octave lower)"},
+ "C":{"verdict":"same","notes_agreeing":23,"reason":"F# A G F# E D A | F# D E F# G A A3 A4 | D5 A A A A A A A identical to anon for all three bars"},
+ "D":{"verdict":"different","reason":"G E | C D E F G A B C E E D E rising scale in C; no match to anon"}}},
+{"item":"CNQMS","candidates":{
+ "A":{"verdict":"same","notes_agreeing":11,"reason":"G | G q, 32nd G F Eb, D q, C Bb A | Bb G matches anon pitch for pitch and rhythm (C e vs e. minor difference), then continues"},
+ "B":{"verdict":"different","reason":"E E | E D C B A G F# | G E is the same descending scale pitches transposed but in even quarters/eighths, no rest or 32nd tirata; generic scale, rhythm disagrees"},
+ "C":{"verdict":"different","reason":"G G | G F Eb D C Bb A | Bb G same scale pitches but even quarters and eighths against anon's rest, 32nd tirata and dotted C; generic descending scale, rhythm disagrees"},
+ "D":{"verdict":"different","reason":"A h tied, 32nd triplets G F E, D, D D | long 32nd runs; nothing like anon"}}},
+{"item":"RJCNB","candidates":{
+ "A":{"verdict":"different","reason":"whole notes G B E C# | D h D q C B A; anon F A rest D | B C rest | C Bb A | G"},
+ "B":{"verdict":"different","reason":"whole notes G B E C# D; no relation to anon F A D B C"},
+ "C":{"verdict":"different","reason":"Bb | Eb Eb G G | C C Bb Bb Ab C G; anon F A D B C rest C Bb A G"},
+ "D":{"verdict":"different","reason":"whole notes G B E C# D C B A; no relation to anon"}}},
+{"item":"FHGZV","candidates":{
+ "A":{"verdict":"different","reason":"after rests D | G B A G G B A G | A B C D C in G major eighths; anon Bb | Eb G F Eb Eb | Eb F G Ab Bb D"},
+ "B":{"verdict":"different","reason":"C q then sextuplet scale C-G, F E E D; no match"},
+ "C":{"verdict":"different","reason":"C C6 G E C D B | C G F arpeggiated figures in C; no match"},
+ "D":{"verdict":"same","notes_agreeing":11,"reason":"Bb | Eb G F Eb Eb | Eb F G Ab Bb D identical to all of anon, then continues"}}},
+{"item":"BVBWZ","candidates":{
+ "A":{"verdict":"different","reason":"C G E C C B C D C | C rest E D E F E in C major; anon D | G F# G F# G D B G"},
+ "B":{"verdict":"different","reason":"bass vocal G G | D C B C D C B C | C G; no match"},
+ "C":{"verdict":"different","reason":"G G | C h B C B C | G h G F D F; no match"},
+ "D":{"verdict":"same","notes_agreeing":17,"reason":"D | G F# G F# G D B G | G F# G F# G D B G identical to anon's first two bars (all of D)"}}},
+{"item":"XWVKL","candidates":{
+ "A":{"verdict":"different","reason":"organ whole notes D A D E C# D; anon G q. D G A | F# G B q. G"},
+ "B":{"verdict":"different","reason":"C | C G Eb | D F repeated eighths; no match"},
+ "C":{"verdict":"different","reason":"Bb q. F | Bb e. C A; only shares a dotted-quarter fourth figure"},
+ "D":{"verdict":"different","reason":"G q. D G A | F# matches anon's first five notes, then F# h tied F# G A F# | G A B C where anon has F# q G q B q. G e; diverges after the opening figure"}}},
+{"item":"NDGMG","candidates":{
+ "A":{"verdict":"different","reason":"64th run D-C#, then D e D s D s D e D e D e A F# D | A A A A D A q.; even diminished rhythm against anon's D q D e. D s D q D q, and continuation repeats As rather than matching; only the generic run and repeated D's shared"},
+ "B":{"verdict":"same","notes_agreeing":14,"reason":"32nd run D E F# G A B C# | D q D e. D s D q D q | D A F# identical to anon, then continues"},
+ "C":{"verdict":"same","notes_agreeing":14,"reason":"D E F# G A B C# | D q D e. D s D D | D A F# identical to anon, then continues"},
+ "D":{"verdict":"different","reason":"G G3 G3 G G A B C D E F# | G D B G octave leaps and scale in G; no match"}}},
+{"item":"QTZGL","candidates":{
+ "A":{"verdict":"different","reason":"D | D rest A D A D A | D 32nd run A B C# D E F# G | A in D major; anon F rest F F A Bb G"},
+ "B":{"verdict":"different","reason":"G | C C G G repeated sixteenth figures; no match"},
+ "C":{"verdict":"different","reason":"tenor D q. A A rest | rest | D q. A A; no match to anon F F A Bb G"},
+ "D":{"verdict":"same","notes_agreeing":19,"reason":"F rest F F A Bb G | F rest F F A Bb G | F rest C F C F C | F identical to anon"}}},
+{"item":"JMCVG","candidates":{
+ "A":{"verdict":"different","reason":"mensural soprano A A A G A C Bb A D F E D; no match"},
+ "B":{"verdict":"different","reason":"D E F# | G rest B rest D rest B rest, detached arpeggio in G; no match"},
+ "C":{"verdict":"same","notes_agreeing":15,"reason":"F | F rest A A rest C | C. A F rest A G A C | Bb Bb A Bb G identical to anon, then continues"},
+ "D":{"verdict":"different","reason":"C C6 E C G C E G | C E G arpeggios in C; no match"}}},
+{"item":"JGCLF","candidates":{
+ "A":{"verdict":"different","reason":"F rest C F rest C | A D Bb in F major 2/4; no match to anon B E C B A G A"},
+ "B":{"verdict":"unsure","reason":"B B(s) E C B A G A | B B. B q D: pitches B E C B A G A B B agree with anon's one phrase (an extra B sixteenth), but anon rests where B continues B q D D C D, text differs, and the shared line is a short leap-then-stepwise-descent; cannot tell from 9 notes whether it is a contrafactum"},
+ "C":{"verdict":"different","reason":"B h E q | C h C q B h A q | B h E q in 6/4: B E C C B A B E against anon B E C B A G A B B in eighths; rhythm and line differ"},
+ "D":{"verdict":"different","reason":"D. D D G Eb D C | Bb. C D in G minor; no match"}}},
+{"item":"MMLWC","candidates":{
+ "A":{"verdict":"different","reason":"organ bass C E F G G# A G | F G G C G C; no match to anon F | Bb D Eb F F F F"},
+ "B":{"verdict":"same","notes_agreeing":11,"reason":"F | Bb D Eb F F F F rest | G Bb C = anon (s s vs s. 32nd copying difference), then continues D D"},
+ "C":{"verdict":"different","reason":"rest C E F G C6 G F | E G F E in C; no match"},
+ "D":{"verdict":"different","reason":"C C C rest G3 | C G E C G; no match"}}},
+{"item":"SRPDH","candidates":{
+ "A":{"verdict":"different","reason":"bass Bb Bb | Bb. Ab G F | Eb rest F G; different text and line"},
+ "B":{"verdict":"different","reason":"D rest D C# D A D F# arpeggio figures; no match to anon D# F# E D# C# | B B B C# D# E E"},
+ "C":{"verdict":"different","reason":"E D | C B A rest E D C E D C | C B; different text, contour and rhythm"},
+ "D":{"verdict":"different","reason":"E F E D E ornamented flute line in C; no match"}}},
+{"item":"DPMJX","candidates":{
+ "A":{"verdict":"different","reason":"F | Bb A Bb Bb A Bb repeated neighbour figure; anon C q C e | F E F F E D"},
+ "B":{"verdict":"different","reason":"E | A G# A A G# A | B C D C D B; anon C C | F E F F E D | C A C C"},
+ "C":{"verdict":"different","reason":"A | D C# D D C# D repeated twice | E D E E A C#; anon F E F F E D | C A C C"},
+ "D":{"verdict":"same","notes_agreeing":22,"reason":"after rests G G | C B C C B A | G E G G | A G A B A B | C C C B = anon C C | F E F F E D | C A C C | D C D E D E | F F F E a fourth lower, identical rhythm"}}},
+{"item":"FVFPF","candidates":{
+ "A":{"verdict":"different","reason":"cello D G | Eb C | C D Eb F G A | Bb A in G minor 3/4; no match"},
+ "B":{"verdict":"different","reason":"same cello line as A, D G Eb C; no match"},
+ "C":{"verdict":"same","notes_agreeing":8,"reason":"same text; rest, B h E q | C h C q B h A q | B h E q identical to anon's first phrase"},
+ "D":{"verdict":"different","reason":"D G | Eb C | C D Eb F G A bass line; no match"}}},
+{"item":"SQRKB","candidates":{
+ "A":{"verdict":"different","reason":"G rest G F# G G3 B D | E rest G F# G; no match to anon G. Bb | A C. C C"},
+ "B":{"verdict":"different","reason":"vocal Bb Bb Bb | A F F G F G A; no match"},
+ "C":{"verdict":"same","notes_agreeing":14,"reason":"G. Bb | A C. C C G. Bb | A C. C C Bb. D | C identical to anon"},
+ "D":{"verdict":"different","reason":"Bb q. C D Eb D | G F Eb in Eb; no match"}}},
+{"item":"SKMKN","candidates":{
+ "A":{"verdict":"different","reason":"C D E | F q. A C q. E in F major 4/4; anon Bb h. C h. D h. | Eb D C Bb Bb Bb Bb"},
+ "B":{"verdict":"different","reason":"C rest C-F 32nds G rest G-B | C C B A G; no match"},
+ "C":{"verdict":"different","reason":"Ab q. tied, 64th run to G, Ab Ab | Ab G Gb G; no match"},
+ "D":{"verdict":"different","reason":"C A | G(g) F F C A G F F; no match"}}},
+{"item":"WSMGV","candidates":{
+ "A":{"verdict":"different","reason":"octave D's repeated, D C# B A | B repeated, B A G F# in D major; anon D | B B D C B A G F# | G G A B B"},
+ "B":{"verdict":"different","reason":"D | B C C# D B G G# A B C A F# | A G F# G D B G: chromatic sixteenths, diverges from note 3 and rhythm differs"},
+ "C":{"verdict":"different","reason":"2/4 in F: C | F. F F G A | C Bb Bb; no match"},
+ "D":{"verdict":"different","reason":"Bb rest rest F q D | D Eb F D in Eb; no match"}}}
+]

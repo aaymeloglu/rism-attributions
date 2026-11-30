@@ -340,3 +340,63 @@ def test_site_is_up_to_date():
             rel = built.relative_to(dst)
             assert (ROOT / rel).read_text() == built.read_text(), f"{rel} is stale; run python3 docs/_build_site.py"
         assert {p.relative_to(dst) for p in (dst / "docs").rglob("*.html")} == {p.relative_to(ROOT) for p in (ROOT / "docs").rglob("*.html")}
+
+
+def test_reviewed_incipits_point_at_real_pairs():
+    """Each row of data/reviewed_incipits.csv must name a lead and one of its anonymous incipits,
+    so an override cannot silently go stale."""
+    L = leads()
+    with open(ROOT / "data" / "reviewed_incipits.csv") as f:
+        for r in csv.DictReader(f):
+            e = L.get((r["anon_id"], r["composer"]))
+            assert e, (r["anon_id"], r["composer"], "no such lead")
+            assert any(m["inc"] == r["incipit"] for m in e["incipits"]), (r["anon_id"], r["incipit"])
+            assert r["outcome"] in ("same", "different", "unsure"), r
+
+
+def test_blind_rows_match_the_archived_answers():
+    """Every blind row must be a pair a blind reviewer actually called the same, in the archived
+    round-2 packets (key + answers), so a row cannot be added by hand under a blind label."""
+    base = ROOT / "research" / "verification-2026-11-29" / "round2"
+    confirmed = set()
+    for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search"):
+        for x in json.loads((base / sub / "scored.json").read_text()):
+            for c in x.get("same", []):
+                v = x["candidates"][c]
+                if x["kind"] in ("test", "movement") and c != x["expected"]:
+                    continue
+                confirmed.add((x["anon_id"], x["composer"], x["anon_incipit"], v["source"], v["incipit"]))
+    with open(ROOT / "data" / "reviewed_incipits.csv") as f:
+        for r in csv.DictReader(f):
+            if r["review"].startswith("blind") and r["outcome"] == "same":
+                key = (r["anon_id"], r["composer"], r["incipit"], r["source"], r["source_incipit"])
+                assert key in confirmed, key
+
+
+def test_blind_answers_are_complete():
+    """Every candidate of every archived item has a verdict, or the scorer lists it as unanswered."""
+    base = ROOT / "research" / "verification-2026-11-29" / "round2"
+    for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search"):
+        packets = {it["item"]: it for p in (base / sub).glob("batch_*.json") for it in json.loads(p.read_text())}
+        for x in json.loads((base / sub / "scored.json").read_text()):
+            if x.get("outcome") == "missing":
+                continue
+            assert set(packets[x["item"]]["candidates"]) <= set(x["reasons"]) | set(x.get("unanswered", [])), (sub, x["item"])
+
+
+def test_unqualified_new_matches_were_reread_blind():
+    """The main statistic counts unqualified matches not noted in RISM. Each needs at least one
+    incipit pair confirmed in a blind re-read, where the reviewer saw no names and chose among decoys."""
+    with open(ROOT / "data" / "reviewed_incipits.csv") as f:
+        blind = {(r["anon_id"], r["composer"]) for r in csv.DictReader(f) if r["outcome"] == "same" and r["review"].startswith("blind")}
+    for r, e in kept():
+        if r["verdict"] == "confirmed" and r["attribution"] == "secure" and r["prior"] == "new":
+            assert (r["anon_id"], r["composer"]) in blind, (r["anon_id"], r["composer"], "not re-read blind")
+
+
+def test_literature_rows_point_at_kept_leads():
+    kept_keys = {(r["anon_id"], r["composer"]) for r, _ in kept()}
+    with open(ROOT / "data" / "literature.csv") as f:
+        for r in csv.DictReader(f):
+            assert (r["anon_id"], r["composer"]) in kept_keys, r
+            assert len(r["citation"]) >= 40, r

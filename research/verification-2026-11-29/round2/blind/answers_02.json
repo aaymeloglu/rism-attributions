@@ -1,0 +1,112 @@
+[
+{"item":"LTSFJ","candidates":{
+ "A":{"verdict":"same","notes_agreeing":22,"reason":"F#5 D4 F#4 E4 G4 A3 C#4 | D4 A5 G5 E5 | F#5 + triplets D E F# E F# G A B C# identical (top note of chords); candidate adds a bar"},
+ "B":{"verdict":"different","reason":"vocal line D5 E5 F#5 E5 sixteenths after 7 bars rest; no relation to the D-A-G-E skeleton"},
+ "C":{"verdict":"different","reason":"Eb4 F G F Eb D C | C B ... in C minor; unrelated"},
+ "D":{"verdict":"same","notes_agreeing":22,"reason":"identical to anonymous for all three bars plus D4"}}},
+{"item":"QQVXT","candidates":{
+ "A":{"verdict":"different","reason":"D5 h B4 q. A4 | G major half-note line; unrelated"},
+ "B":{"verdict":"different","reason":"D4 rest D C# D A D F# broken-chord figure in D; unrelated"},
+ "C":{"verdict":"same","notes_agreeing":27,"reason":"F5 Eb5 | Eb5 D5 rest Bb4 C5 D5 D5 Bb4 Eb5 D5 | D5 Eb5 C5 rest C5 D5 Eb5 Eb5 C5 G5 Eb5 | Eb5 D5 identical; candidate continues"},
+ "D":{"verdict":"different","reason":"shares pickup F5 Eb5 | Eb5 D5, then D5 q. D5 C5 D5 | F5 Eb5 Eb5 h where anonymous has rest and Bb4 C5 D5 sixteenths"}}},
+{"item":"NQFXN","candidates":{
+ "A":{"verdict":"different","reason":"G major arpeggio G B D B with rests; unrelated"},
+ "B":{"verdict":"different","reason":"A4 q. D5 D5 C#5 D5 in D major Credo; unrelated"},
+ "C":{"verdict":"different","reason":"shares C3 C3 D3 E3, then repeated E3 sixteenths and A3 G3 where anonymous has G(g) F3 rest A3 C4 Bb3; different text"},
+ "D":{"verdict":"different","reason":"F A B | C .. C | C D E | E F G in 3/4 quarters: first 7 pitches resemble anonymous F A B | C C C D E but rhythm differs and it continues E F G A where anonymous goes F rest A C Bb"}}},
+{"item":"DPHDW","candidates":{
+ "A":{"verdict":"different","reason":"D5 C#5 D5 C#5 D5 F#5 repeated bar in D; unrelated"},
+ "B":{"verdict":"different","reason":"E-F trill-like sixteenths; unrelated"},
+ "C":{"verdict":"same","notes_agreeing":20,"reason":"9 bars rest then C5 C5 C5 F5 C5 Db5 C5 | Db5 C5 Db5 rest Db5 F5 Eb5 Db5 Db5 Db5 Db5 | Db5 C5 same pitches; only small rhythm differences in two sixteenth groups; different text (contrafactum)"},
+ "D":{"verdict":"different","reason":"G4 E4 | B4 rest B B E5 B B B in E minor; unrelated"}}},
+{"item":"FSMVG","candidates":{
+ "A":{"verdict":"different","reason":"same pitches F#5 A5 F#5 D5 A4 F#4 | G5 B5 G5 D5 B4 G4 but these are only descending D- and G-major arpeggios, and rhythm disagrees (F#5 quarter + rest in 4/4 against even eighths in 3/8)"},
+ "B":{"verdict":"different","reason":"G5 F#5 A5 G5 dotted quarters; unrelated"},
+ "C":{"verdict":"different","reason":"as A: shares only the two broken chords with different rhythm (quarter + rest in 4/4), then G4 F#4 E4 D4"},
+ "D":{"verdict":"different","reason":"C6 A5 F5 | F5 E5 F5 in F major; unrelated"}}},
+{"item":"TPTQD","candidates":{
+ "A":{"verdict":"same","notes_agreeing":16,"reason":"rest | A4 Bb4 Bb4 A4 A4 Ab4 Ab4 A4 | A4 F5 F5 E5 E5 D5 Db5 D5 identical (G# vs Ab spelling)"},
+ "B":{"verdict":"different","reason":"A4 w A4 w Bb4 w vocal; unrelated"},
+ "C":{"verdict":"different","reason":"Ab4 q. scale run to Ab5; unrelated"},
+ "D":{"verdict":"different","reason":"C5 E5 C5 E5 G5 arpeggio in C; unrelated"}}},
+{"item":"MRJCG","candidates":{
+ "A":{"verdict":"different","reason":"A5 F5 | C6 A5 F5 C6 dotted figure; unrelated"},
+ "B":{"verdict":"different","reason":"A4 B4 C#5 | D5 D5 C#5 C#5 descending dotted pairs in D; unrelated"},
+ "C":{"verdict":"same","notes_agreeing":19,"reason":"C5 A4 | G(g) F4 F4 C5 A4 G(g) F4 F4 rest C5 | C5 A4 C5 C5 A4 C5 C D E F E D C5 C4 identical"},
+ "D":{"verdict":"different","reason":"D4 h rest F#4 D4 | A4 A4 A4 repeated-note fanfare in D; unrelated"}}},
+{"item":"ZVLPQ","candidates":{
+ "A":{"verdict":"different","reason":"A3 A3 Bb3 C4 F4 in F major; unrelated"},
+ "B":{"verdict":"same","notes_agreeing":10,"reason":"G4 G4 Ab4 | Bb4 h Eb5 | Ab4 h G4 | F4 h identical, same text"},
+ "C":{"verdict":"different","reason":"A4 A4 Bb4 | C5 F5 A5 broken chord with rests; unrelated"},
+ "D":{"verdict":"different","reason":"G3 G3 Ab3 | Bb3 Eb4 G3 in eighths: shares 5 pitches but rhythm differs and it then falls to G3 where anonymous goes Ab G F; different text"}}},
+{"item":"LRVWG","candidates":{
+ "A":{"verdict":"different","reason":"Bb5 A5 Bb5 C6 D6 dotted figure; unrelated to repeated F4 then arpeggio"},
+ "B":{"verdict":"different","reason":"A4 C#5 E5 F#5 A5 F#5 broken chords in A; unrelated"},
+ "C":{"verdict":"different","reason":"G5 F#5 E5 | D5 A4 D5 E5 in D; unrelated"},
+ "D":{"verdict":"different","reason":"octave D6/D5 repeated notes; unrelated"}}},
+{"item":"RPMXM","candidates":{
+ "A":{"verdict":"different","reason":"D5 w D5 h D D D D | E5 w F#5 w Gloria in D; unrelated"},
+ "B":{"verdict":"different","reason":"D4 | A4 A4 A4 A4 repeated in 2/4; unrelated"},
+ "C":{"verdict":"different","reason":"Eb4 q. F G F Eb D C | C B in C minor; unrelated"},
+ "D":{"verdict":"different","reason":"A5 Bb5 | C6 C6 C6 D6 dotted figure; unrelated"}}},
+{"item":"LFBTM","candidates":{
+ "A":{"verdict":"different","reason":"B4 C#5 B4 E5 dotted sixteenths in E; unrelated"},
+ "B":{"verdict":"same","notes_agreeing":14,"reason":"C5 | F5 C5 D5 Bb4 | C5 A4 Bb4 G4 | A4 F4 G4 F4 E4 | F4 identical (anonymous adds grace A4)"},
+ "C":{"verdict":"different","reason":"same pitch sequence C F C D Bb C A Bb G A F G F E, but 3/2 with dotted halves (F5 h. C5 q D5 q Bb4 q) against even eighths in 2/4, then continues C4 D4 E4 F4; a stock descending sequence with different rhythm"},
+ "D":{"verdict":"different","reason":"A4 Bb4 | C5 Bb4 A4 G4 F4 F5 | D5 C5 rest; diverges from the start"}}},
+{"item":"VGQSJ","candidates":{
+ "A":{"verdict":"different","reason":"C#5 C#5 D5 C#5 B4 C#5 turn figures in A/D; unrelated"},
+ "B":{"verdict":"same","notes_agreeing":30,"reason":"E5 (tie vs repeat) E5 F5 E5 D5 E5 | G5 F5 rest D5 E5 F5 | A G E G F D F E C E D B | C rest E rest C rest G4 | G5 G5 F#5 G5 A5 G5 identical; triplet marking omitted"},
+ "C":{"verdict":"different","reason":"G4 | C5 C5 E5 G5 E5 C5 C5 C5 C5 in C; unrelated"},
+ "D":{"verdict":"different","reason":"E5 F#5 E5 E5 E5 E5 in E; unrelated"}}},
+{"item":"NJLFX","candidates":{
+ "A":{"verdict":"different","reason":"C4 G3 C4 C4 D4 E4 tenor; unrelated"},
+ "B":{"verdict":"different","reason":"A5 F5 C6 dotted figure in F; unrelated"},
+ "C":{"verdict":"different","reason":"D5 F#5 A5 rising triad then F#5 D5 C#5; anonymous is D5 q. A4 B4 C#5 D5 repeated"},
+ "D":{"verdict":"different","reason":"A3 | D4 A3 D4 A3 | E4 A3 alternating fanfare; unrelated"}}},
+{"item":"RXCPT","candidates":{
+ "A":{"verdict":"different","reason":"D4 rest D C# D A D F# broken chords; unrelated"},
+ "B":{"verdict":"different","reason":"E5 D5 C5 B4 A4 in A minor; unrelated"},
+ "C":{"verdict":"different","reason":"F#4 rest F#4 E4 rest D4 | C# C# D D E F# repeated eighths; unrelated to A q. B C# B A"},
+ "D":{"verdict":"different","reason":"A5 Bb5 | C6 C6 C6 D6 in F; unrelated"}}},
+{"item":"FXSFJ","candidates":{
+ "A":{"verdict":"different","reason":"Ab4 repeated triplet sixteenths; unrelated"},
+ "B":{"verdict":"different","reason":"Eb4 q. F G F Eb D C | C B; anonymous is Eb5 q. D5 F5 Eb5 G5 Eb5"},
+ "C":{"verdict":"same","notes_agreeing":22,"reason":"Eb5 D5 F5 Eb5 G5 Eb5 | Bb4 A4 C5 Bb4 Eb5 Bb4 | G4 G4 G4 G4 Ab4 identical; candidate continues"},
+ "D":{"verdict":"different","reason":"A4 | E5 F#5 E5 D5 C#5 E5 in A; unrelated"}}},
+{"item":"WMNVJ","candidates":{
+ "A":{"verdict":"different","reason":"Bb5 Bb5 Bb5 then broken chords; unrelated"},
+ "B":{"verdict":"different","reason":"B3 | E4 B3 E4 G#4 | B4 A#4 B4 C#5 B4 B4: transposed it would be A | D A D F# against anonymous A | D F# A F# | D F# E D#; contour differs"},
+ "C":{"verdict":"different","reason":"D5 F#5 A5 dotted with rests; unrelated"},
+ "D":{"verdict":"different","reason":"C5 D5 C5 B4 C5 q. G4 C5 E5 in C; unrelated"}}},
+{"item":"MGPXT","candidates":{
+ "A":{"verdict":"same","notes_agreeing":18,"reason":"G5 | E5 G5 F5 A5 | (g)G A5 G5 rest C6 | C6 B5 A5 (g)A G5 F5 E5 F5 F5 identical; only the bar-2 figure is a third higher (G5~G5 B5 C6 G5 vs E5~E5 G5 A5 E5)"},
+ "B":{"verdict":"different","reason":"bass G3 C4 | B A G F E F G A scale runs; unrelated"},
+ "C":{"verdict":"different","reason":"F#5 A5 G5 F#5 E5 D5 A4 in D; unrelated"},
+ "D":{"verdict":"different","reason":"Bb5 repeated then Bb5 A5 G5 | F5 repeated; unrelated"}}},
+{"item":"CGBLB","candidates":{
+ "A":{"verdict":"different","reason":"Bb4 Bb3 C D Eb F in Bb; unrelated"},
+ "B":{"verdict":"same","notes_agreeing":26,"reason":"Eb5 G5 Eb5 rest | Eb4 x6 F G Ab F | Eb4 x6 F G Ab F | Eb4 identical; candidate adds Eb Eb Bb"},
+ "C":{"verdict":"different","reason":"G3 A3 B3 | C4 h C4 q. C4; unrelated"},
+ "D":{"verdict":"different","reason":"C5 repeated then C major scales; unrelated"}}},
+{"item":"VDCVW","candidates":{
+ "A":{"verdict":"different","reason":"rests then G4 G4 G4 C5 q. C5 | B4 B4 B4 C5 C5 D5 | E5 E5; unrelated"},
+ "B":{"verdict":"different","reason":"C4 G4 Eb4 then D4 F4 tremolo; unrelated"},
+ "C":{"verdict":"different","reason":"A4 | D5 C#5 D5 repeated snaps; unrelated"},
+ "D":{"verdict":"different","reason":"E5 G#5 B5 B4 E5 E4 | E5 x5 D#5 | C#5 A4 E4 C#5 B4 G#4 E4 B4: shares E-D# and C-B-...G# harmony only; anonymous is E3 q. B3 E4 q. E4 | E4 h D#4 h | E4 h E B E B | C C B A G# h, a different line and rhythm"}}},
+{"item":"XZVXR","candidates":{
+ "A":{"verdict":"different","reason":"rests then F5 Eb5 D5 D5 triplet sighs; unrelated"},
+ "B":{"verdict":"different","reason":"pitches Eb Bb G F Eb D C Bb Eb F G Ab agree but rhythm disagrees: 3/4 Eb q Bb e G e F e Eb e | D q C q Bb q against 2/4 Eb q. Bb e | G e. F s (Eb grace) D e C s Bb s; it then continues Bb Bb where anonymous goes to F; descending tonic arpeggio plus rising scale is a stock figure"},
+ "C":{"verdict":"different","reason":"bass C4 x4 B3 x4 A3 x4; unrelated"},
+ "D":{"verdict":"different","reason":"C5 q with sextuplet runs in C; unrelated"}}},
+{"item":"PFSQT","candidates":{
+ "A":{"verdict":"different","reason":"F#5 A5 G5 F#5 E5 D5 A4 in D; unrelated"},
+ "B":{"verdict":"different","reason":"G3 A3 B3 | C4 h C4 q. C4; unrelated"},
+ "C":{"verdict":"different","reason":"C5 Eb5 Eb5 | C5 D5 D5 vocal; unrelated to Eb4 h Eb Eb F G | G Ab E F"},
+ "D":{"verdict":"same","notes_agreeing":15,"reason":"Eb4 h Eb Eb F G | G Ab E F F q rest | F4 h F F G Ab identical; candidate continues"}}},
+{"item":"RZXRM","candidates":{
+ "A":{"verdict":"different","reason":"F#5 rest A5 F#5 in D; unrelated"},
+ "B":{"verdict":"different","reason":"F5 | Bb5 A5 G5 F5 descending sixteenths; unrelated"},
+ "C":{"verdict":"different","reason":"bass G3 C4 | B A G F scale runs in C; unrelated"},
+ "D":{"verdict":"different","reason":"G4 A4 G4 triplet | C5 C D C E5 E F E with triplet turns; anonymous is Bb3 q Bb3 h C4 Bb3 | D4 q D4 h Eb4 D4, a different rhythm and intervals"}}}
+]

@@ -1,0 +1,16 @@
+[
+ {"item": "NPMDH",
+  "candidates": {
+   "A": {"verdict": "different", "reason": "D major, dotted-quarter D5 then a 64th turn and running eighths D E D E C#; nothing like the repeated C4 q h q syncopation of the anonymous line"},
+   "B": {"verdict": "same", "notes_agreeing": 17, "reason": "C q C h C q | C q C h C q | C q D e. C 32nd D 32nd E q G3 C E G s | (g)G F q. G F s: identical pitches and rhythm; only a tie at the end of bar 2 and the grace-note value differ; B stops earlier"},
+   "C": {"verdict": "different", "reason": "A major, opens with an A-E-A chord then A e. A s A3 e. A s and a turn figure; no repeated C q-h-q syncopation"},
+   "D": {"verdict": "different", "reason": "A5 q. F#5 e D5 q, descending triad with rests and an E D E F# figure; unrelated to C C C syncopation"}
+  }},
+ {"item": "NNNRT",
+  "candidates": {
+   "A": {"verdict": "different", "reason": "concertino part enters after a rest with continuous sixteenths F E F C F A ...; no G q G e G A Bb A q figure"},
+   "B": {"verdict": "different", "reason": "opens with a held A5 h. then A Bb A G A C Bb A G; contour and rhythm unlike D | G q G e G A Bb A q A e A Bb A"},
+   "C": {"verdict": "different", "reason": "D D G G G A B | A q A e: similar first rise but in even eighths (G e G e vs G q G e), major mode, then a rest and a rising scale A B C# D E D C# where the anonymous line goes A Bb A | G A Bb"},
+   "D": {"verdict": "same", "notes_agreeing": 15, "reason": "D | G q G e G A Bb A q A e A Bb A | G A Bb: identical pitches and rhythm for the whole anonymous opening; D continues further"}
+  }}
+]

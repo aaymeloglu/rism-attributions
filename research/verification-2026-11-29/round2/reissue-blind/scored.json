@@ -1,0 +1,1576 @@
+[
+ {
+  "item": "BMQQR",
+  "kind": "movement",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "expected": "A",
+  "anon_incipit": "1.1.1 Introduction. Andante",
+  "match_source": "550281812",
+  "match_incipit": "1.2.1 Allegretto",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 4
+   },
+   "B": {
+    "role": "rival",
+    "source": "1001101488",
+    "incipit": "1.1.1 Andante",
+    "agree": 15
+   },
+   "C": {
+    "role": "rival",
+    "source": "138989",
+    "incipit": "1.1.1 Cavatina. Andante",
+    "agree": 15
+   },
+   "D": {
+    "role": "pool-metre",
+    "source": "1001369353",
+    "incipit": "1.1.1 Vivace",
+    "agree": 2
+   }
+  },
+  "reissue_of": "ZCGDG",
+  "outcome": "different",
+  "same": [
+   "B",
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "4/4 F h (G) F E F G...; anon 3/4 C D E | F - A Bb C, different",
+   "B": "C D E | F - A Bb C | G - C C Bb | A G F E identical in pitch and rhythm, then continues",
+   "C": "B C# D# | E - G# A B | F# - B B A | G# F# E D#: same line a semitone lower, dotted rhythms written double-dotted (overdotting)",
+   "D": "D h D q. D e | D - - A; repeated notes, different"
+  },
+  "notes_agreeing": {
+   "B": 15,
+   "C": 15
+  }
+ },
+ {
+  "item": "DFXML",
+  "kind": "control",
+  "anon_id": "469359400",
+  "composer": "",
+  "expected": null,
+  "anon_incipit": "1.1.1 Allegro.",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "136107",
+    "incipit": "1.1.1 Aria.",
+    "agree": 4
+   },
+   "B": {
+    "role": "pool",
+    "source": "404000219",
+    "incipit": "1.1.1 Allegro",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "270001302",
+    "incipit": "1.2.1 Andantino",
+    "agree": 4
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "551001337",
+    "incipit": "1.3.1 Mater Christi.",
+    "agree": 14
+   }
+  },
+  "reissue_of": "HLNTR",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "G q. B C D G | A D rest D D E F#; no wide-leap G D B | G D' C' B pattern",
+   "B": "C C G E C | G G E C G broken chords in dotted rhythm; different shape and key",
+   "C": "(D E F#) G rest D rest B rest | G; then sixteenth turns; unrelated",
+   "D": "2/4 C G E | C G F E; unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "DGRSH",
+  "kind": "test",
+  "anon_id": "270002463",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "expected": "D",
+  "anon_incipit": "1.2.1 Andantino",
+  "match_source": "270001302",
+  "match_incipit": "1.2.1 Andantino",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "858000028",
+    "incipit": "1.24.1 [Terzetto]. Andante",
+    "agree": 8
+   },
+   "B": {
+    "role": "pool",
+    "source": "212002745",
+    "incipit": "1.2.1 Larghetto",
+    "agree": 5
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001101488",
+    "incipit": "1.1.1 Andante",
+    "agree": 4
+   },
+   "D": {
+    "role": "true",
+    "source": "270001302",
+    "incipit": "1.2.1 Andantino",
+    "agree": 16
+   }
+  },
+  "reissue_of": "MBPWN",
+  "outcome": "same",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "A | A q. B C# D; different",
+   "B": "F# G F# F# q. F#; different",
+   "C": "C D E | F - A Bb C; different",
+   "D": "(D E F#) G - D - B - | G | A B C B A B C B (D) C B A | G G G identical"
+  },
+  "notes_agreeing": {
+   "D": 18
+  }
+ },
+ {
+  "item": "DQPNZ",
+  "kind": "test",
+  "anon_id": "850026336",
+  "composer": "Davaux, Jean-Baptiste (1742-1822)",
+  "expected": "A",
+  "anon_incipit": "1.1.1 Allegro moderato",
+  "match_source": "1001348889",
+  "match_incipit": "1.1.1 [p. 6, at left of the 1st stave:] SINFONIA II [above the 1st stave:] All|o moderato",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "1001348889",
+    "incipit": "1.1.1 [p. 6, at left of the 1st stave:] SINFONIA II [above the 1st stave:] All|o moderato",
+    "agree": 12
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001381475",
+    "incipit": "1.3.1 [at left of the 11th stave:] Rondo | a la Russe",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001280681",
+    "incipit": "1.16.2",
+    "agree": 5
+   }
+  },
+  "reissue_of": "FRSJZ",
+  "outcome": "same",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "D h A h | F# E D D D D D D D | F# G A. A A F# G A. A A | F# identical through anon's end",
+   "B": "E C# | D E D C# E | B E B C#; unrelated",
+   "C": "F h then ornamented sixteenth runs; unrelated",
+   "D": "tenor C# D E C# E D C# B; unrelated"
+  },
+  "notes_agreeing": {
+   "A": 22
+  }
+ },
+ {
+  "item": "FFDWN",
+  "kind": "test",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": "A",
+  "anon_incipit": "1.2.1 Andante | Comodo",
+  "match_source": "1001318302",
+  "match_incipit": "1.2.1 andante comodo",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 16
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001267325",
+    "incipit": "1.1.1 Moderato.",
+    "agree": 7
+   },
+   "C": {
+    "role": "rejected",
+    "source": "407000693",
+    "incipit": "1.3.1 Scherzo Allegretto",
+    "agree": 1
+   },
+   "D": {
+    "role": "pool",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 6
+   }
+  },
+  "reissue_of": "LTRKW",
+  "outcome": "same",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "E h F G A G | G~G C B F D B | C h D E F E | E h F h identical, then continues",
+   "B": "F# F# F# E D | G F# G; anon E h F G A G, different",
+   "C": "3/4 F A C | F~ F A E; different",
+   "D": "F h then G5 grace F E F G figuration; anon E h F G A G | G C B F D B, different"
+  },
+  "notes_agreeing": {
+   "A": 19
+  }
+ },
+ {
+  "item": "FQWXG",
+  "kind": "test",
+  "anon_id": "190008967",
+  "composer": "Bernasconi, Andrea (1706-1784)",
+  "expected": "D",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "170000057",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "270001302",
+    "incipit": "1.1.1 Sinfonia. Allegro assai",
+    "agree": 6
+   },
+   "B": {
+    "role": "pool",
+    "source": "117751",
+    "incipit": "1.1.1 Recitativo.",
+    "agree": 6
+   },
+   "C": {
+    "role": "pool",
+    "source": "806154146",
+    "incipit": "1.1.1 Moderato assai",
+    "agree": 6
+   },
+   "D": {
+    "role": "true",
+    "source": "170000057",
+    "incipit": "1.1.1 Allegro",
+    "agree": 16
+   }
+  },
+  "reissue_of": "BPRFC",
+  "outcome": "same",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "D6 h. A5 q | A5 h G F# E D; anon G G D C B A G, different",
+   "B": "F A - C G(g) F...; unrelated to anon G G DCBA G",
+   "C": "Eb Bb Ab G F Eb dotted figures in Bb; anon G G DCBA G | B D G F# G DCBA G, different",
+   "D": "G G D C B A G | B D G F# G D C B A G identical in pitch and rhythm, then continues"
+  },
+  "notes_agreeing": {
+   "D": 17
+  }
+ },
+ {
+  "item": "GGDWD",
+  "kind": "test",
+  "anon_id": "469190800",
+  "composer": "Benda, Franz (1709-1786)",
+  "expected": "C",
+  "anon_incipit": "1.2.1 Larghetto.",
+  "match_source": "212002745",
+  "match_incipit": "1.2.1 Larghetto",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "551006846",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "270001302",
+    "incipit": "1.2.1 Andantino",
+    "agree": 5
+   },
+   "C": {
+    "role": "true",
+    "source": "212002745",
+    "incipit": "1.2.1 Larghetto",
+    "agree": 13
+   },
+   "D": {
+    "role": "pool",
+    "source": "455031311",
+    "incipit": "1.4.1 Allegro",
+    "agree": 5
+   }
+  },
+  "reissue_of": "ZXDJJ",
+  "outcome": "same",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "D(g) C B | C h; anon F# G F# F# q. F#~, different",
+   "B": "(D E F#) G - D - B - | G; different",
+   "C": "F# G F# F# q. F#~ | F# F# G F# F# q. F#~ | F# B A# E F# G G F# E | D identical",
+   "D": "A q A h | B q. A B C# q; different"
+  },
+  "notes_agreeing": {
+   "C": 19
+  }
+ },
+ {
+  "item": "GJDRC",
+  "kind": "test",
+  "anon_id": "806252327",
+  "composer": "Fritz, Gaspard (1716-1783)",
+  "expected": "A",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "404000219",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "404000219",
+    "incipit": "1.1.1 Allegro",
+    "agree": 12
+   },
+   "B": {
+    "role": "pool",
+    "source": "455018323",
+    "incipit": "1.5.1 Nr. 5 / Sanctus. Andante",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "270001302",
+    "incipit": "1.2.1 Andantino",
+    "agree": 3
+   },
+   "D": {
+    "role": "pool",
+    "source": "400006585",
+    "incipit": "1.1.1 Allegro.",
+    "agree": 4
+   }
+  },
+  "reissue_of": "PVWZM",
+  "outcome": "same",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "C C. G E. C | G G. E C. G | E E. C G. E identical, then cadence C B C",
+   "B": "Ab h Eb | C q.. Ab Eb. C; different rhythm and contour",
+   "C": "(D E F#) G rest D rest B rest; unrelated",
+   "D": "D A F# D D D D repeated; unrelated"
+  },
+  "notes_agreeing": {
+   "A": 15
+  }
+ },
+ {
+  "item": "HCNFJ",
+  "kind": "movement",
+  "anon_id": "552010264",
+  "composer": "Gelinek, Josef, SJ (1758-1825)",
+  "expected": "B",
+  "anon_incipit": "1.4.1 Var 3.",
+  "match_source": "220039395",
+  "match_incipit": "1.2.1 Var: I",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001090852",
+    "incipit": "1.6.2 Nr 5. Chór Allegro",
+    "agree": 4
+   },
+   "B": {
+    "role": "true",
+    "source": "220039395",
+    "incipit": "1.2.1 Var: I",
+    "agree": 5
+   },
+   "C": {
+    "role": "rejected",
+    "source": "570001173",
+    "incipit": "1.1.1 Benedictus. Andante",
+    "agree": 1
+   },
+   "D": {
+    "role": "pool",
+    "source": "270001062",
+    "incipit": "1.1.1 Allegro moderato e maestoso",
+    "agree": 5
+   }
+  },
+  "reissue_of": "WSMGV",
+  "outcome": "different",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "octave-doubled D D D | D C# B A - B ...; anon D | B q B e D C B A G F# | G G A B, different after opening",
+   "B": "D | B C C# D B G G# A B C A F#; anon D | B q B e D C B A G F#, shares only the D-B start",
+   "C": "2/4 F major C | F F F G A; unrelated",
+   "D": "Bb - - F q D e | D(Eb) F q D; different"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "HWWDS",
+  "kind": "test",
+  "anon_id": "1001215903",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "expected": "A",
+  "anon_incipit": "1.1.1 Cantabile",
+  "match_source": "450055162",
+  "match_incipit": "1.1.1 Andante",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "450055162",
+    "incipit": "1.1.1 Andante",
+    "agree": 10
+   },
+   "B": {
+    "role": "pool",
+    "source": "550506707",
+    "incipit": "1.11.1 N|r|o 10 Duetto. Andante gratioso",
+    "agree": 5
+   },
+   "C": {
+    "role": "pool",
+    "source": "114061",
+    "incipit": "1.1.1 Romance.",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001041064",
+    "incipit": "1.2.1 Andante",
+    "agree": 4
+   }
+  },
+  "reissue_of": "CRGQK",
+  "outcome": "same",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "E E | E D (D) C# C# | D E F# C# B | C# (B) A identical",
+   "B": "rests then E G# F# separated by rests and 32nd figuration E D# E F#; unrelated",
+   "C": "B A B | C B | A G F# | G G, plain eighth line, different contour",
+   "D": "G C B C D | Eb D rest | F Eb rest; minor key, different contour"
+  },
+  "notes_agreeing": {
+   "A": 15
+  }
+ },
+ {
+  "item": "HZMBG",
+  "kind": "test",
+  "anon_id": "600236796",
+  "composer": "Heinichen, Johann David (1683-1729)",
+  "expected": "B",
+  "anon_incipit": "1.3.1 Presto",
+  "match_source": "455002332",
+  "match_incipit": "1.3.1 Presto",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001238515",
+    "incipit": "1.18.1 [p. 50: 5. Szene]",
+    "agree": 4
+   },
+   "B": {
+    "role": "true",
+    "source": "455002332",
+    "incipit": "1.3.1 Presto",
+    "agree": 17
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001179385",
+    "incipit": "1.2.1 Andante espressivo",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "550280518",
+    "incipit": "1.15.1 Aria. Silvera. Andante",
+    "agree": 5
+   }
+  },
+  "reissue_of": "KSCHT",
+  "outcome": "same",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "E B C | B q A e | G q F# e; anon D C# B A G | F# E D C# B, different",
+   "B": "D C# B A G | F# E D C# B | A G F# E D | C# A identical, then continues",
+   "C": "G q F e | Ab q G e; different",
+   "D": "(A Bb) C Bb A G F | (D E) F E D; different"
+  },
+  "notes_agreeing": {
+   "B": 17
+  }
+ },
+ {
+  "item": "JBXLZ",
+  "kind": "control",
+  "anon_id": "451508718",
+  "composer": "",
+  "expected": null,
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "455031311",
+    "incipit": "1.4.1 Allegro",
+    "agree": 4
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "301005810",
+    "incipit": "1.1.1 Adagio",
+    "agree": 6
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001280681",
+    "incipit": "1.11.1 Aria. Larghetto",
+    "agree": 3
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001106012",
+    "incipit": "1.2.1 Var 1",
+    "agree": 3
+   }
+  },
+  "reissue_of": "JNKKN",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "A A | B. A B C# | C# D C# D C#; unrelated to rest F# D | E E. D",
+   "B": "bass Eb G Ab triplets in 4/4; unrelated",
+   "C": "E. F# E | E E. D | D C# rest C#; shares only the E E. D figure; anon goes F# D first and then E. E A F#",
+   "D": "F G F Eb | D F D Bb F sixteenth/eighth arpeggio; unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "KSWMR",
+  "kind": "control",
+  "anon_id": "850013314",
+  "composer": "",
+  "expected": null,
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "455033293",
+    "incipit": "1.4.1",
+    "agree": 15
+   },
+   "B": {
+    "role": "rival",
+    "source": "1001304107",
+    "incipit": "1.1.1",
+    "agree": 15
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001368234",
+    "incipit": "1.1.1",
+    "agree": 15
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "1001053487",
+    "incipit": "1.4.1 Andante",
+    "agree": 5
+   }
+  },
+  "reissue_of": "FQGZL",
+  "outcome": "same-found",
+  "same": [
+   "A"
+  ],
+  "unsure": [
+   "B"
+  ],
+  "unanswered": [],
+  "reasons": {
+   "A": "A G# F# G# E F# G# A C# B A B G# A B = anon C B A B G A B C E D C D B C D a minor third lower, sixteenths; first note an eighth vs sixteenth",
+   "B": "C B A B G A B C E D C D B C D same pitches, but in minims/crotchets (4x augmentation of A's rhythm); could be same tune in long values or a different setting",
+   "C": "G F# E F# D E F# G B A G A F# G A has the same pitch sequence a fourth lower, but in long irregular values (w. q q | h h h h | h w q q), rhythm disagrees",
+   "D": "3/8 G C B C D | E D -; different"
+  },
+  "notes_agreeing": {
+   "A": 14
+  }
+ },
+ {
+  "item": "KTNRH",
+  "kind": "test",
+  "anon_id": "451026287",
+  "composer": "Schindelmeisser, Louis Alexander Balthasar (1811-1864)",
+  "expected": "C",
+  "anon_incipit": "1.1.1 Bachanale.",
+  "match_source": "270001062",
+  "match_incipit": "1.1.1 Allegro moderato e maestoso",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001090852",
+    "incipit": "1.6.2 Nr 5. Chór Allegro",
+    "agree": 3
+   },
+   "B": {
+    "role": "pool",
+    "source": "455001012",
+    "incipit": "1.1.1 Andantino",
+    "agree": 4
+   },
+   "C": {
+    "role": "true",
+    "source": "270001062",
+    "incipit": "1.1.1 Allegro moderato e maestoso",
+    "agree": 13
+   },
+   "D": {
+    "role": "pool",
+    "source": "230008400",
+    "incipit": "1.2.1 Var: 1.",
+    "agree": 5
+   }
+  },
+  "reissue_of": "TJRLD",
+  "outcome": "same",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "rests then D octaves repeated, C# B A; unrelated",
+   "B": "sixteenth arpeggios A C F A F C; unrelated",
+   "C": "Bb rest F D | (D Eb) F D (D Eb) F. Eb D | Bb rest A Bb A G rest identical; continues F G F | Eb",
+   "D": "D | B D B D B G A C A C A F# | G; unrelated"
+  },
+  "notes_agreeing": {
+   "C": 16
+  }
+ },
+ {
+  "item": "LRPQZ",
+  "kind": "movement",
+  "anon_id": "280002277",
+  "composer": "Spohr, Louis (1784-1859)",
+  "expected": "D",
+  "anon_incipit": "1.1.2 Allegro",
+  "match_source": "1001244813",
+  "match_incipit": "1.1.1 Adagio",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001102886",
+    "incipit": "1.1.1 All[egr]o assai",
+    "agree": 4
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001280681",
+    "incipit": "1.16.2",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "500239835",
+    "incipit": "1.2.2",
+    "agree": 5
+   },
+   "D": {
+    "role": "true",
+    "source": "1001244813",
+    "incipit": "1.1.1 Adagio",
+    "agree": 3
+   }
+  },
+  "reissue_of": "VBXKH",
+  "outcome": "different",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "D q D C# D E D D | D A D F# E G; unrelated",
+   "B": "tenor C# D E C# E D C# B | B A A; 4/4, unrelated to Bb | Eb G C | A Bb Eb F G",
+   "C": "G A B (D C B C) D C C; unrelated",
+   "D": "Ab held with 64th run, Ab G F# G G; unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "LSBQJ",
+  "kind": "test",
+  "anon_id": "450014316",
+  "composer": "Gonelli, Giuseppe (1666-1745)",
+  "expected": "B",
+  "anon_incipit": "1.1.1",
+  "match_source": "703004085",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001110376",
+    "incipit": "1.1.1 Allegro",
+    "agree": 5
+   },
+   "B": {
+    "role": "true",
+    "source": "703004085",
+    "incipit": "1.1.1",
+    "agree": 8
+   },
+   "C": {
+    "role": "pool",
+    "source": "800092933",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "550280525",
+    "incipit": "1.66.1 Moderato",
+    "agree": 7
+   }
+  },
+  "reissue_of": "CCXWK",
+  "outcome": "same",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "C C C held notes then D C D E; anon E F(g) G C C C B C(g) D C, different",
+   "B": "(E F) G C C C (B C) D C - C | C D E~E F E: same pitches; only the rest/C rhythm at end of bar 1 split differently (rest s C s C e~ vs rest e C e) and grace durations",
+   "C": "A B C# | D D C# C# B B A A ... dotted descending scale; different",
+   "D": "F G F G A Bb A Bb trill-like sixteenths; different"
+  },
+  "notes_agreeing": {
+   "B": 14
+  }
+ },
+ {
+  "item": "LTTJR",
+  "kind": "test",
+  "anon_id": "1001305374",
+  "composer": "Farinelli, Giuseppe (1769-1836)",
+  "expected": "A",
+  "anon_incipit": "1.2.1 Andante",
+  "match_source": "500239835",
+  "match_incipit": "1.2.2",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "500239835",
+    "incipit": "1.2.2",
+    "agree": 10
+   },
+   "B": {
+    "role": "pool",
+    "source": "100000023",
+    "incipit": "1.1.1",
+    "agree": 3
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001023033",
+    "incipit": "1.1.2",
+    "agree": 3
+   },
+   "D": {
+    "role": "pool",
+    "source": "703000219",
+    "incipit": "1.1.1 Allegro ma non troppo",
+    "agree": 5
+   }
+  },
+  "reissue_of": "ZLDPJ",
+  "outcome": "same",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "G. A | B (D C B C) D C C rest C D E | F# (A G F# G) A G G a tone below anon's A. B | C# (E D C# D) E D D rest D E F# | G# (B A G# A) B A A; text nearly identical",
+   "B": "whole-note A A Bb; unrelated",
+   "C": "C Eb Eb | C D D | G G A; unrelated",
+   "D": "Eb. D C Bb Bb Bb. D C Bb; unrelated"
+  },
+  "notes_agreeing": {
+   "A": 19
+  }
+ },
+ {
+  "item": "MTWCN",
+  "kind": "test",
+  "anon_id": "220017252",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "expected": "B",
+  "anon_incipit": "1.1.1 Allegro di molto",
+  "match_source": "280000015",
+  "match_incipit": "1.1.1 Allegro di molto",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001154567",
+    "incipit": "1.11.1 La Marche",
+    "agree": 6
+   },
+   "B": {
+    "role": "true",
+    "source": "280000015",
+    "incipit": "1.1.1 Allegro di molto",
+    "agree": 10
+   },
+   "C": {
+    "role": "pool",
+    "source": "225007024",
+    "incipit": "1.1.1 Gavotte. Moderato",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "240003711",
+    "incipit": "1.2.1 Allegro",
+    "agree": 8
+   }
+  },
+  "reissue_of": "GWBCV",
+  "outcome": "same",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "G | C C D E F G | E D C G; unrelated",
+   "B": "D | D rest A A rest D | D (tied) D E F# G A B C# | D q. D D q. D identical; tie vs repeated D only",
+   "C": "D E F G | A A D D | E E F; different rhythm and key",
+   "D": "G A B C D E F# G D B; scale upbeat unrelated to anon's D rest A rest D"
+  },
+  "notes_agreeing": {
+   "B": 18
+  }
+ },
+ {
+  "item": "NKDFL",
+  "kind": "control",
+  "anon_id": "1001225027",
+  "composer": "",
+  "expected": null,
+  "anon_incipit": "1.2.1 Romance. Adagio",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "450116933",
+    "incipit": "1.1.1 Ouverture.",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001151819",
+    "incipit": "1.14.1 [p. 106: Akt II, Vierter Auftritt, Arie] No. 2. Allegro maestoso.",
+    "agree": 5
+   },
+   "C": {
+    "role": "pool",
+    "source": "806549972",
+    "incipit": "1.1.1 Concerto Grosso. Largo staccato",
+    "agree": 5
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "1001371628",
+    "incipit": "1.1.1 Andante religioso Dolce",
+    "agree": 8
+   }
+  },
+  "reissue_of": "NWCDH",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon F D | Eb C | Db D Eb C; A is C Bb | A A G F | G C F F, unrelated contour and rhythm",
+   "B": "bass entry Bb Bb | Bb Ab G F | Eb ... in crotchets; anon is falling thirds in minims F D Eb C",
+   "C": "repeated-note eighth pattern D D - D on a descending scale; nothing like anon",
+   "D": "G B E | C# D B; anon F D Eb C, contour and rhythm differ"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "NMPTR",
+  "kind": "control",
+  "anon_id": "1001320765",
+  "composer": "",
+  "expected": null,
+  "anon_incipit": "1.3.1 Finale",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "455040018",
+    "incipit": "1.1.1 Allegro molto",
+    "agree": 9
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "900011035",
+    "incipit": "1.1.1 Spiritoso e Staccato",
+    "agree": 14
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001101488",
+    "incipit": "1.1.1 Andante",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "858000028",
+    "incipit": "1.24.1 [Terzetto]. Andante",
+    "agree": 5
+   }
+  },
+  "reissue_of": "FGTLV",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "C C C | C rest G A B (e s s); anon Eb rest Bb C D in even eighths and no repeated-quarter bar; bar 3 C G A G differs from anon's Eb Eb-D Eb F G Ab",
+   "B": "similar outline (D rest A B C# D, then D D-C# D E F# G A) a semitone lower, but in 4/4 with 32nd-note upbeats against anon's 3/4 eighth upbeats; the rhythm disagrees",
+   "C": "C D E | F rest A Bb C | G; unrelated dotted figure",
+   "D": "A | A q. B C# D | C# B; no rest-upbeat pattern"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "PCXZL",
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "expected": "C",
+  "anon_incipit": "1.4.1 Duetto No. 15.. Allegretto",
+  "match_source": "301006668",
+  "match_incipit": "1.18.1 Nro 15 Duetto. Allegretto",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "131220",
+    "incipit": "1.1.2",
+    "agree": 6
+   },
+   "B": {
+    "role": "rival",
+    "source": "706000281",
+    "incipit": "1.1.1 Recitativo. Larghetto espressivo",
+    "agree": 6
+   },
+   "C": {
+    "role": "true",
+    "source": "301006668",
+    "incipit": "1.18.1 Nro 15 Duetto. Allegretto",
+    "agree": 9
+   },
+   "D": {
+    "role": "rival",
+    "source": "858000088",
+    "incipit": "1.8.2",
+    "agree": 8
+   }
+  },
+  "reissue_of": "LJLBM",
+  "outcome": "same",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "G. G | C C - - G. G | E E; different pitches and rhythm",
+   "B": "6/8 G q G e C C G; different",
+   "C": "F F | Bb Bb F F | D D F F | Bb Bb C D | D C: same pitches and rhythm two octaves up (violin doubling the bass); anon writes the D of the last bar as a grace before C",
+   "D": "Bb. A Bb. C | A Bb ... dotted figures; different"
+  },
+  "notes_agreeing": {
+   "C": 15
+  }
+ },
+ {
+  "item": "QTHPJ",
+  "kind": "test",
+  "anon_id": "1001356080",
+  "composer": "Vanhal, Johann Baptist (1739-1813)",
+  "expected": "B",
+  "anon_incipit": "1.2.1 Var. I.",
+  "match_source": "1001106012",
+  "match_incipit": "1.2.1 Var 1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001098811",
+    "incipit": "1.2.1 Allegro",
+    "agree": 7
+   },
+   "B": {
+    "role": "true",
+    "source": "1001106012",
+    "incipit": "1.2.1 Var 1",
+    "agree": 25
+   },
+   "C": {
+    "role": "pool",
+    "source": "550280518",
+    "incipit": "1.47.1 Aria. Silvera. Largo",
+    "agree": 7
+   },
+   "D": {
+    "role": "rival",
+    "source": "450067070",
+    "incipit": "1.2.1",
+    "agree": 13
+   }
+  },
+  "reissue_of": "LTXTG",
+  "outcome": "same+decoy",
+  "same": [
+   "B",
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "G F Eb D C Bb A G A Bb... running scale against anon's F G F Eb | D F D Bb F arpeggiation",
+   "B": "F G F Eb | D F D Bb F | F Bb F D Bb | A Bb C Bb A G F Eb D C Bb A identical through all four bars",
+   "C": "rest A Bb | C Bb A G F | D E F, quarter-note line unrelated to anon's sixteenth/eighth arpeggios",
+   "D": "F G F Eb | D F D Bb F | F Bb F D Bb identical for all three encoded bars (whole of the shorter opening)"
+  },
+  "notes_agreeing": {
+   "B": 26,
+   "D": 14
+  }
+ },
+ {
+  "item": "QZRQV",
+  "kind": "test",
+  "anon_id": "553004821",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "expected": "D",
+  "anon_incipit": "1.2.1 Romance",
+  "match_source": "211007199",
+  "match_incipit": "1.2.1 Romance.",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001349092",
+    "incipit": "1.2.1 Largo",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "850615786",
+    "incipit": "1.1.1",
+    "agree": 7
+   },
+   "C": {
+    "role": "pool",
+    "source": "400110500",
+    "incipit": "1.3.1 [p. 19: 1. Akt, 3. Szene Arie] N|o  3.",
+    "agree": 6
+   },
+   "D": {
+    "role": "true",
+    "source": "211007199",
+    "incipit": "1.2.1 Romance.",
+    "agree": 10
+   }
+  },
+  "reissue_of": "NNTWJ",
+  "outcome": "same",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "A q E h F# E D C# | B - C# - D -; different",
+   "B": "G h G A B w; different",
+   "C": "D | G h A h | B A G; different",
+   "D": "F h G F Eb D | (D) C q C h D q | F Eb Eb q. D Eb F Eb | Eb h D C D Eb: anon a tone lower; one sixteenth differs (Eb where C expected), plus added graces"
+  },
+  "notes_agreeing": {
+   "D": 19
+  }
+ },
+ {
+  "item": "RLMQV",
+  "kind": "test",
+  "anon_id": "800247349",
+  "composer": "Sammartini, Giuseppe (1695-1750)",
+  "expected": "C",
+  "anon_incipit": "1.1.1 Andante",
+  "match_source": "800190014",
+  "match_incipit": "1.1.1 Andante",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "551002432",
+    "incipit": "1.1.1 Moderato",
+    "agree": 6
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001263265",
+    "incipit": "1.1.1 [No.] 1. Aria Andante sostenuto",
+    "agree": 5
+   },
+   "C": {
+    "role": "true",
+    "source": "800190014",
+    "incipit": "1.1.1 Andante",
+    "agree": 10
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 5
+   }
+  },
+  "reissue_of": "XBBPL",
+  "outcome": "same",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "E | A q. C# E q. C#; anon A F# G A B B A G, different",
+   "B": "A Bb | C C C D C Bb; different",
+   "C": "A F#. G A B B A G~ | G F# E D identical (vl 2 copy)",
+   "D": "E h F G A G; different"
+  },
+  "notes_agreeing": {
+   "C": 12
+  }
+ },
+ {
+  "item": "SLLSG",
+  "kind": "movement",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "expected": "B",
+  "anon_incipit": "1.1.2",
+  "match_source": "550281812",
+  "match_incipit": "1.2.1 Allegretto",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001047696",
+    "incipit": "1.1.1 Andante",
+    "agree": 4
+   },
+   "B": {
+    "role": "true",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001056315",
+    "incipit": "1.2.1 Andante",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001023033",
+    "incipit": "1.1.2",
+    "agree": 4
+   }
+  },
+  "reissue_of": "XLSML",
+  "outcome": "different",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "G A B | C h C q. C; anon C D E | F rest F D Bb | C rest C, rhythm and contour differ after the rising three-note upbeat",
+   "B": "F h then ornamented sixteenth runs G F E F G; unrelated",
+   "C": "G | C D E F D rest G | C B C D C B; even eighths in 4/4 against anon's dotted 3/4 figure",
+   "D": "vocal C Eb Eb | C D D | G G A; unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "SMHQW",
+  "kind": "test",
+  "anon_id": "800247352",
+  "composer": "Sammartini, Giuseppe (1695-1750)",
+  "expected": "A",
+  "anon_incipit": "1.1.1 29; 486",
+  "match_source": "800190017",
+  "match_incipit": "1.1.1 Andante staccato",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "800190017",
+    "incipit": "1.1.1 Andante staccato",
+    "agree": 9
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001025319",
+    "incipit": "1.3.1 Allegro assai",
+    "agree": 2
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001041064",
+    "incipit": "1.2.1 Andante",
+    "agree": 2
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001260893",
+    "incipit": "1.3.1 [Aria]. Allegro",
+    "agree": 3
+   }
+  },
+  "reissue_of": "MDNDC",
+  "outcome": "same",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "A | B. B E | C#. E A | B C# D identical",
+   "B": "Bb D C | Bb F D; different",
+   "C": "G C B C D | Eb D; different",
+   "D": "B q E C# | B A G#; anon A | B. B E | C#. E A, different"
+  },
+  "notes_agreeing": {
+   "A": 10
+  }
+ },
+ {
+  "item": "TSHBF",
+  "kind": "test",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "expected": "C",
+  "anon_incipit": "1.1.1 Allegro giusto",
+  "match_source": "1001318302",
+  "match_incipit": "1.1.1 Overtura",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001010648",
+    "incipit": "1.5.1 Moderato",
+    "agree": 2
+   },
+   "B": {
+    "role": "pool",
+    "source": "100000023",
+    "incipit": "1.1.1",
+    "agree": 2
+   },
+   "C": {
+    "role": "true",
+    "source": "1001318302",
+    "incipit": "1.1.1 Overtura",
+    "agree": 2
+   },
+   "D": {
+    "role": "rejected",
+    "source": "407000693",
+    "incipit": "1.3.1 Scherzo Allegretto",
+    "agree": 1
+   }
+  },
+  "reissue_of": "KCXTJ",
+  "outcome": "same",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "Bb q. C Bb A rest F rest, no grace-note turn on repeated F; contour unrelated",
+   "B": "vocal whole notes A A Bb A Bb; nothing in common",
+   "C": "(G F E) F q F e rest x4 on F, then (A G F) G q G e rest x2; same pitches and rhythm, only grace values and one grace (F vs F#) differ",
+   "D": "3/4 arpeggio F A C | F, nothing like the repeated ornamented F"
+  },
+  "notes_agreeing": {
+   "C": 30
+  }
+ },
+ {
+  "item": "VJRND",
+  "kind": "test",
+  "anon_id": "540001102",
+  "composer": "Krommer, Franz (1759-1831)",
+  "expected": "B",
+  "anon_incipit": "1.1.1 Concerto. Allegro",
+  "match_source": "551002432",
+  "match_incipit": "1.1.1 Moderato",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001276280",
+    "incipit": "1.2.1 Gloria All[egr]o",
+    "agree": 5
+   },
+   "B": {
+    "role": "true",
+    "source": "551002432",
+    "incipit": "1.1.1 Moderato",
+    "agree": 7
+   },
+   "C": {
+    "role": "pool",
+    "source": "850508066",
+    "incipit": "1.1.1",
+    "agree": 6
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001381475",
+    "incipit": "1.3.1 [at left of the 11th stave:] Rondo | a la Russe",
+    "agree": 7
+   }
+  },
+  "reissue_of": "ZQHDQ",
+  "outcome": "same",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "C C E C G C E G | C rest E G; arpeggiated, unrelated to E | A C# E C#",
+   "B": "E | A q. C# e E q. C# e | D (E D C#) E F# E D C#; only D q vs q. and grace vs real sixteenths differ",
+   "C": "E. C# D E D C# B | A; begins on E5 falling, not E4 rising A C# E",
+   "D": "E C# | D E D C# E | B E B C#; contour differs from anon's A C# E C# | D E D C#"
+  },
+  "notes_agreeing": {
+   "B": 12
+  }
+ },
+ {
+  "item": "VKWKB",
+  "kind": "control",
+  "anon_id": "850007502",
+  "composer": "",
+  "expected": null,
+  "anon_incipit": "1.1.1 Aria.",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "990029377",
+    "incipit": "1.16.1 Andante",
+    "agree": 6
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "400014708",
+    "incipit": "1.14.1 [p.29: 5. Szene, Nr. 13 Duett] Andante.",
+    "agree": 6
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001031503",
+    "incipit": "1.16.1 Andante",
+    "agree": 6
+   },
+   "D": {
+    "role": "rival",
+    "source": "990029376",
+    "incipit": "1.16.1 Andante",
+    "agree": 6
+   }
+  },
+  "reissue_of": "ZGNLW",
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "after G E upbeat B. D C. E D D E | (E) D D A B; anon A. C Bb. D | C rest C D D | A. A: the rising dotted thirds are a generic figure and the continuation differs (anon C q rest C D q D q vs D e D E D q)",
+   "B": "G D | B. D C. E D D E | (E) D; same analysis as A: only the dotted rising-third figure is shared, continuation differs",
+   "C": "G D | B. D C. E D D. E | (E) D D A. B | C B; continuation differs from anon's C rest C D D | A",
+   "D": "G D | B. D C. E D D E | (E) D D A B | C B; continuation differs from anon's C rest C D D | A"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "WRKSB",
+  "kind": "test",
+  "anon_id": "800252419",
+  "composer": "Vivaldi, Antonio (1678-1741)",
+  "expected": "D",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "850030009",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001260893",
+    "incipit": "1.1.1 Sinfonia. Allegro",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "270002403",
+    "incipit": "1.13.2",
+    "agree": 7
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001110376",
+    "incipit": "1.3.1 Allegro ma non troppo",
+    "agree": 6
+   },
+   "D": {
+    "role": "true",
+    "source": "850030009",
+    "incipit": "1.1.1 Allegro",
+    "agree": 17
+   }
+  },
+  "reissue_of": "BVBWZ",
+  "outcome": "same",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "C G E C C. B C D C | C rest; unrelated to G F# G F# G D B G",
+   "B": "bass G G | (D) C B C; unrelated",
+   "C": "G G | C h B C B C | G h; unrelated",
+   "D": "D | G F# G F# G D B G | G F# G F# G D B G identical for all of D"
+  },
+  "notes_agreeing": {
+   "D": 17
+  }
+ },
+ {
+  "item": "XKKQN",
+  "kind": "test",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "expected": "C",
+  "anon_incipit": "1.2.1 Allegro",
+  "match_source": "550281812",
+  "match_incipit": "1.2.1 Allegretto",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001056315",
+    "incipit": "1.2.1 Andante",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 6
+   },
+   "C": {
+    "role": "true",
+    "source": "550281812",
+    "incipit": "1.2.1 Allegretto",
+    "agree": 17
+   },
+   "D": {
+    "role": "pool",
+    "source": "850012018",
+    "incipit": "1.1.1 Allegro",
+    "agree": 9
+   }
+  },
+  "reissue_of": "FBCRG",
+  "outcome": "same",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "G | C D E F D - G; anon F h (G) F E F G (Bb) A G A Bb, different",
+   "B": "E h F G A G | G C B F D B; different",
+   "C": "F h (G) F E F G (Bb) A G A Bb | C q.. D C - F G A Bb | C7 - identical apart from grace-note value, then continues",
+   "D": "D D D D DC#DE | F# F# F#; repeated notes, different"
+  },
+  "notes_agreeing": {
+   "C": 17
+  }
+ }
+]

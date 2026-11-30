@@ -1,0 +1,4367 @@
+[
+ {
+  "item": "T001",
+  "kind": "test",
+  "anon_id": "1001356492",
+  "composer": "Abel, Carl Friedrich (1723-1787)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "400012916",
+   "B": "850008382",
+   "C": "1001110376",
+   "D": "400173224"
+  },
+  "match_source": "1001110376",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "C C h C~ | C C h C | C D e. C D E G C E G | (G) F q. G F: identical, tie in bar 2 differs"
+ },
+ {
+  "item": "T002",
+  "kind": "test",
+  "anon_id": "1001356492",
+  "composer": "Abel, Carl Friedrich (1723-1787)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "1001348967",
+   "B": "1001376786",
+   "C": "1001223055",
+   "D": "1001110376"
+  },
+  "match_source": "1001110376",
+  "match_incipit": "1.3.1 Allegro ma non troppo",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "G G | C h B C B C | G h G F D F | F E D C B A F D identical pitches; upbeat as quarters instead of eighths"
+ },
+ {
+  "item": "T003",
+  "kind": "test",
+  "anon_id": "600236792",
+  "composer": "Alberti, Giuseppe Matteo (1685-1751)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro spiritoso",
+  "true": "B",
+  "sources": {
+   "A": "850777130",
+   "B": "1001244317",
+   "C": "1001183979",
+   "D": "212001669"
+  },
+  "match_source": "1001244317",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "C6 B5 C6 G5 A5 E5 | F5 D5 G5 G4 C5 G4 A4 E4 identical pitches and rhythm, then continues"
+ },
+ {
+  "item": "T004",
+  "kind": "test",
+  "anon_id": "600236792",
+  "composer": "Alberti, Giuseppe Matteo (1685-1751)",
+  "genre": "concertos",
+  "anon_incipit": "1.3.1 Allegro assai",
+  "true": "A",
+  "sources": {
+   "A": "1001244317",
+   "B": "270001178",
+   "C": "212001072",
+   "D": "1001027968"
+  },
+  "match_source": "1001244317",
+  "match_incipit": "1.3.1 Allegro assai",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "C5 G4 E4 C4 | C5 G5 C6 G5 E5 C5 | A5 F5 D5 B4 D5 G5 E5 D5 C5 identical, trailing rests"
+ },
+ {
+  "item": "T005",
+  "kind": "test",
+  "anon_id": "400187451",
+  "composer": "Asplmayr, Franz (1728-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con spirito",
+  "true": "A",
+  "sources": {
+   "A": "150201388",
+   "B": "464120749",
+   "C": "190010953",
+   "D": "190004524"
+  },
+  "match_source": "150201388",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "D rest D C# D A D F# | D rest F# E F# D F# A | F# rest A G A F# A D | A: identical"
+ },
+ {
+  "item": "T006",
+  "kind": "test",
+  "anon_id": "850002402",
+  "composer": "Asplmayr, Franz (1728-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con spirito",
+  "true": "B",
+  "sources": {
+   "A": "1001034975",
+   "B": "450009049",
+   "C": "1001348967",
+   "D": "551002435"
+  },
+  "match_source": "450009049",
+  "match_incipit": "1.1.1 Overture. Vivace con spirito",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "(D4) D5 w | (A3) A4 w | F4 h. E4 q | D4 A3 rest Db4 identical for the four bars given"
+ },
+ {
+  "item": "T007",
+  "kind": "test",
+  "anon_id": "850002422",
+  "composer": "Astarita, Gennaro (1745c-1805)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "true": "B",
+  "sources": {
+   "A": "653001962",
+   "B": "1001290294",
+   "C": "110000606",
+   "D": "990012077"
+  },
+  "match_source": "1001290294",
+  "match_incipit": "1.1.1 Sinfonia allegro vivace",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "F rest F F A Bb G | same | F rest C F C F C | F - identical"
+ },
+ {
+  "item": "T008",
+  "kind": "test",
+  "anon_id": "850026320",
+  "composer": "Bach, Johann Christian (1735-1782)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "true": "C",
+  "sources": {
+   "A": "410002957",
+   "B": "201007161",
+   "C": "200018111",
+   "D": "450116933"
+  },
+  "match_source": "200018111",
+  "match_incipit": "1.1.1 Allegro assai",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "C rest C C | C rest C C | C rest (A) G F G E | (A) G F G E x2 identical"
+ },
+ {
+  "item": "T009",
+  "kind": "test",
+  "anon_id": "400014316",
+  "composer": "Balbi, Ignazio (1696c-1777p)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "1001010927",
+   "B": "452010711",
+   "C": "190009634",
+   "D": "1001119855"
+  },
+  "match_source": "190009634",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "D q. C# D E F# G | A q. B A G F# E | D F# E F# G C#: identical"
+ },
+ {
+  "item": "T010",
+  "kind": "test",
+  "anon_id": "450013960",
+  "composer": "Belletti, G. C.",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "190009831",
+   "B": "990008137",
+   "C": "530003761",
+   "D": "850009190"
+  },
+  "match_source": "190009831",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "G q rest G F# G G3 B3 D4 | E q rest G F# G G3 C4 E4 | G identical; c/ vs c only"
+ },
+ {
+  "item": "T011",
+  "kind": "test",
+  "anon_id": "280004125",
+  "composer": "Bellini, Vincenzo (1801-1835)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Allegro agitato assai",
+  "true": "B",
+  "sources": {
+   "A": "450025734",
+   "B": "1001100739",
+   "C": "464111807",
+   "D": "400110513"
+  },
+  "match_source": "1001100739",
+  "match_incipit": "1.1.1 Allegro agitato assai",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "A Bb Bb A A Ab Ab A | A F F E E D Db D identical (G# spelled Ab)"
+ },
+ {
+  "item": "T012",
+  "kind": "test",
+  "anon_id": "280004125",
+  "composer": "Bellini, Vincenzo (1801-1835)",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Andante sostenuto",
+  "true": "B",
+  "sources": {
+   "A": "212001620",
+   "B": "1001235060",
+   "C": "858000028",
+   "D": "212001072"
+  },
+  "match_source": "1001235060",
+  "match_incipit": "1.1.1 Quintett from \"Somnambula.\"",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "octave lower: G q Ab e | C A C Bb q rest Bb Bb G F | Eb D F Ab q.: identical pitches and rhythm"
+ },
+ {
+  "item": "T013",
+  "kind": "test",
+  "anon_id": "850604858",
+  "composer": "Benatti, Vincenzo (1767-1797)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "530002776",
+   "B": "280000015",
+   "C": "211008487",
+   "D": "850604079"
+  },
+  "match_source": "850604079",
+  "match_incipit": "1.1.1 All.o",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "C q. C D E F G q. E | C q. D C B A G q. B A G F: identical"
+ },
+ {
+  "item": "T014",
+  "kind": "test",
+  "anon_id": "850609975",
+  "composer": "Benatti, Vincenzo (1767-1797)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "116794",
+   "B": "850601928",
+   "C": "1001151819",
+   "D": "990062058"
+  },
+  "match_source": "850601928",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "Bb rest F rest | Bb rest Bb Eb D D D | G F F F A Bb Bb Bb | A q.: identical"
+ },
+ {
+  "item": "T015",
+  "kind": "test",
+  "anon_id": "469190800",
+  "composer": "Benda, Franz (1709-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro assai.",
+  "true": "B",
+  "sources": {
+   "A": "123153",
+   "B": "212002745",
+   "C": "280002186",
+   "D": "850008027"
+  },
+  "match_source": "212002745",
+  "match_incipit": "1.1.1 allegro assai",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "D5 q (G5) F#5 E5 F#5 G5 A5 rest (G5) F#5 E5 F#5 G5 | A5 D5 B5 C#6 D6 D5 F#5 G5 identical"
+ },
+ {
+  "item": "T016",
+  "kind": "test",
+  "anon_id": "469190800",
+  "composer": "Benda, Franz (1709-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Larghetto.",
+  "true": "A",
+  "sources": {
+   "A": "212002745",
+   "B": "990024171",
+   "C": "452500018",
+   "D": "400006585"
+  },
+  "match_source": "212002745",
+  "match_incipit": "1.2.1 Larghetto",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "F# G F# F#. F#~ | F# F# G F# F#. F#~ | F# B A# E F# G G F#. E | D: identical"
+ },
+ {
+  "item": "T017",
+  "kind": "test",
+  "anon_id": "469190800",
+  "composer": "Benda, Franz (1709-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Presto.",
+  "true": "B",
+  "sources": {
+   "A": "1001369353",
+   "B": "212002745",
+   "C": "1001380292",
+   "D": "400006437"
+  },
+  "match_source": "212002745",
+  "match_incipit": "1.3.1 Presto",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "A4 | D5 A5 F#5~ | F#5 D#5 E5~ | E5 B5 G5~ | G5 F5 F#5: identical"
+ },
+ {
+  "item": "T018",
+  "kind": "test",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro giusto",
+  "true": "A",
+  "sources": {
+   "A": "1001318302",
+   "B": "850508066",
+   "C": "1001112380",
+   "D": "1001174801"
+  },
+  "match_source": "1001318302",
+  "match_incipit": "1.1.1 Overtura",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "G F E (written out as 16ths/32nds instead of graces) F q F e rest x4 bars, then A G F G q G e rest - same pitches; anon's ornament written as small notes"
+ },
+ {
+  "item": "T019",
+  "kind": "test",
+  "anon_id": "1001318030",
+  "composer": "Bernardini, Marcello (1747c-1819)",
+  "genre": "overtures",
+  "anon_incipit": "1.2.1 Andante | Comodo",
+  "true": "C",
+  "sources": {
+   "A": "653001962",
+   "B": "270001302",
+   "C": "1001318302",
+   "D": "1001119855"
+  },
+  "match_source": "1001318302",
+  "match_incipit": "1.2.1 andante comodo",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "E h F G A G | G~ C B F D B | C h D E F E | E h F h: identical, plus extension"
+ },
+ {
+  "item": "T020",
+  "kind": "test",
+  "anon_id": "190008967",
+  "composer": "Bernasconi, Andrea (1706-1784)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "280000015",
+   "B": "551002435",
+   "C": "1001376786",
+   "D": "170000057"
+  },
+  "match_source": "170000057",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "G G D C B A G | B D G F# G D C B A G identical; c vs c/ only; candidate continues"
+ },
+ {
+  "item": "T021",
+  "kind": "test",
+  "anon_id": "850026318",
+  "composer": "Borghi, Giovanni Battista (1738-1796)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro con spirito",
+  "true": "D",
+  "sources": {
+   "A": "270001302",
+   "B": "190009634",
+   "C": "1001223112",
+   "D": "500052593"
+  },
+  "match_source": "500052593",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "C h C C | E C E G | C6 rest C6 B A G G G | C6 - identical except bar 1 C q C q vs C q. C e"
+ },
+ {
+  "item": "T022",
+  "kind": "test",
+  "anon_id": "850026319",
+  "composer": "Borghi, Giovanni Battista (1738-1796)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1",
+  "true": "A",
+  "sources": {
+   "A": "500052593",
+   "B": "990012077",
+   "C": "201004265",
+   "D": "407000693"
+  },
+  "match_source": "500052593",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "C5 h C C | E C E G | C6 rest C6 B A G G G | C6; same pitches, bar 1 C q C q vs C q. C e only rhythmic difference"
+ },
+ {
+  "item": "T023",
+  "kind": "test",
+  "anon_id": "800261847",
+  "composer": "Cambini, Giuseppe (1746-1825)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "851002700",
+   "B": "400004036",
+   "C": "211008487",
+   "D": "990008137"
+  },
+  "match_source": "990008137",
+  "match_incipit": "1.1.1 [p. 2, at left of the 1st stave:] SINFONIA III [underneath the 1st stave:] Allegro",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "C h. (E) D C Bb | A rest G rest A rest Bb rest | C h. (E) D C Bb: identical, continues"
+ },
+ {
+  "item": "T024",
+  "kind": "test",
+  "anon_id": "850607986",
+  "composer": "Caruso, Luigi (1754-1822)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 All.o",
+  "true": "C",
+  "sources": {
+   "A": "131164",
+   "B": "850610123",
+   "C": "850611268",
+   "D": "1001302071"
+  },
+  "match_source": "850611268",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "D. A F#. D | A A F# | F#. D A. F# | D D identical"
+ },
+ {
+  "item": "T025",
+  "kind": "test",
+  "anon_id": "851002699",
+  "composer": "Chiesa, Melchiorre (1716-1783)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 [Ripresa]. Allegro",
+  "true": "D",
+  "sources": {
+   "A": "800190014",
+   "B": "550500620",
+   "C": "1001183979",
+   "D": "400006391"
+  },
+  "match_source": "400006391",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "F# F# F# F# | F# rest A F# D A F# D | F# rest A F# D A F# D | G identical"
+ },
+ {
+  "item": "T026",
+  "kind": "test",
+  "anon_id": "190026991",
+  "composer": "Ciampi, Vincenzo Legrenzio (1719-1762)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "210045950",
+   "B": "701003291",
+   "C": "250014259",
+   "D": "850008027"
+  },
+  "match_source": "850008027",
+  "match_incipit": "1.1.1 Overtura. Allegro",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "D s | D q rest A3 D A3 D A3 | D q rest A B C# D E F# G | A: identical, final A h vs q"
+ },
+ {
+  "item": "T027",
+  "kind": "test",
+  "anon_id": "210021818",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Aria. Allegro",
+  "true": "B",
+  "sources": {
+   "A": "1001239711",
+   "B": "858000106",
+   "C": "570010205",
+   "D": "451017131"
+  },
+  "match_source": "858000106",
+  "match_incipit": "1.16.1 [Aria]. Cantabile",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "F5. Eb | Eb D rest Bb C D D Bb Eb D | D. Eb C rest C D Eb Eb C G Eb | Eb D: identical"
+ },
+ {
+  "item": "T028",
+  "kind": "test",
+  "anon_id": "210021818",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "D",
+  "sources": {
+   "A": "1001380070",
+   "B": "1001252828",
+   "C": "400110500",
+   "D": "858000106"
+  },
+  "match_source": "858000106",
+  "match_incipit": "1.16.2",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "same text; rests then F Eb | D D rest D D Bb Eb D | C C rest Eb Eb C F Eb | D D - identical (F q vs e. decoding difference)"
+ },
+ {
+  "item": "T029",
+  "kind": "test",
+  "anon_id": "270002463",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "true": "B",
+  "sources": {
+   "A": "1001189733",
+   "B": "270001302",
+   "C": "407000693",
+   "D": "1001174801"
+  },
+  "match_source": "270001302",
+  "match_incipit": "1.1.1 Sinfonia. Allegro assai",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "D6 h. A5 | A5 h G5 F#5 E5 D5 x2 identical"
+ },
+ {
+  "item": "T030",
+  "kind": "test",
+  "anon_id": "270002463",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "overtures",
+  "anon_incipit": "1.2.1 Andantino",
+  "true": "D",
+  "sources": {
+   "A": "407000693",
+   "B": "550280518",
+   "C": "101483",
+   "D": "270001302"
+  },
+  "match_source": "270001302",
+  "match_incipit": "1.2.1 Andantino",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "D E F# G rest D rest B rest | G | A B C B A B C B (D) C B A | G G G rest identical"
+ },
+ {
+  "item": "T031",
+  "kind": "test",
+  "anon_id": "270002463",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "overtures",
+  "anon_incipit": "1.3.1 Allegro con spirito",
+  "true": "C",
+  "sources": {
+   "A": "1001100364",
+   "B": "450111315",
+   "C": "270001302",
+   "D": "990064682"
+  },
+  "match_source": "270001302",
+  "match_incipit": "1.3.1 Allegro con spirito",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "D5 | D5 rest A4 B4 C#5 | D5 A4 D5 A4 E5 C#5 E5 C#5 | F#5 D5 F#5 D5 G5 E5 G5 E5 identical"
+ },
+ {
+  "item": "T032",
+  "kind": "test",
+  "anon_id": "400003941",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con brio",
+  "true": "D",
+  "sources": {
+   "A": "850028226",
+   "B": "1001110376",
+   "C": "190004524",
+   "D": "850008382"
+  },
+  "match_source": "850008382",
+  "match_incipit": "1.1.1 Sinfonia. Allegro con brio",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "D6 h~ D A B A A | A A q. B A G F# | D D q. A B A A | A A q. identical, then continues"
+ },
+ {
+  "item": "T033",
+  "kind": "test",
+  "anon_id": "850607664",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 All.o con brio",
+  "true": "C",
+  "sources": {
+   "A": "551005015",
+   "B": "850008027",
+   "C": "850008353",
+   "D": "400173224"
+  },
+  "match_source": "850008353",
+  "match_incipit": "1.1.1 Sinfonia. Allegro con molto brio",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "F#5 F#5 F#5 (A5) G5 F#5 G5 | A5 h F#5 rest x2 identical, continues D6"
+ },
+ {
+  "item": "T034",
+  "kind": "test",
+  "anon_id": "240007321",
+  "composer": "Conti, Francesco Bartolomeo (1681c-1732)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Ouverture.",
+  "true": "C",
+  "sources": {
+   "A": "270001302",
+   "B": "453011452",
+   "C": "1001284367",
+   "D": "1001318302"
+  },
+  "match_source": "1001284367",
+  "match_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "G | G (rest) G F Eb D C Bb A | Bb G same pitches; pickup s vs e and C e vs e. minor rhythm differences, then continues"
+ },
+ {
+  "item": "T035",
+  "kind": "test",
+  "anon_id": "240007321",
+  "composer": "Conti, Francesco Bartolomeo (1681c-1732)",
+  "genre": "overtures",
+  "anon_incipit": "1.3.1",
+  "true": "D",
+  "sources": {
+   "A": "212001072",
+   "B": "858000028",
+   "C": "1001235060",
+   "D": "1001284369"
+  },
+  "match_source": "1001284369",
+  "match_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "D | G q G G A Bb A q A A Bb A | G A Bb identical; candidate continues"
+ },
+ {
+  "item": "T036",
+  "kind": "test",
+  "anon_id": "850004869",
+  "composer": "Crispi, Pietro Maria (1737c-1797)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con spirito",
+  "true": "D",
+  "sources": {
+   "A": "850604079",
+   "B": "850008353",
+   "C": "250014259",
+   "D": "131526"
+  },
+  "match_source": "131526",
+  "match_incipit": "1.1.1 Allegro con spirito",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "D4 q. | G rest F# rest B rest A rest | D4 q. | E rest D rest E rest C# rest | D4 q. identical"
+ },
+ {
+  "item": "T037",
+  "kind": "test",
+  "anon_id": "301002876",
+  "composer": "Dalayrac, Nicolas-Marie (1753-1809)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Adagio lento",
+  "true": "B",
+  "sources": {
+   "A": "452010711",
+   "B": "990012077",
+   "C": "400012564",
+   "D": "1001010927"
+  },
+  "match_source": "990012077",
+  "match_incipit": "1.1.1 Ouverture. Larghetto",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "D h (as D4/D5 chord) D4 q. D4 e | D4 q rests D C Bb A G F E D C run | Bb3 Bb3 Bb3 Bb4: identical"
+ },
+ {
+  "item": "T038",
+  "kind": "test",
+  "anon_id": "450011707",
+  "composer": "Dalayrac, Nicolas-Marie (1753-1809)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "D",
+  "sources": {
+   "A": "1001221855",
+   "B": "464111807",
+   "C": "109830",
+   "D": "551005225"
+  },
+  "match_source": "551005225",
+  "match_incipit": "1.1.1 Aria.",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "B A | G. G F# G E D | C# D E D A C B A = anon F# E | D. D C# D B A | G# A B A E G F# E a 4th lower, identical intervals and rhythm (incl. the up-6th leap)"
+ },
+ {
+  "item": "T039",
+  "kind": "test",
+  "anon_id": "850010403",
+  "composer": "Davaux, Jean-Baptiste (1742-1822)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "1001348967",
+   "B": "1001332889",
+   "C": "240003711",
+   "D": "280002206"
+  },
+  "match_source": "1001348967",
+  "match_incipit": "1.2.1 [p. 4, underneath the 11th stave:] Allegretto",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "Bb q. C D Eb D | G F Eb rest | C q. Eb D Bb F D | C q. Eb: identical, continues"
+ },
+ {
+  "item": "T040",
+  "kind": "test",
+  "anon_id": "850026336",
+  "composer": "Davaux, Jean-Baptiste (1742-1822)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro moderato",
+  "true": "A",
+  "sources": {
+   "A": "1001348889",
+   "B": "117751",
+   "C": "850028226",
+   "D": "854004388"
+  },
+  "match_source": "1001348889",
+  "match_incipit": "1.1.1 [p. 6, at left of the 1st stave:] SINFONIA II [above the 1st stave:] All|o moderato",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "D A | F# E D D D D D D D | F# G A. A A F# G A. A A | F# identical; A continues G G"
+ },
+ {
+  "item": "T041",
+  "kind": "test",
+  "anon_id": "1001220251",
+  "composer": "Desmarets, Henri (1661-1741)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Ouverture",
+  "true": "D",
+  "sources": {
+   "A": "400110513",
+   "B": "1001151819",
+   "C": "990062058",
+   "D": "116794"
+  },
+  "match_source": "116794",
+  "match_incipit": "1.1.1 Ouverture. Lentement",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "G h~ G G A B | A h~ A F# B F# | G q. G G q. F# | E h~ E identical, then B E B"
+ },
+ {
+  "item": "T042",
+  "kind": "test",
+  "anon_id": "240007366",
+  "composer": "Dieter, Christian Ludwig (1757-1822)",
+  "genre": "concertos",
+  "anon_incipit": "1.2.1 Rondo. Alla polacca",
+  "true": "B",
+  "sources": {
+   "A": "650003959",
+   "B": "250014266",
+   "C": "550500119",
+   "D": "137109"
+  },
+  "match_source": "250014266",
+  "match_incipit": "1.3.1 Rondo alla pollacka. Andante",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "F q. D C D Bb Bb | D Eb D Eb C (Bb) A G F - identical, B continues"
+ },
+ {
+  "item": "T043",
+  "kind": "test",
+  "anon_id": "121088",
+  "composer": "Dimler, Franz Anton (1753-1827)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro molto",
+  "true": "D",
+  "sources": {
+   "A": "1001183979",
+   "B": "703000219",
+   "C": "1001381475",
+   "D": "840011592"
+  },
+  "match_source": "840011592",
+  "match_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "C | C. D E F F F F | E F G F A r D | D. E F#: identical pitches and rhythm an octave lower"
+ },
+ {
+  "item": "T044",
+  "kind": "test",
+  "anon_id": "1001305374",
+  "composer": "Farinelli, Giuseppe (1769-1836)",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Andante",
+  "true": "B",
+  "sources": {
+   "A": "550505066",
+   "B": "500239835",
+   "C": "270002403",
+   "D": "990004179"
+  },
+  "match_source": "500239835",
+  "match_incipit": "1.2.2",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "G e. A s | B e D-C-B-C 32nd D C C q rest C D E | F# (grace A G F G) A G G e = anon A e. B s | C# E D C# D E D D q rest D E F# | G# B A G# A B A A a step lower; near-identical text"
+ },
+ {
+  "item": "T045",
+  "kind": "test",
+  "anon_id": "850607317",
+  "composer": "Farinelli, Giuseppe (1769-1836)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 And.e Grazioso - All.o con spirito",
+  "true": "D",
+  "sources": {
+   "A": "400006585",
+   "B": "1001296650",
+   "C": "551007385",
+   "D": "840015171"
+  },
+  "match_source": "840015171",
+  "match_incipit": "1.2.1",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "D Eb F | G G. A Bb A | G F Eb D Eb F | Eb Eb. C identical an octave higher; tie vs repeated Eb"
+ },
+ {
+  "item": "T046",
+  "kind": "test",
+  "anon_id": "850779370",
+  "composer": "Fortunati, Gian Francesco (1746-1821)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "250012916",
+   "B": "850779164",
+   "C": "124413",
+   "D": "850030009"
+  },
+  "match_source": "850779164",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "F | F rest A A rest C | C. A F rest A G A C | Bb Bb A Bb G identical, continues"
+ },
+ {
+  "item": "T047",
+  "kind": "test",
+  "anon_id": "850604354",
+  "composer": "Galuppi, Baldassare (1706-1785)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "455040018",
+   "B": "1001369353",
+   "C": "1001102886",
+   "D": "452022045"
+  },
+  "match_source": "1001102886",
+  "match_incipit": "1.1.1 All[egr]o assai",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "D D C# D E D D | D A D F# E G | F# F# E F# G F# F#: identical"
+ },
+ {
+  "item": "T048",
+  "kind": "test",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "A",
+  "sources": {
+   "A": "840023074",
+   "B": "301006668",
+   "C": "858000028",
+   "D": "450055162"
+  },
+  "match_source": "840023074",
+  "match_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "rest B h E | C h C B h A | B h E identical; same text"
+ },
+ {
+  "item": "T049",
+  "kind": "test",
+  "anon_id": "850013313",
+  "composer": "Gasparini, Francesco (1661-1727)",
+  "genre": "operas",
+  "anon_incipit": "1.10.1",
+  "true": "D",
+  "sources": {
+   "A": "990022922",
+   "B": "550280525",
+   "C": "301006668",
+   "D": "840023080"
+  },
+  "match_source": "840023080",
+  "match_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "E D | C B A rest E D C E D. C | C B identical; same text"
+ },
+ {
+  "item": "T050",
+  "kind": "test",
+  "anon_id": "452502351",
+  "composer": "Genée, Richard (1823-1895)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Recitative. Allegro",
+  "true": "D",
+  "sources": {
+   "A": "900011017",
+   "B": "450001406",
+   "C": "127544",
+   "D": "1001284143"
+  },
+  "match_source": "1001284143",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "E5 q~ E e C G C q~ C e G E | G q identical pitches and rhythm"
+ },
+ {
+  "item": "T051",
+  "kind": "test",
+  "anon_id": "452502351",
+  "composer": "Genée, Richard (1823-1895)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "A",
+  "sources": {
+   "A": "1001284143",
+   "B": "1001323354",
+   "C": "1001093964",
+   "D": "570010205"
+  },
+  "match_source": "1001284143",
+  "match_incipit": "1.1.2",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "G G A B | B C B C D | D A: identical pitches/rhythm and text"
+ },
+ {
+  "item": "T052",
+  "kind": "test",
+  "anon_id": "450014316",
+  "composer": "Gonelli, Giuseppe (1666-1745)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1",
+  "true": "C",
+  "sources": {
+   "A": "469295700",
+   "B": "1001004676",
+   "C": "703004085",
+   "D": "1001203426"
+  },
+  "match_source": "703004085",
+  "match_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "E F G C C C B C D C (rest) C | C D E~ E F E same pitches; E F and B C written as 32nds vs 16ths, rest s vs e, small rhythmic copying differences"
+ },
+ {
+  "item": "T053",
+  "kind": "test",
+  "anon_id": "301002142",
+  "composer": "Graun, Carl Heinrich (1704-1759)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "1001054467",
+   "B": "850777969",
+   "C": "530003180",
+   "D": "850008027"
+  },
+  "match_source": "1001054467",
+  "match_incipit": "1.1.1 Sinfonia. Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "G e. F#-G D G | G F# G D G | F# G A A h. | A G A D A x2: identical pitches and rhythm, extra bar added"
+ },
+ {
+  "item": "T054",
+  "kind": "test",
+  "anon_id": "452506142",
+  "composer": "Graun, Carl Heinrich (1704-1759)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1",
+  "true": "A",
+  "sources": {
+   "A": "452019425",
+   "B": "225001935",
+   "C": "211007199",
+   "D": "123874"
+  },
+  "match_source": "452019425",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "G D G. B | A G F# E D C C B rest B | A C B A C B A F# identical; trill sign omitted; A adds G"
+ },
+ {
+  "item": "T055",
+  "kind": "test",
+  "anon_id": "703002202",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1",
+  "true": "D",
+  "sources": {
+   "A": "1001112380",
+   "B": "1001318302",
+   "C": "850508066",
+   "D": "1001010927"
+  },
+  "match_source": "1001010927",
+  "match_incipit": "1.1.1 Ouverture. Allegretto",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "G G G G G G Bb A F# | Bb Bb Bb Bb Bb Bb D C A identical pitch and rhythm"
+ },
+ {
+  "item": "T056",
+  "kind": "test",
+  "anon_id": "840021496",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "B",
+  "sources": {
+   "A": "550280525",
+   "B": "400006481",
+   "C": "120749",
+   "D": "850611577"
+  },
+  "match_source": "400006481",
+  "match_incipit": "1.1.1 Allegretto",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "B | (A) G# F# E G# A# | B B3 C# D# - identical, B continues E E E E"
+ },
+ {
+  "item": "T057",
+  "kind": "test",
+  "anon_id": "840021497",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "C",
+  "sources": {
+   "A": "840022068",
+   "B": "858000028",
+   "C": "990022922",
+   "D": "850808087"
+  },
+  "match_source": "990022922",
+  "match_incipit": "1.7.1 Allegro tempo giusto",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "Eb5 G5 Eb5 rest | Eb4 x6 F4 G4 Ab4 F4 | x2 | Eb4 identical"
+ },
+ {
+  "item": "T058",
+  "kind": "test",
+  "anon_id": "117437",
+  "composer": "Guglielmi, Pietro Alessandro (1728-1804)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1",
+  "true": "C",
+  "sources": {
+   "A": "1001318302",
+   "B": "1001151819",
+   "C": "453011452",
+   "D": "400012564"
+  },
+  "match_source": "453011452",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "G5 rest B A G rest B A | G rest B C D rest B C | D B C D B C D: identical (top note of chord)"
+ },
+ {
+  "item": "T059",
+  "kind": "test",
+  "anon_id": "120000486",
+  "composer": "Gyrowetz, Adalbert (1763-1850)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Andante",
+  "true": "B",
+  "sources": {
+   "A": "211007144",
+   "B": "1001163821",
+   "C": "1001380292",
+   "D": "400006437"
+  },
+  "match_source": "1001163821",
+  "match_incipit": "1.2.1 Andante",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "F rest G rest | Eb C D rest F | Bb A C Bb D C Eb C | Bb. C A rest F | D C Eb D F Eb G Eb | D. Eb C: identical but first dotted pair notated as even eighths"
+ },
+ {
+  "item": "T060",
+  "kind": "test",
+  "anon_id": "250004185",
+  "composer": "Gyrowetz, Adalbert (1763-1850)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Menuetto.",
+  "true": "B",
+  "sources": {
+   "A": "570004449",
+   "B": "990024171",
+   "C": "1001179385",
+   "D": "840015171"
+  },
+  "match_source": "990024171",
+  "match_incipit": "1.3.1 Minuetto Allegro assai",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "C q C B C B | C G C | E C E | G h identical an octave lower; candidate stops at G h"
+ },
+ {
+  "item": "T061",
+  "kind": "test",
+  "anon_id": "1001215903",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Cantabile",
+  "true": "A",
+  "sources": {
+   "A": "450055162",
+   "B": "270001155",
+   "C": "400110748",
+   "D": "301006668"
+  },
+  "match_source": "450055162",
+  "match_incipit": "1.1.1 Andante",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "E E | E D (D) C# C# | D E F# C# B | C# (B) A: identical pitches, rhythm and graces"
+ },
+ {
+  "item": "T062",
+  "kind": "test",
+  "anon_id": "1001215903",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "B",
+  "sources": {
+   "A": "1001041064",
+   "B": "450055162",
+   "C": "270001155",
+   "D": "114061"
+  },
+  "match_source": "450055162",
+  "match_incipit": "1.1.1 Andante",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "E E | E D C# C# | D E F# C# B | C# B A same pitches/rhythm; added grace notes, repeated note for tie"
+ },
+ {
+  "item": "T063",
+  "kind": "test",
+  "anon_id": "190011252",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "453011722",
+   "B": "701001563",
+   "C": "200042801",
+   "D": "1001349092"
+  },
+  "match_source": "701001563",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "D5 D4 D4 D5 C#5 B4 | A4 A3 A3 A4 G4 F#4 | E5 E4 E4 E5 D5 C#5 identical (c vs c/)"
+ },
+ {
+  "item": "T064",
+  "kind": "test",
+  "anon_id": "550282790",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Andante",
+  "true": "D",
+  "sources": {
+   "A": "270001995",
+   "B": "469103502",
+   "C": "570001277",
+   "D": "201004134"
+  },
+  "match_source": "201004134",
+  "match_incipit": "1.30.1 [Aria]. Andantino",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "C5 C5 C5 F5 C5 Ab5 C5 Db5 C5 Db5 Db5 | F5 Eb5 Db5 Db5 Db5 Bb5 Db5 Db5 Db5 Db5 C5 Db5 identical"
+ },
+ {
+  "item": "T065",
+  "kind": "test",
+  "anon_id": "550282790",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "C",
+  "sources": {
+   "A": "1001263265",
+   "B": "570001277",
+   "C": "201004134",
+   "D": "850014180"
+  },
+  "match_source": "201004134",
+  "match_incipit": "1.30.2",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "rest h C C C F C. Db C. | Db C Db rest Db F Eb Db Db Db | Db C q: identical pitches, minor dotted-vs-even 16ths; different text (contrafactum)"
+ },
+ {
+  "item": "T066",
+  "kind": "test",
+  "anon_id": "600236796",
+  "composer": "Heinichen, Johann David (1683-1729)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "211007199",
+   "B": "200042801",
+   "C": "450002599",
+   "D": "1001010113"
+  },
+  "match_source": "450002599",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "D A | F# E D A A | D A | F# E D A: identical"
+ },
+ {
+  "item": "T067",
+  "kind": "test",
+  "anon_id": "600236796",
+  "composer": "Heinichen, Johann David (1683-1729)",
+  "genre": "concertos",
+  "anon_incipit": "1.3.1 Presto",
+  "true": "A",
+  "sources": {
+   "A": "455002332",
+   "B": "800190017",
+   "C": "212006902",
+   "D": "451501533"
+  },
+  "match_source": "455002332",
+  "match_incipit": "1.3.1 Presto",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "D C# B A G | F# E D C# B | A G F# E D | C# A identical pitches and rhythm; candidate continues further"
+ },
+ {
+  "item": "T068",
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.3.1 Atto.3. No. 14.. Allegro assai",
+  "true": "B",
+  "sources": {
+   "A": "270002403",
+   "B": "301006668",
+   "C": "1001252828",
+   "D": "1001239303"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.17.1 Atto 3|t|i|o: / Nro 14. Aria. Allegro assai",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "C D E F G A B C D E F G A B | C6 C C C then C6 h (repeated eighths abbreviated as half): identical bars 1-2"
+ },
+ {
+  "item": "T069",
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.3.2 Allegro assai",
+  "true": "B",
+  "sources": {
+   "A": "119182",
+   "B": "301006668",
+   "C": "1001380070",
+   "D": "850808124"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.17.2",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "G3 | C4 h C C | G3 h G G | E3 h G. G | E C: identical pitches and rhythm, same text (Türken vs Mohren)"
+ },
+ {
+  "item": "T070",
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.4.1 Duetto No. 15.. Allegretto",
+  "true": "C",
+  "sources": {
+   "A": "1001251945",
+   "B": "1001238380",
+   "C": "301006668",
+   "D": "240001884"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.18.1 Nro 15 Duetto. Allegretto",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "F F | Bb Bb F F | D D F F | Bb Bb C D | D C identical two octaves higher (instrumental doubling); grace D written as eighth"
+ },
+ {
+  "item": "T071",
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.5.1 Septetto No.16..",
+  "true": "D",
+  "sources": {
+   "A": "850615786",
+   "B": "1001238515",
+   "C": "400110500",
+   "D": "301006668"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.19.1 Nro 16 Septetto. Moderato",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "Eb Eb F F | G G F | F F G G | Ab Ab G: identical, then continues"
+ },
+ {
+  "item": "T072",
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.5.2",
+  "true": "B",
+  "sources": {
+   "A": "1001154567",
+   "B": "301006668",
+   "C": "1001234882",
+   "D": "400110513"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.19.2",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "D Eb | F F Eb Eb | D D C C | Bb C D Eb = anon G Ab | Bb Bb Ab Ab | G G F F | Eb F G Ab a 4th lower, same rhythm, same text 'Bleibt zurück'"
+ },
+ {
+  "item": "T073",
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.6.1 No.17.. Larghetto",
+  "true": "D",
+  "sources": {
+   "A": "550506707",
+   "B": "270001155",
+   "C": "114061",
+   "D": "301006668"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.20.1 Nro 17 Aria. Larghetto",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "A C F | E q F | G A Bb | G rest | A C F - anon's vocal line an octave higher in vl 1 (anon G G rest vs D G rest rest)"
+ },
+ {
+  "item": "T074",
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.7.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "301006668",
+   "B": "201004134",
+   "C": "270001790",
+   "D": "850616365"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.21.1 Nro 18 Recit. Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "rest C C C C C (D)C B C | B F F F F F (G)F E F | E C C C C C (D)C B C: identical"
+ },
+ {
+  "item": "T075",
+  "kind": "test",
+  "anon_id": "250000161",
+  "composer": "Henneberg, Johann Baptist (1768-1822)",
+  "genre": "operas",
+  "anon_incipit": "1.8.1 Coro. Larghetto",
+  "true": "B",
+  "sources": {
+   "A": "455031311",
+   "B": "301006668",
+   "C": "270001909",
+   "D": "550280026"
+  },
+  "match_source": "301006668",
+  "match_incipit": "1.22.2",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "G G Ab | Bb Eb | Ab G | F identical pitches and rhythm, same text (war/wär'); only leading rest count differs"
+ },
+ {
+  "item": "T076",
+  "kind": "test",
+  "anon_id": "302002415",
+  "composer": "Hiller, Johann Adam (1728-1804)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro non troppo. Allegro non troppo",
+  "true": "C",
+  "sources": {
+   "A": "990024171",
+   "B": "230005753",
+   "C": "990029378",
+   "D": "850002239"
+  },
+  "match_source": "990029378",
+  "match_incipit": "1.1.1 Sinfonie Allegro non troppo",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "G G F# E D C# | D E D C B A x2: identical"
+ },
+ {
+  "item": "T077",
+  "kind": "test",
+  "anon_id": "302002415",
+  "composer": "Hiller, Johann Adam (1728-1804)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Allegretto. Allegretto",
+  "true": "B",
+  "sources": {
+   "A": "1001369353",
+   "B": "990029378",
+   "C": "404000219",
+   "D": "650002144"
+  },
+  "match_source": "990029378",
+  "match_incipit": "1.2.1 Allegretto",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "B | D# E B B5 | D# E B G | F# E F# G A F# G E identical"
+ },
+ {
+  "item": "T078",
+  "kind": "test",
+  "anon_id": "302002415",
+  "composer": "Hiller, Johann Adam (1728-1804)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Allegro di molto. Allegro di molto",
+  "true": "D",
+  "sources": {
+   "A": "701003291",
+   "B": "1001179385",
+   "C": "225001445",
+   "D": "990029378"
+  },
+  "match_source": "990029378",
+  "match_incipit": "1.3.1 Allegro di molto",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "G q. | F# | A | G | B | A | C | B | D B A B C identical"
+ },
+ {
+  "item": "T079",
+  "kind": "test",
+  "anon_id": "900001801",
+  "composer": "Händel, Georg Friedrich (1685-1759)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1",
+  "true": "D",
+  "sources": {
+   "A": "1001284367",
+   "B": "453011452",
+   "C": "1001295610",
+   "D": "806533277"
+  },
+  "match_source": "806533277",
+  "match_incipit": "1.1.1 Tunes compos'd for the Play-house. Ouverture",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "Bb. F D Eb F | A h~ A A G F | Eb. Eb Eb F identical"
+ },
+ {
+  "item": "T080",
+  "kind": "test",
+  "anon_id": "600025915",
+  "composer": "Kospoth, Otto Carl Erdmann (1753-1817)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Grave",
+  "true": "A",
+  "sources": {
+   "A": "450012267",
+   "B": "1001163821",
+   "C": "300033533",
+   "D": "570004449"
+  },
+  "match_source": "450012267",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "C4 q C5 e. C5 s | C4 q G5 G5 | G5 E5 (rest) C5 G5 F5 D5 B4 | C5 q identical"
+ },
+ {
+  "item": "T081",
+  "kind": "test",
+  "anon_id": "600025981",
+  "composer": "Koželuh, Leopold (1747-1818)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro di molto",
+  "true": "C",
+  "sources": {
+   "A": "400173224",
+   "B": "850604079",
+   "C": "210045950",
+   "D": "706000763"
+  },
+  "match_source": "210045950",
+  "match_incipit": "1.1.1 Allegro molto",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "C5 q. G4 e E5 q. B4 e | C C C E G4 q rest G#4 | A4 q. E4 e identical, then continues"
+ },
+ {
+  "item": "T082",
+  "kind": "test",
+  "anon_id": "540001102",
+  "composer": "Krommer, Franz (1759-1831)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Concerto. Allegro",
+  "true": "A",
+  "sources": {
+   "A": "551002432",
+   "B": "211010918",
+   "C": "550500620",
+   "D": "850008750"
+  },
+  "match_source": "551002432",
+  "match_incipit": "1.1.1 Moderato",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "E | A. C# E. C# | D E D C# E F# E D C# identical; D q vs q. is copying; A continues"
+ },
+ {
+  "item": "T083",
+  "kind": "test",
+  "anon_id": "455008450",
+  "composer": "Küffner, Joseph (1776-1856)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Andante",
+  "true": "C",
+  "sources": {
+   "A": "1001171239",
+   "B": "270001909",
+   "C": "1001059901",
+   "D": "1001384045"
+  },
+  "match_source": "1001059901",
+  "match_incipit": "1.1.1 Andante",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "E E. F E D E | G F D E F | A G E G F D F E C E D B | C E C G | G. G F# G A G identical; anon tie E~E vs repeated E, 128ths vs 32nds"
+ },
+ {
+  "item": "T084",
+  "kind": "test",
+  "anon_id": "450004203",
+  "composer": "Küffner, Wilhelm (1727-1797)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro non molto",
+  "true": "B",
+  "sources": {
+   "A": "900011035",
+   "B": "1001383642",
+   "C": "140044",
+   "D": "1001267325"
+  },
+  "match_source": "1001383642",
+  "match_incipit": "1.1.1 [p. 7, at left of the 6th stave:] QUARTETTO IV [at left underneath the 6th stave:] Allegro non Molto",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "C A | (G) F F C A (G) F F rest C | C A. C C A. C C D E F E D C. C identical"
+ },
+ {
+  "item": "T085",
+  "kind": "test",
+  "anon_id": "450004203",
+  "composer": "Küffner, Wilhelm (1727-1797)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Andante",
+  "true": "D",
+  "sources": {
+   "A": "1001369353",
+   "B": "551007385",
+   "C": "116305",
+   "D": "1001074840"
+  },
+  "match_source": "1001074840",
+  "match_incipit": "1.4.2 Andante",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "C Ab F | E. F G F | Db. C Db Eb Db | B C C identical"
+ },
+ {
+  "item": "T086",
+  "kind": "test",
+  "anon_id": "450004203",
+  "composer": "Küffner, Wilhelm (1727-1797)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Presto",
+  "true": "B",
+  "sources": {
+   "A": "211007144",
+   "B": "1001074840",
+   "C": "701003291",
+   "D": "990029378"
+  },
+  "match_source": "1001074840",
+  "match_incipit": "1.4.3 Presto",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "C | F C D Bb | C A Bb G | A F G F E | F q: identical, only grace note missing"
+ },
+ {
+  "item": "T087",
+  "kind": "test",
+  "anon_id": "1001187741",
+  "composer": "Litta, Giulio (1822-1891)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "D",
+  "sources": {
+   "A": "270001563",
+   "B": "453004877",
+   "C": "1001307118",
+   "D": "1001059800"
+  },
+  "match_source": "1001059800",
+  "match_incipit": "1.2.1 Cantabile",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "Bb | Bb q. G q Bb C D Eb | Bb q Bb s G s Bb q r G | G~ C Bb G Ab F: identical pitches and rhythm after rests"
+ },
+ {
+  "item": "T088",
+  "kind": "test",
+  "anon_id": "402007148",
+  "composer": "Lortzing, Albert (1801-1851)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 N|o 1. Introduction. Allegro affabile",
+  "true": "C",
+  "sources": {
+   "A": "1001285532",
+   "B": "301006668",
+   "C": "1001317046",
+   "D": "1001106012"
+  },
+  "match_source": "1001317046",
+  "match_incipit": "1.2.1 1. Akt No. 1. Introduction Allegro affabile",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "D q. E F# G A B C# | D rest D E F# rest F# G A: identical to anon bars 1-2 an octave lower; continues where anon rests"
+ },
+ {
+  "item": "T089",
+  "kind": "test",
+  "anon_id": "402007148",
+  "composer": "Lortzing, Albert (1801-1851)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "B",
+  "sources": {
+   "A": "552001767",
+   "B": "1001317046",
+   "C": "410005029",
+   "D": "1001280681"
+  },
+  "match_source": "1001317046",
+  "match_incipit": "1.2.1 1. Akt No. 1. Introduction Allegro affabile",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "D4 q. E F# G A B C# | D5 rest D E F# rest F# G A | rest A G# A F# D | C# E A3 A#3 identical"
+ },
+ {
+  "item": "T090",
+  "kind": "test",
+  "anon_id": "850729708",
+  "composer": "Millico, Giuseppe (1737-1802)",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Aria Larghetto grazioso",
+  "true": "D",
+  "sources": {
+   "A": "704002407",
+   "B": "119182",
+   "C": "550280525",
+   "D": "852031371"
+  },
+  "match_source": "852031371",
+  "match_incipit": "1.1.1 Larghetto grazioso",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "D e. Eb s | (G)F q Eb D D q D q | D e. Eb s C q: identical, same text"
+ },
+ {
+  "item": "T091",
+  "kind": "test",
+  "anon_id": "450060124",
+  "composer": "Moscheles, Ignaz (1794-1870)",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "550280525",
+   "B": "225003076",
+   "C": "550281812",
+   "D": "450006311"
+  },
+  "match_source": "550281812",
+  "match_incipit": "1.2.1 Allegretto",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "F4 h | (G) F E F G (Bb) A G A Bb | C6 q.. D6 C6 rest F6 G6 A6 Bb6 | C7 identical; grace notes written as sixteenths"
+ },
+ {
+  "item": "T092",
+  "kind": "test",
+  "anon_id": "850777456",
+  "composer": "Mozart, Wolfgang Amadeus (1756-1791)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 All.o",
+  "true": "A",
+  "sources": {
+   "A": "211010918",
+   "B": "550500620",
+   "C": "800265562",
+   "D": "650006664"
+  },
+  "match_source": "211010918",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "D5 q. D5 C#5 D5 E5 D5 E5 C#5 | D5 q. F#5 E5 F#5 G5 F#5 G5 E5 identical; turn written s.+64ths vs s+32nds"
+ },
+ {
+  "item": "T093",
+  "kind": "test",
+  "anon_id": "850026335",
+  "composer": "Mysliveček, Josef (1737-1781)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con spirito",
+  "true": "C",
+  "sources": {
+   "A": "1001113755",
+   "B": "400004036",
+   "C": "400004242",
+   "D": "850777969"
+  },
+  "match_source": "400004242",
+  "match_incipit": "1.1.1 Allegro con spirito",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "A B C# | D rest D E F# rest F# G | A rest rest G F# E D | C# D E same pitches; upbeat pickups as sixteenths vs 32nds"
+ },
+ {
+  "item": "T094",
+  "kind": "test",
+  "anon_id": "850609331",
+  "composer": "Mysliveček, Josef (1737-1781)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 All.o con spirito",
+  "true": "B",
+  "sources": {
+   "A": "450064032",
+   "B": "400004242",
+   "C": "117751",
+   "D": "400004036"
+  },
+  "match_source": "400004242",
+  "match_incipit": "1.1.1 Allegro con spirito",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "A B C# | D q rest D E F# q rest F# G | A q rests G F# E: identical (16th vs 32nd pickup), continues"
+ },
+ {
+  "item": "T095",
+  "kind": "test",
+  "anon_id": "201001727",
+  "composer": "Méhul, Etienne-Nicolas (1763-1817)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Moderato",
+  "true": "D",
+  "sources": {
+   "A": "1001010927",
+   "B": "1001151819",
+   "C": "201004265",
+   "D": "1001047696"
+  },
+  "match_source": "1001047696",
+  "match_incipit": "1.1.1 Andante",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "G A B | C C C | C5 G A B | C C C | E5 same; pickup 16ths vs 32nds and C h. vs h are copying"
+ },
+ {
+  "item": "T096",
+  "kind": "test",
+  "anon_id": "570005119",
+  "composer": "Naumann, Johann Gottlieb (1741-1801)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Andante",
+  "true": "C",
+  "sources": {
+   "A": "701003291",
+   "B": "1001025319",
+   "C": "1001179385",
+   "D": "990029378"
+  },
+  "match_source": "1001179385",
+  "match_incipit": "1.2.1 Andante espressivo",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "whole step lower: G F | Ab G | F Eb | C6 Bb | Ab G | F Eb = anon A G | Bb A | G F | D6 C | Bb A | G F, same q+e rhythm"
+ },
+ {
+  "item": "T097",
+  "kind": "test",
+  "anon_id": "570005119",
+  "composer": "Naumann, Johann Gottlieb (1741-1801)",
+  "genre": "symphonies",
+  "anon_incipit": "1.4.1 Finale. Allegro",
+  "true": "C",
+  "sources": {
+   "A": "211007144",
+   "B": "404000219",
+   "C": "1001179385",
+   "D": "1001380292"
+  },
+  "match_source": "1001179385",
+  "match_incipit": "1.3.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "Bb C D Bb | C D Eb C | D Eb F D | Eb F G A | Bb F G G = anon C D E C D E F D E F G E F G A B C G A A a step lower"
+ },
+ {
+  "item": "T098",
+  "kind": "test",
+  "anon_id": "150201913",
+  "composer": "Paisiello, Giovanni (1740-1816)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "852029682",
+   "B": "603001889",
+   "C": "858000031",
+   "D": "840011592"
+  },
+  "match_source": "852029682",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "G | G rest Bb Bb rest D E F# | G rest D E F# identical, continues"
+ },
+ {
+  "item": "T099",
+  "kind": "test",
+  "anon_id": "850733911",
+  "composer": "Paisiello, Giovanni (1740-1816)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 All:o vivace",
+  "true": "B",
+  "sources": {
+   "A": "530003180",
+   "B": "850777969",
+   "C": "1001097195",
+   "D": "131164"
+  },
+  "match_source": "850777969",
+  "match_incipit": "1.1.1 Allegro vivace",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "D h~ D A. F# | D h~ D A. F# | D D(g) C# B C# identical, continues"
+ },
+ {
+  "item": "T100",
+  "kind": "test",
+  "anon_id": "410006475",
+  "composer": "Paër, Ferdinando (1771-1839)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Andante Sostenuto.",
+  "true": "A",
+  "sources": {
+   "A": "452521240",
+   "B": "1001223112",
+   "C": "410002957",
+   "D": "1001151819"
+  },
+  "match_source": "452521240",
+  "match_incipit": "1.1.1 Ouverture. Andante sostenuto",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "Bb | Bb rest Bb Bb e. A Bb C q rest C | C rest C C e. Bb C D q identical an octave higher"
+ },
+ {
+  "item": "T101",
+  "kind": "test",
+  "anon_id": "850608133",
+  "composer": "Paër, Ferdinando (1771-1839)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Larghetto Stac.to - All.o",
+  "true": "B",
+  "sources": {
+   "A": "1001102886",
+   "B": "850604019",
+   "C": "270000769",
+   "D": "400006585"
+  },
+  "match_source": "850604019",
+  "match_incipit": "1.1.1 Larghetto staccato",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "C4 q rest C4 D4 Eb4 F4 G4 e. Eb4 s | D4 Ab4 rest | G3~ G3 A3 B3 C4 identical; run in 32nds vs 64ths"
+ },
+ {
+  "item": "T102",
+  "kind": "test",
+  "anon_id": "854005387",
+  "composer": "Paër, Ferdinando (1771-1839)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Larghetto",
+  "true": "A",
+  "sources": {
+   "A": "858000019",
+   "B": "900011035",
+   "C": "706000763",
+   "D": "131164"
+  },
+  "match_source": "858000019",
+  "match_incipit": "1.1.1 [Sinfonia]. Larghetto",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "D rest D C# B A G F#. D E. F# | G rest B A G F# E D C#. A B. C# identical an octave higher (sextuplet as 16ths), chord added"
+ },
+ {
+  "item": "T103",
+  "kind": "test",
+  "anon_id": "850613684",
+  "composer": "Pellegrini, Ferdinando (1715c-1766c)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 allegro",
+  "true": "D",
+  "sources": {
+   "A": "211006682",
+   "B": "1001088002",
+   "C": "452514585",
+   "D": "500052924"
+  },
+  "match_source": "500052924",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "F# q A A G A F# A G A F# A E A | F# q A A G A F# A G A identical bariolage pattern; anon just has 24 bars rest before"
+ },
+ {
+  "item": "T104",
+  "kind": "test",
+  "anon_id": "800238259",
+  "composer": "Perez, Davide (1711-1778)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "C",
+  "sources": {
+   "A": "270000644",
+   "B": "1001019203",
+   "C": "456010318",
+   "D": "850615786"
+  },
+  "match_source": "456010318",
+  "match_incipit": "1.1.1 Cantabile",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "F#5 q D4 F#4 A4 D5 F#5 q D5 F#5 A5 D6 identical, then continues"
+ },
+ {
+  "item": "T105",
+  "kind": "test",
+  "anon_id": "800238259",
+  "composer": "Perez, Davide (1711-1778)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "D",
+  "sources": {
+   "A": "1001044250",
+   "B": "650004773",
+   "C": "270001995",
+   "D": "456010318"
+  },
+  "match_source": "456010318",
+  "match_incipit": "1.1.2",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "D q A e. A s D q. rest F# s | E C# (+A): identical, same text"
+ },
+ {
+  "item": "T106",
+  "kind": "test",
+  "anon_id": "850777458",
+  "composer": "Pfeiffer, Johann Michael (1750c*)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 All.o Spiritoso",
+  "true": "B",
+  "sources": {
+   "A": "403008681",
+   "B": "850777130",
+   "C": "1001203426",
+   "D": "703004085"
+  },
+  "match_source": "850777130",
+  "match_incipit": "1.1.1 All.o Spir.so",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "C5 q (F5) E5 D5 E5 F5 G5 e. C6 s E5 e. G5 s | C5 C5 C5 h identical"
+ },
+ {
+  "item": "T107",
+  "kind": "test",
+  "anon_id": "190017764",
+  "composer": "Piazza, Gaetano (18.sc)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "400004242",
+   "B": "450010294",
+   "C": "706000763",
+   "D": "450064032"
+  },
+  "match_source": "450010294",
+  "match_incipit": "1.1.1 Vivace",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "D rest (E) D C# D E D A D rest | F# rest (G) F# E F# G F# D D rest identical"
+ },
+ {
+  "item": "T108",
+  "kind": "test",
+  "anon_id": "1001220449",
+  "composer": "Pichl, Václav (1741-1805)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Andantino",
+  "true": "B",
+  "sources": {
+   "A": "452524145",
+   "B": "1001113755",
+   "C": "701003291",
+   "D": "452015393"
+  },
+  "match_source": "1001113755",
+  "match_incipit": "1.2.1 Andantino moderato.",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "E e. (F# vs E) E E E E | E D# E D# E q (graces added) | D F# G# A G# F# E D identical"
+ },
+ {
+  "item": "T109",
+  "kind": "test",
+  "anon_id": "1001220449",
+  "composer": "Pichl, Václav (1741-1805)",
+  "genre": "symphonies",
+  "anon_incipit": "1.4.1 Trio",
+  "true": "A",
+  "sources": {
+   "A": "551007385",
+   "B": "452022045",
+   "C": "850604019",
+   "D": "1001369353"
+  },
+  "match_source": "551007385",
+  "match_incipit": "1.4.1 Trio.",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "A | A h A G F E | D A A | Bb(=A#) h. | A h A identical"
+ },
+ {
+  "item": "T110",
+  "kind": "test",
+  "anon_id": "300257516",
+  "composer": "Pichl, Václav (1741-1805)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con brio",
+  "true": "C",
+  "sources": {
+   "A": "212009106",
+   "B": "1001113755",
+   "C": "1001302071",
+   "D": "1001369353"
+  },
+  "match_source": "1001302071",
+  "match_incipit": "1.1.1 Allo Con Brio",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "C rest CDEF G rest GAB | C C B A G rest | A rest ABCD E - identical pitches and rhythm, C continues further"
+ },
+ {
+  "item": "T111",
+  "kind": "test",
+  "anon_id": "300257653",
+  "composer": "Pichl, Václav (1741-1805)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "550248218",
+   "B": "220012351",
+   "C": "212002696",
+   "D": "1001348967"
+  },
+  "match_source": "550248218",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "F h C D | A. Bb C r D | C Bb A Bb G C | A. Bb C: identical pitches and rhythm (c vs c/ only)"
+ },
+ {
+  "item": "T112",
+  "kind": "test",
+  "anon_id": "400003938",
+  "composer": "Pokorný, Franz Xaver (1729-1794)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "true": "B",
+  "sources": {
+   "A": "131526",
+   "B": "450010621",
+   "C": "990008137",
+   "D": "280000015"
+  },
+  "match_source": "450010621",
+  "match_incipit": "1.1.1 Allegro assai",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "F# rest A G F# F# F# E | F# rest A G F# F# F# C# | D identical, continues F# G"
+ },
+ {
+  "item": "T113",
+  "kind": "test",
+  "anon_id": "704003663",
+  "composer": "Rameau, Jean-Philippe (1683-1764)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "A",
+  "sources": {
+   "A": "840026983",
+   "B": "300041451",
+   "C": "212008306",
+   "D": "858000059"
+  },
+  "match_source": "840026983",
+  "match_incipit": "1.3.1",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "D Eb | F# A C D | Bb (A) G: same pitches; C q vs anon C q. D e minor rhythm difference; instrumental version of vocal line"
+ },
+ {
+  "item": "T114",
+  "kind": "test",
+  "anon_id": "840002835",
+  "composer": "Rameau, Jean-Philippe (1683-1764)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Ouverture. Gai",
+  "true": "C",
+  "sources": {
+   "A": "1001238475",
+   "B": "990002094",
+   "C": "840017220",
+   "D": "806156954"
+  },
+  "match_source": "840017220",
+  "match_incipit": "1.2.1",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "F h D C | F q. G F E | D C D C D E | F h C - identical"
+ },
+ {
+  "item": "T115",
+  "kind": "test",
+  "anon_id": "450013956",
+  "composer": "Ricci, Francesco Pasquale, OFMConv (1732-1817)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "211008487",
+   "B": "850008382",
+   "C": "400012916",
+   "D": "1001302071"
+  },
+  "match_source": "400012916",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "F# rest A F# rest A | F# D. E D F#. G F# A. B A F#: identical"
+ },
+ {
+  "item": "T116",
+  "kind": "test",
+  "anon_id": "530012636",
+  "composer": "Richter, Franz Xaver (1709-1789)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "990008137",
+   "B": "603000365",
+   "C": "400012916",
+   "D": "123153"
+  },
+  "match_source": "603000365",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "C C C C C C C D E F G A B | C E F G A B C D E G A B C D E F: identical, plus extension"
+ },
+ {
+  "item": "T117",
+  "kind": "test",
+  "anon_id": "400014396",
+  "composer": "Risi, Paolo (18.sc)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "400006585",
+   "B": "570004449",
+   "C": "452500018",
+   "D": "850002239"
+  },
+  "match_source": "850002239",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "Eb q. Bb G Ab F | Eb Eb5 G Bb D F | Eb q. Bb G Ab F - identical, D continues"
+ },
+ {
+  "item": "T118",
+  "kind": "test",
+  "anon_id": "400014318",
+  "composer": "Riso, Paolo (18.sc)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "800159233",
+   "B": "452521240",
+   "C": "1001151819",
+   "D": "1001174801"
+  },
+  "match_source": "800159233",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "G5 q rest D G B G B | G D C B C B q D C B C | B q rest identical"
+ },
+ {
+  "item": "T119",
+  "kind": "test",
+  "anon_id": "850607491",
+  "composer": "Rolla, Alessandro (1757-1841)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Largo - All.o",
+  "true": "A",
+  "sources": {
+   "A": "851002700",
+   "B": "1001383642",
+   "C": "450064032",
+   "D": "104771"
+  },
+  "match_source": "851002700",
+  "match_incipit": "1.1.1 N. 1:. Largo maestoso",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "A B C# | D F# C# D | E h, A B C# D | E - same pitches; A detaches the bar-1 notes with rests (D q rest e. F# s C# e rest D e) vs anon D q. F# e C# q D q, an articulation/copying difference"
+ },
+ {
+  "item": "T120",
+  "kind": "test",
+  "anon_id": "1001043744",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "1001097195",
+   "B": "570004449",
+   "C": "131526",
+   "D": "190019232"
+  },
+  "match_source": "570004449",
+  "match_incipit": "1.1.1 Synphonia. Allegro",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "F | F Bb Bb | Bb D D | (D) C q C e Bb e C q identical (anon's content is 3/4 despite c); anon has one extra grace D before C e"
+ },
+ {
+  "item": "T121",
+  "kind": "test",
+  "anon_id": "1001043744",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.2 Andante",
+  "true": "B",
+  "sources": {
+   "A": "270000769",
+   "B": "570004449",
+   "C": "230005753",
+   "D": "116305"
+  },
+  "match_source": "570004449",
+  "match_incipit": "1.2.1 Andante",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "C. C | Db(g) D C Bb A G | C D C Bb A G F identical; only first C of bar 2 missing its dot"
+ },
+ {
+  "item": "T122",
+  "kind": "test",
+  "anon_id": "1001043744",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.3 Menuetto",
+  "true": "A",
+  "sources": {
+   "A": "570004449",
+   "B": "212002745",
+   "C": "840015171",
+   "D": "452500018"
+  },
+  "match_source": "570004449",
+  "match_incipit": "1.3.1 Menuet.",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "(G) F E F | Bb h D q | Bb D F | C Eb A | Bb: identical with grace note added"
+ },
+ {
+  "item": "T123",
+  "kind": "test",
+  "anon_id": "1001043744",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.4 Finale Allegro",
+  "true": "C",
+  "sources": {
+   "A": "1001113755",
+   "B": "400006437",
+   "C": "570004449",
+   "D": "1001179385"
+  },
+  "match_source": "570004449",
+  "match_incipit": "1.4.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "F | D Bb F D | Bb F D Bb | A C - identical, C adds C Eb"
+ },
+ {
+  "item": "T124",
+  "kind": "test",
+  "anon_id": "553004821",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "true": "D",
+  "sources": {
+   "A": "212001333",
+   "B": "212006902",
+   "C": "850008750",
+   "D": "211007199"
+  },
+  "match_source": "211007199",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "a whole step lower: Eb G | Bb x8 | Bb q. (D) C Bb Bb Bb C D | Eb = anon F A | C x8 | C q. D C C C D E | F; grace note added"
+ },
+ {
+  "item": "T125",
+  "kind": "test",
+  "anon_id": "553004821",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "concertos",
+  "anon_incipit": "1.2.1 Romance",
+  "true": "A",
+  "sources": {
+   "A": "211007199",
+   "B": "200042801",
+   "C": "1001060344",
+   "D": "850777862"
+  },
+  "match_source": "211007199",
+  "match_incipit": "1.2.1 Romance.",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "F h G F Eb D | C q C h D q | F Eb Eb q. ... F Eb | Eb h D C D Eb = anon G h A G F E | D D E | G F F q. ... a step lower; one 16th pair differs, grace added"
+ },
+ {
+  "item": "T126",
+  "kind": "test",
+  "anon_id": "553004821",
+  "composer": "Rosetti, Antonio (1750c-1792)",
+  "genre": "concertos",
+  "anon_incipit": "1.3.1 Allegro molto",
+  "true": "B",
+  "sources": {
+   "A": "1001010113",
+   "B": "211007199",
+   "C": "600073104",
+   "D": "1001196755"
+  },
+  "match_source": "211007199",
+  "match_incipit": "1.3.1 Rondo.",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "Bb | Eb q F G Eb q F G | Eb Eb F G Eb Eb F G | Ab Ab Ab G G G - anon a whole step lower (C | F q G A ...)"
+ },
+ {
+  "item": "T127",
+  "kind": "test",
+  "anon_id": "850007948",
+  "composer": "Rutini, Giovanni Marco (1723-1797)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Aria.",
+  "true": "C",
+  "sources": {
+   "A": "400110748",
+   "B": "858000028",
+   "C": "270001178",
+   "D": "212001072"
+  },
+  "match_source": "270001178",
+  "match_incipit": "1.34.1 Aria. Allegro",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "G G G A B C x. B G F# | G A B C D E identical rhythm and pitch except one note (C5 q. vs B4 q.); voice doubled by violin"
+ },
+ {
+  "item": "T128",
+  "kind": "test",
+  "anon_id": "530012629",
+  "composer": "Sacchini, Antonio (1730-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "1001098193",
+   "B": "104771",
+   "C": "400012916",
+   "D": "190010953"
+  },
+  "match_source": "104771",
+  "match_incipit": "1.1.1 Overtura.",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "F# A F# rest A B C# | D rest A B C# D rest A B C#: same pitches, rest/upbeat values notated slightly differently"
+ },
+ {
+  "item": "T129",
+  "kind": "test",
+  "anon_id": "230007311",
+  "composer": "Salieri, Antonio (1750-1825)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Allegretto",
+  "true": "D",
+  "sources": {
+   "A": "407001881",
+   "B": "1001075381",
+   "C": "270001159",
+   "D": "1001165517"
+  },
+  "match_source": "1001165517",
+  "match_incipit": "1.1.2",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "G G | C B C C B A | G E G G | A G A B A B | C C C B = anon C C | F E F F E D | C A C C | D C D E D E | F F F E a 4th lower (tenor), identical rhythm"
+ },
+ {
+  "item": "T130",
+  "kind": "test",
+  "anon_id": "840002845",
+  "composer": "Sammartini, Giovanni Battista (1700c-1775)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "1001369353",
+   "B": "455040018",
+   "C": "452500018",
+   "D": "116305"
+  },
+  "match_source": "116305",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "D D D | D A D F# A F# | E G E C# A C# | D A D F# A F# identical"
+ },
+ {
+  "item": "T131",
+  "kind": "test",
+  "anon_id": "800247349",
+  "composer": "Sammartini, Giuseppe (1695-1750)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Andante",
+  "true": "B",
+  "sources": {
+   "A": "124413",
+   "B": "800190014",
+   "C": "800190015",
+   "D": "240009822"
+  },
+  "match_source": "800190014",
+  "match_incipit": "1.1.1 Andante",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "A F# s. G A B B A G~ | G F# E D: identical (vl 2)"
+ },
+ {
+  "item": "T132",
+  "kind": "test",
+  "anon_id": "800247350",
+  "composer": "Sammartini, Giuseppe (1695-1750)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Andante",
+  "true": "D",
+  "sources": {
+   "A": "850030009",
+   "B": "1001244317",
+   "C": "300510949",
+   "D": "800190015"
+  },
+  "match_source": "800190015",
+  "match_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "F4 | Bb4 D5 Eb5 F5 F5 F5 F4 rest | G4 Bb4 C5 identical; s s vs s. 32nd copying difference"
+ },
+ {
+  "item": "T133",
+  "kind": "test",
+  "anon_id": "800247352",
+  "composer": "Sammartini, Giuseppe (1695-1750)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 29; 486",
+  "true": "D",
+  "sources": {
+   "A": "212006902",
+   "B": "455002332",
+   "C": "451501533",
+   "D": "800190017"
+  },
+  "match_source": "800190017",
+  "match_incipit": "1.1.1 Andante staccato",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "A | B e. B s E | C# e. E s A | B C# D: identical"
+ },
+ {
+  "item": "T134",
+  "kind": "test",
+  "anon_id": "800247358",
+  "composer": "Sammartini, Giuseppe (1695-1750)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "650006737",
+   "B": "800226011",
+   "C": "1001021122",
+   "D": "170000080"
+  },
+  "match_source": "800226011",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "A5 G#. F# | E A4 A3 F# | E D: identical"
+ },
+ {
+  "item": "T135",
+  "kind": "test",
+  "anon_id": "800238802",
+  "composer": "Sarri, Domenico Natale (1679-1744)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Vivace e spiccato",
+  "true": "A",
+  "sources": {
+   "A": "1001252828",
+   "B": "850779716",
+   "C": "1001062161",
+   "D": "850025396"
+  },
+  "match_source": "1001252828",
+  "match_incipit": "1.89.1 [Aria] | Vivace e spiccato",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "G | C Eb C G Eb D C C5 same pitches; anon Eb. D trilled vs A even eighths Eb D - copying difference"
+ },
+ {
+  "item": "T136",
+  "kind": "test",
+  "anon_id": "800238802",
+  "composer": "Sarri, Domenico Natale (1679-1744)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "C",
+  "sources": {
+   "A": "1001280681",
+   "B": "1001062161",
+   "C": "1001252828",
+   "D": "270002403"
+  },
+  "match_source": "1001252828",
+  "match_incipit": "1.89.2",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "rest C5 C4 rest G | C Eb C G: identical incl. text, after extra rests; continues"
+ },
+ {
+  "item": "T137",
+  "kind": "test",
+  "anon_id": "240007037",
+  "composer": "Sarti, Giuseppe (1729-1802)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Aria.",
+  "true": "A",
+  "sources": {
+   "A": "990057406",
+   "B": "1001106012",
+   "C": "990056929",
+   "D": "1001101488"
+  },
+  "match_source": "990057406",
+  "match_incipit": "1.23.1",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "B. C D D | G. D D E. C | C. B B identical; A continues C. A | G D"
+ },
+ {
+  "item": "T138",
+  "kind": "test",
+  "anon_id": "240007037",
+  "composer": "Sarti, Giuseppe (1729-1802)",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": "A",
+  "sources": {
+   "A": "990057406",
+   "B": "551002424",
+   "C": "410005029",
+   "D": "126255"
+  },
+  "match_source": "990057406",
+  "match_incipit": "1.23.2",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "B. C D D | G. D D E. C | C. B B identical, same text"
+ },
+ {
+  "item": "T139",
+  "kind": "test",
+  "anon_id": "850030784",
+  "composer": "Scarlatti, Alessandro (1660-1725)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": "C",
+  "sources": {
+   "A": "450001406",
+   "B": "1001280681",
+   "C": "806154808",
+   "D": "700006666"
+  },
+  "match_source": "806154808",
+  "match_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "r D G C C Eb D C | Bb G r r D G: identical pitches, rhythm and text"
+ },
+ {
+  "item": "T140",
+  "kind": "test",
+  "anon_id": "451026287",
+  "composer": "Schindelmeisser, Louis Alexander Balthasar (1811-1864)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Bachanale.",
+  "true": "D",
+  "sources": {
+   "A": "211007073",
+   "B": "402008143",
+   "C": "1001238475",
+   "D": "270001062"
+  },
+  "match_source": "270001062",
+  "match_incipit": "1.1.1 Allegro moderato e maestoso",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "Bb rest F q D | (D Eb) F q D (D Eb) F e. Eb D | Bb rest A Bb A G rest - identical, anon grace notes written as 16ths in D; D continues F G F Eb"
+ },
+ {
+  "item": "T141",
+  "kind": "test",
+  "anon_id": "1001198167",
+  "composer": "Schröter, Johann Samuel (1752c-1788)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro spiritoso",
+  "true": "B",
+  "sources": {
+   "A": "400013124",
+   "B": "400004943",
+   "C": "655001348",
+   "D": "455030827"
+  },
+  "match_source": "400004943",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "Eb h Eb Eb F G | G Ab E F F q | F h F F G Ab - identical, B continues"
+ },
+ {
+  "item": "T142",
+  "kind": "test",
+  "anon_id": "850023629",
+  "composer": "Schröter, Johann Samuel (1752c-1788)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "1001021122",
+   "B": "201009388",
+   "C": "1001099282",
+   "D": "850780933"
+  },
+  "match_source": "850780933",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "F | Bb (C)Bb A Bb C Bb Bb D F | F Eb Eb~Eb D C | C Bb Bb: identical"
+ },
+ {
+  "item": "T143",
+  "kind": "test",
+  "anon_id": "450303558",
+  "composer": "Schuster, Joseph (1748-1812)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro con spirito",
+  "true": "C",
+  "sources": {
+   "A": "854004388",
+   "B": "400004242",
+   "C": "211008487",
+   "D": "212009106"
+  },
+  "match_source": "211008487",
+  "match_incipit": "1.1.1 Sinfonia. Allegro con spirito",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "D h rest F#. D | A A A F#. D | A A A A: identical, longer"
+ },
+ {
+  "item": "T144",
+  "kind": "test",
+  "anon_id": "469467700",
+  "composer": "Schürer, Johann Georg (1720c-1786)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro assai.",
+  "true": "A",
+  "sources": {
+   "A": "212009106",
+   "B": "400012916",
+   "C": "854004388",
+   "D": "1001110376"
+  },
+  "match_source": "212009106",
+  "match_incipit": "1.16.1 Seconda Parte Sinfonia. Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "G D G B A G F# E D D6 x2: identical"
+ },
+ {
+  "item": "T145",
+  "kind": "test",
+  "anon_id": "540001081",
+  "composer": "Senfft, Giuseppe (18.sc)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Concerto. Allegro moderato",
+  "true": "D",
+  "sources": {
+   "A": "1001381475",
+   "B": "850777130",
+   "C": "655001348",
+   "D": "540001035"
+  },
+  "match_source": "540001035",
+  "match_incipit": "1.1.2",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "C E D C B A G F | E C D E F# G D B G: identical"
+ },
+ {
+  "item": "T146",
+  "kind": "test",
+  "anon_id": "540001081",
+  "composer": "Senfft, Giuseppe (18.sc)",
+  "genre": "concertos",
+  "anon_incipit": "1.2.1 Andante",
+  "true": "D",
+  "sources": {
+   "A": "806532833",
+   "B": "456008961",
+   "C": "301003432",
+   "D": "540001035"
+  },
+  "match_source": "540001035",
+  "match_incipit": "1.2.1 Andante",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "G A B | D E F# | G E C | x D G identical except bar 4 first note (D3 vs G3)"
+ },
+ {
+  "item": "T147",
+  "kind": "test",
+  "anon_id": "469303700",
+  "composer": "Seyffarth, Johann Gabriel (1711-1796)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Concerto. Allegro.",
+  "true": "A",
+  "sources": {
+   "A": "469295700",
+   "B": "240007380",
+   "C": "212003237",
+   "D": "403008681"
+  },
+  "match_source": "469295700",
+  "match_incipit": "1.1.1 Concerto. Allegro.",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "D q. C# B A B | A D rest | D F# A D D q. C# B - identical"
+ },
+ {
+  "item": "T148",
+  "kind": "test",
+  "anon_id": "469303700",
+  "composer": "Seyffarth, Johann Gabriel (1711-1796)",
+  "genre": "concertos",
+  "anon_incipit": "1.2.1 Adagio.",
+  "true": "B",
+  "sources": {
+   "A": "806532833",
+   "B": "469295700",
+   "C": "200043789",
+   "D": "1001099282"
+  },
+  "match_source": "469295700",
+  "match_incipit": "1.2.1 Adagio.",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "A (G) F (E) D | D Eb Gb~ | Gb G Bb | Db D identical"
+ },
+ {
+  "item": "T149",
+  "kind": "test",
+  "anon_id": "280002277",
+  "composer": "Spohr, Louis (1784-1859)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Adagio",
+  "true": "A",
+  "sources": {
+   "A": "1001244813",
+   "B": "117751",
+   "C": "701003291",
+   "D": "450059532"
+  },
+  "match_source": "1001244813",
+  "match_incipit": "1.1.1 Adagio",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "Ab. run to Ab Ab | Ab G Gb G G | Eb. run Eb D C C Bb Ab G | G F E F identical"
+ },
+ {
+  "item": "T150",
+  "kind": "test",
+  "anon_id": "852034586",
+  "composer": "Sterkel, Johann Franz Xaver (1750-1817)",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1",
+  "true": "A",
+  "sources": {
+   "A": "990062058",
+   "B": "116794",
+   "C": "1001151819",
+   "D": "850601928"
+  },
+  "match_source": "990062058",
+  "match_incipit": "1.1.1 [p. 2, at left of the 1st stave:] OUVERTURE | Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "C h r C C | C B C C C B C D | E F r | D h: identical pitches and rhythm, then continues"
+ },
+ {
+  "item": "T151",
+  "kind": "test",
+  "anon_id": "530000729",
+  "composer": "Süßmayr, Franz Xaver (1766-1803)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "A",
+  "sources": {
+   "A": "530003761",
+   "B": "530002776",
+   "C": "851002700",
+   "D": "454000360"
+  },
+  "match_source": "530003761",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "G G A G E | C C C D D D | E C G G A G E - identical first three bars"
+ },
+ {
+  "item": "T152",
+  "kind": "test",
+  "anon_id": "800273642",
+  "composer": "Telemann, Georg Philipp (1681-1767)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "300510949",
+   "B": "211007199",
+   "C": "400004943",
+   "D": "452513485"
+  },
+  "match_source": "452513485",
+  "match_incipit": "1.1.1 Concerto.",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "G q C q B A G F | E C F E E D rest identical; c vs c/ only"
+ },
+ {
+  "item": "T153",
+  "kind": "test",
+  "anon_id": "400007392",
+  "composer": "Toeschi, Carl Joseph (1731-1788)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "854004388",
+   "B": "140044",
+   "C": "104771",
+   "D": "1001369353"
+  },
+  "match_source": "140044",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "A A. A A3 A C#(g) B A B | C# C#. C# A3 C# E(g) D C# D | E identical, chords added on downbeats, one dotted vs even eighth"
+ },
+ {
+  "item": "T154",
+  "kind": "test",
+  "anon_id": "800261901",
+  "composer": "Toeschi, Carl Joseph (1731-1788)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "B",
+  "sources": {
+   "A": "900011035",
+   "B": "150203709",
+   "C": "701003291",
+   "D": "1001244813"
+  },
+  "match_source": "150203709",
+  "match_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "D6 A F# | D D A F# A F# | D w | (G) F# E F# identical pitches; minor rhythm variant (D e A e vs D e. A s; trill figure written out)"
+ },
+ {
+  "item": "T155",
+  "kind": "test",
+  "anon_id": "400187877",
+  "composer": "Valentini, Giuseppe (1681-1753)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Adagio andante",
+  "true": "A",
+  "sources": {
+   "A": "212001333",
+   "B": "302005518",
+   "C": "852029682",
+   "D": "240007380"
+  },
+  "match_source": "212001333",
+  "match_incipit": "1.1.1 Adagio andante",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "A4 x4 F#5~ | F#5 E5 E5 D5 C#5~ | C#5 B4 B4 A4 G#4 A4 | A4 G identical; A tied vs repeated, last G# vs G"
+ },
+ {
+  "item": "T156",
+  "kind": "test",
+  "anon_id": "1001247888",
+  "composer": "Vanhal, Johann Baptist (1739-1813)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "210045950",
+   "B": "701003291",
+   "C": "190019232",
+   "D": "280002186"
+  },
+  "match_source": "280002186",
+  "match_incipit": "1.1.1 Allegro con brio",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "A | D q D h F# D | G q G h E C# | D q D h F# D: identical pitches and rhythm"
+ },
+ {
+  "item": "T157",
+  "kind": "test",
+  "anon_id": "1001356080",
+  "composer": "Vanhal, Johann Baptist (1739-1813)",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Moderato.",
+  "true": "D",
+  "sources": {
+   "A": "570001277",
+   "B": "1001317046",
+   "C": "1001218217",
+   "D": "1001106012"
+  },
+  "match_source": "1001106012",
+  "match_incipit": "1.1.1 Moderato",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "F Eb | D F E F Bb D | F Bb D F | A G F Eb | D Bb F identical; D adds F Eb"
+ },
+ {
+  "item": "T158",
+  "kind": "test",
+  "anon_id": "1001356080",
+  "composer": "Vanhal, Johann Baptist (1739-1813)",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Var. I.",
+  "true": "A",
+  "sources": {
+   "A": "1001106012",
+   "B": "1001283299",
+   "C": "1001218217",
+   "D": "1001317046"
+  },
+  "match_source": "1001106012",
+  "match_incipit": "1.2.1 Var 1",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "F G F Eb | D F D Bb F | F Bb F D Bb | A Bb C Bb A G F Eb D C Bb A identical pitches and rhythm for all four bars given"
+ },
+ {
+  "item": "T159",
+  "kind": "test",
+  "anon_id": "1001356080",
+  "composer": "Vanhal, Johann Baptist (1739-1813)",
+  "genre": "operas",
+  "anon_incipit": "1.3.1 Var. 2.",
+  "true": "A",
+  "sources": {
+   "A": "990065803",
+   "B": "300000305",
+   "C": "270001909",
+   "D": "990056929"
+  },
+  "match_source": "990065803",
+  "match_incipit": "1.4.1 Var.3.",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "F. Eb | D Bb F Bb2 | F D Bb Bb2 | r F-G-A-Bb-C-D-Eb-F-G-A | Bb F Bb D F: identical (only barline placement differs)"
+ },
+ {
+  "item": "T160",
+  "kind": "test",
+  "anon_id": "840002357",
+  "composer": "Venturini, C. M.",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 N.1 Marchia.",
+  "true": "B",
+  "sources": {
+   "A": "400110500",
+   "B": "451511750",
+   "C": "464111807",
+   "D": "456010318"
+  },
+  "match_source": "451511750",
+  "match_incipit": "1.1.1 Marsch.",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "G e. Bb s | A q C e. C s C q G e. Bb s | A C C C Bb D | C: identical"
+ },
+ {
+  "item": "T161",
+  "kind": "test",
+  "anon_id": "800252419",
+  "composer": "Vivaldi, Antonio (1678-1741)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": "D",
+  "sources": {
+   "A": "806549972",
+   "B": "455003884",
+   "C": "551002432",
+   "D": "850030009"
+  },
+  "match_source": "850030009",
+  "match_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "D | G F# G F# G D B G | G F# G F# G D B G identical; candidate shorter (stops before C rest B rest A)"
+ },
+ {
+  "item": "T162",
+  "kind": "test",
+  "anon_id": "530012639",
+  "composer": "Wagenseil, Georg Christoph (1715-1777)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "true": "A",
+  "sources": {
+   "A": "706000763",
+   "B": "400187377",
+   "C": "1001383642",
+   "D": "450010621"
+  },
+  "match_source": "706000763",
+  "match_incipit": "1.1.1 Allegro assai",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "D D (E) D C# D e. x2 | A q. F# A q. F# identical; grace written as eighth vs sixteenth grace only"
+ },
+ {
+  "item": "T163",
+  "kind": "test",
+  "anon_id": "1001150759",
+  "composer": "Weber, Carl Maria von (1786-1826)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Adagio ma non troppo",
+  "true": "D",
+  "sources": {
+   "A": "858000031",
+   "B": "1001098811",
+   "C": "137109",
+   "D": "1001090507"
+  },
+  "match_source": "1001090507",
+  "match_incipit": "1.1.1 Adagio ma non troppo",
+  "outcome": "agree",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "reason": "C6 h C5 e. C5 s | C5 q G4 e. C5 s C5 q | D Eb E F Ab | C4 q B3 e identical for all four bars given"
+ },
+ {
+  "item": "T164",
+  "kind": "test",
+  "anon_id": "1001150759",
+  "composer": "Weber, Carl Maria von (1786-1826)",
+  "genre": "concertos",
+  "anon_incipit": "1.2.1 Andante",
+  "true": "A",
+  "sources": {
+   "A": "1001010113",
+   "B": "800092933",
+   "C": "455003884",
+   "D": "270001747"
+  },
+  "match_source": "1001010113",
+  "match_incipit": "1.2.1 Andante",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "whole step lower: Eb h Bb rest G q | G h C rest F q | Bb Bb q. Ab F D | Eb q. G Bb B C D = anon F h C A | A h D G | C C q. Bb G E | F q. A C Db D E"
+ },
+ {
+  "item": "T165",
+  "kind": "test",
+  "anon_id": "1001083393",
+  "composer": "Woelfl, Joseph (1773-1812)",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 ALLEGRO MODERATO",
+  "true": "C",
+  "sources": {
+   "A": "450055071",
+   "B": "800190014",
+   "C": "1001088002",
+   "D": "1001381475"
+  },
+  "match_source": "1001088002",
+  "match_incipit": "1.1.1 Allegro Moderato",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "Eb5 q. D5 F5 Eb5 G5 Eb5 | Bb4 q. A4 C5 Bb4 Eb5 Bb4 | G4 G4 G4 G4 Ab4 identical, continues"
+ },
+ {
+  "item": "T166",
+  "kind": "test",
+  "anon_id": "220017252",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro di molto",
+  "true": "B",
+  "sources": {
+   "A": "1001332889",
+   "B": "280000015",
+   "C": "1001287072",
+   "D": "450009049"
+  },
+  "match_source": "280000015",
+  "match_incipit": "1.1.1 Allegro di molto",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "D | D rest A A rest D | D h~ D q~ D E F# G A B C# | D6. D D6. D: identical, tie vs repeated note"
+ },
+ {
+  "item": "T167",
+  "kind": "test",
+  "anon_id": "220017252",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Lento",
+  "true": "A",
+  "sources": {
+   "A": "280000015",
+   "B": "280002206",
+   "C": "1001223055",
+   "D": "469221900"
+  },
+  "match_source": "280000015",
+  "match_incipit": "1.2.1 Lento",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "D. D E F G A. A B C# A | D D (C)Bb (A)Ab (Ab)A. A Bb A Bb | C C identical; A continues"
+ },
+ {
+  "item": "T168",
+  "kind": "test",
+  "anon_id": "220017252",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Presto",
+  "true": "B",
+  "sources": {
+   "A": "280002206",
+   "B": "280000015",
+   "C": "469321200",
+   "D": "469221900"
+  },
+  "match_source": "280000015",
+  "match_incipit": "1.3.1 Presto",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "A3 | D q D D E D C# D | E E E E q A3 | E q E E F# E D E | F# D D identical, then D q"
+ },
+ {
+  "item": "T169",
+  "kind": "test",
+  "anon_id": "220017253",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro di molto",
+  "true": "A",
+  "sources": {
+   "A": "280002206",
+   "B": "551002435",
+   "C": "212002745",
+   "D": "1001287072"
+  },
+  "match_source": "280002206",
+  "match_incipit": "1.1.1 Allegro di molto",
+  "outcome": "agree",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "reason": "D6 q. B5 D B D B | D B e. A B C q A e. G A | B q. - identical (trill signs omitted)"
+ },
+ {
+  "item": "T170",
+  "kind": "test",
+  "anon_id": "220017253",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.2.1 Comodetto",
+  "true": "B",
+  "sources": {
+   "A": "469321200",
+   "B": "280002206",
+   "C": "280000015",
+   "D": "469221900"
+  },
+  "match_source": "280002206",
+  "match_incipit": "1.2.1 Comodetto",
+  "outcome": "agree",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "reason": "E5 q. B4 q. | (C5) B4 A4 B4 C5 B4 C5 B4 B4 B4 | C5 q. G4 q. identical, continues"
+ },
+ {
+  "item": "T171",
+  "kind": "test",
+  "anon_id": "220017253",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "genre": "symphonies",
+  "anon_incipit": "1.3.1 Allegro",
+  "true": "C",
+  "sources": {
+   "A": "551005015",
+   "B": "530003180",
+   "C": "280002206",
+   "D": "850032622"
+  },
+  "match_source": "280002206",
+  "match_incipit": "1.3.1 Allegro",
+  "outcome": "agree",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "D6 e. C6 s | B A G F# | E D C B | A C B A C E E D C B A G identical, then F#4; only time signature c/ vs c"
+ },
+ {
+  "item": "T172",
+  "kind": "control",
+  "anon_id": "706000598",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": null,
+  "near_miss_source": "211011620",
+  "near_miss_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T173",
+  "kind": "control",
+  "anon_id": "1001011669",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": null,
+  "near_miss_source": "200042801",
+  "near_miss_incipit": "1.11.1 8 Aria Largo",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T174",
+  "kind": "control",
+  "anon_id": "1001170744",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Preludio",
+  "true": null,
+  "near_miss_source": "1001151819",
+  "near_miss_incipit": "1.3.1 [p. 10: Akt I, Zweiter Auftritt] Adagio maestoso.",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T175",
+  "kind": "control",
+  "anon_id": "453002236",
+  "genre": "concertos",
+  "anon_incipit": "1.1.3",
+  "true": null,
+  "near_miss_source": "1001019395",
+  "near_miss_incipit": "1.1.2",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [
+   "B"
+  ],
+  "reason": ""
+ },
+ {
+  "item": "T176",
+  "kind": "control",
+  "anon_id": "190015610",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Vivement",
+  "true": null,
+  "near_miss_source": "200043789",
+  "near_miss_incipit": "1.63.2",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T177",
+  "kind": "control",
+  "anon_id": "850007501",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Aria.",
+  "true": null,
+  "near_miss_source": "455011739",
+  "near_miss_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T178",
+  "kind": "control",
+  "anon_id": "600241007",
+  "genre": "concertos",
+  "anon_incipit": "1.4.1 Allegro",
+  "true": null,
+  "near_miss_source": "1001099282",
+  "near_miss_incipit": "1.1.2 Andante",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T179",
+  "kind": "control",
+  "anon_id": "270002531",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": null,
+  "near_miss_source": "270001141",
+  "near_miss_incipit": "1.18.1 Aria. Andante con moto",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T180",
+  "kind": "control",
+  "anon_id": "806156916",
+  "genre": "operas",
+  "anon_incipit": "1.1.2",
+  "true": null,
+  "near_miss_source": "1001238380",
+  "near_miss_incipit": "1.1.1 Gemässigtes Marschtempo",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T181",
+  "kind": "control",
+  "anon_id": "1001321317",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": null,
+  "near_miss_source": "1001262910",
+  "near_miss_incipit": "1.1.1 Andante",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T182",
+  "kind": "control",
+  "anon_id": "706000603",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Vivace",
+  "true": null,
+  "near_miss_source": "1001128070",
+  "near_miss_incipit": "1.5.1 N|o 5. DAS MENSCHLICHE LEBEN. Haug. Munter, entschlossen",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T183",
+  "kind": "control",
+  "anon_id": "400003780",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": null,
+  "near_miss_source": "1001223055",
+  "near_miss_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [
+   "A"
+  ],
+  "reason": ""
+ },
+ {
+  "item": "T184",
+  "kind": "control",
+  "anon_id": "190004899",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Adagio",
+  "true": null,
+  "near_miss_source": "225001935",
+  "near_miss_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T185",
+  "kind": "control",
+  "anon_id": "850815501",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Andantino",
+  "true": null,
+  "near_miss_source": "1001125973",
+  "near_miss_incipit": "1.1.1 Nro. I. Etwas langsam. Der Ehegatte beim Tode seiner Gattinn.",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [
+   "D"
+  ],
+  "reason": ""
+ },
+ {
+  "item": "T186",
+  "kind": "control",
+  "anon_id": "450060145",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Andante maestoso",
+  "true": null,
+  "near_miss_source": "570010205",
+  "near_miss_incipit": "1.1.1 Andante maestoso",
+  "outcome": "false-positive",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "reason": "C: D6/D5 32nd tremolo (written 16 vs 8 notes), then D6 e rest D5 s D5 e. E5 s | F#5 q.. F#4 s F#4 h identical; c vs c/ only"
+ },
+ {
+  "item": "T187",
+  "kind": "control",
+  "anon_id": "850007502",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Aria.",
+  "true": null,
+  "near_miss_source": "400014708",
+  "near_miss_incipit": "1.14.1 [p.29: 5. Szene, Nr. 13 Duett] Andante.",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T188",
+  "kind": "control",
+  "anon_id": "850739131",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": null,
+  "near_miss_source": "900010981",
+  "near_miss_incipit": "1.1.1 Sinfonia. Vivace",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T189",
+  "kind": "control",
+  "anon_id": "1001102497",
+  "genre": "operas",
+  "anon_incipit": "1.1.2 Allegretto",
+  "true": null,
+  "near_miss_source": "280004241",
+  "near_miss_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [
+   "B"
+  ],
+  "reason": ""
+ },
+ {
+  "item": "T190",
+  "kind": "control",
+  "anon_id": "806250192",
+  "genre": "concertos",
+  "anon_incipit": "1.2.2",
+  "true": null,
+  "near_miss_source": "1001098811",
+  "near_miss_incipit": "1.2.1 Allegro",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T191",
+  "kind": "control",
+  "anon_id": "706001411",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": null,
+  "near_miss_source": "453002609",
+  "near_miss_incipit": "1.1.1 Adagio; Allegro fresco; Adagio",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T192",
+  "kind": "control",
+  "anon_id": "212003573",
+  "genre": "concertos",
+  "anon_incipit": "1.3.1 Presto",
+  "true": null,
+  "near_miss_source": "123874",
+  "near_miss_incipit": "1.1.1",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T193",
+  "kind": "control",
+  "anon_id": "600241003",
+  "genre": "concertos",
+  "anon_incipit": "1.3.1 Adagio",
+  "true": null,
+  "near_miss_source": "455018323",
+  "near_miss_incipit": "1.5.1 Nr. 5 / Sanctus. Andante",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T194",
+  "kind": "control",
+  "anon_id": "450001617",
+  "genre": "overtures",
+  "anon_incipit": "1.1.1 Maestoso",
+  "true": null,
+  "near_miss_source": "452506483",
+  "near_miss_incipit": "1.1.1 Allegro",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T195",
+  "kind": "control",
+  "anon_id": "456007997",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": null,
+  "near_miss_source": "300033533",
+  "near_miss_incipit": "1.1.1 Sonata. Andante non molto",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T196",
+  "kind": "control",
+  "anon_id": "469467900",
+  "genre": "symphonies",
+  "anon_incipit": "1.1.1 Allegro.",
+  "true": null,
+  "near_miss_source": "650002144",
+  "near_miss_incipit": "1.1.1 Moderato",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T197",
+  "kind": "control",
+  "anon_id": "800238351",
+  "genre": "operas",
+  "anon_incipit": "1.1.1 Allegro",
+  "true": null,
+  "near_miss_source": "704002407",
+  "near_miss_incipit": "1.2.2",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [
+   "C"
+  ],
+  "reason": ""
+ },
+ {
+  "item": "T198",
+  "kind": "control",
+  "anon_id": "850744600",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": null,
+  "near_miss_source": "455026783",
+  "near_miss_incipit": "1.1.3",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T199",
+  "kind": "control",
+  "anon_id": "852035179",
+  "genre": "operas",
+  "anon_incipit": "1.1.1",
+  "true": null,
+  "near_miss_source": "550280525",
+  "near_miss_incipit": "1.66.1 Moderato",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T200",
+  "kind": "control",
+  "anon_id": "400061304",
+  "genre": "concertos",
+  "anon_incipit": "1.1.1 Allegro spiritoso",
+  "true": null,
+  "near_miss_source": "1001276280",
+  "near_miss_incipit": "1.2.1 Gloria All[egr]o",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ },
+ {
+  "item": "T201",
+  "kind": "control",
+  "anon_id": "551001583",
+  "genre": "operas",
+  "anon_incipit": "1.2.1 Aria I.",
+  "true": null,
+  "near_miss_source": "850026595",
+  "near_miss_incipit": "1.1.1 Allegro non tanto",
+  "outcome": "agree",
+  "same": [],
+  "unsure": [],
+  "reason": ""
+ }
+]

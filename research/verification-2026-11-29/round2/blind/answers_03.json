@@ -1,0 +1,111 @@
+[
+{"item":"DFGCS","candidates":{
+ "A":{"verdict":"different","reason":"G-major D E F# | G B D B detached arpeggio; anon is A B C# | D F# C# D | E"},
+ "B":{"verdict":"different","reason":"vocal G A B C D E C, unrelated contour"},
+ "C":{"verdict":"same","notes_agreeing":13,"reason":"A B C# | D F# C# D | E ... A B C# D | E: same pitches and order, notated detached with rests instead of dotted/sustained values"},
+ "D":{"verdict":"different","reason":"C major C, C D E F G, G A B C C B A G; only a generic upbeat slide in common"}}},
+{"item":"MZVTW","candidates":{
+ "A":{"verdict":"same","notes_agreeing":19,"reason":"E E E E E E | E D# E D# E | D F# G# A G# F# E D: same line with grace notes added; second note F# for E"},
+ "B":{"verdict":"different","reason":"bass repeated eighths C C C C B B B B A A A A"},
+ "C":{"verdict":"different","reason":"F major C | F E F triplets | E F G F G A; different figure"},
+ "D":{"verdict":"different","reason":"oboe long notes E~ E F | E h; rhythm and contour differ"}}},
+{"item":"LPFNH","candidates":{
+ "A":{"verdict":"same","notes_agreeing":22,"reason":"identical: C C C F C Ab C Db C Db Db | F Eb Db Db Db Bb Db Db Db Db C Db"},
+ "B":{"verdict":"different","reason":"vocal whole notes A A Bb A Bb"},
+ "C":{"verdict":"different","reason":"vocal Bb A Bb | D C D dotted figure after rests"},
+ "D":{"verdict":"different","reason":"sixteenth trill-like oscillations E F E F"}}},
+{"item":"GPSHJ","candidates":{
+ "A":{"verdict":"different","reason":"G | D E D C | B A B G A B dotted; anon A | D D D E D C# D | E E E E"},
+ "B":{"verdict":"same","notes_agreeing":21,"reason":"identical: A | D D D E D C# D | E E E E A | E E E F# E D E | F# D D"},
+ "C":{"verdict":"different","reason":"G C C | D C D E D C | G G F F; different line"},
+ "D":{"verdict":"different","reason":"C D C F G F | E G F E D C eighths; unrelated"}}},
+{"item":"BDXST","candidates":{
+ "A":{"verdict":"different","reason":"soprano after 43 bars rest, F | F Eb D | D C Bb; not the repeated-eighth descending pairs"},
+ "B":{"verdict":"different","reason":"G G5 G5 leaps then Ab~ G Ab G figures; different"},
+ "C":{"verdict":"different","reason":"same generic descending tetrachord sequence (D C# B A | B A G F# | G F# E D ~ anon G F# E D | E D C B | C B A G) but in dotted s.+32nd pairs with a pickup slide and cadence A A3; anon is plain repeated eighths; rhythm disagrees and figure is generic"},
+ "D":{"verdict":"different","reason":"vocal E D | C B A, E D C E D C; unrelated"}}},
+{"item":"BRGJP","candidates":{
+ "A":{"verdict":"different","reason":"F major C | C Bb A C Bb A Bb G; unrelated"},
+ "B":{"verdict":"different","reason":"Eb D F Eb G Eb | Bb A C Bb; unrelated"},
+ "C":{"verdict":"same","notes_agreeing":15,"reason":"identical F# F# F# A G F# | F# F# F# A G F# | B G E, continues A F# D"},
+ "D":{"verdict":"different","reason":"Eb F G F Eb D C | C B; unrelated"}}},
+{"item":"DCRZR","candidates":{
+ "A":{"verdict":"different","reason":"half notes Bb C | D C | Eb D in 4/4; different rhythm and contour"},
+ "B":{"verdict":"same","notes_agreeing":12,"reason":"G F | Ab G | F Eb | C Bb | Ab G | F Eb = anon A G | Bb A | G F | D C | Bb A | G F a tone lower, same q-e rhythm in 3/8; intervals match throughout"},
+ "C":{"verdict":"different","reason":"F E G F | A G Bb A in 4/4; different"},
+ "D":{"verdict":"different","reason":"C D E D F E D | C A G F E D C; unrelated"}}},
+{"item":"RPLDD","candidates":{
+ "A":{"verdict":"different","reason":"pitch skeleton D, scale E..C#, D, D E F#, F# G A is similar but in 4/4 with D held a whole bar, 32nd run and long rests between; rhythm and metre disagree with anon 3/4 D q. + sixteenth run, D e D-E F# e F#-G A e"},
+ "B":{"verdict":"different","reason":"same as A (adds D6): stretched 4/4 version, rhythm disagrees"},
+ "C":{"verdict":"same","notes_agreeing":13,"reason":"D q. E F# G A B C# | D e (r) D E F# e (r) F# G A e: identical 3/4 rhythm an octave lower; diverges only where the anon flute rests"},
+ "D":{"verdict":"different","reason":"same as A: 4/4 stretched rhythm, disagrees"}}},
+{"item":"RDFZQ","candidates":{
+ "A":{"verdict":"different","reason":"F major C q A F C q A F repeated; anon D h. A F# with long tonic"},
+ "B":{"verdict":"same","notes_agreeing":9,"reason":"C h. G E | C h. G E | C h (g) B A B D | C h. = anon D h. A F# | D h. A F# | D h (g) C# B C# E | D a tone lower; only the dotted e.+s vs even eighths differs"},
+ "C":{"verdict":"same","notes_agreeing":13,"reason":"identical D~ A F# | D~ A F# | D (g) C# B C# E | D"},
+ "D":{"verdict":"different","reason":"D h rest F# D | A A A F# D; different"}}},
+{"item":"ZXDJJ","candidates":{
+ "A":{"verdict":"different","reason":"grace D C B | C h, different figure in C"},
+ "B":{"verdict":"different","reason":"D E F# G detached, B D B G; unrelated"},
+ "C":{"verdict":"same","notes_agreeing":21,"reason":"identical F# G F# F#~ | F# F# G F# F#~ | F# B A# E F# G G F# E | D"},
+ "D":{"verdict":"different","reason":"vocal A A | B A B C# | C# D C#; unrelated"}}},
+{"item":"DNGZM","candidates":{
+ "A":{"verdict":"different","reason":"G F Eb D C Bb A sixteenth runs; different"},
+ "B":{"verdict":"same","notes_agreeing":12,"reason":"identical A | A A G F E | D A A | Bb h. | A h A, then repeats"},
+ "C":{"verdict":"different","reason":"A G F# E | D D6 D6 | D C# E D C# B; F# major-mode and octave leaps, then diverges from anon's D A A | Bb"},
+ "D":{"verdict":"different","reason":"C h Bb A G F | D C E | F G A; unrelated"}}},
+{"item":"CNSXC","candidates":{
+ "A":{"verdict":"different","reason":"F# F# F# (A) G F# G | A F#; unrelated"},
+ "B":{"verdict":"different","reason":"C C C held notes | D C D E; unrelated"},
+ "C":{"verdict":"same","notes_agreeing":18,"reason":"A A A A3 A (C#) B A B | C# C# C# A3 C# (E) D C# D | E: same with chords added; A3 e. A s vs A3 e A e"},
+ "D":{"verdict":"different","reason":"F G F G A Bb A Bb oscillations"}}},
+{"item":"GXVZM","candidates":{
+ "A":{"verdict":"different","reason":"C q then sextuplet scale C D E F G; unrelated"},
+ "B":{"verdict":"different","reason":"Eb Bb Eb Bb | Eb Bb | Bb C Bb Ab; unrelated"},
+ "C":{"verdict":"different","reason":"A B C# | D F# | E D quarter-note tune; unrelated"},
+ "D":{"verdict":"same","notes_agreeing":22,"reason":"identical D | D A B C# | D A D A E C# E C# | F# D F# D G E G E"}}},
+{"item":"TDKGP","candidates":{
+ "A":{"verdict":"different","reason":"C | E h C E | G h E C6 | A F D G; shares only the C-E-G arpeggio, rhythm differs and no C6 rest C6 B A G figure"},
+ "B":{"verdict":"different","reason":"F | Bb A G F sixteenth descents; unrelated"},
+ "C":{"verdict":"same","notes_agreeing":18,"reason":"identical C C C | E C E G | C6 C6 B A G G G | C6 C6"},
+ "D":{"verdict":"same","notes_agreeing":16,"reason":"C C C | E C E G | C6 C6 B A G G G | C6; only C q. C e vs C q C q"}}},
+{"item":"FGTLV","candidates":{
+ "A":{"verdict":"different","reason":"C C C C | C rest G A B | C; generic tonic + 5-6-7 upbeat, then C G A G F D B, not anon's Eb Eb D Eb F G Ab"},
+ "B":{"verdict":"different","reason":"pitch pattern D, A B C#, D, A B C# | D D C# D E F# G matches anon's degrees, but in common time with 32nd-note slides in 2-beat units vs anon's 3/4 eighth-note upbeats; rhythm and metre disagree for the main motif; the tonic-plus-scale upbeat is generic"},
+ "C":{"verdict":"different","reason":"vocal C D E | F, A Bb C | G; unrelated"},
+ "D":{"verdict":"different","reason":"A | A B C# D | C# B; unrelated"}}},
+{"item":"DVLDX","candidates":{
+ "A":{"verdict":"different","reason":"D D E F G A dotted with 32nds; unrelated"},
+ "B":{"verdict":"different","reason":"tenor C# D E C# E D; unrelated"},
+ "C":{"verdict":"same","notes_agreeing":16,"reason":"identical F# F# F# (A) G F# G | A F# | F# F# F# (A) G F# G | A F#, continues D6"},
+ "D":{"verdict":"different","reason":"repeated D sixteenths | E D E F# D; unrelated"}}},
+{"item":"FQGZL","candidates":{
+ "A":{"verdict":"same","notes_agreeing":14,"reason":"A G# F# | G# E F# G# | A C# B A | B G# A B = anon C B A | B G A B | C E D C | D B C D transposed, same sixteenth rhythm (first note an eighth)"},
+ "B":{"verdict":"different","reason":"same pitch line C B A | B G A B | C E D C | D B C D but in half/quarter notes (C h B q A q); rhythm disagrees with the sixteenths"},
+ "C":{"verdict":"different","reason":"same interval pattern G F# E | F# D E F# | G B A G | A F# G A, but stile-antico rhythm (w., h, w); rhythm disagrees"},
+ "D":{"verdict":"different","reason":"G C B C D | E D | F E in 3/8; unrelated"}}},
+{"item":"XMNWK","candidates":{
+ "A":{"verdict":"different","reason":"violin C5 C4 - G | C Eb C G shares the head pitches but C4 is an eighth and bar placement differs; continues Ab C Ab Eb where the alto (B) continues Eb D C D; different text"},
+ "B":{"verdict":"same","notes_agreeing":7,"reason":"same text and identical C5 C4 G | C Eb C G after rests"},
+ "C":{"verdict":"different","reason":"same violin figure as A; rhythm differs from anon and continuation diverges from the alto line"},
+ "D":{"verdict":"different","reason":"bass triplet arpeggios G D G Bb"}}},
+{"item":"DMKLT","candidates":{
+ "A":{"verdict":"different","reason":"descending dotted pairs D C# B A; anon has rising repeated sixteenths Bb A Bb C D Eb D C"},
+ "B":{"verdict":"same","notes_agreeing":43,"reason":"identical Bb5 Bb A Bb C Bb | BBBB AAAA BBBB CCCC | DDDD EbEbEbEb DDDD CCCC | Bb D C D Eb D; Bb h vs Bb q + rest"},
+ "C":{"verdict":"different","reason":"vocal C# D E D C#; unrelated"},
+ "D":{"verdict":"different","reason":"D C# D E F# G | A B A G F# E; unrelated"}}},
+{"item":"LJZTS","candidates":{
+ "A":{"verdict":"different","reason":"D~ scale run | D A D6 A F#; unrelated"},
+ "B":{"verdict":"different","reason":"Eb D F Eb G Eb | Bb A; unrelated"},
+ "C":{"verdict":"different","reason":"E C# | D E D C# E; unrelated"},
+ "D":{"verdict":"same","notes_agreeing":13,"reason":"identical Bb F D Eb F | A~ A G F | Eb Eb Eb F"}}},
+{"item":"WCTCV","candidates":{
+ "A":{"verdict":"different","reason":"broken thirds Bb D Bb D | A C A C; unrelated"},
+ "B":{"verdict":"different","reason":"broken thirds G B G B; unrelated"},
+ "C":{"verdict":"different","reason":"Bb Bb Bb Bb Bb | Eb G Eb G; unrelated"},
+ "D":{"verdict":"same","notes_agreeing":11,"reason":"identical F# - A F# - A | F# D E D F# G F# A B A F#"}}},
+{"item":"KHJSR","candidates":{
+ "A":{"verdict":"different","reason":"vocal Ab~ Ab Bb Ab G Ab C Bb | Ab G; unrelated"},
+ "B":{"verdict":"same","notes_agreeing":17,"reason":"Bb | Bb G Bb C D Eb | Bb Bb G Bb ... G | G C Bb G (Bb) Ab F | G: same line after rests; anon's last group's durations look mis-encoded"},
+ "C":{"verdict":"different","reason":"vocal F E G | F D D A Bb | C; unrelated"}}}
+]
