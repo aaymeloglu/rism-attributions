@@ -10,8 +10,8 @@ Three independent Codex reviews found real problems in earlier versions of this 
 
 | | Before (main after PR #10) | After |
 |---|---|---|
-| Unqualified, not noted in RISM | 125 | 115 (3 of them already identified in print) |
-| Qualified, not noted in RISM | 13 | 20 |
+| Composer identified, not noted in RISM | 125 | 115 (3 of them already identified in print) |
+| Composer uncertain, not noted in RISM | 13 | 20 |
 | Already documented | 76 | 77 |
 | Probable | 60 | 62 |
 | Rejected | 143 | 143 |
@@ -52,7 +52,7 @@ Decoys were taken in this order:
   - Four needed changes:
     - Henneberg 250000161 contains Mozart's "Non più di fiori" (No. 17) with German words, and its Septetto opening also appears in a Sperger autograph, so the attribution is now shared.
     - Vanhal 1001356080's Variation I matches a set "composées par W. M. G." (450067070), so it is now disputed.
-    - Cimarosa 270002463: a Savona keyboard copy under Paisiello's name shares only the opening four bars and continues differently. The note says so, and the attribution stays unqualified.
+    - Cimarosa 270002463: a Savona keyboard copy under Paisiello's name shares only the opening four bars and continues differently. The note says so, and the composer stays identified.
     - Canthal 455018503 is now rejected: the shared Larghetto is "Casta diva", Bellini's melody, and the anonymous copy names André as arranger. This was found by the literature check (section 4).
 - Two were not called the same:
   - The Hasse Solimano polonaise (240007711) shares only pitches, not rhythm, with the conjecturally Hasse *Elephanten-Marsch*. It now shows 0 of 1 and is probable.
@@ -85,14 +85,14 @@ Notes that describe matching movements were rewritten to agree with the counts. 
 
 ## 4. Literature
 
-Research agents checked every confirmed match not noted in RISM: the original 125, then 12 of the 13 that were already qualified. The thirteenth, the Hasse polonaise 240007711, is now probable and was not checked. Their sources were:
+Research agents checked every confirmed match not noted in RISM: the original 125, then 12 of the 13 already marked composer uncertain. The thirteenth, the Hasse polonaise 240007711, is now probable and was not checked. Their sources were:
 - the composer's thematic catalogue;
 - LaRue for symphonies, though his catalogue could not be read online (the Internet Archive copy is restricted);
 - Google Books, Internet Archive full text, MGG and library catalogues.
 
 They looked for conflicting attributions of the matched work and for any earlier identification of the anonymous copy. Each finding quotes its source ([`literature-check.json`](verification-2026-11-29/literature-check.json), 138 entries for 137 copies; the Hasse/Röllig symphony has one entry per composer). Every finding that changed the data was checked again against the source or the RISM record.
 
-**Now qualified:**
+**Now marked composer uncertain:**
 - **Disputed:**
   - Asplmayr 850002402: Sonneck and a 2005 study name Starzer.
   - Cimarosa 210021818: RISM's Dresden copies call the aria an insertion by an unknown composer.
@@ -111,7 +111,7 @@ They looked for conflicting attributions of the matched work and for any earlier
 - Freschi 703003396: a 1682 Venetian copy names Freschi for *Olimpia vendicata*, and the Sabadini cross-reference concerns the Parma reworking.
 - Fritz 806252327: the modern score was set from Fritz's printed op. 1 of 1742.
 
-**Kept unqualified, with the literature cited in the note:**
+**Composer still identified, with the literature cited in the note:**
 - Rosetti 1001043744: Murray A44 records the "Zobl" copy and keeps the work as Rosetti's.
 - Vanhal 1001247888: Bryan D3 records a Munich copy under Haydn and keeps Vanhal.
 - Handel 900001801: the overture also matches the *Rodrigo* overture in Handel's autograph, independent of the anonymous *Alchemist* adaptation.
@@ -156,7 +156,7 @@ Every finding was checked against the records, and each that held was fixed as d
 - Copy counts now read "at least N", include reviewed pairs, and count distinct manuscripts (shelfmarks), not RISM records.
 - The site renders repeated bars written out, as the blind packets do.
 - A replaced comparator's position and agreement are recomputed.
-- The literature check now covers the 13 matches that were already qualified.
+- The literature check now covers the 13 matches already marked composer uncertain.
 
 ## Scope
 

@@ -59,8 +59,8 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
    copies, and the review decides whether they count. Controls from copies whose leads were all
    rejected check that the reviewer does not simply pick something. `tools/blind.py csv` builds
    `data/reviewed_incipits.csv`: a pair counts only if every blind reading of it was "same", and the
-   file sets the count in both directions. Tests require a blind confirmation for every unqualified
-   new match and trace every blind row to the archived answers.
+   file sets the count in both directions. Tests require a blind confirmation for every new match
+   with the composer identified and trace every blind row to the archived answers.
 5. **Literature check.** Each attribution is checked against the composer's thematic catalogue
    and other literature reachable through Google Books, Internet Archive full text and library
    catalogues. A conflicting attribution that the literature leaves open makes the attribution
