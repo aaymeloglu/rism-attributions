@@ -10,6 +10,8 @@ import xml.etree.ElementTree as ET
 
 import verovio
 
+from pae import expand_repeats
+
 MEI = "{http://www.music-encoding.org/ns/mei}"
 XMLID = "{http://www.w3.org/XML/1998/namespace}id"
 DUR = {"breve": "breve", "1": "w", "2": "h", "4": "q", "8": "e", "16": "s", "32": "32nd", "64": "64th"}
@@ -36,32 +38,6 @@ def name(midi, flats=False):
 def _dur(el, inherit=None):
     d = el.get("dur") or inherit or "?"
     return DUR.get(d, d) + "." * int(el.get("dots") or 0)
-
-
-OCTAVE = re.compile(r"('+|,+)")
-DURATION = re.compile(r"(?<![xbn])([0-9]\.*)(?=[{(]*[',A-G\-qg^]|[{(]*[0-9]?[A-G])")
-
-
-def expand_repeats(data):
-    """Write out `i` (repeat the previous bar). Verovio replays the bar with the octave and
-    duration in force at the end of the previous bar, not at its start; prefix both."""
-    bars = data.split("/")
-    out = []
-    for k, bar in enumerate(bars):
-        if bar.strip() == "i" and out:
-            prev = out[-1]
-            before = "/".join(out[:-1])
-            octs = OCTAVE.findall(before)
-            durs = DURATION.findall(before)
-            prefix = ""
-            if not re.match(r"\s*[{(]*('+|,+)", prev) and octs:
-                prefix += octs[-1]
-            if not re.match(r"\s*[{(]*[0-9]", prev) and durs:
-                prefix = durs[-1] + prefix
-            out.append(prefix + prev)
-        else:
-            out.append(bar)
-    return "/".join(out)
 
 
 def readable(clef, keysig, timesig, data):

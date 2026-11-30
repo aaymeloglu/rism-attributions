@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import context  # noqa: E402
 import rism  # noqa: E402
 from leads import matches  # noqa: E402
-from pae import anchored, pitches  # noqa: E402
+from pae import anchored, pitches, sim  # noqa: E402
 
 VERDICTS = ["confirmed", "probable", "unresolved", "rejected"]
 SHOWN = {"confirmed", "probable", "unresolved"}
@@ -66,8 +66,11 @@ def lead_detail(anon_src, lead):
                 cincs = rism.incipits(rism.source(rv["source"]))
                 k = next(n for n, x in enumerate(cincs) if x["inc"] == rv["source_incipit"])
                 ci = cincs[k]
-                n, i, j = anchored(pitches(a["data"], a["keysig"]), pitches(ci["data"], ci["keysig"]))
-                pair["overlap"], pair["from_start"] = n, n if not (i or j) else 0
+                # As leads.compare: grace notes dropped and kept, the better reading wins.
+                best = max((anchored(pitches(a["data"], a["keysig"], g), pitches(ci["data"], ci["keysig"], g)), g) for g in (False, True))
+                (n, i, j), g = best
+                pair["overlap"] = n
+                pair["from_start"] = sim(pitches(a["data"], a["keysig"], g), pitches(ci["data"], ci["keysig"], g))
                 pair["match"] = {"source": rv["source"], "incipit": rv["source_incipit"], "voice": ci["voice"], "text": ci["text"],
                                  "offset": [i, j], "first": k == 0, **pae(ci)}
                 pair.pop("witnesses", None)
@@ -79,7 +82,10 @@ def lead_detail(anon_src, lead):
                     | {w["source"] for p in pairs if p["counts"] for w in p.get("witnesses", []) if w.get("eligible")}
                     | {r["source"] for (a_, c_, _), r in REVIEWED.items()
                        if a_ == lead["anon"] and c_ == lead["composer"] and r["outcome"] == "same" and r["source"]})
-    return {"incipits": pairs, "incipits_matched": matched, "agreeing_copies": copies,
+    # Several RISM records can describe one manuscript (items of a collection, or a duplicate
+    # record): count distinct shelfmarks.
+    manuscripts = sorted({rism.label(rism.source(c)).split(";")[-1].strip() for c in copies})
+    return {"incipits": pairs, "incipits_matched": matched, "agreeing_copies": copies, "agreeing_manuscripts": manuscripts,
             "sources": [{"id": cid, "label": rism.label(rism.source(cid))} for cid in lead["sources"][:12]]}
 
 

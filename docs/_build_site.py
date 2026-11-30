@@ -12,7 +12,11 @@ rendered in the browser by Verovio from the Plaine & Easie code stored in the da
 """
 import html
 import json
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
+from pae import expand_repeats  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -133,7 +137,9 @@ def badges(lead):
 
 
 def pae_string(p):
-    return f"@clef:{p['clef']}\n@keysig:{p['keysig']}\n@timesig:{p['timesig']}\n@data:{p['data']}"
+    # Repeated bars written out first: Verovio replays an `i` bar with the octave in force at the
+    # end of the previous bar (see tools/notation.py).
+    return f"@clef:{p['clef']}\n@keysig:{p['keysig']}\n@timesig:{p['timesig']}\n@data:{expand_repeats(p['data'])}"
 
 
 def score(p):
@@ -142,7 +148,7 @@ def score(p):
 
 def evidence(lead, compact=False):
     inc, hit = lead.get("incipits", []), lead.get("incipits_matched", [])
-    copies = len(lead.get("agreeing_copies", []))
+    copies = len(lead.get("agreeing_manuscripts", lead.get("agreeing_copies", [])))
     if compact:
         if "incipits" not in lead:
             return "Not scored"

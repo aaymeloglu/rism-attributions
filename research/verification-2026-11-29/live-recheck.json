@@ -87,6 +87,7 @@
   "verdict": "confirmed",
   "attribution": "disputed",
   "comparators": [
+   "1001383008",
    "450009049",
    "450012685"
   ],
@@ -97,6 +98,12 @@
    "incipits"
   ],
   "comparator_changed_fields": {
+   "1001383008": [
+    "exemplars",
+    "incipits",
+    "label",
+    "recordHistory"
+   ],
    "450009049": [
     "incipits"
    ],
@@ -398,7 +405,8 @@
   "attribution": "secure",
   "comparators": [
    "500052593",
-   "850007012"
+   "850007012",
+   "850026319"
   ],
   "error": null,
   "flags": [],
@@ -411,6 +419,9 @@
     "incipits"
    ],
    "850007012": [
+    "incipits"
+   ],
+   "850026319": [
     "incipits"
    ]
   }
@@ -423,7 +434,8 @@
   "attribution": "secure",
   "comparators": [
    "500052593",
-   "850007012"
+   "850007012",
+   "850026318"
   ],
   "error": null,
   "flags": [],
@@ -436,6 +448,9 @@
     "incipits"
    ],
    "850007012": [
+    "incipits"
+   ],
+   "850026318": [
     "incipits"
    ]
   }
@@ -462,27 +477,6 @@
    ],
    "990008137": [
     "exemplars",
-    "incipits"
-   ]
-  }
- },
- {
-  "id": "455018503",
-  "genre": "operas",
-  "composer": "Canthal, August Martin (1804-1881)",
-  "verdict": "confirmed",
-  "attribution": "disputed",
-  "comparators": [
-   "455002540"
-  ],
-  "error": null,
-  "flags": [],
-  "live_creator": "Anonymus",
-  "anon_changed_fields": [
-   "incipits"
-  ],
-  "comparator_changed_fields": {
-   "455002540": [
     "incipits"
    ]
   }
@@ -584,6 +578,7 @@
    "550019154",
    "850008343",
    "850008400",
+   "850694288",
    "850801904",
    "858000054",
    "858000096"
@@ -611,6 +606,9 @@
     "incipits"
    ],
    "850008400": [
+    "incipits"
+   ],
+   "850694288": [
     "incipits"
    ],
    "850801904": [
@@ -1030,9 +1028,10 @@
   "genre": "operas",
   "composer": "Freschi, Domenico (1634-1710)",
   "verdict": "confirmed",
-  "attribution": "disputed",
+  "attribution": "secure",
   "comparators": [
-   "850014180"
+   "850014180",
+   "850024859"
   ],
   "error": null,
   "flags": [],
@@ -1043,7 +1042,8 @@
   "comparator_changed_fields": {
    "850014180": [
     "incipits"
-   ]
+   ],
+   "850024859": []
   }
  },
  {
@@ -1051,9 +1051,10 @@
   "genre": "symphonies",
   "composer": "Fritz, Gaspard (1716-1783)",
   "verdict": "confirmed",
-  "attribution": "modern-copy",
+  "attribution": "secure",
   "comparators": [
-   "404000219"
+   "404000219",
+   "990019160"
   ],
   "error": null,
   "flags": [],
@@ -1064,6 +1065,9 @@
   "comparator_changed_fields": {
    "404000219": [
     "incipits"
+   ],
+   "990019160": [
+    "(no cached copy)"
    ]
   }
  },
@@ -1103,7 +1107,10 @@
    "410004182",
    "452505237",
    "466000315",
-   "530011562"
+   "530011562",
+   "806435726",
+   "850011306",
+   "850012002"
   ],
   "error": null,
   "flags": [],
@@ -1138,6 +1145,15 @@
    ],
    "530011562": [
     "incipits"
+   ],
+   "806435726": [
+    "incipits"
+   ],
+   "850011306": [
+    "incipits"
+   ],
+   "850012002": [
+    "incipits"
    ]
   }
  },
@@ -1171,8 +1187,9 @@
   "genre": "operas",
   "composer": "Gelinek, Josef, SJ (1758-1825)",
   "verdict": "confirmed",
-  "attribution": "uncertain",
+  "attribution": "disputed",
   "comparators": [
+   "1001360458",
    "220039395",
    "900008474"
   ],
@@ -1183,6 +1200,9 @@
    "incipits"
   ],
   "comparator_changed_fields": {
+   "1001360458": [
+    "incipits"
+   ],
    "220039395": [
     "incipits"
    ],
@@ -1557,6 +1577,7 @@
   "attribution": "disputed",
   "comparators": [
    "1001287072",
+   "469143100",
    "469321200"
   ],
   "error": null,
@@ -1567,6 +1588,9 @@
   ],
   "comparator_changed_fields": {
    "1001287072": [
+    "incipits"
+   ],
+   "469143100": [
     "incipits"
    ],
    "469321200": [
@@ -1681,6 +1705,7 @@
   "verdict": "confirmed",
   "attribution": "shared",
   "comparators": [
+   "240004597",
    "301006668"
   ],
   "error": null,
@@ -1690,6 +1715,9 @@
    "incipits"
   ],
   "comparator_changed_fields": {
+   "240004597": [
+    "incipits"
+   ],
    "301006668": [
     "incipits"
    ]
@@ -1723,6 +1751,8 @@
   "verdict": "confirmed",
   "attribution": "secure",
   "comparators": [
+   "452014150",
+   "800238136",
    "806533277"
   ],
   "error": null,
@@ -1732,6 +1762,12 @@
    "incipits"
   ],
   "comparator_changed_fields": {
+   "452014150": [
+    "incipits"
+   ],
+   "800238136": [
+    "incipits"
+   ],
    "806533277": [
     "incipits"
    ]
@@ -2060,9 +2096,11 @@
    "280000181",
    "300000839",
    "301002827",
+   "301002828",
    "310000108",
    "400066061",
-   "400090381"
+   "400090381",
+   "410002872"
   ],
   "error": null,
   "flags": [],
@@ -2093,6 +2131,9 @@
    "301002827": [
     "incipits"
    ],
+   "301002828": [
+    "incipits"
+   ],
    "310000108": [
     "incipits"
    ],
@@ -2100,6 +2141,9 @@
     "incipits"
    ],
    "400090381": [
+    "incipits"
+   ],
+   "410002872": [
     "incipits"
    ]
   }
@@ -2317,7 +2361,7 @@
   "genre": "concertos",
   "composer": "Pfeiffer, Johann Michael (1750c*)",
   "verdict": "confirmed",
-  "attribution": "uncertain",
+  "attribution": "name-only",
   "comparators": [
    "850777130"
   ],
@@ -2388,8 +2432,11 @@
   "comparators": [
    "1001113755",
    "455016140",
+   "550248219",
+   "550248220",
    "551007385",
-   "570002761"
+   "570002761",
+   "600177827"
   ],
   "error": null,
   "flags": [],
@@ -2404,10 +2451,25 @@
    "455016140": [
     "incipits"
    ],
+   "550248219": [
+    "exemplars",
+    "incipits",
+    "label",
+    "recordHistory"
+   ],
+   "550248220": [
+    "exemplars",
+    "incipits",
+    "label",
+    "recordHistory"
+   ],
    "551007385": [
     "incipits"
    ],
    "570002761": [
+    "incipits"
+   ],
+   "600177827": [
     "incipits"
    ]
   }
@@ -2755,6 +2817,7 @@
    "452008782",
    "701002129",
    "800159227",
+   "850604748",
    "858000503"
   ],
   "error": null,
@@ -2788,6 +2851,9 @@
    "800159227": [
     "incipits"
    ],
+   "850604748": [
+    "incipits"
+   ],
    "858000503": [
     "incipits"
    ]
@@ -2801,11 +2867,15 @@
   "attribution": "secure",
   "comparators": [
    "1001017015",
+   "1001031613",
    "1001165517",
    "1001264182",
    "211008356",
    "211010012",
    "220033542",
+   "225003076",
+   "240003889",
+   "270001340",
    "450055313",
    "455024112"
   ],
@@ -2818,6 +2888,9 @@
   "comparator_changed_fields": {
    "1001017015": [
     "contents",
+    "incipits"
+   ],
+   "1001031613": [
     "incipits"
    ],
    "1001165517": [
@@ -2837,6 +2910,15 @@
    ],
    "220033542": [
     "contents",
+    "incipits"
+   ],
+   "225003076": [
+    "incipits"
+   ],
+   "240003889": [
+    "incipits"
+   ],
+   "270001340": [
     "incipits"
    ],
    "450055313": [
@@ -3285,6 +3367,8 @@
   "verdict": "confirmed",
   "attribution": "secure",
   "comparators": [
+   "451018280",
+   "850735973",
    "990062058"
   ],
   "error": null,
@@ -3294,6 +3378,12 @@
    "incipits"
   ],
   "comparator_changed_fields": {
+   "451018280": [
+    "incipits"
+   ],
+   "850735973": [
+    "incipits"
+   ],
    "990062058": [
     "exemplars",
     "incipits"
@@ -3483,6 +3573,7 @@
   "comparators": [
    "1001106012",
    "1001358183",
+   "450067070",
    "990065803"
   ],
   "error": null,
@@ -3497,6 +3588,9 @@
     "incipits"
    ],
    "1001358183": [
+    "incipits"
+   ],
+   "450067070": [
     "incipits"
    ],
    "990065803": [
@@ -3681,6 +3775,7 @@
   "verdict": "confirmed",
   "attribution": "secure",
   "comparators": [
+   "270003031",
    "280002206"
   ],
   "error": null,
@@ -3690,6 +3785,9 @@
    "incipits"
   ],
   "comparator_changed_fields": {
+   "270003031": [
+    "incipits"
+   ],
    "280002206": [
     "contents",
     "externalResources",
@@ -3890,7 +3988,10 @@
    "452009229",
    "452009335",
    "452504394",
-   "600502792"
+   "600502792",
+   "800256988",
+   "806410012",
+   "840020536"
   ],
   "error": null,
   "flags": [],
@@ -3924,6 +4025,15 @@
     "incipits"
    ],
    "600502792": [
+    "incipits"
+   ],
+   "800256988": [
+    "incipits"
+   ],
+   "806410012": [
+    "incipits"
+   ],
+   "840020536": [
     "incipits"
    ]
   }
@@ -4034,6 +4144,7 @@
    "451506003",
    "530011364",
    "600171915",
+   "600500993",
    "600502590"
   ],
   "error": null,
@@ -4065,6 +4176,9 @@
     "incipits"
    ],
    "600171915": [
+    "incipits"
+   ],
+   "600500993": [
     "incipits"
    ],
    "600502590": [
@@ -4289,7 +4403,9 @@
    "530000333",
    "550508338",
    "600172810",
-   "850611515"
+   "850611515",
+   "850623465",
+   "850776844"
   ],
   "error": null,
   "flags": [],
@@ -4324,6 +4440,12 @@
    ],
    "850611515": [
     "incipits"
+   ],
+   "850623465": [
+    "incipits"
+   ],
+   "850776844": [
+    "incipits"
    ]
   }
  },
@@ -4355,6 +4477,7 @@
   "verdict": "probable",
   "attribution": "uncertain",
   "comparators": [
+   "250006372",
    "452511831",
    "455036554"
   ],
@@ -4365,6 +4488,9 @@
    "incipits"
   ],
   "comparator_changed_fields": {
+   "250006372": [
+    "incipits"
+   ],
    "452511831": [
     "incipits"
    ],
@@ -4428,7 +4554,12 @@
    "142735",
    "201009378",
    "201009379",
-   "800262206"
+   "240002007",
+   "800262206",
+   "806130644",
+   "806149508",
+   "806157079",
+   "806932118"
   ],
   "error": null,
   "flags": [],
@@ -4456,7 +4587,22 @@
     "exemplars",
     "incipits"
    ],
+   "240002007": [
+    "incipits"
+   ],
    "800262206": [
+    "incipits"
+   ],
+   "806130644": [
+    "incipits"
+   ],
+   "806149508": [
+    "incipits"
+   ],
+   "806157079": [
+    "incipits"
+   ],
+   "806932118": [
     "incipits"
    ]
   }
@@ -4778,7 +4924,10 @@
    "1001362679",
    "450017882",
    "450034846",
-   "456010364"
+   "456010364",
+   "500027463",
+   "540001033",
+   "550508147"
   ],
   "error": null,
   "flags": [],
@@ -4812,6 +4961,15 @@
     "incipits"
    ],
    "456010364": [
+    "incipits"
+   ],
+   "500027463": [
+    "incipits"
+   ],
+   "540001033": [
+    "incipits"
+   ],
+   "550508147": [
     "incipits"
    ]
   }
@@ -4941,6 +5099,7 @@
   "verdict": "probable",
   "attribution": "secure",
   "comparators": [
+   "400187877",
    "806549972"
   ],
   "error": null,
@@ -4950,6 +5109,9 @@
    "incipits"
   ],
   "comparator_changed_fields": {
+   "400187877": [
+    "incipits"
+   ],
    "806549972": [
     "incipits"
    ]
