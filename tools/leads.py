@@ -13,8 +13,9 @@ reviewed): a source whose opening several named composers share, or that only on
 among several hits, gets a lead when the full incipits single out one composer. The winner is the
 composer whose copies count the most differently numbered incipits (then the longest agreement).
 Every rival must diverge from the anonymous copy on at least one of the winner's counted incipits:
-its best agreement stops before the end of both incipits and at least six pitches short of the
-winner's (rivals that share a stock sequence diverge at nearly the same point). A rival that agrees
+every alignment of five or more agreeing pitches with any of its incipits stops before the end of
+both incipits and at least six pitches short of the winner's (rivals that share a stock sequence
+diverge at nearly the same point). A rival that agrees
 to the end of the shorter incipit, or that has nothing comparable to the winner's incipits (its copy
 may simply not encode that part), makes a tie, as does a runner-up level with the winner on counted
 incipits and longest agreement. A tie gets no lead. Tier A:
@@ -40,7 +41,7 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(__file__))
 import context  # noqa: E402
 import rism  # noqa: E402
-from pae import anchored, dedup, figuration, pitches, sim  # noqa: E402
+from pae import anchored, dedup, figuration, intervals, pitches, sim  # noqa: E402
 
 CATNO = re.compile(r"\b(Hob|RV|MH|KV|WoO|BWV|LaRue|ZakP|MurR|SmWV|LeeB|GraunWV|CSWV)\b")
 
@@ -91,21 +92,41 @@ def _number(label):
     return m.group(0).rsplit(".", 1)[0] if m else label
 
 
+def _alignments(p, q):
+    """Every anchored alignment of two pitch sequences (one starting at its own first pitch, the other
+    anywhere): [(pitches agreeing, reaches the end of either sequence)]. Unlike anchored(), keeps
+    equally long alternatives and short ones, so a rival's agreement to an end is never hidden."""
+    a, b = dedup(p), dedup(q)
+    ia, ib = intervals(a), intervals(b)
+    out = []
+    for i, j in [(0, j) for j in range(len(ib) + 1)] + [(i, 0) for i in range(1, len(ia) + 1)]:
+        n = 0
+        while i + n < len(ia) and j + n < len(ib) and ia[i + n] == ib[j + n]:
+            n += 1
+        if n:
+            out.append((n + 1, i + n + 1 >= len(a) or j + n + 1 >= len(b)))
+    return out
+
+
 def _composer_evidence(ainc, srcs):
-    """Per anonymous incipit, the composer's best agreement: counted or not, and whether it runs to
-    the end of either incipit."""
+    """Per anonymous incipit, the composer's evidence: whether an incipit counts (compare/matches),
+    the counted overlap, the longest agreement of five or more pitches in any alignment of any of the
+    composer's incipits, and whether any such alignment runs to the end of either incipit."""
     cands = [(cid, rism.incipits(rism.source(cid))) for cid in sorted(srcs)]
     out = []
     for inc in ainc:
         m = compare(inc, cands)
-        n, (i, j) = m["overlap"], m.get("offset", [0, 0])
-        others = [w["overlap"] for w in m.get("witnesses", []) + m.get("failed_witnesses", [])]
-        # Offsets are zero-based and n counts pitches, so the agreement ends at offset + n. Any other
-        # witness as long as the best is assumed to reach an end: its endpoints are not recorded.
-        to_end = bool(m["source"]) and (i + n >= m["notes"] or j + n >= m.get("comparator_notes", 0)
-                                        or any(o >= n for o in others))
-        out.append({"inc": inc["inc"], "counts": bool(m["source"]) and matches(m), "overlap": n,
-                    "longest": max([n] + others), "to_end": to_end})
+        longest, to_end = 0, False
+        for p in (pitches(inc["data"], inc["keysig"]), pitches(inc["data"], inc["keysig"], graces=True)):
+            for _, cincs in cands:
+                for ci in cincs:
+                    for q in (pitches(ci["data"], ci["keysig"]), pitches(ci["data"], ci["keysig"], graces=True)):
+                        for n, end in _alignments(p, q):
+                            if n >= 5:
+                                longest = max(longest, n)
+                                to_end = to_end or end
+        out.append({"inc": inc["inc"], "counts": bool(m["source"]) and matches(m), "overlap": m["overlap"],
+                    "longest": longest, "to_end": to_end})
     return out
 
 

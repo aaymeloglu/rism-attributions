@@ -26,10 +26,10 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
    of every composer's copies are compared, and a lead is made only when one composer stands apart:
    its copies count the most differently numbered incipits (then the longest agreement), it beats the
    runner-up on one of those two rather than on the number of copies, and every rival diverges from
-   the anonymous copy on one of the winner's counted incipits, stopping at least six pitches short of
-   the winner and before the end of either incipit. A rival whose agreement runs to the end of the
-   shorter incipit, or that has nothing comparable (its copy may not encode that part), makes a tie,
-   and the source gets no lead. The winner and every
+   the anonymous copy on one of the winner's counted incipits: every alignment of five or more agreeing
+   pitches with any of its incipits stops at least six pitches short of the winner and before the end
+   of either incipit. A rival with an alignment that runs to the end of either incipit, or that has
+   nothing comparable (its copy may not encode that part), makes a tie, and the source gets no lead. The winner and every
    rival with a counted incipit become leads, so the rivals get verdicts too.
    `tools/leads.py <slug> --triage <out.json>` reports the tiers for any genre without changing its
    leads.
