@@ -20,10 +20,10 @@ Hand review, rhythm included:
 
 | | Leads |
 |---|---|
-| Same music, composer identified, not noted in RISM | 8: Lang 500028014, Lully 704001070, Leo 1001363614, Grétry 150203646, Sarti 240007038, Baumbach 455027633, Baudron 702020077, Rameau 840002797 |
-| Same music, composer uncertain, not noted in RISM | 6: Hasse 250006372, 220015565, 220015642 (one march, see below), Porta 456011368, Champein 600258865, La Borde 600258876 |
+| Same music, composer identified, not noted in RISM | 7: Lang 500028014, Lully 704001070, Grétry 150203646, Sarti 240007038, Baumbach 455027633, Porta 456011368, Rameau 840002797 |
+| Same music, composer uncertain, not noted in RISM | 6: Hasse 220015565 and 220015642 (one march, see below), Leo 1001363614, Champein 600258865, Propiac 600258876 (RISM heading La Borde), Baudron 702020077 (or Beaumarchais) |
 | Same music, already documented | 14 |
-| Probable | 2: Malzat 456007461, Favart 704003679 |
+| Probable | 3: Hasse 250006372 (a concerto opening on the march tune), Malzat 456007461, Favart 704003679 |
 | Unresolved | 1: Rutini 600258863 |
 | Rejected | 17 |
 
@@ -31,12 +31,14 @@ Points of interest:
 - **The Elephanten-Marsch.** Four anonymous copies carry one tune:
   - two keyboard marches at Herrnhut (220015565, 220015642);
   - a march at Leipzig (225003979), whose record already names Hasse as doubtful;
-  - the opening Allegro maestoso of a D-major concerto at Weimar (250006372).
+  - the opening Allegro maestoso of a D-major concerto at Weimar (250006372), which borrows the tune and so
+    says nothing about the concerto's composer (probable).
   
   The tune is the "Elephanten-Marsch" of D-B Mus.ms. 30327 (64), which RISM ascribes to Hasse
   conjecturally. Another copy, D-ALTbethmannhollweg (452511831), is captioned "Elephanten March. Dell Sigr
-  Hasse". The Leipzig record notes the march is not in Hasse's *Solimano* (Dresden 1753). The attribution
-  stays uncertain.
+  Hasse". The Leipzig record notes the march is not in Hasse's *Solimano* (Dresden 1753), and the RISM
+  incipits of *Solimano*'s score copies bear that out: their Marcia is a different tune. No printed source
+  names the march's composer, so the attribution stays uncertain.
 - **Already documented** covers several kinds of prior record:
   - Titles that already name the work: Grétry's *Théodore et Paulin*, Ziani's *Candaule*, Varischino's
     *L'Odoacre* ×2, Vinci's *Eraclea*.
@@ -59,7 +61,7 @@ Points of interest:
 
 ## Blind re-read
 
-The 14 new same-music matches were re-read blind: 16 test items, 2 movement items and 4 controls, read by
+The 14 matches first judged same music and not noted in RISM were re-read blind: 16 test items, 2 movement items and 4 controls, read by
 three fresh reviewers given only `prompts/blind-reader.md` and their batch (archived in
 [`full-comparison-2026-12-01/blind/`](full-comparison-2026-12-01/blind/)).
 - **Tests:** 15 of the 16 picked the matched copy.
@@ -76,7 +78,33 @@ three fresh reviewers given only `prompts/blind-reader.md` and their batch (arch
 
 ## Literature
 
-LITERATURE
+Two research agents checked the 14 matches against catalogues, Google Books, Internet Archive full text and
+library catalogues ([`full-comparison-2026-12-01/literature-check.json`](full-comparison-2026-12-01/literature-check.json)).
+Every finding below was checked against the RISM records or the cited source before use.
+- **Propiac, not La Borde.** The matched arrangement's text incipit, "Thétis par Jupiter dès longtemps
+  cajolée", is Iris's air in the 1788 *Les Trois déesses rivales* by Piis with music by Propiac (Grimm,
+  *Correspondance littéraire*; Propiac's printed score). RISM's heading, conjecturally La Borde, confuses it
+  with La Borde's unperformed piece of the same title. The identity is now Propiac and the attribution
+  uncertain, since the melody has not been compared with Propiac's score.
+- **Baudron or Beaumarchais.** "Cœurs sensibles, cœurs fidèles" is the closing vaudeville of *Le Mariage de
+  Figaro*. Several sources (Almanach musical 1858, Bonnassies 1874, Constant Pierre 1904, "dit-on") say
+  Beaumarchais wrote this tune himself and Baudron the rest of the music, so the attribution is disputed.
+- **Leo.** *S. Elena al Calvario* is securely Leo's, but the matched textless Aria stands before "Parte
+  Prima" in the Bologna violin part. The complete Dresden score (RISM 212006053, 32 incipits) has no 2/4
+  number, so the aria may not belong to the oratorio. The attribution is uncertain.
+- **Hasse.** See above: not *Solimano*'s march, and only a manuscript heading names Hasse.
+- **Porta.** "Pensa a serbarmi o cara", with a text from Metastasio's *Ezio*, was Clitennestra's aria in the
+  Munich *Ifigenia in Aulide* of 1738. The Dresden record notes that libretto and score agree completely,
+  and a second Porta source gives it to Clitennestra too.
+- **Lully.** One comparator flagged a Collasse cross-reference, but that record (1001156164) is *Achille et
+  Polyxène*, whose overture Collasse wrote, not the *Temple de la Paix* overture. The anonymous Brussels copy
+  is already identified in print: Gustafson (1979) inventories Brussels-926 f. 63v as Lully's *Temple de la
+  Paix* overture. It is in `data/literature.csv`.
+- **Confirmed without conflict:** Champein (*Les Dettes*, 1787, Dubois's couplet), Baumbach (title page "von
+  F. A. Baumbach"), Grétry (*La Rosière de Salency*), Lang (DavL 30), Rameau (*Le Temple de la Gloire*,
+  RCT 59) and Sarti (*Ciro riconosciuto*).
+- **Not reached:** the Krause (Leo) and Davis (Lang) catalogues, Hochstein's Hasse catalogue, and Maillard
+  1999 for the Agen copies.
 
 ## Follow-ups
 
