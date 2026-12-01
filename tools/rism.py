@@ -3,6 +3,7 @@ import hashlib
 import json
 import os
 import re
+import tempfile
 import threading
 import time
 import urllib.parse
@@ -11,7 +12,7 @@ import urllib.request
 BASE = "https://rism.online"
 ANONYMUS = "https://rism.online/people/30004985"
 HEADERS = {"Accept": "application/ld+json", "User-Agent": "rism-attributions (github.com/aaymeloglu/rism-attributions)"}
-# Tools fan cache reads out over threads; network requests to rism.online stay one at a time.
+# Tools fan cache reads out over threads; within one run, requests to rism.online stay one at a time.
 _NETWORK = threading.Lock()
 CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".cache", "rism")
 
@@ -28,10 +29,12 @@ def get(url):
             with open(path) as f:
                 return json.load(f)
         data = _fetch(url)
-        tmp = path + ".tmp"
-        with open(tmp, "w") as f:
+        # A unique temporary name per writer, then an atomic rename: readers never see a half-written
+        # file, even when two separate runs fetch the same URL (the lock covers one process only).
+        fd, tmp = tempfile.mkstemp(dir=CACHE, suffix=".tmp")
+        with os.fdopen(fd, "w") as f:
             json.dump(data, f)
-        os.replace(tmp, path)  # readers outside the lock never see a half-written file
+        os.replace(tmp, path)
     return data
 
 

@@ -14,9 +14,10 @@ among several hits, gets a lead when the full incipits single out one composer. 
 composer whose copies count the most differently numbered incipits (then the longest agreement).
 Every rival must diverge from the anonymous copy on at least one of the winner's counted incipits:
 its best agreement stops before the end of both incipits and at least six pitches short of the
-winner's (rivals that share a stock sequence diverge at nearly the same point), or its copies
-encode that many incipits and none agrees. A rival that agrees to the end of the shorter incipit,
-or whose copies do not encode the incipit at all, is a tie, and the source gets no lead. Tier A:
+winner's (rivals that share a stock sequence diverge at nearly the same point). A rival that agrees
+to the end of the shorter incipit, or that has nothing comparable to the winner's incipits (its copy
+may simply not encode that part), makes a tie, as does a runner-up level with the winner on counted
+incipits and longest agreement. A tie gets no lead. Tier A:
 the winner counts two or more differently numbered incipits; tier B: one. The winner and every
 rival with a counted incipit become leads, so each gets a verdict. `--triage <out.json>` writes
 the tiers for any genre without changing its leads.
@@ -93,17 +94,19 @@ def _number(label):
 def _composer_evidence(ainc, srcs):
     """Per anonymous incipit, the composer's best agreement: counted or not, and whether it runs to
     the end of either incipit."""
-    cands = [(cid, rism.incipits(rism.source(cid))) for cid in sorted(srcs)[:12]]
-    width = max([len(c) for _, c in cands] + [0])
+    cands = [(cid, rism.incipits(rism.source(cid))) for cid in sorted(srcs)]
     out = []
     for inc in ainc:
         m = compare(inc, cands)
         n, (i, j) = m["overlap"], m.get("offset", [0, 0])
-        longest = max([n] + [w["overlap"] for w in m.get("failed_witnesses", [])])
-        to_end = bool(m["source"]) and (i + n >= m["notes"] - 1 or j + n >= m.get("comparator_notes", 0) - 1)
+        others = [w["overlap"] for w in m.get("witnesses", []) + m.get("failed_witnesses", [])]
+        # Offsets are zero-based and n counts pitches, so the agreement ends at offset + n. Any other
+        # witness as long as the best is assumed to reach an end: its endpoints are not recorded.
+        to_end = bool(m["source"]) and (i + n >= m["notes"] or j + n >= m.get("comparator_notes", 0)
+                                        or any(o >= n for o in others))
         out.append({"inc": inc["inc"], "counts": bool(m["source"]) and matches(m), "overlap": n,
-                    "longest": longest, "to_end": to_end or longest > n})
-    return out, width
+                    "longest": max([n] + others), "to_end": to_end})
+    return out
 
 
 def rival_triage(r, existing):
@@ -121,15 +124,18 @@ def rival_triage(r, existing):
     ainc = rism.incipits(rism.source(r["id"]))
     ev = {}
     for comp, v in by.items():
-        per, width = _composer_evidence(ainc, v["srcs"])
+        per = _composer_evidence(ainc, v["srcs"])
         counted = [p for p in per if p["counts"]]
-        ev[comp] = {"per": per, "width": width, "numbers": {_number(p["inc"]) for p in counted},
+        ev[comp] = {"per": per, "numbers": {_number(p["inc"]) for p in counted},
                     "best": max([p["overlap"] for p in counted] + [0]), "copies": len(v["srcs"])}
     order = sorted(ev, key=lambda c: (-len(ev[c]["numbers"]), -ev[c]["best"], -ev[c]["copies"], c))
     winner = order[0]
     w = ev[winner]
     if not w["numbers"]:
         return {"tier": "none", "winner": winner, "rivals": []}
+    # The runner-up must be beaten on the music, not on how many copies RISM holds.
+    level = lambda c: (len(ev[c]["numbers"]), ev[c]["best"])
+    runner_level = level(order[1]) if len(order) > 1 else (0, 0)
     won = [(k, p) for k, p in enumerate(w["per"]) if p["counts"]]
     rivals, tie = [], False
     for comp in order[1:]:
@@ -137,12 +143,15 @@ def rival_triage(r, existing):
         status = "lacks"
         for k, p in won:
             q = x["per"][k]
-            if q["longest"] >= 5 and (q["to_end"] or q["longest"] > p["overlap"] - RIVAL_MARGIN):
+            if q["longest"] < 5:
+                continue  # nothing comparable: the copy may not encode this part; not evidence either way
+            if q["to_end"] or q["longest"] > p["overlap"] - RIVAL_MARGIN:
                 status = "agrees" if status != "diverges" else status
-            elif q["longest"] >= 5 or x["width"] > k:
+            else:
                 status = "diverges"
         rivals.append({"composer": comp, "status": status, "counts": bool(x["numbers"])})
         tie = tie or status != "diverges"
+    tie = tie or level(winner) == runner_level
     tier = "tie" if tie else ("A" if len(w["numbers"]) >= 2 else "B")
     return {"tier": tier, "winner": winner, "rivals": rivals, "movs": {c: sorted(by[c]["movs"]) for c in by},
             "srcs": {c: sorted(by[c]["srcs"]) for c in by}}

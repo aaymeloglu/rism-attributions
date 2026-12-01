@@ -6087,87 +6087,6 @@
   "identified": "2026-10-03"
  },
  {
-  "id": "840002818",
-  "genre": "symphonies",
-  "label": "Symphonies; Manuscript copy; F-AG 147(1-8)",
-  "shelfmark": "F-AG 147(1-8)",
-  "leads": [
-   {
-    "composer": "Destouches, André Cardinal (1672-1749)",
-    "identity": "",
-    "verdict": "confirmed",
-    "attribution": "uncertain",
-    "prior": "new",
-    "note": "The Simphonie (1.1.1) matches, transposed and with the same rhythm, the bass air 'Chanter mille fois' (1.1.1) in excerpts from Omphale (RISM 704001483), an instrumental version of the air. La Motte's libretto places 'Chantez mille fois' in the Act II divertissement of Omphale; the excerpt copy's ascription to Destouches (1701) is qualified as conjectural in RISM, and Cardonne set the same libretto in 1769, so the composer stays uncertain until the 1701 score is compared.",
-    "date": "2026-12-01",
-    "class": "plausible",
-    "prior_documentation": [],
-    "attribution_flags": [
-     "704001483: composer qualified as Conjectural"
-    ],
-    "internal_matches": [],
-    "anonymous_record_authorship": [],
-    "literature": "",
-    "incipits": [
-     {
-      "incipit": "1.1.1 Simphonie. Fort",
-      "voice": "vl 1",
-      "text": "",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "n",
-       "timesig": "3",
-       "data": "{8'AB}{''C'A}/2''E4E/AAB/{8xGxFEDE'B}/4''C"
-      },
-      "notes": 14,
-      "overlap": 13,
-      "from_start": 13,
-      "counts": true,
-      "match": {
-       "source": "704001483",
-       "incipit": "1.1.1",
-       "voice": "B",
-       "text": "Chanter mille fois",
-       "offset": [
-        0,
-        0
-       ],
-       "first": true,
-       "clef": "F-4",
-       "keysig": "bB",
-       "timesig": "3/4",
-       "data": "4-8,DEFD/2A4A/'D4.D8E/xC,nBAGAE/"
-      },
-      "witnesses": [],
-      "review": {
-       "outcome": "same",
-       "by": "blind-2026-12-01",
-       "note": ""
-      }
-     }
-    ],
-    "incipits_matched": [
-     "1.1.1 Simphonie. Fort"
-    ],
-    "agreeing_copies": [
-     "704001483"
-    ],
-    "agreeing_manuscripts": [
-     "B-Br Ms III 1096 Mus"
-    ],
-    "sources": [
-     {
-      "id": "704001483",
-      "label": "Omphale (Excerpts); Manuscript copy; B-Br Ms III 1096 Mus"
-     }
-    ]
-   }
-  ],
-  "rism_update": "",
-  "verdict": "confirmed",
-  "identified": "2026-12-01"
- },
- {
   "id": "126395",
   "genre": "overtures",
   "label": "Julie (Excerpts, Arrangement); Manuscript copy; US-AAu M118.Q2 17--",
@@ -10430,7 +10349,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The oboe opening of the Allegro (1.1.1) matches, rhythm included, the flute opening (1.1.1) of an arrangement of excerpts from Grétry's La caravane du Caire (RISM 454016556, D-Mbs), captioned '[1.] Ouverture de la Caravane du Caire': repeated Ds, then the same rising repeated-note figure to B. This Sinfonia's Allegro is the opera's overture. An anonymous E-flat overture at D-MBHk (RISM 456008066) has the same opening a semitone higher.",
+    "note": "The oboe opening of the Allegro (1.1.1) matches, rhythm included, the flute opening (1.1.1) of an arrangement of excerpts from Grétry's La caravane du Caire (RISM 454016556, D-Mbs), captioned '[1.] Ouverture de la Caravane du Caire': repeated Ds, then the same rising repeated-note figure to B. Only the Allegro's opening is encoded; it is the overture's. An anonymous E-flat overture at D-MBHk (RISM 456008066) has the same opening a semitone higher.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -26863,137 +26782,6 @@
   "identified": "2026-10-03"
  },
  {
-  "id": "703003171",
-  "genre": "symphonies",
-  "label": "Camilla (Excerpts); Manuscript copy; PaWV 19; B-Mse FSE 119",
-  "shelfmark": "B-Mse FSE 119",
-  "leads": [
-   {
-    "composer": "Schneider, Friedrich (1786-1853)",
-    "identity": "Paër, Ferdinando (1771-1839)",
-    "verdict": "confirmed",
-    "attribution": "secure",
-    "prior": "anonymous-record",
-    "note": "Both incipits, the Larghetto (1.1.1) and the Allegro (1.2.1), match the four-hand piano arrangement of Paër's Camilla overture by Friedrich Schneider (RISM 551002879, incipits 1.1.1 and 1.1.2). RISM's heading names the arranger; the music is Paër's, and this record's own title already names Camilla and PaWV 19.",
-    "date": "2026-12-01",
-    "class": "strong",
-    "prior_documentation": [],
-    "attribution_flags": [
-     "551002879: cross-reference to Paër, Ferdinando (1771-1839) (Ascertained)"
-    ],
-    "internal_matches": [
-     "1.2.1 Allegro -> 551002879 1.1.2 A[ll]egro vivace"
-    ],
-    "anonymous_record_authorship": [
-     "cross-reference to Paër, Ferdinando (1771-1839) (Ascertained)"
-    ],
-    "literature": "",
-    "incipits": [
-     {
-      "incipit": "1.1.1 Larghetto",
-      "voice": "vl 1",
-      "text": "",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "xFC",
-       "timesig": "c",
-       "data": "'2D{8C,xA}B(-)/'2G{8FxD}E(-)/"
-      },
-      "notes": 8,
-      "overlap": 8,
-      "from_start": 8,
-      "counts": true,
-      "match": {
-       "source": "551002879",
-       "incipit": "1.1.1 Larghetto",
-       "voice": "pf 4hands",
-       "text": "",
-       "offset": [
-        0,
-        0
-       ],
-       "first": true,
-       "clef": "G-2",
-       "keysig": "xFC",
-       "timesig": "c",
-       "data": "''2D{8C'xAB}8(-)/''2G{8FxDE}8(-)/4B+{3BA'''FEDC''BA}4G"
-      },
-      "witnesses": []
-     },
-     {
-      "incipit": "1.2.1 Allegro",
-      "voice": "ob 1",
-      "text": "",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "xFC",
-       "timesig": "c",
-       "data": "4-8-''A{xGABA}/{GFED}{CDEF}/4F8G"
-      },
-      "notes": 14,
-      "overlap": 14,
-      "from_start": 14,
-      "counts": true,
-      "match": {
-       "source": "551002879",
-       "incipit": "1.1.2 A[ll]egro vivace",
-       "voice": "pf 4hands",
-       "text": "",
-       "offset": [
-        0,
-        0
-       ],
-       "first": false,
-       "clef": "G-2",
-       "keysig": "xFC",
-       "timesig": "c",
-       "data": "=12/4-8-''8A{xGABA}/{nGFED}{CDEF}/4F8G"
-      },
-      "witnesses": []
-     }
-    ],
-    "incipits_matched": [
-     "1.1.1 Larghetto",
-     "1.2.1 Allegro"
-    ],
-    "agreeing_copies": [
-     "551002879"
-    ],
-    "agreeing_manuscripts": [
-     "CZ-Pu 59 R 1451"
-    ],
-    "sources": [
-     {
-      "id": "551002879",
-      "label": "Camilla (Excerpts, Arrangement); Manuscript copy; CZ-Pu 59 R 1451"
-     }
-    ]
-   },
-   {
-    "composer": "Hoffmeister, Franz Anton (1754-1812)",
-    "identity": "",
-    "verdict": "rejected",
-    "attribution": "",
-    "prior": "",
-    "note": "Only a turn and scale figure of the Allegro (1.2.1) agrees with a Hoffmeister quartet (RISM 1001029894, 1.1.1), in a different rhythm; the Schneider arrangement of Paër's Camilla (551002879) matches both incipits.",
-    "date": "2026-12-01",
-    "class": "plausible",
-    "prior_documentation": [],
-    "attribution_flags": [],
-    "internal_matches": [
-     "1.2.1 Allegro -> 1001029894 1.1.1 Allegro"
-    ],
-    "anonymous_record_authorship": [
-     "cross-reference to Paër, Ferdinando (1771-1839) (Ascertained)"
-    ],
-    "literature": ""
-   }
-  ],
-  "rism_update": "",
-  "verdict": "confirmed",
-  "identified": "2026-12-01"
- },
- {
   "id": "1001198167",
   "genre": "concertos",
   "label": "Concertos–E♭ major; Manuscript copy; PL-Kc 100607 III",
@@ -28337,7 +28125,7 @@
     "verdict": "confirmed",
     "attribution": "uncertain",
     "prior": "new",
-    "note": "The Allegro (1.1.1) matches the Allegro (1.1.1) of a D-major symphony in Stockholm (RISM 190019232) note for note, rhythm included, to the end of the encoded incipit. That copy's name 'Tartini' is in a later hand and RISM qualifies the ascription as conjectural; the work is not in Capri's or the Discover Tartini catalogue. LaRue lists the incipit under Tartini (8483) and as an anonymous Dresden copy (8484), D-Dl Mus.2-N-20,19 (RISM 212001714), whose record names Tartini.",
+    "note": "The Allegro (1.1.1) matches the Allegro (1.1.1) of a D-major symphony in Stockholm (RISM 190019232) note for note, rhythm included, to the end of the encoded incipit apart from the length of the last note. That copy's name 'Tartini' is in a later hand and RISM qualifies the ascription as conjectural; the work is not in Capri's or the Discover Tartini catalogue. LaRue lists the incipit under Tartini (8483) and as an anonymous Dresden copy (8484), D-Dl Mus.2-N-20,19 (RISM 212001714), whose record names Tartini but says a full comparison was not possible.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -32992,6 +32780,87 @@
   "rism_update": "",
   "verdict": "probable",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "840002818",
+  "genre": "symphonies",
+  "label": "Symphonies; Manuscript copy; F-AG 147(1-8)",
+  "shelfmark": "F-AG 147(1-8)",
+  "leads": [
+   {
+    "composer": "Destouches, André Cardinal (1672-1749)",
+    "identity": "",
+    "verdict": "probable",
+    "attribution": "uncertain",
+    "prior": "new",
+    "note": "The Simphonie (1.1.1) is a transposed instrumental version of the bass air 'Chanter mille fois' (1.1.1) in excerpts from Omphale (RISM 704001483): the same pitches, with three even quarters in the third bar where the Brussels copy has a dotted figure. Destouches's Omphale (Ballard, 1701) prints the air as Hercule's 'Chantez mille fois L'Amour qui m'enchaîne' (Act II, scene III, p. 95), in three quarters as here, so the tune is Destouches's although RISM qualifies the Brussels ascription as conjectural. Who arranged it as a Simphonie is unknown.",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "704001483: composer qualified as Conjectural"
+    ],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Simphonie. Fort",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "3",
+       "data": "{8'AB}{''C'A}/2''E4E/AAB/{8xGxFEDE'B}/4''C"
+      },
+      "notes": 14,
+      "overlap": 13,
+      "from_start": 13,
+      "counts": true,
+      "match": {
+       "source": "704001483",
+       "incipit": "1.1.1",
+       "voice": "B",
+       "text": "Chanter mille fois",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "F-4",
+       "keysig": "bB",
+       "timesig": "3/4",
+       "data": "4-8,DEFD/2A4A/'D4.D8E/xC,nBAGAE/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Simphonie. Fort"
+    ],
+    "agreeing_copies": [
+     "704001483"
+    ],
+    "agreeing_manuscripts": [
+     "B-Br Ms III 1096 Mus"
+    ],
+    "sources": [
+     {
+      "id": "704001483",
+      "label": "Omphale (Excerpts); Manuscript copy; B-Br Ms III 1096 Mus"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "probable",
+  "identified": "2026-12-01"
  },
  {
   "id": "450060145",
@@ -40080,7 +39949,7 @@
     "verdict": "probable",
     "attribution": "secure",
     "prior": "new",
-    "note": "The Larghetto (1.2.1) matches, transposed and in the same 6/8 rhythm apart from one note value, the opening of the Aria Basso (1.3.1) in Tischer's cantata 'Des Menschen Sohn ist's der da guten Samen säet' (RISM 454600576): two bars of the same descending sequence. The other two incipits match nothing, so this may be a reused aria or a shared formula.",
+    "note": "The Larghetto (1.2.1) matches, transposed, the violin line of the Aria Basso (1.3.1) in Tischer's cantata 'Des Menschen Sohn ist's der da guten Samen säet' (RISM 454600576): in each bar the same dotted turn and descending run, but the five-note tail is an eighth and four sixteenths here and four sixteenths and an eighth in the cantata, which also has an upbeat. The other two incipits match nothing, so this may be a reused aria or a shared formula.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -42195,7 +42064,7 @@
     "verdict": "unresolved",
     "attribution": "secure",
     "prior": "new",
-    "note": "The Allegro (1.1.1) has the same 20-pitch chain of broken thirds over a repeated A as the opening (1.1.1) of Pollet's Anglaises in A (RISM 840026320), transposed a fourth and in eighths rather than sixteenths. A sequence pattern in a dance collection; not enough to call it the same piece.",
+    "note": "The Allegro (1.1.1) has the same 20-pitch chain of broken thirds as the opening (1.1.1) of Pollet's Anglaises in A (RISM 840026320), transposed a fourth and in eighths rather than sixteenths. Uppsala dates this copy 1700-1749, before Pollet (born 1742) could have written it, and the Pollet copy cites a 1782 collection arranged for cittern; a dance arranged from older music, or a shared sequence pattern, so not enough to name the composer.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -45419,7 +45288,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "Ten pitches agree with Eschmann's Abendlied (RISM 402000881, 1.1.1) in a different key, metre and rhythm; a later song, not this Allegro.",
+    "note": "Ten pitches agree with Eschmann's Abendlied (RISM 402000881, 1.1.1), a piano arrangement, in a different key and rhythm; not this Allegro.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -47919,7 +47788,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "Its only counted match is the Presto (1.4.1) against the Allegro Maestoso (1.1.1) of a Triebel concerto in A (RISM 454600170): the same rising sequence a fourth apart, but in 6/8 against 3/4 with a different rhythm, and a stepwise sequence this plain is common. This copy shares its Allegro opening with three other anonymous E-flat copies in Polish libraries (1001012913, 1001364687, 300000470, 300234095).",
+    "note": "Its only counted match is the Presto (1.4.1) against the Allegro Maestoso (1.1.1) of a Triebel concerto in A (RISM 454600170): the same rising sequence a tritone apart, but in 6/8 against 3/4 with a different rhythm, and a stepwise sequence this plain is common. This copy shares its Allegro opening with three other anonymous E-flat copies in Polish libraries (1001012913, 1001364687, 300000470, 300234095).",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -47947,7 +47816,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "Its only counted match is the Presto (1.4.1) against the Allegro Maestoso (1.1.1) of a Triebel concerto in A (RISM 454600170): the same rising sequence a fourth apart, but in 6/8 against 3/4 with a different rhythm, and a stepwise sequence this plain is common. This copy shares its Allegro opening with three other anonymous E-flat copies in Polish libraries (1001012913, 1001364687, 300000470, 300234095).",
+    "note": "Its only counted match is the Presto (1.4.1) against the Allegro Maestoso (1.1.1) of a Triebel concerto in A (RISM 454600170): the same rising sequence a tritone apart, but in 6/8 against 3/4 with a different rhythm, and a stepwise sequence this plain is common. This copy shares its Allegro opening with three other anonymous E-flat copies in Polish libraries (1001012913, 1001364687, 300000470, 300234095).",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -47975,7 +47844,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "Its only counted match is the Presto (1.2.1) against the Allegro Maestoso (1.1.1) of a Triebel concerto in A (RISM 454600170): the same rising sequence a fourth apart, but in 6/8 against 3/4 with a different rhythm, and a stepwise sequence this plain is common. This copy shares its Allegro opening with three other anonymous E-flat copies in Polish libraries (1001012913, 1001364687, 300000470, 300234095).",
+    "note": "Its only counted match is the Presto (1.2.1) against the Allegro Maestoso (1.1.1) of a Triebel concerto in A (RISM 454600170): the same rising sequence a tritone apart, but in 6/8 against 3/4 with a different rhythm, and a stepwise sequence this plain is common. This copy shares its Allegro opening with three other anonymous E-flat copies in Polish libraries (1001012913, 1001364687, 300000470, 300234095).",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -48005,7 +47874,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "Its only counted match is the Presto (1.3.1) against the Allegro Maestoso (1.1.1) of a Triebel concerto in A (RISM 454600170): the same rising sequence a fourth apart, but in 6/8 against 3/4 with a different rhythm, and a stepwise sequence this plain is common. This copy shares its Allegro opening with three other anonymous E-flat copies in Polish libraries (1001012913, 1001364687, 300000470, 300234095).",
+    "note": "Its only counted match is the Presto (1.3.1) against the Allegro Maestoso (1.1.1) of a Triebel concerto in A (RISM 454600170): the same rising sequence a tritone apart, but in 6/8 against 3/4 with a different rhythm, and a stepwise sequence this plain is common. This copy shares its Allegro opening with three other anonymous E-flat copies in Polish libraries (1001012913, 1001364687, 300000470, 300234095).",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
