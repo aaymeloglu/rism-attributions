@@ -125,7 +125,7 @@ def measures(data, ks="", graces=False, names=False):
             i += 1
             continue
         if ch == "+" and names:
-            tie = True
+            tie = cur[-1] if cur else True  # the letter tied over; only the same letter is skipped
             i += 1
             continue
         if ch in STEP:
@@ -135,9 +135,10 @@ def measures(data, ks="", graces=False, names=False):
             if (graces or not (grace or ingroup)) and not chord:
                 if not names:
                     cur.append(12 * (oc + 1) + STEP[ch] + a)
-                elif tie:
+                elif tie and (tie is True or tie == ch):
                     tie = False
                 else:
+                    tie = False
                     cur.append(ch)
             grace = chord = False
             acc = None

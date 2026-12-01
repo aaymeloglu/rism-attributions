@@ -5,10 +5,11 @@
   "hits": [
    {
     "line": 6182,
+    "section": 1,
     "page": 120,
     "key": "D",
     "composer_code": "S249",
-    "name": "SARTI",
+    "name": "SARTI, Giuseppe (c.1729-1802)",
     "siglum": "",
     "incipit": "1.1.1 Allegro spiritoso",
     "letters_agreeing": 13,
@@ -22,10 +23,11 @@
   "hits": [
    {
     "line": 7060,
+    "section": 1,
     "page": 137,
     "key": "D",
     "composer_code": "P548",
-    "name": "PHILIDOR",
+    "name": "PHILIDOR, François-André-Danican (1726-95)",
     "siglum": "",
     "incipit": "1.1.1 Largo",
     "letters_agreeing": 15,
@@ -39,6 +41,7 @@
   "hits": [
    {
     "line": 9607,
+    "section": 1,
     "page": 186,
     "key": "D",
     "composer_code": "",
@@ -56,6 +59,7 @@
   "hits": [
    {
     "line": 5319,
+    "section": 1,
     "page": 103,
     "key": "D",
     "composer_code": "F841",
@@ -73,10 +77,11 @@
   "hits": [
    {
     "line": 8557,
+    "section": 1,
     "page": 166,
     "key": "D",
     "composer_code": "L239",
-    "name": "LAMPUGNANI",
+    "name": "LAMPUGNANI, Giovanni Battista (1706-86)",
     "siglum": "",
     "incipit": "1.1.1 Allegro molto",
     "letters_agreeing": 13,
@@ -90,10 +95,11 @@
   "hits": [
    {
     "line": 9532,
+    "section": 1,
     "page": 184,
     "key": "D",
     "composer_code": "L239",
-    "name": "LAMPUGNANI",
+    "name": "LAMPUGNANI, Giovanni Battista (1706-86)",
     "siglum": "",
     "incipit": "1.1.1",
     "letters_agreeing": 20,
@@ -112,14 +118,20 @@
   "hits": [
    {
     "line": 13676,
+    "section": 1,
     "page": 264,
     "key": "F",
     "composer_code": "D243",
-    "name": "DAUVERGNE",
+    "name": "DAUVERGNE, Antoine (1713-97)",
     "siglum": "",
     "incipit": "1.1.1 Grave",
     "letters_agreeing": 21,
-    "rism_copies": []
+    "rism_copies": [
+     {
+      "id": "806250234",
+      "composer": "Dauvergne, Antoine"
+     }
+    ]
    }
   ]
  },
@@ -129,10 +141,11 @@
   "hits": [
    {
     "line": 50,
-    "page": 1,
+    "section": 1,
+    "page": 2,
     "key": "A",
     "composer_code": "D243",
-    "name": "DAUVERGNE",
+    "name": "DAUVERGNE, Antoine (1713-97)",
     "siglum": "",
     "incipit": "1.1.1 Grave",
     "letters_agreeing": 15,
@@ -151,10 +164,11 @@
   "hits": [
    {
     "line": 391,
+    "section": 1,
     "page": 8,
     "key": "A",
     "composer_code": "G958",
-    "name": "GUILLEMAIN",
+    "name": "GUILLEMAIN, Louis-Gabriel (1705-70)",
     "siglum": "",
     "incipit": "1.1.1 Ouverture de l'Acte de Titon et l'Aurore. Gravement",
     "letters_agreeing": 19,
@@ -168,10 +182,11 @@
   "hits": [
    {
     "line": 5855,
+    "section": 1,
     "page": 114,
     "key": "D",
     "composer_code": "G834",
-    "name": "GRETRY",
+    "name": "GRÉTRY, André-Ernest-Modeste (1741-1813)",
     "siglum": "",
     "incipit": "1.1.1 N|o I Ouverture Du Déserteur [par Monsigny].",
     "letters_agreeing": 17,
@@ -185,10 +200,11 @@
   "hits": [
    {
     "line": 8467,
+    "section": 1,
     "page": 164,
     "key": "D",
     "composer_code": "C948",
-    "name": "CROUBELIS",
+    "name": "CROUBELIS, Simoni dall (c.1727-88)",
     "siglum": "",
     "incipit": "1.1.1 Allegro",
     "letters_agreeing": 16,
@@ -202,6 +218,7 @@
   "hits": [
    {
     "line": 940,
+    "section": 1,
     "page": 19,
     "key": "A",
     "composer_code": "",
@@ -209,6 +226,42 @@
     "siglum": "S-L",
     "incipit": "1.1.1",
     "letters_agreeing": 15,
+    "rism_copies": []
+   }
+  ]
+ },
+ {
+  "anon": "190001801",
+  "label": "Overtures–F major; Manuscript copy; S-L Saml.Engelhart 467",
+  "hits": [
+   {
+    "line": 12932,
+    "section": 1,
+    "page": 250,
+    "key": "F",
+    "composer_code": "",
+    "name": "",
+    "siglum": "S-L",
+    "incipit": "1.1.1 Ouverture.",
+    "letters_agreeing": 13,
+    "rism_copies": []
+   }
+  ]
+ },
+ {
+  "anon": "1001303706",
+  "label": "Overtures–D major; Manuscript copy; GB-PRla DDX 1468/ACC4986 Larks of Dean Box 3, [no. 10]",
+  "hits": [
+   {
+    "line": 5926,
+    "section": 1,
+    "page": 115,
+    "key": "D",
+    "composer_code": "A748",
+    "name": "ARNE, Thomas (1710-78)",
+    "siglum": "",
+    "incipit": "1.1.1",
+    "letters_agreeing": 16,
     "rism_copies": []
    }
   ]

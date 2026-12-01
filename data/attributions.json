@@ -1364,9 +1364,9 @@
     "composer": "Bach, Johann Christian (1735-1782)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "secure",
+    "attribution": "disputed",
     "prior": "anonymous-record",
-    "note": "The Allegro (1.1.1) matches, rhythm included, the Allegro (1.1.1) of a J. C. Bach symphony at Einsiedeln (RISM 400011432). This record already gives Bach's catalogue numbers (WarB YC 65, TerB 279/11). LaRue's Thematic Identifier (1988) lists this opening under Bach (line 12845, p. 248), which led to the RISM copy.",
+    "note": "The Allegro (1.1.1) matches, rhythm included, the Allegro (1.1.1) of a symphony at Einsiedeln headed J. C. Bach (RISM 400011432), and LaRue's Thematic Identifier (1988) lists the opening under him (line 12845, p. 248). But this record, which gives the catalogue numbers WarB YC 65 and TerB 279/11, marks the ascription to J. C. Bach as misattributed, so the composer is disputed.",
     "date": "2026-12-01",
     "class": "known",
     "prior_documentation": [],
@@ -5901,7 +5901,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "new",
-    "note": "The Presto (1.1.1) matches, rhythm included, the Allegro (1.1.1) of a G-major symphony at Harburg headed 'Del Sig. Conti' (RISM 450024020), which RISM files under Francesco Bartolomeo Conti and cross-references to Pietro Conti. LaRue's Thematic Identifier (1988) lists this opening under Conti (line 15003, p. 290), which led to the RISM copy. Which Conti is not settled; a symphony of about 1770 fits Pietro better than Francesco Bartolomeo (died 1732).",
+    "note": "The Presto (1.1.1) matches, rhythm included, the Allegro (1.1.1) of a G-major symphony at Harburg headed 'Del Sig. Conti' (RISM 450024020), which RISM files under Francesco Bartolomeo Conti and cross-references to Pietro Conti. LaRue's Thematic Identifier (1988) lists this opening under Francesco Bartolomeo Conti (line 15003, p. 290) and, for 14 letters, under Ucielini (line 15002). Which Conti, if either, is not settled; the Harburg copy dates from about 1770.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -6245,6 +6245,80 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "840002821",
+  "genre": "overtures",
+  "label": "Overtures–F major; Manuscript copy; F-AG 142",
+  "shelfmark": "F-AG 142",
+  "leads": [
+   {
+    "composer": "Dauvergne, Antoine (1713-1797)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The Grave (1.1.1) matches the Grave (1.1.1) of a Dauvergne suite in London (RISM 806250234, DraD AnD.083): the same dotted openings and runs, written out as measured notes here and as grace-note groups there. LaRue's Thematic Identifier (1988) lists this opening under Dauvergne (line 13676, p. 264), which led to the RISM copy.",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Grave",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c/",
+       "data": "4.'F{3GAB''CDE}4F'F/4.G{3AB''CDEF}4G'G/Aq8G4F"
+      },
+      "notes": 20,
+      "overlap": 18,
+      "from_start": 18,
+      "counts": true,
+      "match": {
+       "source": "806250234",
+       "incipit": "1.1.1 Grave; Presto",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c/",
+       "data": "'4.Fqq{3GAB''CDE}r4F'F/4.Gqq{3AB''CDEF}r4G'G/"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Grave"
+    ],
+    "agreeing_copies": [
+     "806250234"
+    ],
+    "agreeing_manuscripts": [
+     "GB-Lbl Add. 50144"
+    ],
+    "sources": [
+     {
+      "id": "806250234",
+      "label": "Suites–F major; Manuscript copy; DraD AnD.083; GB-Lbl Add. 50144"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
+ },
+ {
   "id": "840002823",
   "genre": "overtures",
   "label": "Overtures–A major; Manuscript copy; F-AG 500(1-5)",
@@ -6256,7 +6330,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The Grave (1.1.1) matches, rhythm included, the [Ouverture] (1.1.1) of Dauvergne's 'Concert IV' in London (RISM 806250236, DraD And.085). This record notes the same overture in Agen 404, a copy titled La Fête d'Amathonte (RISM 840002545), and ends 'Tournez pour le chœur', so the overture also served a stage work. LaRue's Thematic Identifier (1988) lists this opening under Dauvergne (line 50, p. 1), which led to the RISM copy.",
+    "note": "The Grave (1.1.1) matches, rhythm included, the [Ouverture] (1.1.1) of Dauvergne's 'Concert IV' in London (RISM 806250236, DraD And.085). This record notes the same overture in Agen 404, a copy titled La Fête d'Amathonte (RISM 840002545), and ends 'Tournez pour le chœur', so the overture also served a stage work. LaRue's Thematic Identifier (1988) lists this opening under Dauvergne (line 50, p. 2), which led to the RISM copy.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -7347,7 +7421,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The Allegro molto (1.1.1) matches, rhythm included, the Allegro (1.1.1) of Dittersdorf's A-major symphony in Washington (RISM 139953, GraDi A4): four times A-A-C sharp, then the descent from the high A to C sharp. LaRue's Thematic Identifier (1988) lists this opening under Dittersdorf (line 443, p. 9), which led to the RISM copy.",
+    "note": "The Allegro molto (1.1.1) matches, rhythm included, the Allegro (1.1.1) of Dittersdorf's A-major symphony in Washington (RISM 139953, GraDi A4) and in Novo mesto (RISM 540000987): four times A-A-C sharp, then the descent from the high A to C sharp. LaRue's Thematic Identifier (1988) lists this opening under Dittersdorf (line 443, p. 9), which led to the RISM copies.",
     "date": "2026-12-01",
     "class": "weak",
     "prior_documentation": [],
@@ -9134,7 +9208,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "Matches the overture to Il filosofo di campagna in twelve attributed copies; one of them (410004182) is a modern copy by Josef Liebeskind.",
+    "note": "Matches the overture to Il filosofo di campagna in twelve attributed copies; one of them (410004182) is a modern copy by Josef Liebeskind. LaRue's Thematic Identifier (1988) lists this opening under Galuppi (line 8102, p. 157), and for 13 letters also under Pergolesi (line 8100).",
     "date": "2026-09-26",
     "class": "good",
     "prior_documentation": [],
@@ -11217,7 +11291,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "new",
-    "note": "The matching copies attribute the work to Graun only conjecturally; one Stockholm copy is headed 'Sinfonie del Sigre Giuseppe Rainino', and a Prague copy (CZ-Pnm XXXIV B 219) 'Sinfonia Del Sigre Gan Batta Lampugnani'. LaRue's Thematic Identifier (1988) lists this opening under Rainino (line 9922, p. 192).",
+    "note": "Two of the matching copies attribute the work to Graun only conjecturally, though others are unqualified; one Stockholm copy is headed 'Sinfonie del Sigre Giuseppe Rainino', and a Prague copy (CZ-Pnm XXXIV B 219) 'Sinfonia Del Sigre Gan Batta Lampugnani'. LaRue's Thematic Identifier (1988) lists this opening under Rainino (line 9922, p. 192).",
     "date": "2026-09-26",
     "class": "good",
     "prior_documentation": [],
@@ -12270,7 +12344,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "new",
-    "note": "Matches the Sinfonia of Guglielmi's Il ratto della sposa, rhythm included, in three copies that each name Guglielmi (RISM 453011452, 706000009, 850002132); one of them notes the sinfonia also circulated, wrongly, as Sacchini's. This copy is captioned 'Overture in La Schiava', the London title of Piccinni's Gli stravaganti. The four Gli stravaganti sinfonias RISM encodes (in A and B-flat) do not match, but the overture printed under Piccinni's name as 'Overture to La schiava' (RISM A/I P 2191-2192) has no incipit to compare, so whether that print is this music is open. LaRue's Thematic Identifier (1988) lists this opening under Piccinni (line 14983, p. 289), so the composer is disputed between Guglielmi and Piccinni.",
+    "note": "Matches the Sinfonia of Guglielmi's Il ratto della sposa, rhythm included, in three copies that each name Guglielmi (RISM 453011452, 706000009, 850002132); one of them notes the sinfonia also circulated, wrongly, as Sacchini's. This copy is captioned 'Overture in La Schiava', the London title of Piccinni's Gli stravaganti. RISM's incipit search finds no copy under Piccinni's name with this opening, and the overture printed under Piccinni's name as 'Overture to La schiava' (RISM A/I P 2191-2192) has no incipit to compare, so whether that print is this music is open. LaRue's Thematic Identifier (1988) lists this opening under Piccinni (line 14983, p. 289), so the composer is disputed between Guglielmi and Piccinni.",
     "date": "2026-10-03",
     "class": "good",
     "prior_documentation": [],
@@ -12889,7 +12963,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "new",
-    "note": "Also attributed to Hasse (D-Bsa SA 2219, qualified as alleged). The Röllig copies cross-reference Johann Georg Röllig; RISM 469143100 sets out why the Dresden 'Roellig jun.' material belongs to Johann Christian. Breitkopf's 1762 catalogue lists the symphony among 'VI. Sinfonie del ROELLIG, Musico in Dresda'.",
+    "note": "Also attributed to Hasse (D-Bsa SA 2219, qualified as alleged). The Röllig copies cross-reference Johann Georg Röllig; RISM 469143100 sets out why the Dresden 'Roellig jun.' material belongs to Johann Christian. Breitkopf's 1762 catalogue lists the symphony among 'VI. Sinfonie del ROELLIG, Musico in Dresda'. LaRue's Thematic Identifier (1988) lists this opening under Johann Georg Röllig (line 9672, p. 187), not Johann Christian, whom RISM's heading names.",
     "date": "2026-09-26",
     "class": "strong",
     "prior_documentation": [],
@@ -18011,6 +18085,262 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "500230659",
+  "genre": "symphonies",
+  "label": "Allegro non molto–C major; Manuscript copy; HR-Zha XXXVII.N",
+  "shelfmark": "HR-Zha XXXVII.N",
+  "leads": [
+   {
+    "composer": "Martín y Soler, Vicente (1754-1806)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The keyboard Allegro non molto (1.1.1) matches, rhythm included, the Sinfonia (Allegro non molto) of Martín y Soler's Una cosa rara, which RISM holds in many copies headed Martín y Soler, among them 1001127396, 1001006221 and 1001013312. LaRue's Thematic Identifier (1988) lists this opening under Martín y Soler (line 4457, p. 87), which led to the RISM copies.",
+    "date": "2026-12-01",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "201009434: cross-reference to Corelli, Arcangelo (1653-1713) (Ascertained)",
+     "201009434: cross-reference to Hagen, Johann (18/19) (Ascertained)"
+    ],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro non molto",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "6/8",
+       "data": "'4.Eq8G{FEF}/qA{G''C'B}/''4C'8G{GAF}/{FDE}4.E/"
+      },
+      "notes": 13,
+      "overlap": 13,
+      "from_start": 13,
+      "counts": true,
+      "match": {
+       "source": "1001127396",
+       "incipit": "1.1.1",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "6/8",
+       "data": "'4.Eq6G{8FEF}/4.G+{8G''C'B}/''4C'8G{GAF}/{FDE}4.E/"
+      },
+      "witnesses": [
+       {
+        "source": "1001131349",
+        "source_inc": "1.1.1 Allegro | non molto.",
+        "source_voice": "pf",
+        "overlap": 13,
+        "agree": 13,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": true,
+        "eligible": true
+       },
+       {
+        "source": "1001006221",
+        "source_inc": "1.1.1 Allegro non molto",
+        "source_voice": "vl 1",
+        "overlap": 13,
+        "agree": 13,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001013312",
+        "source_inc": "1.1.1 Sinfonia Allegro",
+        "source_voice": "vl 1",
+        "overlap": 13,
+        "agree": 13,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001128637",
+        "source_inc": "1.1.1 Allegro non molto",
+        "source_voice": "vl 1",
+        "overlap": 13,
+        "agree": 13,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001143600",
+        "source_inc": "1.1.1 Sinfonia, Allegro non molto",
+        "source_voice": "vl 1",
+        "overlap": 13,
+        "agree": 13,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001294633",
+        "source_inc": "1.1.1 Sinfonia Allegro non molto Allegro Allegretto",
+        "source_voice": "vl 1",
+        "overlap": 13,
+        "agree": 13,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001341788",
+        "source_inc": "1.1.1 N|r|o 1|o Sinfonia Allegro",
+        "source_voice": "cor inglese 1",
+        "overlap": 13,
+        "agree": 13,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001341788",
+        "source_inc": "1.16.1 N|r|o 16. Finale [Su, su, cacciatori]",
+        "source_voice": "cor inglese 1",
+        "overlap": 13,
+        "agree": 13,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro non molto"
+    ],
+    "agreeing_copies": [
+     "1001006221",
+     "1001013312",
+     "1001127396",
+     "1001128637",
+     "1001131349",
+     "1001143600",
+     "1001294633",
+     "1001341788"
+    ],
+    "agreeing_manuscripts": [
+     "A-Sm RaraHs Mar 30",
+     "CZ-K 22 K I",
+     "D-BSstb III 0-361 : 9 (146)",
+     "D-Dl Mus.1-F-125,36",
+     "D-Mbs Mus.ms. 2869",
+     "D-SAAsm B III-36",
+     "D-Tes Vz 128",
+     "Print"
+    ],
+    "sources": [
+     {
+      "id": "1001006221",
+      "label": "Una cosa rara (Excerpts, Arrangement); Manuscript copy; D-BSstb III 0-361 : 9 (146)"
+     },
+     {
+      "id": "1001013312",
+      "label": "Schönheit und Tugend; Manuscript copy; D-Mbs Mus.ms. 2869"
+     },
+     {
+      "id": "1001127396",
+      "label": "Una cosa rara (Excerpts, Arrangement); Manuscript copy; D-SAAsm B III-36"
+     },
+     {
+      "id": "1001128637",
+      "label": "Una cosa rara–C major (Excerpts); Manuscript copy; D-Tes Vz 128"
+     },
+     {
+      "id": "1001131349",
+      "label": "Una cosa rara–C major (Excerpts, Arrangement); Print"
+     },
+     {
+      "id": "1001143600",
+      "label": "Una cosa rara (Excerpts, Arrangement); Manuscript copy; A-Sm RaraHs Mar 30"
+     },
+     {
+      "id": "1001294633",
+      "label": "Una cosa rara (Excerpts, Arrangement); Manuscript copy; D-Dl Mus.1-F-125,36"
+     },
+     {
+      "id": "1001341788",
+      "label": "Una cosa rara (Excerpts, Arrangement); Manuscript copy; CZ-K 22 K I"
+     },
+     {
+      "id": "150203050",
+      "label": "Una cosa rara (Excerpts); Manuscript copy; DK-Kk (mu 7501.1536)"
+     },
+     {
+      "id": "150203051",
+      "label": "Una cosa rara; Manuscript copy; DK-Kk (mu 7501.1537)"
+     },
+     {
+      "id": "201009434",
+      "label": "Una cosa rara (Excerpts, Arrangement); Manuscript copy; D-MEIr Bi 53"
+     },
+     {
+      "id": "211004751",
+      "label": "Una cosa rara (Excerpts); Manuscript copy; D-Dl Mus.3946-F-501"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
+ },
+ {
   "id": "570001949",
   "genre": "operas",
   "label": "L'arbore di Diana (Excerpts, Arrangement); Manuscript copy; SK-J H-899",
@@ -18085,6 +18415,262 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "850609534",
+  "genre": "symphonies",
+  "label": "Symphonies–C major; Manuscript copy; I-OS Mss.Mus.B 4728",
+  "shelfmark": "I-OS Mss.Mus.B 4728",
+  "leads": [
+   {
+    "composer": "Martín y Soler, Vicente (1754-1806)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The organ Allegro non molto (1.1.1) matches, rhythm included, the Sinfonia (Allegro non molto) of Martín y Soler's Una cosa rara, which RISM holds in many copies headed Martín y Soler, among them 1001127396, 1001006221 and 1001013312. LaRue's Thematic Identifier (1988) lists this opening under Martín y Soler (line 4502, p. 87), which led to the RISM copies.",
+    "date": "2026-12-01",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "201009434: cross-reference to Corelli, Arcangelo (1653-1713) (Ascertained)",
+     "201009434: cross-reference to Hagen, Johann (18/19) (Ascertained)"
+    ],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro non molto",
+      "voice": "org",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "6/8",
+       "data": "'4.EgG{8FEF}/4.G+{8G''C'B}/''4C'8G{GAF}/"
+      },
+      "notes": 12,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "1001006221",
+       "incipit": "1.1.1 Allegro non molto",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "6/8",
+       "data": "4.'Eq8G{8FEF}/4.G+{8G''C'B}/4''C8'G{GAF}/{FDE}4.E/"
+      },
+      "witnesses": [
+       {
+        "source": "1001013312",
+        "source_inc": "1.1.1 Sinfonia Allegro",
+        "source_voice": "vl 1",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001127396",
+        "source_inc": "1.1.1",
+        "source_voice": "pf",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001128637",
+        "source_inc": "1.1.1 Allegro non molto",
+        "source_voice": "vl 1",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001131349",
+        "source_inc": "1.1.1 Allegro | non molto.",
+        "source_voice": "pf",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001143600",
+        "source_inc": "1.1.1 Sinfonia, Allegro non molto",
+        "source_voice": "vl 1",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001294633",
+        "source_inc": "1.1.1 Sinfonia Allegro non molto Allegro Allegretto",
+        "source_voice": "vl 1",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001341788",
+        "source_inc": "1.1.1 N|r|o 1|o Sinfonia Allegro",
+        "source_voice": "cor inglese 1",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001341788",
+        "source_inc": "1.16.1 N|r|o 16. Finale [Su, su, cacciatori]",
+        "source_voice": "cor inglese 1",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro non molto"
+    ],
+    "agreeing_copies": [
+     "1001006221",
+     "1001013312",
+     "1001127396",
+     "1001128637",
+     "1001131349",
+     "1001143600",
+     "1001294633",
+     "1001341788"
+    ],
+    "agreeing_manuscripts": [
+     "A-Sm RaraHs Mar 30",
+     "CZ-K 22 K I",
+     "D-BSstb III 0-361 : 9 (146)",
+     "D-Dl Mus.1-F-125,36",
+     "D-Mbs Mus.ms. 2869",
+     "D-SAAsm B III-36",
+     "D-Tes Vz 128",
+     "Print"
+    ],
+    "sources": [
+     {
+      "id": "1001006221",
+      "label": "Una cosa rara (Excerpts, Arrangement); Manuscript copy; D-BSstb III 0-361 : 9 (146)"
+     },
+     {
+      "id": "1001013312",
+      "label": "Schönheit und Tugend; Manuscript copy; D-Mbs Mus.ms. 2869"
+     },
+     {
+      "id": "1001127396",
+      "label": "Una cosa rara (Excerpts, Arrangement); Manuscript copy; D-SAAsm B III-36"
+     },
+     {
+      "id": "1001128637",
+      "label": "Una cosa rara–C major (Excerpts); Manuscript copy; D-Tes Vz 128"
+     },
+     {
+      "id": "1001131349",
+      "label": "Una cosa rara–C major (Excerpts, Arrangement); Print"
+     },
+     {
+      "id": "1001143600",
+      "label": "Una cosa rara (Excerpts, Arrangement); Manuscript copy; A-Sm RaraHs Mar 30"
+     },
+     {
+      "id": "1001294633",
+      "label": "Una cosa rara (Excerpts, Arrangement); Manuscript copy; D-Dl Mus.1-F-125,36"
+     },
+     {
+      "id": "1001341788",
+      "label": "Una cosa rara (Excerpts, Arrangement); Manuscript copy; CZ-K 22 K I"
+     },
+     {
+      "id": "150203050",
+      "label": "Una cosa rara (Excerpts); Manuscript copy; DK-Kk (mu 7501.1536)"
+     },
+     {
+      "id": "150203051",
+      "label": "Una cosa rara; Manuscript copy; DK-Kk (mu 7501.1537)"
+     },
+     {
+      "id": "201009434",
+      "label": "Una cosa rara (Excerpts, Arrangement); Manuscript copy; D-MEIr Bi 53"
+     },
+     {
+      "id": "211004751",
+      "label": "Una cosa rara (Excerpts); Manuscript copy; D-Dl Mus.3946-F-501"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
  },
  {
   "id": "400066392",
@@ -29128,7 +29714,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "anonymous-record",
-    "note": "The anonymous record already carries CSWV and GraunWV numbers; the comparator attributes it to Schaffrath conjecturally, with a cross-reference to Graun.",
+    "note": "The anonymous record already carries CSWV and GraunWV numbers; the comparator attributes it to Schaffrath conjecturally, with a cross-reference to Graun. LaRue's Thematic Identifier (1988) lists this opening under Schaffrath (line 101, p. 3), and for 12-13 letters also under Schale and Benda (lines 98-99).",
     "date": "2026-09-26",
     "class": "known",
     "prior_documentation": [],
@@ -30748,7 +31334,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "new",
-    "note": "The opening (1.1.1) matches, rhythm included, the Allegro assai (1.1.1) of a Johann Stamitz symphony at Brno (RISM 553013432), a twentieth-century copy by Antonín Němec. A Brussels copy headed Johann Erhard Steinmetz (B-Bc 7907, RISM 702003474) has the same opening with one note different in the second bar, so the composer is disputed between Stamitz and Steinmetz. LaRue's Thematic Identifier (1988) lists this opening under Stamitz (line 16076, p. 310), which led to the Brno copy.",
+    "note": "The opening (1.1.1) matches, rhythm included, the Allegro assai (1.1.1) of a symphony at Brno headed Johann Stamitz (RISM 553013432), a twentieth-century copy by Antonín Němec. But LaRue's Thematic Identifier (1988) lists this opening under Anton Stamitz (line 16076, p. 310), and a Brussels copy headed Johann Erhard Steinmetz (B-Bc 7907, RISM 702003474) has the same opening with a few notes of the second bar different. The composer is disputed among the three.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -35098,7 +35684,7 @@
     "verdict": "probable",
     "attribution": "uncertain",
     "prior": "new",
-    "note": "The opening four bars agree with an excerpt copy of a symphony attributed to Andreska (qualified as alleged), repeats included; the figure is common, and the copies diverge in how often the bar repeats. LaRue's Thematic Identifier (1988) lists symphonies with this opening under Druschetzky and Herschel (lines 4171-4172, p. 81; 12 letters).",
+    "note": "The anonymous incipit, three bars and the next downbeat, agrees, repeats included, with an excerpt copy of a symphony attributed to Andreska (qualified as alleged); the figure is common. LaRue's Thematic Identifier (1988) lists symphonies with this opening under Druschetzky and Herschel (lines 4171-4172, p. 81; 12 letters).",
     "date": "2026-09-26",
     "class": "plausible",
     "prior_documentation": [],

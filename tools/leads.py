@@ -226,7 +226,7 @@ def larue_leads(slug, existing, results=()):
             for c in h.get("rism_copies", []):
                 comp = rism.creator(rism.source(c["id"]))
                 by_composer[comp]["sources"].add(c["id"])
-                cite = {k: h[k] for k in ("line", "page", "composer_code", "name", "letters_agreeing", "incipit")}
+                cite = {k: h.get(k) for k in ("line", "section", "page", "composer_code", "name", "letters_agreeing", "incipit")}
                 if cite not in by_composer[comp]["larue"]:
                     by_composer[comp]["larue"].append(cite)
         for comp, v in sorted(by_composer.items()):

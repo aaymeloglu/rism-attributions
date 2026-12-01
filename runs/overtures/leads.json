@@ -6172,9 +6172,10 @@
   "larue": [
    {
     "line": 9532,
+    "section": 1,
     "page": 184,
     "composer_code": "L239",
-    "name": "LAMPUGNANI",
+    "name": "LAMPUGNANI, Giovanni Battista (1706-86)",
     "letters_agreeing": 20,
     "incipit": "1.1.1"
    }
@@ -6234,6 +6235,85 @@
   "class": "plausible"
  },
  {
+  "anon": "840002821",
+  "label": "Overtures–F major; Manuscript copy; F-AG 142",
+  "composer": "Dauvergne, Antoine (1713-1797)",
+  "matched": [
+   "1.1.1 Grave"
+  ],
+  "sources": [
+   "806250234"
+  ],
+  "rule": "LaRue",
+  "larue": [
+   {
+    "line": 13676,
+    "section": 1,
+    "page": 264,
+    "composer_code": "D243",
+    "name": "DAUVERGNE, Antoine (1713-97)",
+    "letters_agreeing": 21,
+    "incipit": "1.1.1 Grave"
+   }
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Grave",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 20,
+    "agree": 18,
+    "overlap": 18,
+    "source": "806250234",
+    "source_inc": "1.1.1 Grave; Presto",
+    "source_voice": "vl",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Grave"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1713,
+   1797
+  ],
+  "copy_years": [
+   1760,
+   1780
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "840002823",
   "label": "Overtures–A major; Manuscript copy; F-AG 500(1-5)",
   "composer": "Dauvergne, Antoine (1713-1797)",
@@ -6247,9 +6327,10 @@
   "larue": [
    {
     "line": 50,
-    "page": 1,
+    "section": 1,
+    "page": 2,
     "composer_code": "D243",
-    "name": "DAUVERGNE",
+    "name": "DAUVERGNE, Antoine (1713-97)",
     "letters_agreeing": 15,
     "incipit": "1.1.1 Grave"
    }

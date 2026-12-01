@@ -5603,9 +5603,10 @@
   "larue": [
    {
     "line": 5972,
+    "section": 1,
     "page": 116,
     "composer_code": "G678",
-    "name": "GOSSEC",
+    "name": "GOSSEC, François-Joseph (1734-1829)",
     "letters_agreeing": 15,
     "incipit": "1.1.1 Allegro"
    }
@@ -7108,9 +7109,10 @@
   "larue": [
    {
     "line": 12845,
+    "section": 1,
     "page": 248,
     "composer_code": "B116",
-    "name": "BACH",
+    "name": "BACH, Johann Christian (1735-82)",
     "letters_agreeing": 12,
     "incipit": "1.1.1 Allegro"
    }
@@ -9040,9 +9042,10 @@
   "larue": [
    {
     "line": 443,
+    "section": 1,
     "page": 9,
     "composer_code": "D617",
-    "name": "DITTERSDORF",
+    "name": "DITTERSDORF, Carl Ditters von (1739-99)",
     "letters_agreeing": 18,
     "incipit": "1.1.1 Allegro molto"
    }
@@ -9115,6 +9118,248 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "weak"
+ },
+ {
+  "anon": "500230659",
+  "label": "Allegro non molto–C major; Manuscript copy; HR-Zha XXXVII.N",
+  "composer": "Martín y Soler, Vicente (1754-1806)",
+  "matched": [
+   "1.1.1 Allegro non molto"
+  ],
+  "sources": [
+   "1001006221",
+   "1001013312",
+   "1001127396",
+   "1001128637",
+   "1001131349",
+   "1001143600",
+   "1001294633",
+   "1001341788",
+   "150203050",
+   "150203051",
+   "201009434",
+   "211004751",
+   "280000084",
+   "280001961",
+   "400012507",
+   "400173249",
+   "400187468",
+   "450001406",
+   "450013124",
+   "450015240",
+   "450017755",
+   "452502369",
+   "453005360",
+   "464111792",
+   "469432500",
+   "500027251",
+   "500027254",
+   "500500552",
+   "550032531",
+   "600177009",
+   "600177011",
+   "700007263",
+   "706000049",
+   "806435672",
+   "850007215",
+   "850008697",
+   "850012050",
+   "850632809",
+   "850734043",
+   "850776915",
+   "853000816",
+   "990039615",
+   "990039629"
+  ],
+  "rule": "LaRue",
+  "larue": [
+   {
+    "line": 4457,
+    "section": 1,
+    "page": 87,
+    "composer_code": "M382",
+    "name": "MARTIN Y SOLER, Vicente (1754-1806)",
+    "letters_agreeing": 16,
+    "incipit": "1.1.1 Allegro non molto"
+   }
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro non molto",
+    "voice": "pf",
+    "keysig": "n",
+    "text": "",
+    "notes": 13,
+    "agree": 13,
+    "overlap": 13,
+    "source": "1001127396",
+    "source_inc": "1.1.1",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001131349",
+      "source_inc": "1.1.1 Allegro | non molto.",
+      "source_voice": "pf",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "1001006221",
+      "source_inc": "1.1.1 Allegro non molto",
+      "source_voice": "vl 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001013312",
+      "source_inc": "1.1.1 Sinfonia Allegro",
+      "source_voice": "vl 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001128637",
+      "source_inc": "1.1.1 Allegro non molto",
+      "source_voice": "vl 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001143600",
+      "source_inc": "1.1.1 Sinfonia, Allegro non molto",
+      "source_voice": "vl 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001294633",
+      "source_inc": "1.1.1 Sinfonia Allegro non molto Allegro Allegretto",
+      "source_voice": "vl 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001341788",
+      "source_inc": "1.1.1 N|r|o 1|o Sinfonia Allegro",
+      "source_voice": "cor inglese 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001341788",
+      "source_inc": "1.16.1 N|r|o 16. Finale [Su, su, cacciatori]",
+      "source_voice": "cor inglese 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro non molto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1754,
+   1806
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "201009434: cross-reference to Corelli, Arcangelo (1653-1713) (Ascertained)",
+   "201009434: cross-reference to Hagen, Johann (18/19) (Ascertained)"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
  },
  {
   "anon": "530000729",
@@ -11898,9 +12143,10 @@
   "larue": [
    {
     "line": 15003,
+    "section": 1,
     "page": 290,
     "composer_code": "C759",
-    "name": "CONTI",
+    "name": "CONTI, Francesco Bartolomeo (1681-1732)",
     "letters_agreeing": 18,
     "incipit": "1.1.1 Presto"
    }
@@ -11978,9 +12224,10 @@
   "larue": [
    {
     "line": 16076,
+    "section": 1,
     "page": 310,
     "composer_code": "S785",
-    "name": "STAMITZ",
+    "name": "STAMITZ, Anton (1754-c.1820)",
     "letters_agreeing": 12,
     "incipit": "1.1.1"
    }
@@ -14040,6 +14287,260 @@
   "title_names_work": [],
   "prior_documentation": [],
   "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "850609534",
+  "label": "Symphonies–C major; Manuscript copy; I-OS Mss.Mus.B 4728",
+  "composer": "Martín y Soler, Vicente (1754-1806)",
+  "matched": [
+   "1.1.1 Allegro non molto"
+  ],
+  "sources": [
+   "1001006221",
+   "1001013312",
+   "1001127396",
+   "1001128637",
+   "1001131349",
+   "1001143600",
+   "1001294633",
+   "1001341788",
+   "150203050",
+   "150203051",
+   "201009434",
+   "211004751",
+   "280000084",
+   "280001961",
+   "400012507",
+   "400173249",
+   "400187468",
+   "450001406",
+   "450013124",
+   "450015240",
+   "450017755",
+   "452502369",
+   "453005360",
+   "464111792",
+   "469432500",
+   "500027251",
+   "500027254",
+   "500500552",
+   "550032531",
+   "600177009",
+   "600177011",
+   "700007263",
+   "706000049",
+   "806435672",
+   "850007215",
+   "850008697",
+   "850012050",
+   "850632809",
+   "850734043",
+   "850776915",
+   "853000816",
+   "990039615",
+   "990039629"
+  ],
+  "rule": "LaRue",
+  "larue": [
+   {
+    "line": 4502,
+    "section": 1,
+    "page": 87,
+    "composer_code": "M382",
+    "name": "MARTIN Y SOLER, Vicente (1754-1806)",
+    "letters_agreeing": 13,
+    "incipit": "1.1.1 Allegro non molto"
+   },
+   {
+    "line": 4457,
+    "section": 1,
+    "page": 87,
+    "composer_code": "M382",
+    "name": "MARTIN Y SOLER, Vicente (1754-1806)",
+    "letters_agreeing": 12,
+    "incipit": "1.1.1 Allegro non molto"
+   }
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro non molto",
+    "voice": "org",
+    "keysig": "n",
+    "text": "",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "1001006221",
+    "source_inc": "1.1.1 Allegro non molto",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001013312",
+      "source_inc": "1.1.1 Sinfonia Allegro",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001127396",
+      "source_inc": "1.1.1",
+      "source_voice": "pf",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001128637",
+      "source_inc": "1.1.1 Allegro non molto",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001131349",
+      "source_inc": "1.1.1 Allegro | non molto.",
+      "source_voice": "pf",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001143600",
+      "source_inc": "1.1.1 Sinfonia, Allegro non molto",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001294633",
+      "source_inc": "1.1.1 Sinfonia Allegro non molto Allegro Allegretto",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001341788",
+      "source_inc": "1.1.1 N|r|o 1|o Sinfonia Allegro",
+      "source_voice": "cor inglese 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001341788",
+      "source_inc": "1.16.1 N|r|o 16. Finale [Su, su, cacciatori]",
+      "source_voice": "cor inglese 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro non molto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1754,
+   1806
+  ],
+  "copy_years": [
+   1701,
+   1800
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "201009434: cross-reference to Corelli, Arcangelo (1653-1713) (Ascertained)",
+   "201009434: cross-reference to Hagen, Johann (18/19) (Ascertained)"
+  ],
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
