@@ -13,7 +13,8 @@ reviewed): a source whose opening several named composers share, or that only on
 among several hits, gets a lead when the full incipits single out one composer. The winner is the
 composer whose copies count the most differently numbered incipits (then the longest agreement).
 Every rival must diverge from the anonymous copy on at least one of the winner's counted incipits:
-its best agreement stops before the end of both incipits and short of the winner's, or its copies
+its best agreement stops before the end of both incipits and at least six pitches short of the
+winner's (rivals that share a stock sequence diverge at nearly the same point), or its copies
 encode that many incipits and none agrees. A rival that agrees to the end of the shorter incipit,
 or whose copies do not encode the incipit at all, is a tie, and the source gets no lead. Tier A:
 the winner counts two or more differently numbered incipits; tier B: one. The winner and every
@@ -81,6 +82,7 @@ def build_leads(results):
 
 
 NOT_PERSONS = ("Anonymus", "", "Compilations")
+RIVAL_MARGIN = 6  # a rival diverges only if it stops at least this many pitches short of the winner
 
 
 def _number(label):
@@ -135,7 +137,7 @@ def rival_triage(r, existing):
         status = "lacks"
         for k, p in won:
             q = x["per"][k]
-            if q["longest"] >= 5 and (q["to_end"] or q["longest"] >= p["overlap"]):
+            if q["longest"] >= 5 and (q["to_end"] or q["longest"] > p["overlap"] - RIVAL_MARGIN):
                 status = "agrees" if status != "diverges" else status
             elif q["longest"] >= 5 or x["width"] > k:
                 status = "diverges"
