@@ -21,8 +21,9 @@ export parsed by tools/rism_export.py, for the sources with no lead from the oth
   candidates alone: 92 of 96 such leads named the confirmed composer, against 168 of 254 with no cut
   (research/local-search-2026-12-01.md).
 
-runs/<slug>/local.json records the export it ran on, every source's local candidates (RISM ids,
-the anonymous incipits matched, notes agreeing) and the leads kept; tools/leads.py reads the leads.
+runs/<slug>/local.json records the export it ran on and, for each source with a lead, the leads kept and
+its local candidates (RISM ids, the anonymous incipits matched, notes agreeing); tools/leads.py reads
+the leads.
 """
 import collections
 import hashlib
@@ -259,19 +260,23 @@ def main(everything=None):
     import leads as L
     L.candidate_incipits = lambda cid: EXPORT_INCIPITS.get(cid) or rism.incipits(rism.source(cid))
     for g in GENRES:
-        rows = []
+        rows, counts = [], collections.Counter()
         for r in targets_by_genre[g]:
             if not found.get(r["id"]):
                 continue
-            rows.append({"anon": r["id"], "leads": keep(decide(r, found[r["id"]]), found[r["id"]]),
-                         "candidates": sorted(({"id": sid, "composer": h["composer"], "movements": h["incipits"], "notes": h["notes"]}
-                                               for sid, h in found[r["id"]].items()), key=lambda c: c["id"])})
+            counts["with local candidates"] += 1
+            counts["candidate copies"] += len(found[r["id"]])
+            kept = keep(decide(r, found[r["id"]]), found[r["id"]])
+            if kept:  # only sources with a lead are recorded; the rest are found again on a rerun
+                rows.append({"anon": r["id"], "leads": kept,
+                             "candidates": sorted(({"id": sid, "composer": h["composer"], "movements": h["incipits"], "notes": h["notes"]}
+                                                   for sid, h in found[r["id"]].items()), key=lambda c: c["id"])})
         with open(os.path.join(ROOT, "runs", g, "local.json"), "w") as f:
             json.dump({"export": signature, "window": WINDOW, "lead_notes": LEAD_NOTES, "sources": rows}, f,
                       ensure_ascii=False, indent=1)
-        print(g, len(by_genre[g]), "anonymous sources;", len(targets_by_genre[g]), "without a lead;", len(rows),
-              "with local candidates;", sum(len(r["candidates"]) for r in rows), "candidate copies;",
-              sum(1 for r in rows if r["leads"]), "sources with a lead;", sum(len(r["leads"]) for r in rows), "leads")
+        print(g, len(by_genre[g]), "anonymous sources;", len(targets_by_genre[g]), "without a lead;",
+              counts["with local candidates"], "with local candidates;", counts["candidate copies"], "candidate copies;",
+              len(rows), "sources with a lead;", sum(len(r["leads"]) for r in rows), "leads")
 
 
 if __name__ == "__main__":

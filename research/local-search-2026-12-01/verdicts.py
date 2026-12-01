@@ -91,19 +91,21 @@ V = {
          "The song's tune (incipit 1.1.1) is the theme, barred in 3/8 rather than 2/4, of Crisanti's ten variations 'sul tema de "
          "Carciofolari' (incipit 1.1.1 of RISM 850010163). Crisanti wrote the variations, not the tune, so the match names the tune, "
          "not its composer."),
-        ("1001055468", "Auletta", C, "shared", "new",
+        ("1001055468", "Auletta", C, "secure", "new",
          "The aria's violin opening and voice (incipits 1.1.1 and 1.1.2) match Air no. 3 (incipit 1.3.1) of the Dresden score of Le "
-         "Maître de musique (RISM 270002421), a tone lower there, rhythm included. Le Maître de musique (Paris 1752) is the French "
-         "version of the pasticcio Il maestro di musica, built on Auletta's Orazio; whether this aria is Auletta's own is not settled here."),
+         "Maître de musique (RISM 270002421), a tone lower there, rhythm included. 'Ha un gusto da stordire' is Lauretta's aria in Act "
+         "I, scene 1 of Auletta's Orazio, which the Paris Il maestro di musica (1752) took over; older catalogues give it to Pergolesi "
+         "with that pasticcio, but Walker (1952) assigns it to Auletta, followed by Zedler and others (2023)."),
         ("106434", "Abos", C, "secure", "new",
          "'Vedrai con tuo periglio' (incipits 1.1.1 and 1.1.2) matches the aria in Dresden excerpts from Abos's Alessandro nell'Indie "
          "(RISM 212008310) in the violin and the voice, rhythm included; a Hamburg copy (RISM 451513308) dates it 1750, for Caffarelli. "
          "A contrafactum under Manna's name (RISM 300000819) has the same music; RISM marks that attribution as misattributed. "
          "Metastasio's libretto was set by many composers; this is Abos's setting."),
-        ("125945", "Duni", C, "uncertain", "new",
-         "This 'Air of a French Opera' for harpsichord, 'Fillettes folettes' (incipit 1.1.1), has the tune of 'Fillettes jeunettes' in a "
-         "hurdy-gurdy arrangement from Ninette à la cour (RISM 119622), a fourth lower here, rhythm included, under different words; "
-         "RISM gives that copy to Duni only conjecturally."),
+        ("125945", "Duni", C, "work-only", "new",
+         "This 'Air of a French Opera' for harpsichord, 'Fillettes folettes' (incipit 1.1.1), is ariette no. 2 of Favart's Ninette à "
+         "la cour (1755), matching a hurdy-gurdy arrangement from it (RISM 119622) a fourth lower, rhythm included; the words differ "
+         "only as variants ('Fillettes jeunettes' there, 'Fillettes folettes' as in the 1755 Ariettes print). Ninette à la cour was a "
+         "pasticcio of Italian ariettes, which Duni at most arranged (Sonneck 1921), so the match names the number, not its composer."),
         ("142251", "Bertoni", C, "secure", "new",
          "The aria 'Per quel paterno amplesso' (incipit 1.2.1) matches the aria in excerpts from Bertoni's Artaserse (incipit 1.2.1 of "
          "RISM 1001010189, HolB 11/8) over 20 pitches, rhythm included; another copy (RISM 850003121) dates it spring 1776, for "

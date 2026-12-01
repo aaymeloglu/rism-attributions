@@ -15,8 +15,8 @@ The results, with each anonymous copy's movements rendered next to the attribute
 | Anonymous sources with incipits searched | 878 | 899 | 1,771 | 329 |
 | Anonymous sources with a lead, reviewed | 156 | 117 | 238 | 55 |
 | Same music as an attributed copy | 84 | 46 | 131 | 30 |
-| of which new, composer identified | 63 | 29 | 38 | 24 |
-| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 11 | 4 | 18 | 2 |
+| of which new, composer identified | 63 | 29 | 39 | 24 |
+| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 11 | 4 | 17 | 2 |
 | of which the anonymous title already names the work (one known composer) | 0 | 0 | 43 | 1 |
 | of which already noted in RISM | 10 | 13 | 32 | 3 |
 | Probably the same music (transposed, arranged, partial, or part of a vocal work) | 19 | 17 | 29 | 6 |

@@ -63,7 +63,7 @@ sources were ones RISM's own search had already found something for, and these w
 - **What it found.** Mostly operatic: arias identified from excerpts and contrafacta (Hasse's Il trionfo di
   Clelia, Galuppi, Winter's Das unterbrochene Opferfest, Abos, Bertoni, Sartorio, Varischino, Freschi), overtures
   (Boieldieu's Le Calife de Bagdad twice, Jommelli's Caio Mario, a Lortzing entr'acte), and instrumental works
-  in another key or metre (a Michael Haydn symphony, a Suhl concerto in all three movements, Pleyel, Cambini,
+  (a Michael Haydn symphony, a Suhl concerto in all three movements, Pleyel, Cambini,
   Valentine, Cramer's clarinet concertino). Fischer's minuet turns up as an aria ascribed to "Venturino".
 
 ## Blind re-read
@@ -77,4 +77,20 @@ movement probes (Pleyel) were read the same.
 
 ## Literature check
 
-[`literature/`](local-search-2026-12-01/literature).
+[`literature/`](local-search-2026-12-01/literature): 28 entries (this round's confirmed matches not noted in RISM,
+and two earlier ones not yet checked). Findings applied to the notes:
+
+- **Auletta.** "Ha un gusto da stordire" is Lauretta's aria in Act I, scene 1 of Auletta's Orazio. Older catalogues
+  give it to Pergolesi with the Paris Il maestro di musica; Walker (1952) assigns it to Auletta, followed by Zedler
+  and others (2023).
+- **Duni.** "Fillettes folettes" is ariette no. 2 of Favart's Ninette à la cour (1755), a pasticcio of Italian
+  ariettes that Duni at most arranged (Sonneck 1921). The match names the number, not its composer (work-only).
+- **Michael Haydn.** The Sondershausen symphony is his Symphony no. 27 (MH 358, Perger 18, 1784); Hoboken listed it
+  as I:B-flat1 among works attributed to Joseph.
+- **Freschi.** His Olimpia vendicata is dated 1681 or 1682 (the libretto says 1682); Scarlatti's setting was given
+  in Naples in December 1685, and the aria's text is in both librettos.
+- **Confirmed as stated:** Tarchi's Giulio Sabino (Turin 1790); Lortzing's battle overture for Graf Benjowski (an
+  autograph, not in LoWV); Valentine's set is YouV 22.
+
+No anonymous copy was found already attributed in print. Two are listed without a composer: the Cambini copy in
+Squire's catalogue of the King's Music Library, and possibly an earlier Dauvergne match in Maillard (1999), where the snippet is unclear.
