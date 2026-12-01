@@ -1,0 +1,282 @@
+{
+ "KJHDD": {
+  "kind": "test",
+  "anon_id": "170000005",
+  "composer": "Bonnark, Joseph",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "530011280",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "450116933",
+    "incipit": "1.1.1 Ouverture.",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001151819",
+    "incipit": "1.14.1 [p. 106: Akt II, Vierter Auftritt, Arie] No. 2. Allegro maestoso.",
+    "agree": 5
+   },
+   "C": {
+    "role": "true",
+    "source": "530011280",
+    "incipit": "1.1.1 Allegro",
+    "agree": 10
+   },
+   "D": {
+    "role": "rival",
+    "source": "703004635",
+    "incipit": "1.1.1 Allegro",
+    "agree": 10
+   }
+  }
+ },
+ "CSHZF": {
+  "kind": "test",
+  "anon_id": "840002818",
+  "composer": "Destouches, André Cardinal (1672-1749)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Simphonie. Fort",
+  "match_source": "704001483",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "136722",
+    "incipit": "1.2.1 Overture.",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool-metre",
+    "source": "1001369353",
+    "incipit": "1.3.1 Menuetto",
+    "agree": 2
+   },
+   "C": {
+    "role": "true",
+    "source": "704001483",
+    "incipit": "1.1.1",
+    "agree": 13
+   },
+   "D": {
+    "role": "rival",
+    "source": "659000209",
+    "incipit": "1.1.1 In deserto.",
+    "agree": 7
+   }
+  }
+ },
+ "ZWLQS": {
+  "kind": "test",
+  "anon_id": "456006018",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "454016556",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001113755",
+    "incipit": "1.1.1 All[eg]ro assai.",
+    "agree": 3
+   },
+   "B": {
+    "role": "rival",
+    "source": "456008066",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "C": {
+    "role": "true",
+    "source": "454016556",
+    "incipit": "1.1.1",
+    "agree": 7
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001060344",
+    "incipit": "1.2.3 Rondeau Allegro",
+    "agree": 3
+   }
+  }
+ },
+ "WSBLM": {
+  "kind": "test",
+  "anon_id": "400213970",
+  "composer": "Tartini, Giuseppe (1692-1770)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "190019232",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "131164",
+    "incipit": "1.1.1 Recitativo. Allegro",
+    "agree": 8
+   },
+   "B": {
+    "role": "rival",
+    "source": "212001714",
+    "incipit": "1.1.1 Allegro",
+    "agree": 14
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001302071",
+    "incipit": "1.1.1 Allo Con Brio",
+    "agree": 8
+   },
+   "D": {
+    "role": "true",
+    "source": "190019232",
+    "incipit": "1.1.1 Allegro",
+    "agree": 14
+   }
+  }
+ },
+ "DBFVB": {
+  "kind": "control",
+  "anon_id": "850007845",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Aria.",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "806251789",
+    "incipit": "1.1.1",
+    "agree": 8
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "212008606",
+    "incipit": "1.1.2",
+    "agree": 10
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001250016",
+    "incipit": "1.1.1",
+    "agree": 10
+   },
+   "D": {
+    "role": "rival",
+    "source": "1001159376",
+    "incipit": "1.15.1 [Variation 14]",
+    "agree": 8
+   }
+  }
+ },
+ "WFVHW": {
+  "kind": "control",
+  "anon_id": "570002608",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "270000769",
+    "incipit": "1.15.1 Aria [= Arioso]. Un poco lento ed amoroso",
+    "agree": 4
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001143962",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "C": {
+    "role": "rejected",
+    "source": "225001445",
+    "incipit": "1.41.1 Arietta col Coro. Allegretto",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001369932",
+    "incipit": "1.1.1 Allegro",
+    "agree": 6
+   }
+  }
+ },
+ "XQKPH": {
+  "kind": "control",
+  "anon_id": "603000514",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 N 1. [without indication]",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "552001767",
+    "incipit": "1.1.1 Andante",
+    "agree": 9
+   },
+   "B": {
+    "role": "pool",
+    "source": "990004179",
+    "incipit": "1.4.1 Erste Handlung. | Schmachtend",
+    "agree": 5
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001251945",
+    "incipit": "1.1.2",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001019395",
+    "incipit": "1.1.2",
+    "agree": 4
+   }
+  }
+ },
+ "FWXNS": {
+  "kind": "control",
+  "anon_id": "1001030065",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.3.1 Recit[ativo]. [without indication]",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "840011592",
+    "incipit": "1.1.1",
+    "agree": 4
+   },
+   "B": {
+    "role": "pool",
+    "source": "603000365",
+    "incipit": "1.1.1 Allegro",
+    "agree": 4
+   },
+   "C": {
+    "role": "near-miss",
+    "source": "1001062161",
+    "incipit": "1.3.1",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "858000028",
+    "incipit": "1.35.1 [Aria]. Andante",
+    "agree": 5
+   }
+  }
+ }
+}

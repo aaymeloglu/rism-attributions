@@ -8,6 +8,21 @@ and either two or more of the composer's copies match or the search returned at 
 Records whose main creator is not Anonymus (RISM also lists records that only cross-reference
 Anonymus, e.g. for an interpolated movement) are excluded.
 
+Second pass (only for genres with "rivals" set in data/genres.json, so other genres' leads stay as
+reviewed): a source whose opening several named composers share, or that only one copy matched
+among several hits, gets a lead when the full incipits single out one composer. The winner is the
+composer whose copies count the most differently numbered incipits (then the longest agreement).
+Every rival must diverge from the anonymous copy on at least one of the winner's counted incipits:
+every alignment of five or more agreeing pitches with any of its incipits stops before the end of
+both incipits and at least six pitches short of the winner's (rivals that share a stock sequence
+diverge at nearly the same point). A rival that agrees
+to the end of the shorter incipit, or that has nothing comparable to the winner's incipits (its copy
+may simply not encode that part), makes a tie, as does a runner-up level with the winner on counted
+incipits and longest agreement. A tie gets no lead. Tier A:
+the winner counts two or more differently numbered incipits; tier B: one. The winner and every
+rival with a counted incipit become leads, so each gets a verdict. `--triage <out.json>` writes
+the tiers for any genre without changing its leads.
+
 For each incipit (identified by RISM's label and instrument; see compare()) the evidence records the best
 pitch agreement with the composer's incipits, both from the start and with one incipit
 starting partway into the other (so a part entering after rests still matches), and which of the comparator's movements it matched.
@@ -26,7 +41,7 @@ from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(__file__))
 import context  # noqa: E402
 import rism  # noqa: E402
-from pae import anchored, dedup, figuration, pitches, sim  # noqa: E402
+from pae import anchored, dedup, figuration, intervals, pitches, sim  # noqa: E402
 
 CATNO = re.compile(r"\b(Hob|RV|MH|KV|WoO|BWV|LaRue|ZakP|MurR|SmWV|LeeB|GraunWV|CSWV)\b")
 
@@ -66,6 +81,119 @@ def build_leads(results):
             leads.append({"anon": r["id"], "label": r["label"], "composer": comp,
                           "matched": sorted(v["movs"]), "sources": sorted(v["srcs"])})
     return leads
+
+
+NOT_PERSONS = ("Anonymus", "", "Compilations")
+RIVAL_MARGIN = 6  # a rival diverges only if it stops at least this many pitches short of the winner
+
+
+def _number(label):
+    m = re.match(r"\d+(\.\d+)+", label or "")
+    return m.group(0).rsplit(".", 1)[0] if m else label
+
+
+def _alignments(p, q):
+    """Every anchored alignment of two pitch sequences (one starting at its own first pitch, the other
+    anywhere): [(pitches agreeing, reaches the end of either sequence)]. Unlike anchored(), keeps
+    equally long alternatives and short ones, so a rival's agreement to an end is never hidden."""
+    a, b = dedup(p), dedup(q)
+    ia, ib = intervals(a), intervals(b)
+    out = []
+    for i, j in [(0, j) for j in range(len(ib) + 1)] + [(i, 0) for i in range(1, len(ia) + 1)]:
+        n = 0
+        while i + n < len(ia) and j + n < len(ib) and ia[i + n] == ib[j + n]:
+            n += 1
+        if n:
+            out.append((n + 1, i + n + 1 >= len(a) or j + n + 1 >= len(b)))
+    return out
+
+
+def _composer_evidence(ainc, srcs):
+    """Per anonymous incipit, the composer's evidence: whether an incipit counts (compare/matches),
+    the counted overlap, the longest agreement of five or more pitches in any alignment of any of the
+    composer's incipits, and whether any such alignment runs to the end of either incipit."""
+    cands = [(cid, rism.incipits(rism.source(cid))) for cid in sorted(srcs)]
+    out = []
+    for inc in ainc:
+        m = compare(inc, cands)
+        longest, to_end = 0, False
+        for p in (pitches(inc["data"], inc["keysig"]), pitches(inc["data"], inc["keysig"], graces=True)):
+            for _, cincs in cands:
+                for ci in cincs:
+                    for q in (pitches(ci["data"], ci["keysig"]), pitches(ci["data"], ci["keysig"], graces=True)):
+                        for n, end in _alignments(p, q):
+                            if n >= 5:
+                                longest = max(longest, n)
+                                to_end = to_end or end
+        out.append({"inc": inc["inc"], "counts": bool(m["source"]) and matches(m), "overlap": m["overlap"],
+                    "longest": longest, "to_end": to_end})
+    return out
+
+
+def rival_triage(r, existing):
+    """Second-pass verdict on one source the first rule left without a lead (see the module doc):
+    None, or {tier, winner, rivals: [{composer, status, counts}]}."""
+    if r["id"] in existing or not context.anonymous_creator(rism.source(r["id"])):
+        return None
+    by = collections.defaultdict(lambda: {"movs": set(), "srcs": set()})
+    for c in r["candidates"]:
+        if c["composer"] not in NOT_PERSONS:
+            by[c["composer"]]["movs"] |= set(c["movements"])
+            by[c["composer"]]["srcs"].add(c["id"])
+    if not by:
+        return None
+    ainc = rism.incipits(rism.source(r["id"]))
+    ev = {}
+    for comp, v in by.items():
+        per = _composer_evidence(ainc, v["srcs"])
+        counted = [p for p in per if p["counts"]]
+        ev[comp] = {"per": per, "numbers": {_number(p["inc"]) for p in counted},
+                    "best": max([p["overlap"] for p in counted] + [0]), "copies": len(v["srcs"])}
+    order = sorted(ev, key=lambda c: (-len(ev[c]["numbers"]), -ev[c]["best"], -ev[c]["copies"], c))
+    winner = order[0]
+    w = ev[winner]
+    if not w["numbers"]:
+        return {"tier": "none", "winner": winner, "rivals": []}
+    # The runner-up must be beaten on the music, not on how many copies RISM holds.
+    level = lambda c: (len(ev[c]["numbers"]), ev[c]["best"])
+    runner_level = level(order[1]) if len(order) > 1 else (0, 0)
+    won = [(k, p) for k, p in enumerate(w["per"]) if p["counts"]]
+    rivals, tie = [], False
+    for comp in order[1:]:
+        x = ev[comp]
+        status = "lacks"
+        for k, p in won:
+            q = x["per"][k]
+            if q["longest"] < 5:
+                continue  # nothing comparable: the copy may not encode this part; not evidence either way
+            if q["to_end"] or q["longest"] > p["overlap"] - RIVAL_MARGIN:
+                status = "agrees" if status != "diverges" else status
+            else:
+                status = "diverges"
+        rivals.append({"composer": comp, "status": status, "counts": bool(x["numbers"])})
+        tie = tie or status != "diverges"
+    tie = tie or level(winner) == runner_level
+    tier = "tie" if tie else ("A" if len(w["numbers"]) >= 2 else "B")
+    return {"tier": tier, "winner": winner, "rivals": rivals, "movs": {c: sorted(by[c]["movs"]) for c in by},
+            "srcs": {c: sorted(by[c]["srcs"]) for c in by}}
+
+
+def rival_leads(results, existing):
+    leads, triage = [], {}
+    for r in results:
+        t = rival_triage(r, existing)
+        if not t:
+            continue
+        triage[r["id"]] = {k: t[k] for k in ("tier", "winner", "rivals")}
+        if t["tier"] not in ("A", "B"):
+            continue
+        keep = [t["winner"]] + [x["composer"] for x in t["rivals"] if x["counts"]]
+        for comp in keep:
+            leads.append({"anon": r["id"], "label": r["label"], "composer": comp, "matched": t["movs"][comp],
+                          "sources": t["srcs"][comp], "pass": "rivals", "tier": t["tier"],
+                          "rivals": [x for x in t["rivals"] if x["composer"] != comp] if comp == t["winner"] else [],
+                          "rival_of": "" if comp == t["winner"] else t["winner"]})
+    return leads, triage
 
 
 def _pair(p, q):
@@ -189,10 +317,20 @@ def classify(e):
     return "weak"
 
 
-def main(slug):
+def main(slug, triage_out=None):
     with open(f"runs/{slug}/results.json") as f:
         results = json.load(f)
     leads = build_leads(results)
+    with open("data/genres.json") as f:
+        second_pass = any(g["slug"] == slug and g.get("rivals") for g in json.load(f))
+    if triage_out or second_pass:
+        extra, triage = rival_leads(results, {e["anon"] for e in leads})
+        print("second pass:", dict(collections.Counter(t["tier"] for t in triage.values())))
+        if triage_out:
+            with open(triage_out, "w") as f:
+                json.dump(triage, f, ensure_ascii=False, indent=1)
+            return
+        leads += extra
     with ThreadPoolExecutor(6) as ex:
         out = list(ex.map(evidence, leads))
     for e in out:
@@ -204,4 +342,7 @@ def main(slug):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if len(sys.argv) == 4 and sys.argv[2] == "--triage":
+        main(sys.argv[1], sys.argv[3])
+    else:
+        main(sys.argv[1])

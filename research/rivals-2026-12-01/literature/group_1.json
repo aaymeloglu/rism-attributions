@@ -1,0 +1,66 @@
+[
+ {
+  "anon_id": "170000005",
+  "genre": "symphonies",
+  "anon_label": "Symphonies–G major; Manuscript copy; N-T XM 5a",
+  "composer": "Bonnark, Joseph",
+  "attribution": "secure",
+  "note": "The single encoded incipit, the Allegro (1.1.1), matches the Allegro (1.1.1) of a G-major symphony headed Joseph Bonnark (RISM 530011280, H-Gk) note for note, rhythm included, over both encoded bars.",
+  "comparators": [
+   {
+    "id": "530011280",
+    "label": "Symphonies–G major; Manuscript copy; H-Gk AMC, B. 53.",
+    "references": [
+     "Győr zenéje a 17-18. században: A művek tematikus jegyzékét összeállította Vavrinecz Veronika. [Budapest]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "840002818",
+  "genre": "symphonies",
+  "anon_label": "Symphonies; Manuscript copy; F-AG 147(1-8)",
+  "composer": "Destouches, André Cardinal (1672-1749)",
+  "attribution": "uncertain",
+  "note": "The Simphonie (1.1.1) matches, transposed and with the same rhythm, the bass air 'Chanter mille fois' (1.1.1) in excerpts from Omphale (RISM 704001483), an instrumental version of the air. RISM qualifies the excerpt copy's ascription to Destouches as conjectural.",
+  "comparators": [
+   {
+    "id": "704001483",
+    "label": "Omphale (Excerpts); Manuscript copy; B-Br Ms III 1096 Mus",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "456006018",
+  "genre": "symphonies",
+  "anon_label": "Symphonies–D major; Manuscript copy; D-MHF MHF K5 Mappe 27 (b) (Nr. 6)",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "attribution": "secure",
+  "note": "The oboe opening of the Allegro (1.1.1) matches, rhythm included, the flute opening (1.1.1) of an arrangement of excerpts from Grétry's La caravane du Caire (RISM 454016556, D-Mbs): repeated Ds, then the same rising repeated-note figure to B. This 'symphony' is probably the opera's overture.",
+  "comparators": [
+   {
+    "id": "454016556",
+    "label": "Le caravane du Caire (Excerpts, Arrangement); Manuscript copy; D-Mbs Mus.ms. 17503",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "400213970",
+  "genre": "symphonies",
+  "anon_label": "Symphonies–D major; Manuscript copy; CH-FF UK 15|5|-|6|,|8|-|1|1",
+  "composer": "Tartini, Giuseppe (1692-1770)",
+  "attribution": "uncertain",
+  "note": "The Allegro (1.1.1) matches the Allegro (1.1.1) of a D-major symphony in Stockholm (RISM 190019232) note for note, rhythm included, to the end of the encoded incipit. RISM qualifies that copy's ascription to Tartini as conjectural.",
+  "comparators": [
+   {
+    "id": "190019232",
+    "label": "Symphonies–D major; Manuscript copy; CapT deest; S-Skma Alströmer saml. 168:24",
+    "references": [
+     "Giuseppe Tartini. [CapT, deest]"
+    ]
+   }
+  ]
+ }
+]

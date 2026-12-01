@@ -1,0 +1,126 @@
+[
+ {
+  "anon_id": "170000005",
+  "composer": "Bonnark, Joseph",
+  "catalogue": "No work list or biography exists for this composer; the only literature RISM cites is Bárdos 1980 (Győr zenéje, thematic list by Vavrinecz), no. 124 (not seen). LaRue 1988 was probed through IA full text without a hit, which is OCR-dependent, so not a negative.",
+  "work_in_catalogue": "BárdosG 1980 no. 124 (cited by RISM for the H-Gk copy; not seen)",
+  "conflict": "none-found",
+  "conflict_detail": "No other ascription found. The ascription rests on a single source: the RISM H-Gk record (530011280), whose title reads 'Synphonia ex G. A vl. I, vl. II. con basso, del Sigre. Giuseppe Bonnark.' The RISM person authority 'Bonnark, Joseph' (people/30110325) is 'undifferentiated', has no dates and is linked to that one source only. Google Books ('\"Bonnark\"', '\"Joseph Bonnark\"', '\"Giuseppe Bonnark\"', '\"Bonnark\" Győr', '\"Bonnark\" sinfonia', '\"Bonark\" Joseph', '\"Győr zenéje\" ... Bonnark'), IA full text and a web search found no musician of this name. Who Bonnark was is undetermined; the name may be a garbled form, but no source says so. RISM also has an anonymous concordance, B-Mse FSE 242 (RISM 703004635, 'N|o 89. Overtura', 1740-1760, strings and 2 horns), whose incipit matches the Bonnark opening for four bars. It is anonymous, so not a conflict, but the opening also circulated without a name.",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "No printed literature found for N-T XM 5a (ex J. H. Berlin, c1770; RISM title 'Del Sig|r [name missing]'). The Google Books query on 'XM 5a' / Berlin's music collection returned nothing.",
+  "evidence": [
+   {
+    "source": "RISM 530011280 (H-Gk AMC, B. 53.), catalogue record, not literature",
+    "snippet": "Bonnark, [Joseph]: Synphonia ex G. A vl. I, vl. II. con basso, del Sigre. Giuseppe Bonnark. ... Katalogisat nach BárdosG 1980. ... [BárdosG 1980, no. 124]"
+   },
+   {
+    "source": "RISM person 30110325, catalogue record",
+    "snippet": "Bonnark, Joseph; Authentication code: undifferentiated; variant Bonnark, Josef; sources: 1"
+   },
+   {
+    "source": "RISM 703004635 (B-Mse FSE 242), catalogue record",
+    "snippet": "Anonymus; [caption title, vl 1:] N|o 89. Overtura Violino primo; 1740-1760; incipit ''4.G8D{'''DC''BA}/4.G8D4.A8D/4.B8D{'''DC''BA}/..."
+   },
+   {
+    "source": "Google Books, queries '\"Joseph Bonnark\"' / '\"Giuseppe Bonnark\"' / '\"Bonnark\" Győr' / '\"Bonnark\" sinfonia'",
+    "snippet": "no musical hits (only unrelated OCR noise, e.g. 'Bonnark [Bannock] & Snake Indians', The Great Medicine Road, 2014, XXMCBQAAQBAJ)"
+   }
+  ],
+  "confidence": "low",
+  "summary": "Joseph (Giuseppe) Bonnark is known only from the one Győr manuscript; no biography, catalogue or other attribution was found, and an anonymous Mons overture (B-Mse FSE 242) shares the opening, so the identification is a match to an otherwise untraceable name and the Trondheim copy is not listed in print."
+ },
+ {
+  "anon_id": "840002818",
+  "composer": "Destouches, André Cardinal (1672-1749)",
+  "catalogue": "No thematic catalogue was consulted. The text was checked against La Motte's libretto of Omphale (Oeuvres, 1754, IA oeuvres09unkngoog); the 1701 Ballard score was not reached.",
+  "work_in_catalogue": "Omphale (1701), Act II divertissement, Alcide's (Hercule's) air 'Chantez mille fois / L'Amour qui m'enchaîne' (libretto); music not compared with the 1701 score",
+  "conflict": "none-found",
+  "conflict_detail": "The words are confirmed as La Motte's Omphale: Alcide sings 'Chantez mille fois / L'Amour qui m'enchaîne' in the Act II fête (RISM's text incipit reads 'Chanter mille fois', apparently a misreading or variant of 'Chantez'). This confirms the libretto, not the composer. La Motte's Omphale was set again by Jean-Baptiste Cardonne in 1769: IA, La Laurencie/Lajarte, Bibliothèque musicale de l'Opéra, lists 'OMPHALE Tragédie lyrique en 5 actes et un prologue Musique de CARDONNE Paroles de LA MOTTE' alongside Destouches's. The context favours Destouches: B-Br Ms III 1096 Mus is an anthology of 21 operas whose other identified items are c.1697-1699 (Campra, L'Europe galante; Destouches, Marthésie; Desmarets, Les Festes galantes, per RISM 704001455), and the Agen copy belongs to the ducs d'Aiguillon library. No source found that doubts or reassigns the air. RISM's 'Conjectural' qualifier presumably reflects the anthology's lack of composer names. It is neither confirmed nor doubted in literature found here.",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "RISM cites Maillard, Bibliothèque musicale des Ducs d'Aiguillon (1999), no. 585 for F-AG 147(1-8); that entry was not seen, so how it ascribes the piece is unknown.",
+  "evidence": [
+   {
+    "source": "La Motte, Oeuvres (1754), Omphale Act II, Internet Archive oeuvres09unkngoog (djvu OCR, line ~11895)",
+    "snippet": "ALCIDE aux Rébéler. Chantez mille fois L'Amour qui m'enchaîne ; Célébrez mon choix. Chantez mille fois Votre aimable Reine» [OCR as given]"
+   },
+   {
+    "source": "Lajarte, Bibliothèque musicale du Théâtre de l'Opéra, Internet Archive bibliothquemusi00lajagoog",
+    "snippet": "OMPHALE Tragédie lyrique en 5 actes et un prologue Musique de DESTOUCHES Paroles de LA MOTTE ... OMPHALE Tragédie lyrique en 5 actes et un prologue Musique de CARDONNE Paroles de LA MOTTE"
+   },
+   {
+    "source": "RISM 704001483 / 704001455 (B-Br Ms III 1096 Mus), catalogue records",
+    "snippet": "Omphale ... Hercule ... text incipit 'Chanter mille fois' (B, b); creator Destouches, qualifier Conjectural; parent '81 vocal pieces and 24 instrumental pieces from different operas' incl. Campra L'Europe galante, Destouches Marthésie, Desmarets Les Festes galantes (Conjectural)"
+   },
+   {
+    "source": "Larousse, Grand dictionnaire universel (1874), Google Books 9uyAalm6_uoC",
+    "snippet": "... Destouches, représentée par l'Académie royale de musique le jeudi 10 novembre 1701. Cet ouvrage eut beaucoup de succès."
+   }
+  ],
+  "confidence": "medium",
+  "summary": "The matched air is Alcide's 'Chantez mille fois' from La Motte's Omphale, and the c.1700 context of the Brussels anthology favours Destouches's 1701 setting over Cardonne's 1769 one, but the music was not checked against the 1701 score and no literature confirms or doubts RISM's conjectural ascription; the Agen copy (Maillard no. 585) was not seen."
+ },
+ {
+  "anon_id": "456006018",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "catalogue": "No thematic catalogue for Grétry; the Gevaert Collection complète (La caravane du Caire volume) and the Brussels Conservatoire catalogue (1870) were used",
+  "work_in_catalogue": "La caravane du Caire (1783), Ouverture, D major",
+  "conflict": "none-found",
+  "conflict_detail": "The comparator's own caption identifies the matched music as the overture: '[1.] Ouverture de la Caravane du Caire' (RISM 454016556, D-Mbs Mus.ms. 17503, Grétry Ascertained). The Brussels Conservatoire catalogue confirms that the overture is in D: 'OUVERTURE (en ré majeur) à grand orchestre, de l'opéra la Caravane du Caire'. An anonymous E-flat wind-band 'Ouverture' at D-MBHk (RISM 456008066, Nr. 39) has the same opening a semitone higher. It is an anonymous concordance, not a conflict. No other ascription found. Only movement 1 of the anonymous three-movement 'Sinfonia' (Allegro, Andante, Allegro) was matched; the Andante and closing Allegro were not identified.",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "RISM cites KBM 17 (Musikhandschriften katholischer Pfarreien in Franken, 1990), p. 293 for D-MHF K5 Mappe 27 (b) Nr. 6, catalogued there anonymously as far as RISM shows; the entry itself was not seen, and a Google Books query on KBM 17 + Grétry/Caravane returned nothing.",
+  "evidence": [
+   {
+    "source": "RISM 454016556 (D-Mbs Mus.ms. 17503), catalogue record",
+    "snippet": "[caption title, fl 2:] [1.] Ouverture de la Caravane du Caire. ... incipit 2''DD/2.D{8FF}/{FG}{GG}{xGA}{AA}/{xAB}; Performance date: 1783 Paris"
+   },
+   {
+    "source": "Van Lamperen, Catalogue de la bibliothèque du Conservatoire royal de musique de Bruxelles (1870), Google Books K7Fca7PlfIEC",
+    "snippet": "... ré majeur ) à grand orchestre , de l'opéra la Caravane du Caire . Parties sép . manusc . OUVERTURE ( en re majeur ) ..."
+   },
+   {
+    "source": "Grétry, Collection complète des oeuvres: La caravane du Caire, Google Books rRj9AAAAMAAJ",
+    "snippet": "ACTE II . ACTE III . Ouverture DISTRIBUTION MUSICALE DES ROLES ... ré majeur dès le commence- ment de la mesure ..."
+   },
+   {
+    "source": "RISM 456008066 (D-MBHk K4 BII 07 Nr. 39), catalogue record",
+    "snippet": "Anonymus; [caption title, cl 1 in B|b:] Ouverture; incipit 2''EE/2.E8GG/{GAAA}{nABBB}/ [KBM 17, p.247]"
+   }
+  ],
+  "confidence": "high",
+  "summary": "The matched opening is the D-major overture to Grétry's La caravane du Caire, as the comparator's caption states and the Brussels catalogue corroborates; there is no conflicting ascription, only movement 1 of the anonymous three-movement symphony was matched, and the D-MHF copy is not identified in print as far as could be seen (KBM 17 p. 293 not seen)."
+ },
+ {
+  "anon_id": "400213970",
+  "composer": "Tartini, Giuseppe (1692-1770)",
+  "catalogue": "Discover Tartini GT thematic catalogue (Trieste, 2024); Capri 1945 (CapT, deest per RISM); LaRue 1988 (via IA full-text snippet). Brainard covers only the violin sonatas (GT 2 carries 'Brainard' numbers), not a sinfonia a 4.",
+  "work_in_catalogue": "LaRue 8483 (Tartini) = LaRue 8484 (anon, Dresden); not in GT (neither GT 5.D01 nor GT 5.D02, the only D-major works a quattro); CapT deest",
+  "conflict": "none-found",
+  "conflict_detail": "No source found that gives the work to another composer or calls it doubtful. The Tartini ascription is unconfirmed, though. In S-Skma Alströmer saml. 168:24 the name comes from a later hand ('[by later hand:] Sinfonia à 4 | Tartini.'), RISM marks it Conjectural, Capri does not list it (CapT deest), and the modern GT catalogue does not include it: its D-major works a quattro, GT 5.D01 and 5.D02, open Allegro assai in 3/4 and ¢, and neither lists Alströmer 168:24 among its sources (the sister copies Alströmer 169:3 and 169:4 are listed there). LaRue lists the incipit twice with no conflict marked in the snippet: '8483 D:2D2FDEFGABCDFEC2D T195 TARTINI' and '8484 D:2D2FDEFGABCDFEC2D ANON. D/DDR-Dlb'. The Dresden copy (D-Dl Mus.2-N-20,19, RISM 212001714, 1720-1730, anonymous, copyist Grundig) is an earlier anonymous witness, and RISM notes the shared incipit.",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "No literature found for CH-FF UK 15/5-6,8-11 (RISM-CH card Ms.6530); a Google Books query on Tartini + Fribourg/Franziskaner returned nothing.",
+  "evidence": [
+   {
+    "source": "LaRue, A Catalogue of 18th-Century Symphonies I (1988), Internet Archive catalogueof18thc00laru (full-text snippet via /ia)",
+    "snippet": "8483 D:2D2FDEFGABCDFEC2D T195 TARTINI / 8484 D:2D2FDEFGABCDFEC2D ANON. D/DDR-Dlb"
+   },
+   {
+    "source": "Discover Tartini thematic catalogue, GT 5.D01 and GT 5.D02 (discovertartini.eu/archivi/dettaglioCatalogo/438, /397)",
+    "snippet": "GT 5.D01 ... Allegro assai Re major · 3/4 ... S-Skma Alströmer saml. 169:3 ...; GT 5.D02 ... Allegro assai Re major · ¢ ... S-Skma Alströmer saml. 169:4 (no entry for Alströmer 168:24)"
+   },
+   {
+    "source": "Svensk tidskrift för musikforskning (1998), Google Books t2E8AAAAMAAJ",
+    "snippet": "... Alströmersaml . Part . av Brant . No 3 Tartini , Giuseppe , Sinfonia D - dur för vl 1 + 2 , vla , B. Part . av Brant . SMB , Alströmer- saml ... [no shelfmark in snippet; ambiguous whether this is 168:24]"
+   },
+   {
+    "source": "RISM 212001714 (D-Dl Mus.2-N-20,19), catalogue record",
+    "snippet": "In S-Skma Alströmer Saml., 168:24, RISM A/II: 190019232 ist eine Giuseppe Tartini zugeschriebene Sinfonia überliefert, deren vl-1-Incipit in den ersten beiden Takten identisch mit der vorliegenden Sinfonia ist ... [LaRueS 1988, 8484]"
+   },
+   {
+    "source": "RISM 190019232 (S-Skma Alströmer saml. 168:24), catalogue record",
+    "snippet": "[by later hand:] Sinfonia à 4 | Tartini. ... creator qualifier Conjectural ... [CapT, deest]"
+   }
+  ],
+  "confidence": "low",
+  "summary": "The work is listed under Tartini only through LaRue 8483 (the Stockholm copy, named in a later hand) and is absent from Capri and the GT catalogue, with an earlier anonymous Dresden copy (LaRue 8484); no source doubts it or names another composer, but the ascription is unconfirmed, and the Fribourg copy is not in the literature."
+ }
+]
