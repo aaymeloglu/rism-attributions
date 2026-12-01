@@ -3,6 +3,7 @@ import hashlib
 import json
 import os
 import re
+import threading
 import time
 import urllib.parse
 import urllib.request
@@ -10,6 +11,8 @@ import urllib.request
 BASE = "https://rism.online"
 ANONYMUS = "https://rism.online/people/30004985"
 HEADERS = {"Accept": "application/ld+json", "User-Agent": "rism-attributions (github.com/aaymeloglu/rism-attributions)"}
+# Tools fan cache reads out over threads; network requests to rism.online stay one at a time.
+_NETWORK = threading.Lock()
 CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), ".cache", "rism")
 
 
@@ -20,6 +23,19 @@ def get(url):
     if os.path.exists(path):
         with open(path) as f:
             return json.load(f)
+    with _NETWORK:
+        if os.path.exists(path):  # another thread fetched it while this one waited
+            with open(path) as f:
+                return json.load(f)
+        data = _fetch(url)
+        tmp = path + ".tmp"
+        with open(tmp, "w") as f:
+            json.dump(data, f)
+        os.replace(tmp, path)  # readers outside the lock never see a half-written file
+    return data
+
+
+def _fetch(url):
     data = None
     for attempt in range(4):
         try:
@@ -30,8 +46,6 @@ def get(url):
             if attempt == 3:
                 raise
             time.sleep(3 * (attempt + 1))
-    with open(path, "w") as f:
-        json.dump(data, f)
     return data
 
 

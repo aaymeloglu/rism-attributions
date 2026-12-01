@@ -1,5 +1,405 @@
 [
  {
+  "anon": "1001003151",
+  "label": "Symphonies; Manuscript copy; D-Dl Mus.2-N-12",
+  "composer": "Kühn, Joseph (1702c-1766)",
+  "matched": [
+   "1.4.1 Trio"
+  ],
+  "sources": [
+   "300511333"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [
+   {
+    "composer": "Lickl, Johann Georg (1769-1843)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Habermann, František Václav (1706-1783)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Bodinus, Johann Christoph (1690-1727)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Dieckmann, Carl Heinz (1923-2006)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Geisler, Benedict, CRSA (1696-1772)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Gluck, Christoph Willibald (1714-1787)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Haydn, Joseph (1732-1809)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Jerusalem, Ignacio (1707-1769)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Mendelssohn Bartholdy, Felix (1809-1847)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Moralt, Anton (1807-1862)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Schlicht, Ludolf Ernst (1714-1769)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Schneeberger, Friedrich (1843-1906)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Vogler, Georg Joseph (1749-1814)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Zach, Jan (1713-1773)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Zelenka, Jan Dismas (1679-1745)",
+    "status": "diverges",
+    "counts": false
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Maestoso",
+    "voice": "vl 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 28,
+    "agree": 1,
+    "overlap": 8,
+    "source": "300511333",
+    "source_inc": "1.13.2",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     5,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 23,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "300511333",
+      "source_inc": "1.15.2",
+      "source_voice": "vl 1",
+      "overlap": 8,
+      "agree": 1,
+      "offset": [
+       5,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 16,
+    "agree": 1,
+    "overlap": 6,
+    "source": "300511333",
+    "source_inc": "1.19.1",
+    "source_voice": "S coro",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "Agnus Dei, qui tollis peccata mundi miserere nobis",
+    "offset": [
+     5,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 10,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Menuetto",
+    "voice": "vl 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 23,
+    "agree": 8,
+    "overlap": 8,
+    "source": "300511333",
+    "source_inc": "1.13.2",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 23,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "300511333",
+      "source_inc": "1.15.2",
+      "source_voice": "vl 1",
+      "overlap": 8,
+      "agree": 8,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.4.1 Trio",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 4,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Finale",
+    "voice": "vl 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Maestoso",
+   "1.3.1 Menuetto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1",
+   "1.3"
+  ],
+  "internal_matches": [
+   "1.1.1 Maestoso -> 300511333 1.13.2",
+   "1.3.1 Menuetto -> 300511333 1.13.2"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1702,
+   1766
+  ],
+  "copy_years": [
+   1750,
+   1800
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "ohne Schutzumschlag, Komponisten- und Titelvermerk",
+   "cor 1, f.1r, mittig mit Rötel von der Hand Metkes: \"78.\"; dazu oben links zweimal die alte Nummer (einmal auf dem Etikett): \"Oels 425\"; rechts vermutlich von Copyist of Dresden: \"Neubauer (?)\" mit Bleistift gestrichen"
+  ],
+  "competitors": [
+   "Zach, Jan (1713-1773)"
+  ],
+  "class": "strong"
+ },
+ {
+  "anon": "1001003151",
+  "label": "Symphonies; Manuscript copy; D-Dl Mus.2-N-12",
+  "composer": "Lickl, Johann Georg (1769-1843)",
+  "matched": [
+   "1.4.1 Trio"
+  ],
+  "sources": [
+   "1001053382",
+   "530000473"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [],
+  "rival_of": "Kühn, Joseph (1702c-1766)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Maestoso",
+    "voice": "vl 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 28,
+    "agree": 1,
+    "overlap": 6,
+    "source": "1001053382",
+    "source_inc": "1.4.1 Allegro Furioso",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     6,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 21,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 16,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto",
+    "voice": "vl 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 23,
+    "agree": 1,
+    "overlap": 8,
+    "source": "1001053382",
+    "source_inc": "1.1.1 Allegro spiritoso",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     5
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.4.1 Trio",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 4,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Finale",
+    "voice": "vl 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.3.1 Menuetto"
+  ],
+  "distinct_numbers_matched": [
+   "1.3"
+  ],
+  "internal_matches": [
+   "1.3.1 Menuetto -> 1001053382 1.1.1 Allegro spiritoso"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1769,
+   1843
+  ],
+  "copy_years": [
+   1750,
+   1800
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "ohne Schutzumschlag, Komponisten- und Titelvermerk",
+   "cor 1, f.1r, mittig mit Rötel von der Hand Metkes: \"78.\"; dazu oben links zweimal die alte Nummer (einmal auf dem Etikett): \"Oels 425\"; rechts vermutlich von Copyist of Dresden: \"Neubauer (?)\" mit Bleistift gestrichen"
+  ],
+  "competitors": [
+   "Kühn, Joseph (1702c-1766)",
+   "Zach, Jan (1713-1773)"
+  ],
+  "class": "good"
+ },
+ {
   "anon": "1001012618",
   "label": "Symphonies–D major; Manuscript copy; PL-CZ II-369",
   "composer": "Dittersdorf, Carl Ditters von (1739-1799)",
@@ -185,6 +585,462 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "known"
+ },
+ {
+  "anon": "1001012913",
+  "label": "Symphonies–E♭ major; Manuscript copy; PL-CZ III-324",
+  "composer": "Triebel, Johann Nicolaus (18.sc)",
+  "matched": [
+   "1.4.1 Presto"
+  ],
+  "sources": [
+   "454600170"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "bBE",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 12,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Presto",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 16,
+    "agree": 16,
+    "overlap": 16,
+    "source": "454600170",
+    "source_inc": "1.1.1 Allegro Maestoso",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.4.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.4"
+  ],
+  "internal_matches": [
+   "1.4.1 Presto -> 454600170 1.1.1 Allegro Maestoso"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1790,
+   1833
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "1001035315",
+  "label": "Symphony–D major; Manuscript copy; PL-SA 263/A VII 23",
+  "composer": "Alb.",
+  "matched": [
+   "1.3.1 Allegro"
+  ],
+  "sources": [
+   "301050516"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [
+   {
+    "composer": "Viotti, Giovanni Battista (1755-1824)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Asplmayr, Franz (1728-1786)",
+    "status": "diverges",
+    "counts": true
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 1,
+    "overlap": 6,
+    "source": "301050516",
+    "source_inc": "1.5.2 Andante",
+    "source_voice": "T",
+    "source_first": false,
+    "source_keysig": "bBE",
+    "source_text": "Rosa mystica",
+    "offset": [
+     9,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 20,
+    "agree": 2,
+    "overlap": 6,
+    "source": "301050516",
+    "source_inc": "1.10.2 Allegro",
+    "source_voice": "S coro",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "Agnus Dei, qui tollis peccata mundi miserere nobis",
+    "offset": [
+     11,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 11,
+    "overlap": 11,
+    "source": "301050516",
+    "source_inc": "1.3.2 Tardissime",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "Virgo, prudentissima ora pro nobis",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.3.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.3"
+  ],
+  "internal_matches": [
+   "1.3.1 Allegro -> 301050516 1.3.2 Tardissime"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1759,
+   1759
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "heading 'Alb.' names no identifiable person"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "1001035315",
+  "label": "Symphony–D major; Manuscript copy; PL-SA 263/A VII 23",
+  "composer": "Asplmayr, Franz (1728-1786)",
+  "matched": [
+   "1.3.1 Allegro"
+  ],
+  "sources": [
+   "600077070"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Alb.",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 1,
+    "overlap": 9,
+    "source": "600077070",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     3
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.3.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.3"
+  ],
+  "internal_matches": [
+   "1.3.1 Allegro -> 600077070 1.1.1 Allegro"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1728,
+   1786
+  ],
+  "copy_years": [
+   1759,
+   1759
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "1001035315",
+  "label": "Symphony–D major; Manuscript copy; PL-SA 263/A VII 23",
+  "composer": "Viotti, Giovanni Battista (1755-1824)",
+  "matched": [
+   "1.3.1 Allegro"
+  ],
+  "sources": [
+   "1001113098",
+   "400233189",
+   "550508648"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Alb.",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 9,
+    "overlap": 9,
+    "source": "1001113098",
+    "source_inc": "1.1.1 Introduzione: Andante sostenuto",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "400233189",
+      "source_inc": "1.1.1 Andante sostenuto Allegro assai con moto",
+      "source_voice": "vl 1",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "550508648",
+      "source_inc": "1.1.1 Andante sostenuto",
+      "source_voice": "vl 1",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.3.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.3"
+  ],
+  "internal_matches": [
+   "1.3.1 Allegro -> 1001113098 1.1.1 Introduzione: Andante sostenuto"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1755,
+   1824
+  ],
+  "copy_years": [
+   1759,
+   1759
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "date-impossible"
  },
  {
   "anon": "1001035351",
@@ -1960,6 +2816,86 @@
   "class": "strong"
  },
  {
+  "anon": "1001364687",
+  "label": "Symphonies–E♭ major; Manuscript copy; PL-CZ III-984",
+  "composer": "Triebel, Johann Nicolaus (18.sc)",
+  "matched": [
+   "1.4.1 Presto"
+  ],
+  "sources": [
+   "454600170"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Presto",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 16,
+    "agree": 16,
+    "overlap": 16,
+    "source": "454600170",
+    "source_inc": "1.1.1 Allegro Maestoso",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.4.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.4"
+  ],
+  "internal_matches": [
+   "1.4.1 Presto -> 454600170 1.1.1 Allegro Maestoso"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1790,
+   1800
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "1001374730",
   "label": "Symphonies–E♭ major; Manuscript copy; PL-MO 917",
   "composer": "Vanhal, Johann Baptist (1739-1813)",
@@ -2217,6 +3153,74 @@
   "class": "known"
  },
  {
+  "anon": "119830",
+  "label": "Symphonies–F major; Manuscript copy; US-BEm MS 884",
+  "composer": "Porpora, Nicola (1686-1768)",
+  "matched": [
+   "1.1.1 Presto"
+  ],
+  "sources": [
+   "119169"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Presto",
+    "voice": "vl",
+    "keysig": "bB",
+    "text": "",
+    "notes": 16,
+    "agree": 1,
+    "overlap": 16,
+    "source": "119169",
+    "source_inc": "1.1.1",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     3
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1686,
+   1768
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "120000486",
   "label": "Symphonies–B♭ major; Manuscript copy; MEX-SCHamp Sa-Sn-04-23",
   "composer": "Gyrowetz, Adalbert (1763-1850)",
@@ -2367,6 +3371,74 @@
   "class": "good"
  },
  {
+  "anon": "170000005",
+  "label": "Symphonies–G major; Manuscript copy; N-T XM 5a",
+  "composer": "Bonnark, Joseph",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "530011280"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xF",
+    "text": "",
+    "notes": 10,
+    "agree": 10,
+    "overlap": 10,
+    "source": "530011280",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 10,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1770,
+   1770
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "190001882",
   "label": "Quartets–B♭ major; Manuscript copy; S-L Saml.Kraus 157",
   "composer": "Adlgasser, Anton Cajetan (1729-1777)",
@@ -2489,6 +3561,77 @@
   "copy_years": [
    1789,
    1789
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "190006310",
+  "label": "Symphonies–D major; Manuscript copy; S-Uu Instr. mus. i hs. 65:12",
+  "composer": "Pollet, Charles-François-Alexandre-Victor (1742-1824)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "840026320"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 20,
+    "agree": 20,
+    "overlap": 20,
+    "source": "840026320",
+    "source_inc": "1.1.1",
+    "source_voice": "",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 25,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1742,
+   1824
+  ],
+  "copy_years": [
+   1698,
+   1786
   ],
   "names_composer": false,
   "catalogue_number_in_title": false,
@@ -3504,6 +4647,1022 @@
   "class": "weak"
  },
  {
+  "anon": "230006991",
+  "label": "Symphonies; Manuscript copy; D-LEm Poel.mus.Ms.374",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "matched": [
+   "1.5.1 Finale. Allegro assai"
+  ],
+  "sources": [
+   "850008431",
+   "850777697",
+   "850781609"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Paisiello, Giovanni (1740-1816)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Grave pesante",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 8,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Allegro vivace",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Larghetto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Scherzo / Trio. Allegro molto",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 13,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Finale. Allegro assai",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 24,
+    "agree": 16,
+    "overlap": 16,
+    "source": "850008431",
+    "source_inc": "1.1.1 [Sinfonia].",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "850777697",
+      "source_inc": "1.1.1 All:o Moderato",
+      "source_voice": "vl",
+      "overlap": 15,
+      "agree": 15,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "850781609",
+      "source_inc": "1.1.1 Allegro Moderato",
+      "source_voice": "vl",
+      "overlap": 15,
+      "agree": 15,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "850008431",
+      "source_inc": "1.2.1 Parte Prima. Un poco andante",
+      "source_voice": "fl",
+      "overlap": 7,
+      "agree": 1,
+      "offset": [
+       2,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Finale. Allegro assai"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Finale. Allegro assai -> 850008431 1.1.1 [Sinfonia]."
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1749,
+   1801
+  ],
+  "copy_years": [
+   1800,
+   1833
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "230006991",
+  "label": "Symphonies; Manuscript copy; D-LEm Poel.mus.Ms.374",
+  "composer": "Gazzaniga, Giuseppe (1743-1818)",
+  "matched": [
+   "1.5.1 Finale. Allegro assai"
+  ],
+  "sources": [
+   "270001252"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Paisiello, Giovanni (1740-1816)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Grave pesante",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 8,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Allegro vivace",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 21,
+    "agree": 1,
+    "overlap": 6,
+    "source": "270001252",
+    "source_inc": "1.10.2",
+    "source_voice": "S solo",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "Cari amici allegramente",
+    "offset": [
+     8,
+     0
+    ],
+    "figuration": 0.8,
+    "comparator_notes": 12,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Larghetto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Scherzo / Trio. Allegro molto",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 13,
+    "agree": 1,
+    "overlap": 5,
+    "source": "270001252",
+    "source_inc": "1.13.1 Aria. Più allegro",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "bBE",
+    "source_text": "",
+    "offset": [
+     8,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 6,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.5.1 Finale. Allegro assai",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 24,
+    "agree": 16,
+    "overlap": 16,
+    "source": "270001252",
+    "source_inc": "1.61.1 Finale [II]. Allegro assai",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 20,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Finale. Allegro assai"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Finale. Allegro assai -> 270001252 1.61.1 Finale [II]. Allegro assai"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1743,
+   1818
+  ],
+  "copy_years": [
+   1800,
+   1833
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "230006991",
+  "label": "Symphonies; Manuscript copy; D-LEm Poel.mus.Ms.374",
+  "composer": "Paisiello, Giovanni (1740-1816)",
+  "matched": [
+   "1.5.1 Finale. Allegro assai"
+  ],
+  "sources": [
+   "1001182868",
+   "1001263108",
+   "320500128",
+   "702004744"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [
+   {
+    "composer": "Cimarosa, Domenico (1749-1801)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Gazzaniga, Giuseppe (1743-1818)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Robuschi, Ferdinando (1765-1850)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Salieri, Antonio (1750-1825)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Schmitt, Aloys (1788-1866)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Giuliani, Mauro (1781-1829)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "De Majo, Gian Francesco (1732-1770)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Lortzing, Albert (1801-1851)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Obtułowicz, Zofia (1888-1935)",
+    "status": "diverges",
+    "counts": false
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Grave pesante",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 8,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Allegro vivace",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 23,
+    "agree": 1,
+    "overlap": 6,
+    "source": "1001263108",
+    "source_inc": "1.10.2 Nro 10. Coro All[egr]o",
+    "source_voice": "ob 1",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     17,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 12,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Larghetto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Scherzo / Trio. Allegro molto",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 13,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Finale. Allegro assai",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 24,
+    "agree": 17,
+    "overlap": 17,
+    "source": "1001263108",
+    "source_inc": "1.4.1 No. 4. [Scorsi già molti paesi]",
+    "source_voice": "cor inglese 1",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 21,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "320500128",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "vl 1",
+      "overlap": 16,
+      "agree": 16,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "702004744",
+      "source_inc": "1.1.1 Trio. Allegro moderato",
+      "source_voice": "vl 1",
+      "overlap": 16,
+      "agree": 16,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "1001182868",
+      "source_inc": "1.3.1 N|o 3. Allegro",
+      "source_voice": "cl 1",
+      "overlap": 16,
+      "agree": 16,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Finale. Allegro assai"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Finale. Allegro assai -> 1001263108 1.4.1 No. 4. [Scorsi già molti paesi]"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1740,
+   1816
+  ],
+  "copy_years": [
+   1800,
+   1833
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "230006991",
+  "label": "Symphonies; Manuscript copy; D-LEm Poel.mus.Ms.374",
+  "composer": "Robuschi, Ferdinando (1765-1850)",
+  "matched": [
+   "1.5.1 Finale. Allegro assai"
+  ],
+  "sources": [
+   "850617108"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Paisiello, Giovanni (1740-1816)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Grave pesante",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 8,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Allegro vivace",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Larghetto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Scherzo / Trio. Allegro molto",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 13,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Finale. Allegro assai",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 24,
+    "agree": 16,
+    "overlap": 16,
+    "source": "850617108",
+    "source_inc": "1.1.1 All.o Maestoso",
+    "source_voice": "vl",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Finale. Allegro assai"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Finale. Allegro assai -> 850617108 1.1.1 All.o Maestoso"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1765,
+   1850
+  ],
+  "copy_years": [
+   1800,
+   1833
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "230006991",
+  "label": "Symphonies; Manuscript copy; D-LEm Poel.mus.Ms.374",
+  "composer": "Salieri, Antonio (1750-1825)",
+  "matched": [
+   "1.5.1 Finale. Allegro assai"
+  ],
+  "sources": [
+   "1001167296",
+   "250000146",
+   "270001345",
+   "990056997"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Paisiello, Giovanni (1740-1816)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Grave pesante",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 8,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Allegro vivace",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Larghetto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Scherzo / Trio. Allegro molto",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 13,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Finale. Allegro assai",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 24,
+    "agree": 1,
+    "overlap": 15,
+    "source": "270001345",
+    "source_inc": "1.38.1 [Aria]. Allegro",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     2
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 23,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001167296",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "cemb",
+      "overlap": 15,
+      "agree": 1,
+      "offset": [
+       0,
+       2
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "250000146",
+      "source_inc": "1.3.1 No: 17. Allegro",
+      "source_voice": "cemb",
+      "overlap": 15,
+      "agree": 1,
+      "offset": [
+       0,
+       2
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "990056997",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "cemb",
+      "overlap": 15,
+      "agree": 1,
+      "offset": [
+       0,
+       2
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Finale. Allegro assai"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Finale. Allegro assai -> 270001345 1.38.1 [Aria]. Allegro"
+  ],
+  "vocal_matches": [
+   "270001345 1.38.1 [Aria]. Allegro"
+  ],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1750,
+   1825
+  ],
+  "copy_years": [
+   1800,
+   1833
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "230006991",
+  "label": "Symphonies; Manuscript copy; D-LEm Poel.mus.Ms.374",
+  "composer": "Schmitt, Aloys (1788-1866)",
+  "matched": [
+   "1.5.1 Finale. Allegro assai"
+  ],
+  "sources": [
+   "455008655"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Paisiello, Giovanni (1740-1816)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Grave pesante",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 8,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Allegro vivace",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Larghetto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Scherzo / Trio. Allegro molto",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 13,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Finale. Allegro assai",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 24,
+    "agree": 1,
+    "overlap": 15,
+    "source": "455008655",
+    "source_inc": "1.1.1 Andante cantabile",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "bBE",
+    "source_text": "",
+    "offset": [
+     0,
+     8
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 31,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Finale. Allegro assai"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Finale. Allegro assai -> 455008655 1.1.1 Andante cantabile"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1788,
+   1866
+  ],
+  "copy_years": [
+   1800,
+   1833
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "240007329",
+  "label": "Symphonies–D major; Manuscript copy; D-SWl Mus.252",
+  "composer": "Boyneburg-Lengsfeld, Christoph Ernst Abraham Albrecht von (1752-1840)",
+  "matched": [
+   "1.2.1 Andante"
+  ],
+  "sources": [
+   "1001344508"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 13,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 8,
+    "agree": 8,
+    "overlap": 8,
+    "source": "1001344508",
+    "source_inc": "1.1.1",
+    "source_voice": "V",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "Der Frühling weckt der Nachtigall Gesänge",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Allegro assai",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 9,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.2.1 Andante"
+  ],
+  "distinct_numbers_matched": [
+   "1.2"
+  ],
+  "internal_matches": [
+   "1.2.1 Andante -> 1001344508 1.1.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1752,
+   1840
+  ],
+  "copy_years": [
+   1750,
+   1812
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "240007339",
   "label": "Symphonies–F major; Manuscript copy; D-SWl Mus.251",
   "composer": "Fux, Johann Joseph (1660-1741)",
@@ -4024,6 +6183,178 @@
   "class": "plausible"
  },
  {
+  "anon": "300000470",
+  "label": "Symphonies–E♭ minor; Manuscript copy; PL-CZ III-321",
+  "composer": "Triebel, Johann Nicolaus (18.sc)",
+  "matched": [
+   "1.2.1 Presto"
+  ],
+  "sources": [
+   "454600170"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 9,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Presto",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "454600170",
+    "source_inc": "1.1.1 Allegro Maestoso",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.2.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.2"
+  ],
+  "internal_matches": [
+   "1.2.1 Presto -> 454600170 1.1.1 Allegro Maestoso"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": true,
+  "life": [],
+  "copy_years": [
+   1770,
+   1770
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "cross-reference to Haydn, Joseph (1732-1809) (Misattributed)"
+  ],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "300234095",
+  "label": "Symphonies–E♭ major; Manuscript copy; PL-Pa Muz GR V/39",
+  "composer": "Triebel, Johann Nicolaus (18.sc)",
+  "matched": [
+   "1.3.1 Presto"
+  ],
+  "sources": [
+   "454600170"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro assai",
+    "voice": "i",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 17,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "i",
+    "keysig": "bBE",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Presto",
+    "voice": "i",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 16,
+    "agree": 16,
+    "overlap": 16,
+    "source": "454600170",
+    "source_inc": "1.1.1 Allegro Maestoso",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.3.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.3"
+  ],
+  "internal_matches": [
+   "1.3.1 Presto -> 454600170 1.1.1 Allegro Maestoso"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1760,
+   1760
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "300257516",
   "label": "Symphonies–C major; Manuscript copy; PL-Kd 288",
   "composer": "Pichl, Václav (1741-1805)",
@@ -4451,6 +6782,1234 @@
   "class": "good"
  },
  {
+  "anon": "301050525",
+  "label": "Symphonies–D major; Manuscript copy; PL-STAb 8c",
+  "composer": "Chlumecký, Josef",
+  "matched": [
+   "1.5.1 Presto"
+  ],
+  "sources": [
+   "552000108"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [],
+  "rival_of": "Holzmann, Joseph Alois (1762-1815)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 20,
+    "agree": 1,
+    "overlap": 5,
+    "source": "552000108",
+    "source_inc": "1.5.1 Benedictus. Andante",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     10
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 29,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 1,
+    "overlap": 6,
+    "source": "552000108",
+    "source_inc": "1.5.1 Benedictus. Andante",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     13
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 29,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Menuetto.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Trio.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Presto",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 1,
+    "overlap": 8,
+    "source": "552000108",
+    "source_inc": "1.6.1 Agnus. Adagio",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     3
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 34,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Presto -> 552000108 1.6.1 Agnus. Adagio"
+  ],
+  "vocal_matches": [
+   "552000108 1.6.1 Agnus. Adagio"
+  ],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1792,
+   1825
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "301050525",
+  "label": "Symphonies–D major; Manuscript copy; PL-STAb 8c",
+  "composer": "Hirsch, Alfons (20.sc)",
+  "matched": [
+   "1.5.1 Presto"
+  ],
+  "sources": [
+   "410004383",
+   "410004398"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [],
+  "rival_of": "Holzmann, Joseph Alois (1762-1815)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Trio.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Presto",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 1,
+    "overlap": 8,
+    "source": "410004383",
+    "source_inc": "1.1.1 Sanft lebhaft fast übermässig",
+    "source_voice": "V",
+    "source_first": true,
+    "source_keysig": "bBE",
+    "source_text": "Ich hab mir einen Kranz gepflückt",
+    "offset": [
+     0,
+     2
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "410004398",
+      "source_inc": "1.1.1",
+      "source_voice": "V",
+      "overlap": 8,
+      "agree": 1,
+      "offset": [
+       0,
+       2
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Presto -> 410004383 1.1.1 Sanft lebhaft fast übermässig"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1792,
+   1825
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "301050525",
+  "label": "Symphonies–D major; Manuscript copy; PL-STAb 8c",
+  "composer": "Holzmann, Joseph Alois (1762-1815)",
+  "matched": [
+   "1.5.1 Presto"
+  ],
+  "sources": [
+   "650003379"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [
+   {
+    "composer": "Hirsch, Alfons (20.sc)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Tarchi, Angelo (1760c-1814)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Woelfl, Joseph (1773-1812)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Chlumecký, Josef",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Odoevskij, Vladimir F. (1804-1869)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Schubert, Franz (1797-1828)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Sperger, Johannes (1750-1812)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Waghalter, Henryk (1869-1961)",
+    "status": "diverges",
+    "counts": true
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 20,
+    "agree": 8,
+    "overlap": 8,
+    "source": "650003379",
+    "source_inc": "1.1.1 Allegro moderato",
+    "source_voice": "V",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "Pange lingua, gloriosi corporis mysterium",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 8,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Trio.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Presto",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 1,
+    "overlap": 8,
+    "source": "650003379",
+    "source_inc": "1.1.2",
+    "source_voice": "org",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     3
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 12,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro",
+   "1.5.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1",
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Presto -> 650003379 1.1.2"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1762,
+   1815
+  ],
+  "copy_years": [
+   1792,
+   1825
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "strong"
+ },
+ {
+  "anon": "301050525",
+  "label": "Symphonies–D major; Manuscript copy; PL-STAb 8c",
+  "composer": "Odoevskij, Vladimir F. (1804-1869)",
+  "matched": [
+   "1.5.1 Presto"
+  ],
+  "sources": [
+   "310005376"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [],
+  "rival_of": "Holzmann, Joseph Alois (1762-1815)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Trio.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 1,
+    "overlap": 5,
+    "source": "310005376",
+    "source_inc": "1.1.1",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     12,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.5.1 Presto",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 8,
+    "overlap": 8,
+    "source": "310005376",
+    "source_inc": "1.1.1",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Presto -> 310005376 1.1.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1804,
+   1869
+  ],
+  "copy_years": [
+   1792,
+   1825
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "301050525",
+  "label": "Symphonies–D major; Manuscript copy; PL-STAb 8c",
+  "composer": "Schubert, Franz (1797-1828)",
+  "matched": [
+   "1.5.1 Presto"
+  ],
+  "sources": [
+   "600659171"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [],
+  "rival_of": "Holzmann, Joseph Alois (1762-1815)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Trio.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Presto",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 1,
+    "overlap": 8,
+    "source": "600659171",
+    "source_inc": "1.1.2",
+    "source_voice": "T",
+    "source_first": false,
+    "source_keysig": "bBEAD",
+    "source_text": "Was ist Silvia saget an",
+    "offset": [
+     0,
+     5
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Presto -> 600659171 1.1.2"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1797,
+   1828
+  ],
+  "copy_years": [
+   1792,
+   1825
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "301050525",
+  "label": "Symphonies–D major; Manuscript copy; PL-STAb 8c",
+  "composer": "Sperger, Johannes (1750-1812)",
+  "matched": [
+   "1.5.1 Presto"
+  ],
+  "sources": [
+   "240004792"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [],
+  "rival_of": "Holzmann, Joseph Alois (1762-1815)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Trio.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 1,
+    "overlap": 5,
+    "source": "240004792",
+    "source_inc": "1.2.1 Grazioso",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     12,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.5.1 Presto",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 8,
+    "overlap": 8,
+    "source": "240004792",
+    "source_inc": "1.2.1 Grazioso",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Presto -> 240004792 1.2.1 Grazioso"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1750,
+   1812
+  ],
+  "copy_years": [
+   1792,
+   1825
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "301050525",
+  "label": "Symphonies–D major; Manuscript copy; PL-STAb 8c",
+  "composer": "Tarchi, Angelo (1760c-1814)",
+  "matched": [
+   "1.5.1 Presto"
+  ],
+  "sources": [
+   "132574",
+   "551005986"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [],
+  "rival_of": "Holzmann, Joseph Alois (1762-1815)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Trio.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Presto",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 1,
+    "overlap": 8,
+    "source": "132574",
+    "source_inc": "1.2.1 Rondò. Largo espressivo",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     14
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 23,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "551005986",
+      "source_inc": "1.2.1 Rondo. Largo amoroso",
+      "source_voice": "vl 1",
+      "overlap": 8,
+      "agree": 1,
+      "offset": [
+       0,
+       14
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Presto -> 132574 1.2.1 Rondò. Largo espressivo"
+  ],
+  "vocal_matches": [
+   "132574 1.2.1 Rondò. Largo espressivo"
+  ],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1760,
+   1814
+  ],
+  "copy_years": [
+   1792,
+   1825
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "301050525",
+  "label": "Symphonies–D major; Manuscript copy; PL-STAb 8c",
+  "composer": "Waghalter, Henryk (1869-1961)",
+  "matched": [
+   "1.5.1 Presto"
+  ],
+  "sources": [
+   "1001157995"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [],
+  "rival_of": "Holzmann, Joseph Alois (1762-1815)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Trio.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 1,
+    "overlap": 5,
+    "source": "1001157995",
+    "source_inc": "1.1.1 Moderato ed animato",
+    "source_voice": "V",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "Chodziły tu Niemce chodziły odmieńce",
+    "offset": [
+     12,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.5.1 Presto",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 8,
+    "overlap": 8,
+    "source": "1001157995",
+    "source_inc": "1.1.1 Moderato ed animato",
+    "source_voice": "V",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "Chodziły tu Niemce chodziły odmieńce",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Presto -> 1001157995 1.1.1 Moderato ed animato"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1869,
+   1961
+  ],
+  "copy_years": [
+   1792,
+   1825
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "date-impossible"
+ },
+ {
+  "anon": "301050525",
+  "label": "Symphonies–D major; Manuscript copy; PL-STAb 8c",
+  "composer": "Woelfl, Joseph (1773-1812)",
+  "matched": [
+   "1.5.1 Presto"
+  ],
+  "sources": [
+   "1001322090",
+   "1001324286"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [],
+  "rival_of": "Holzmann, Joseph Alois (1762-1815)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Trio.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 1,
+    "overlap": 5,
+    "source": "1001322090",
+    "source_inc": "1.1.1",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     12,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 24,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.5.1 Presto",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 8,
+    "overlap": 8,
+    "source": "1001322090",
+    "source_inc": "1.1.1",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 24,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001324286",
+      "source_inc": "1.1.1",
+      "source_voice": "pf",
+      "overlap": 8,
+      "agree": 8,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.5.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.5"
+  ],
+  "internal_matches": [
+   "1.5.1 Presto -> 1001322090 1.1.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1773,
+   1812
+  ],
+  "copy_years": [
+   1792,
+   1825
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
   "anon": "302002415",
   "label": "Symphonies–G major; Manuscript copy; PL-GD Ms Joh.425",
   "composer": "Hiller, Johann Adam (1728-1804)",
@@ -4635,6 +8194,185 @@
   "attribution_flags": [],
   "anonymous_record_authorship": [],
   "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "400003786",
+  "label": "Symphonies–D major; Manuscript copy; CH-MÜ Ms A 13|1|0",
+  "composer": "Crispi, Pietro Maria (1737c-1797)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "1001219288",
+   "131531",
+   "840011539"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [
+   {
+    "composer": "Mango, Hieronymus (1740-1809)",
+    "status": "diverges",
+    "counts": true
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 10,
+    "agree": 10,
+    "overlap": 10,
+    "source": "840011539",
+    "source_inc": "1.1.1",
+    "source_voice": "",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001219288",
+      "source_inc": "1.1.1 Allegro assai",
+      "source_voice": "vl 1",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "131531",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "vl 1",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1737,
+   1797
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "400003786",
+  "label": "Symphonies–D major; Manuscript copy; CH-MÜ Ms A 13|1|0",
+  "composer": "Mango, Hieronymus (1740-1809)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "603000248"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Crispi, Pietro Maria (1737c-1797)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 10,
+    "agree": 8,
+    "overlap": 8,
+    "source": "603000248",
+    "source_inc": "1.1.1 All[egr]o assai",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 10,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1740,
+   1809
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "603000248: composer qualified as Alleged"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [
+   "Crispi, Pietro Maria (1737c-1797)"
+  ],
   "class": "plausible"
  },
  {
@@ -5324,6 +9062,152 @@
   "class": "good"
  },
  {
+  "anon": "400187427",
+  "label": "Symphonies–D major (Excerpts, Arrangement); Manuscript copy; CH-E 734,11|5",
+  "composer": "Briccialdi, Giulio Baldassarre (1818-1881)",
+  "matched": [
+   "1.1.1 Allegro maestoso"
+  ],
+  "sources": [
+   "1001288632"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Hasse, Johann Adolf (1699-1783)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro maestoso",
+    "voice": "pf",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 15,
+    "agree": 13,
+    "overlap": 13,
+    "source": "1001288632",
+    "source_inc": "1.2.1 Rec[itati]|v|o",
+    "source_voice": "fl",
+    "source_first": false,
+    "source_keysig": "bBE",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro maestoso"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Allegro maestoso -> 1001288632 1.2.1 Rec[itati]|v|o"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1818,
+   1881
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "400187427",
+  "label": "Symphonies–D major (Excerpts, Arrangement); Manuscript copy; CH-E 734,11|5",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "matched": [
+   "1.1.1 Allegro maestoso"
+  ],
+  "sources": [
+   "303000894"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [
+   {
+    "composer": "Briccialdi, Giulio Baldassarre (1818-1881)",
+    "status": "diverges",
+    "counts": true
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro maestoso",
+    "voice": "pf",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 15,
+    "agree": 1,
+    "overlap": 14,
+    "source": "303000894",
+    "source_inc": "1.9.1 Andante",
+    "source_voice": "T solo",
+    "source_first": false,
+    "source_keysig": "bBEA",
+    "source_text": "Mors stupebit et natura, cum resurget creatura",
+    "offset": [
+     0,
+     9
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 23,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro maestoso"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Allegro maestoso -> 303000894 1.9.1 Andante"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1699,
+   1783
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "400187451",
   "label": "Symphonies–D major; Manuscript copy; CH-E 11,11",
   "composer": "Asplmayr, Franz (1728-1786)",
@@ -5842,6 +9726,76 @@
   "class": "plausible"
  },
  {
+  "anon": "400213970",
+  "label": "Symphonies–D major; Manuscript copy; CH-FF UK 15|5|-|6|,|8|-|1|1",
+  "composer": "Tartini, Giuseppe (1692-1770)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "190019232"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 14,
+    "overlap": 14,
+    "source": "190019232",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 27,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1692,
+   1770
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "190019232: composer qualified as Conjectural"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "408005075",
   "label": "Symphonies–E♭ major; Manuscript copy; CH-SAf MusSAf.Ms.1361",
   "composer": "Pichl, Václav (1741-1805)",
@@ -6222,6 +10176,389 @@
   ],
   "competitors": [],
   "class": "strong"
+ },
+ {
+  "anon": "450004206",
+  "label": "Symphonies–A major; Manuscript copy; D-BAd EB 817",
+  "composer": "Montelli, Francesco (18/19)",
+  "matched": [
+   "1.3.1 Menuetto"
+  ],
+  "sources": [
+   "201000280",
+   "450038746",
+   "853001402"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Nicolini, Giuseppe (1762-1842)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro molto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 19,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 11,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 7,
+    "overlap": 7,
+    "source": "450038746",
+    "source_inc": "1.1.1",
+    "source_voice": "fl",
+    "source_first": true,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 7,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.4.1 Finale.",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 13,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.3.1 Menuetto"
+  ],
+  "distinct_numbers_matched": [
+   "1.3"
+  ],
+  "internal_matches": [
+   "1.3.1 Menuetto -> 450038746 1.1.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1780,
+   1780
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "450004206",
+  "label": "Symphonies–A major; Manuscript copy; D-BAd EB 817",
+  "composer": "Nicolini, Giuseppe (1762-1842)",
+  "matched": [
+   "1.3.1 Menuetto"
+  ],
+  "sources": [
+   "858000014"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [
+   {
+    "composer": "Montelli, Francesco (18/19)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Reif, Wilhelm (1832-1890)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Gyrowetz, Adalbert (1763-1850)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Vivaldi, Antonio (1678-1741)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Auber, Daniel-François-Esprit (1782-1871)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Moltelli (18/19)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Moniuszko, Stanisław (1819-1872)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Montelli",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Osmański, Wojciech (1834-1908)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Sperger, Johannes (1750-1812)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Woll, Ludwig (20.sc)",
+    "status": "diverges",
+    "counts": false
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro molto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 19,
+    "agree": 1,
+    "overlap": 8,
+    "source": "858000014",
+    "source_inc": "1.27.1 [Duetto].",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     5
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 27,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 11,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 1,
+    "overlap": 7,
+    "source": "858000014",
+    "source_inc": "1.1.1 [Sinfonia]. Allegro moderato",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     3
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 25,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.4.1 Finale.",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 13,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro molto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Allegro molto -> 858000014 1.27.1 [Duetto]."
+  ],
+  "vocal_matches": [
+   "858000014 1.27.1 [Duetto]."
+  ],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1762,
+   1842
+  ],
+  "copy_years": [
+   1780,
+   1780
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "450004206",
+  "label": "Symphonies–A major; Manuscript copy; D-BAd EB 817",
+  "composer": "Reif, Wilhelm (1832-1890)",
+  "matched": [
+   "1.3.1 Menuetto"
+  ],
+  "sources": [
+   "201010854"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Nicolini, Giuseppe (1762-1842)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro molto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 19,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 11,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Menuetto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 7,
+    "overlap": 7,
+    "source": "201010854",
+    "source_inc": "1.4.1 IVter Act. Trompetenmarsch v. W. Reif auf der Scene. N|o 4. Allegro moderato",
+    "source_voice": "tr 1",
+    "source_first": false,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 8,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.4.1 Finale.",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 13,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.3.1 Menuetto"
+  ],
+  "distinct_numbers_matched": [
+   "1.3"
+  ],
+  "internal_matches": [
+   "1.3.1 Menuetto -> 201010854 1.4.1 IVter Act. Trompetenmarsch v. W. Reif auf der Scene. N|o 4. Allegro moderato"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1832,
+   1890
+  ],
+  "copy_years": [
+   1780,
+   1780
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "date-impossible"
  },
  {
   "anon": "450013954",
@@ -6789,6 +11126,87 @@
   "class": "known"
  },
  {
+  "anon": "454000530",
+  "label": "Symphonies–F major; Manuscript copy; D-WWW K 3 Nr.72",
+  "composer": "Porpora, Nicola (1686-1768)",
+  "matched": [
+   "1.1.1 Presto"
+  ],
+  "sources": [
+   "119169"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Presto",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 10,
+    "agree": 1,
+    "overlap": 10,
+    "source": "119169",
+    "source_inc": "1.1.1",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     3
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "b",
+    "keysig": "bB",
+    "text": "",
+    "notes": 5,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1686,
+   1768
+  ],
+  "copy_years": [
+   1770,
+   1770
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "454016146",
   "label": "?Symphonies?–F major; Manuscript copy; D-Mbs Mus.ms. 16183",
   "composer": "Cibulka, Matouš Alois (1768-1845)",
@@ -6902,6 +11320,74 @@
   "class": "good"
  },
  {
+  "anon": "456006018",
+  "label": "Symphonies–D major; Manuscript copy; D-MHF MHF K5 Mappe 27 (b) (Nr. 6)",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "454016556"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "ob 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 7,
+    "agree": 7,
+    "overlap": 7,
+    "source": "454016556",
+    "source_inc": "1.1.1",
+    "source_voice": "fl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 7,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1741,
+   1813
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "456006022",
   "label": "Symphonies–D major; Manuscript copy; D-MHF MHF K5 Mappe 27 (b) (Nr. 10)",
   "composer": "Dalayrac, Nicolas-Marie (1753-1809)",
@@ -6968,6 +11454,74 @@
   "class": "plausible"
  },
  {
+  "anon": "456007992",
+  "label": "Symphonies–D major; Manuscript copy; D-KBD KBD/KES K4 Ms011 (Nr. 1)",
+  "composer": "Eschmann, Johann Karl (1826-1882)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "402000881"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 10,
+    "agree": 10,
+    "overlap": 10,
+    "source": "402000881",
+    "source_inc": "1.1.1 Ruhig",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "bBEAD",
+    "source_text": "[Verschwunden ist des Tages Licht]",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1826,
+   1882
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "456007997",
   "label": "Symphonies–D major; Manuscript copy; D-KBD KBD/KES K4 Ms011 (Nr. 6)",
   "composer": "Żebrowski, Marcin Józef, OSPPE (1702-1770)",
@@ -7020,6 +11574,85 @@
   "life": [
    1702,
    1770
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "456008000",
+  "label": "Symphonies–D major; Manuscript copy; D-KBD KBD/KES K4 Ms011 (Nr. 9)",
+  "composer": "Witt, Friedrich (1770-1836)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "1001154536"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [
+   {
+    "composer": "Corelli, Arcangelo (1653-1713)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Seckendorff, Karl Siegmund von (1744-1785)",
+    "status": "diverges",
+    "counts": false
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 10,
+    "agree": 8,
+    "overlap": 8,
+    "source": "1001154536",
+    "source_inc": "1.1.1 Adagio",
+    "source_voice": "vl",
+    "source_first": true,
+    "source_keysig": "xFCGD",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 10,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1770,
+   1836
   ],
   "copy_years": null,
   "names_composer": false,
@@ -7223,6 +11856,117 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "strong"
+ },
+ {
+  "anon": "469191200",
+  "label": "Symphonies–E♭ major; Manuscript copy; D-Bsa SA 1912",
+  "composer": "Tischer, Johann Nikolaus (1707-1774)",
+  "matched": [
+   "1.2.1 Larghetto."
+  ],
+  "sources": [
+   "454600576"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro.",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 6,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Larghetto.",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 14,
+    "agree": 1,
+    "overlap": 14,
+    "source": "454600576",
+    "source_inc": "1.3.1 Aria Basso.",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     1
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 26,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "454600576",
+      "source_inc": "1.3.2",
+      "source_voice": "B",
+      "overlap": 14,
+      "agree": 1,
+      "offset": [
+       0,
+       1
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Allegro un poco presto.",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 12,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.2.1 Larghetto."
+  ],
+  "distinct_numbers_matched": [
+   "1.2"
+  ],
+  "internal_matches": [
+   "1.2.1 Larghetto. -> 454600576 1.3.1 Aria Basso."
+  ],
+  "vocal_matches": [
+   "454600576 1.3.1 Aria Basso."
+  ],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1707,
+   1774
+  ],
+  "copy_years": [
+   1750,
+   1780
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
  },
  {
   "anon": "469191400",
@@ -7806,6 +12550,203 @@
    1810,
    1810
   ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "530012626",
+  "label": "Symphonies–F major; Manuscript copy; H-Gk AMC, Sinf. 7.",
+  "composer": "Schiassi, Gaetano Maria (1698-1754)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "212008676"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Wagner, Johann Konrad (1706*)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 12,
+    "agree": 1,
+    "overlap": 9,
+    "source": "212008676",
+    "source_inc": "1.1.1 Andantino",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     2
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 39,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1698,
+   1754
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "530012626",
+  "label": "Symphonies–F major; Manuscript copy; H-Gk AMC, Sinf. 7.",
+  "composer": "Wagner, Johann Konrad (1706*)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "250005398"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [
+   {
+    "composer": "Schiassi, Gaetano Maria (1698-1754)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Grimm, Daniel Johann, Moravians (1719-1760)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Veracini, Francesco Maria (1690-1768)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Händel, Georg Friedrich (1685-1759)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Kraus, Joseph Martin (1756-1792)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Muffat, Gottlieb (1690-1770)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Pękiel, Bartłomiej (1670c+)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Rinaldo di Capua (1710c-1771p)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Scarlatti, Alessandro (1660-1725)",
+    "status": "diverges",
+    "counts": false
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 12,
+    "agree": 11,
+    "overlap": 11,
+    "source": "250005398",
+    "source_inc": "1.1.1 [Dictum].",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 17,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "250005398",
+      "source_inc": "1.1.2",
+      "source_voice": "B solo",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1706
+  ],
+  "copy_years": null,
   "names_composer": false,
   "catalogue_number_in_title": false,
   "title_names_work": [],
@@ -8681,6 +13622,94 @@
   "class": "known"
  },
  {
+  "anon": "570005114",
+  "label": "Symphonies–D major; Manuscript copy; SK-J H-616",
+  "composer": "Valenti, Francesco (18.sc)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "450054855"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 11,
+    "agree": 11,
+    "overlap": 11,
+    "source": "450054855",
+    "source_inc": "1.1.1",
+    "source_voice": "org",
+    "source_first": true,
+    "source_keysig": "bBE",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xF",
+    "text": "",
+    "notes": 15,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 1; 418",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 9,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1738,
+   1776
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "570005116",
   "label": "Symphonies–G major; Manuscript copy; SK-J H-621",
   "composer": "Anfossi, Pasquale (1727-1797)",
@@ -9400,6 +14429,282 @@
   "class": "known"
  },
  {
+  "anon": "603000494",
+  "label": "Symphonies–F major; Manuscript copy; A-LA 137",
+  "composer": "Porpora, Nicola (1686-1768)",
+  "matched": [
+   "1.1.1 Allab[reve]"
+  ],
+  "sources": [
+   "119169"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allab[reve]",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 16,
+    "agree": 1,
+    "overlap": 16,
+    "source": "119169",
+    "source_inc": "1.1.1",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     3
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allab[reve]"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1686,
+   1768
+  ],
+  "copy_years": [
+   1746,
+   1759
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "703003171",
+  "label": "Camilla (Excerpts); Manuscript copy; PaWV 19; B-Mse FSE 119",
+  "composer": "Hoffmeister, Franz Anton (1754-1812)",
+  "matched": [
+   "1.2.1 Allegro"
+  ],
+  "sources": [
+   "1001029894"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [],
+  "rival_of": "Schneider, Friedrich (1786-1853)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Larghetto",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 8,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Allegro",
+    "voice": "ob 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 1,
+    "overlap": 14,
+    "source": "1001029894",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "vl",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     2
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.2.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.2"
+  ],
+  "internal_matches": [
+   "1.2.1 Allegro -> 1001029894 1.1.1 Allegro"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1754,
+   1812
+  ],
+  "copy_years": [
+   1750,
+   1799
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "cross-reference to Paër, Ferdinando (1771-1839) (Ascertained)"
+  ],
+  "competitors": [
+   "Compilations",
+   "Schneider, Friedrich (1786-1853)"
+  ],
+  "class": "plausible"
+ },
+ {
+  "anon": "703003171",
+  "label": "Camilla (Excerpts); Manuscript copy; PaWV 19; B-Mse FSE 119",
+  "composer": "Schneider, Friedrich (1786-1853)",
+  "matched": [
+   "1.2.1 Allegro"
+  ],
+  "sources": [
+   "551002879"
+  ],
+  "pass": "rivals",
+  "tier": "A",
+  "rivals": [
+   {
+    "composer": "Hoffmeister, Franz Anton (1754-1812)",
+    "status": "diverges",
+    "counts": true
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Larghetto",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 8,
+    "agree": 8,
+    "overlap": 8,
+    "source": "551002879",
+    "source_inc": "1.1.1 Larghetto",
+    "source_voice": "pf 4hands",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 17,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Allegro",
+    "voice": "ob 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 14,
+    "overlap": 14,
+    "source": "551002879",
+    "source_inc": "1.1.2 A[ll]egro vivace",
+    "source_voice": "pf 4hands",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Larghetto",
+   "1.2.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1",
+   "1.2"
+  ],
+  "internal_matches": [
+   "1.2.1 Allegro -> 551002879 1.1.2 A[ll]egro vivace"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1786,
+   1853
+  ],
+  "copy_years": [
+   1750,
+   1799
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "551002879"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "551002879: cross-reference to Paër, Ferdinando (1771-1839) (Ascertained)"
+  ],
+  "anonymous_record_authorship": [
+   "cross-reference to Paër, Ferdinando (1771-1839) (Ascertained)"
+  ],
+  "competitors": [
+   "Compilations",
+   "Hoffmeister, Franz Anton (1754-1812)"
+  ],
+  "class": "strong"
+ },
+ {
   "anon": "800000068",
   "label": "?Symphonies?–D major (Excerpts); Manuscript copy; GB-P O.2",
   "composer": "Tritto, Giacomo (1733-1824)",
@@ -10113,6 +15418,82 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "date-early"
+ },
+ {
+  "anon": "840002818",
+  "label": "Symphonies; Manuscript copy; F-AG 147(1-8)",
+  "composer": "Destouches, André Cardinal (1672-1749)",
+  "matched": [
+   "1.1.1 Simphonie. Fort"
+  ],
+  "sources": [
+   "704001483"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [
+   {
+    "composer": "Bertali, Antonio (1605-1669)",
+    "status": "diverges",
+    "counts": false
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Simphonie. Fort",
+    "voice": "vl 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 14,
+    "agree": 13,
+    "overlap": 13,
+    "source": "704001483",
+    "source_inc": "1.1.1",
+    "source_voice": "B",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "Chanter mille fois",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Simphonie. Fort"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1672,
+   1749
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "704001483: composer qualified as Conjectural"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
  },
  {
   "anon": "840002845",
@@ -12282,6 +17663,150 @@
   "class": "good"
  },
  {
+  "anon": "850694293",
+  "label": "Symphonies–E♭ major; Manuscript copy; I-SSVcap Ms 397@6",
+  "composer": "Czerny, Carl (1791-1857)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "1001121465"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Pitsch, Karel František (1786-1858)",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "pf",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 14,
+    "agree": 1,
+    "overlap": 11,
+    "source": "1001121465",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     1,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 21,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1791,
+   1857
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "850694293",
+  "label": "Symphonies–E♭ major; Manuscript copy; I-SSVcap Ms 397@6",
+  "composer": "Pitsch, Karel František (1786-1858)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "1001259029"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [
+   {
+    "composer": "Czerny, Carl (1791-1857)",
+    "status": "diverges",
+    "counts": true
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "pf",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 14,
+    "agree": 12,
+    "overlap": 12,
+    "source": "1001259029",
+    "source_inc": "1.3.1 Tempo I|m|o piu vivace",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 -> 1001259029 1.3.1 Tempo I|m|o piu vivace"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1786,
+   1858
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "850708125",
   "label": "Symphonies–D major; Manuscript copy; I-Pl ATVb 77",
   "composer": "Hönicke, Friedrich (1755-1809)",
@@ -12814,5 +18339,73 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "date-early"
+ },
+ {
+  "anon": "900001294",
+  "label": "Symphonies–D minor; Manuscript copy; US-NH Misc. Ms. 170, Filmer 33",
+  "composer": "Caldara, Antonio (1670c-1736)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "1001369263"
+  ],
+  "pass": "rivals",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "fl",
+    "keysig": "n",
+    "text": "",
+    "notes": 11,
+    "agree": 1,
+    "overlap": 9,
+    "source": "1001369263",
+    "source_inc": "1.1.1 In exitu Israel. All[egr]o",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "bBE",
+    "source_text": "In exitu Israel, de Aegypto domus Jacob",
+    "offset": [
+     0,
+     1
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 22,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": true,
+  "life": [
+   1670,
+   1736
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
  }
 ]

@@ -8,6 +8,18 @@ and either two or more of the composer's copies match or the search returned at 
 Records whose main creator is not Anonymus (RISM also lists records that only cross-reference
 Anonymus, e.g. for an interpolated movement) are excluded.
 
+Second pass (only for genres with "rivals" set in data/genres.json, so other genres' leads stay as
+reviewed): a source whose opening several named composers share, or that only one copy matched
+among several hits, gets a lead when the full incipits single out one composer. The winner is the
+composer whose copies count the most differently numbered incipits (then the longest agreement).
+Every rival must diverge from the anonymous copy on at least one of the winner's counted incipits:
+its best agreement stops before the end of both incipits and short of the winner's, or its copies
+encode that many incipits and none agrees. A rival that agrees to the end of the shorter incipit,
+or whose copies do not encode the incipit at all, is a tie, and the source gets no lead. Tier A:
+the winner counts two or more differently numbered incipits; tier B: one. The winner and every
+rival with a counted incipit become leads, so each gets a verdict. `--triage <out.json>` writes
+the tiers for any genre without changing its leads.
+
 For each incipit (identified by RISM's label and instrument; see compare()) the evidence records the best
 pitch agreement with the composer's incipits, both from the start and with one incipit
 starting partway into the other (so a part entering after rests still matches), and which of the comparator's movements it matched.
@@ -66,6 +78,90 @@ def build_leads(results):
             leads.append({"anon": r["id"], "label": r["label"], "composer": comp,
                           "matched": sorted(v["movs"]), "sources": sorted(v["srcs"])})
     return leads
+
+
+NOT_PERSONS = ("Anonymus", "", "Compilations")
+
+
+def _number(label):
+    m = re.match(r"\d+(\.\d+)+", label or "")
+    return m.group(0).rsplit(".", 1)[0] if m else label
+
+
+def _composer_evidence(ainc, srcs):
+    """Per anonymous incipit, the composer's best agreement: counted or not, and whether it runs to
+    the end of either incipit."""
+    cands = [(cid, rism.incipits(rism.source(cid))) for cid in sorted(srcs)[:12]]
+    width = max([len(c) for _, c in cands] + [0])
+    out = []
+    for inc in ainc:
+        m = compare(inc, cands)
+        n, (i, j) = m["overlap"], m.get("offset", [0, 0])
+        longest = max([n] + [w["overlap"] for w in m.get("failed_witnesses", [])])
+        to_end = bool(m["source"]) and (i + n >= m["notes"] - 1 or j + n >= m.get("comparator_notes", 0) - 1)
+        out.append({"inc": inc["inc"], "counts": bool(m["source"]) and matches(m), "overlap": n,
+                    "longest": longest, "to_end": to_end or longest > n})
+    return out, width
+
+
+def rival_triage(r, existing):
+    """Second-pass verdict on one source the first rule left without a lead (see the module doc):
+    None, or {tier, winner, rivals: [{composer, status, counts}]}."""
+    if r["id"] in existing or not context.anonymous_creator(rism.source(r["id"])):
+        return None
+    by = collections.defaultdict(lambda: {"movs": set(), "srcs": set()})
+    for c in r["candidates"]:
+        if c["composer"] not in NOT_PERSONS:
+            by[c["composer"]]["movs"] |= set(c["movements"])
+            by[c["composer"]]["srcs"].add(c["id"])
+    if not by:
+        return None
+    ainc = rism.incipits(rism.source(r["id"]))
+    ev = {}
+    for comp, v in by.items():
+        per, width = _composer_evidence(ainc, v["srcs"])
+        counted = [p for p in per if p["counts"]]
+        ev[comp] = {"per": per, "width": width, "numbers": {_number(p["inc"]) for p in counted},
+                    "best": max([p["overlap"] for p in counted] + [0]), "copies": len(v["srcs"])}
+    order = sorted(ev, key=lambda c: (-len(ev[c]["numbers"]), -ev[c]["best"], -ev[c]["copies"], c))
+    winner = order[0]
+    w = ev[winner]
+    if not w["numbers"]:
+        return {"tier": "none", "winner": winner, "rivals": []}
+    won = [(k, p) for k, p in enumerate(w["per"]) if p["counts"]]
+    rivals, tie = [], False
+    for comp in order[1:]:
+        x = ev[comp]
+        status = "lacks"
+        for k, p in won:
+            q = x["per"][k]
+            if q["longest"] >= 5 and (q["to_end"] or q["longest"] >= p["overlap"]):
+                status = "agrees" if status != "diverges" else status
+            elif q["longest"] >= 5 or x["width"] > k:
+                status = "diverges"
+        rivals.append({"composer": comp, "status": status, "counts": bool(x["numbers"])})
+        tie = tie or status != "diverges"
+    tier = "tie" if tie else ("A" if len(w["numbers"]) >= 2 else "B")
+    return {"tier": tier, "winner": winner, "rivals": rivals, "movs": {c: sorted(by[c]["movs"]) for c in by},
+            "srcs": {c: sorted(by[c]["srcs"]) for c in by}}
+
+
+def rival_leads(results, existing):
+    leads, triage = [], {}
+    for r in results:
+        t = rival_triage(r, existing)
+        if not t:
+            continue
+        triage[r["id"]] = {k: t[k] for k in ("tier", "winner", "rivals")}
+        if t["tier"] not in ("A", "B"):
+            continue
+        keep = [t["winner"]] + [x["composer"] for x in t["rivals"] if x["counts"]]
+        for comp in keep:
+            leads.append({"anon": r["id"], "label": r["label"], "composer": comp, "matched": t["movs"][comp],
+                          "sources": t["srcs"][comp], "pass": "rivals", "tier": t["tier"],
+                          "rivals": [x for x in t["rivals"] if x["composer"] != comp] if comp == t["winner"] else [],
+                          "rival_of": "" if comp == t["winner"] else t["winner"]})
+    return leads, triage
 
 
 def _pair(p, q):
@@ -189,10 +285,20 @@ def classify(e):
     return "weak"
 
 
-def main(slug):
+def main(slug, triage_out=None):
     with open(f"runs/{slug}/results.json") as f:
         results = json.load(f)
     leads = build_leads(results)
+    with open("data/genres.json") as f:
+        second_pass = any(g["slug"] == slug and g.get("rivals") for g in json.load(f))
+    if triage_out or second_pass:
+        extra, triage = rival_leads(results, {e["anon"] for e in leads})
+        print("second pass:", dict(collections.Counter(t["tier"] for t in triage.values())))
+        if triage_out:
+            with open(triage_out, "w") as f:
+                json.dump(triage, f, ensure_ascii=False, indent=1)
+            return
+        leads += extra
     with ThreadPoolExecutor(6) as ex:
         out = list(ex.map(evidence, leads))
     for e in out:
@@ -204,4 +310,7 @@ def main(slug):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if len(sys.argv) == 4 and sys.argv[2] == "--triage":
+        main(sys.argv[1], sys.argv[3])
+    else:
+        main(sys.argv[1])
