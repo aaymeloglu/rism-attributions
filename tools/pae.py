@@ -65,7 +65,7 @@ def measures(data, ks="", graces=False, names=False):
     (LaRue's alphabetic incipits; see letters()).
     """
     km, oc, out, cur, bar = keymap(ks), 4, [], [], {}
-    acc, grace, ingroup, chord, tie = None, False, False, False, False
+    acc, grace, ingroup, chord, tie, last = None, False, False, False, None, None
     s, i = expand_groups(data), 0
     while i < len(s):
         ch = s[i]
@@ -125,7 +125,7 @@ def measures(data, ks="", graces=False, names=False):
             i += 1
             continue
         if ch == "+" and names:
-            tie = cur[-1] if cur else True  # the letter tied over; only the same letter is skipped
+            tie = last  # the letter tied over (None if that note was dropped); only the same letter is skipped
             i += 1
             continue
         if ch in STEP:
@@ -135,11 +135,14 @@ def measures(data, ks="", graces=False, names=False):
             if (graces or not (grace or ingroup)) and not chord:
                 if not names:
                     cur.append(12 * (oc + 1) + STEP[ch] + a)
-                elif tie and (tie is True or tie == ch):
-                    tie = False
+                elif tie == ch:
+                    tie = None
                 else:
-                    tie = False
+                    tie = None
                     cur.append(ch)
+                last = ch
+            else:
+                last = None
             grace = chord = False
             acc = None
             i += 1

@@ -67,7 +67,7 @@ def composers():
         body = json.load(f)["data"]["attributes"]["body"]
     out = {}
     for line in html.unescape(re.sub(r"<[^>]+>", "\n", body)).split("\n"):
-        for m in re.finditer(r"^(.*?)\s+([A-Z]\d{3})(?=;|$)", line.strip()):
+        for m in re.finditer(r"^(.*?)\s+([A-Z]\d{3})(?=[;.,]|$)", line.strip()):
             out[m.group(2)] = m.group(1).strip().rstrip(",")
     return out
 
@@ -94,10 +94,14 @@ def entries():
         if m and "pagebreak" in chunk:
             page = int(m.group(1))
             continue
-        m = re.search(r'<span class="no(?:-\w+)?">(\d+)</span>(.*?)<span style="word-spacing: 1em">\s*(.*?)</span>(.*?)</p>', chunk, re.S)
+        m = re.search(r'<span class="no(?:-\w+)?">(\d+)</span>(.*)<span style="word-spacing: 1em">\s*(.*?)</span>(.*?)</p>', chunk, re.S)
         if not m:
             continue
-        line, text, who, rest = int(m.group(1)), html.unescape(m.group(2)), m.group(3).strip(), html.unescape(re.sub(r"<[^>]+>", "", m.group(4))).strip()
+        # The composer field is the last styled span; an earlier one is an OCR glitch inside the code.
+        line, who = int(m.group(1)), m.group(3).strip()
+        text = html.unescape(re.sub(r"<[^>]+>", "", m.group(2))).replace(" ", "")
+        text = re.sub(r"([A-G][$#]?-?):", r" \1 : ", text)  # restore 'KEY :' separators
+        rest = html.unescape(re.sub(r"<[^>]+>", "", m.group(4))).strip()
         anon = who.startswith("ANON")
         sections = text.split("//")
         key = None
@@ -107,6 +111,8 @@ def entries():
                 key, sec = re.sub(r"\s", "", km.group(1)), km.group(2)
             if key is None:
                 break
+            if not expand(sec):
+                continue
             out.append({"line": line, "page": page, "key": key, "letters": expand(sec), "section": k + 1,
                         "composer_code": "" if anon else who,
                         "name": "" if anon else names.get(who, rest or who),
@@ -200,6 +206,9 @@ def given(name):
     return [w.rstrip(".") for w in re.findall(r"[A-Z][A-Z.]*", rest)]
 
 
+SUFFIX = re.compile(r",\s*(Sr|Jr|Sen|Jun|the elder|the younger)\b", re.I)
+
+
 def same_composer(larue_name, rism_name):
     """Same surname (allowing LaRue's spellings) and given names that do not contradict each other,
     word by word, an initial matching a full name: LaRue's index tells Anton from Johann Stamitz and
@@ -209,6 +218,9 @@ def same_composer(larue_name, rism_name):
         return False
     if not (a == b or difflib.SequenceMatcher(None, a, b).ratio() >= 0.85):
         return False
+    sa, sb = SUFFIX.search(larue_name), SUFFIX.search(rism_name)
+    if sa and sb and sa.group(1)[0].lower() != sb.group(1)[0].lower():
+        return False  # Thomas Linley Sr. and Jr.
     for x, y in zip(given(larue_name), given(rism_name)):
         # an initial, a spelling variant (David/Davide) or an OCR slip in LaRue's text (Cari/Carl)
         if not (x == y or (min(len(x), len(y)) == 1 and x[0] == y[0]) or x.startswith(y) or y.startswith(x)
