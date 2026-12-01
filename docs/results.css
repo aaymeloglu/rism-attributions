@@ -34,20 +34,21 @@ button:focus-visible, a:focus-visible, .scroll:focus-visible { outline:2px solid
 #result-count { color:var(--muted); font-size:13px; margin:12px 0; }
 .results-page table.idx { font-size:14px; line-height:1.45; }
 .results-page table.idx th, .results-page table.idx td { padding:12px 10px; }
-#results { table-layout:fixed; min-width:1120px; }
-.col-id { width:9%; } .col-copy { width:13%; } .col-genre { width:8%; } .col-match { width:17%; }
-.col-incipits { width:7%; } .col-verdict { width:13%; } .col-note { width:33%; }
+#results { table-layout:fixed; min-width:1200px; }
+.col-id { width:8%; } .col-copy { width:12%; } .col-genre { width:7%; } .col-match { width:15%; }
+.col-incipits { width:9%; } .col-verdict { width:12%; } .col-date { width:10%; } .col-note { width:27%; }
 .sort-button { color:inherit; background:transparent; border:0; padding:0; text-align:left; font:inherit; letter-spacing:inherit; text-transform:inherit; }
-.sort-button::after { content:' ↕'; letter-spacing:0; opacity:.5; }
-[aria-sort="ascending"] .sort-button::after { content:' ↑'; opacity:1; }
-[aria-sort="descending"] .sort-button::after { content:' ↓'; opacity:1; }
+.sort-button::after { content:'\00a0↕'; letter-spacing:0; opacity:.5; }
+[aria-sort="ascending"] .sort-button::after { content:'\00a0↑'; opacity:1; }
+[aria-sort="descending"] .sort-button::after { content:'\00a0↓'; opacity:1; }
 .rism-id { font-family:var(--mono); font-size:12px; white-space:nowrap; }
 .rism-id a { text-decoration:none; border-bottom:1px solid var(--rule); }
 .copy-link { font-weight:bold; overflow-wrap:anywhere; }
 .work-title { display:block; font-size:12px; line-height:1.45; color:var(--muted); margin-top:4px; }
 .genre { color:var(--muted); font-size:13px; }
 .incipit-count { font-variant-numeric:tabular-nums; white-space:nowrap; color:var(--muted); }
-.incipit-count small.copies { display:block; font-size:12px; }
+.incipit-count small.copies { display:block; font-size:12px; line-height:1.4; white-space:normal; margin-top:2px; }
+.identified { white-space:nowrap; font-variant-numeric:tabular-nums; color:var(--muted); }
 .explanation { color:var(--muted); overflow-wrap:anywhere; }
 .lead-block + .lead-block { margin-top:10px; }
 .qualification { display:block; color:var(--muted); font-size:12px; line-height:1.4; margin-top:5px; }

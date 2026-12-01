@@ -158,7 +158,7 @@ def main():
             if any(e["composer"] == lead["composer"] for e in rec["leads"]):
                 continue
             entry = {"composer": lead["composer"], "identity": v.get("identity", ""), "verdict": v["verdict"], "attribution": v["attribution"],
-                     "prior": v["prior"], "note": v["note"], "class": lead["class"],
+                     "prior": v["prior"], "note": v["note"], "date": v.get("date", ""), "class": lead["class"],
                      "prior_documentation": lead["prior_documentation"], "attribution_flags": lead["attribution_flags"],
                      "internal_matches": lead["internal_matches"],
                      "anonymous_record_authorship": lead["anonymous_record_authorship"],
@@ -169,6 +169,9 @@ def main():
     for rec in records.values():
         rec["leads"].sort(key=lambda e: VERDICTS.index(e["verdict"]))
         rec["verdict"] = rec["leads"][0]["verdict"]
+        # The day the copy was first identified: the earliest of its leading candidates' verdicts.
+        rec["identified"] = min((e["date"] for e in rec["leads"] if e["verdict"] == rec["verdict"] and e["date"]),
+                                default="") if rec["verdict"] in ("confirmed", "probable") else ""
     out = sorted(records.values(), key=lambda r: (VERDICTS.index(r["verdict"]), r["leads"][0]["composer"], r["id"]))
     with open("data/attributions.json", "w") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
