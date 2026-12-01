@@ -441,15 +441,16 @@ def test_larue_expand_and_keys():
 
 
 def test_larue_pages_are_linked():
-    """Every LaRue page a note or printed-source citation gives links to that page on Manifold."""
+    """Every reference to a LaRue line gives its page, and the whole 'line N, p. P' links to that page
+    on Manifold."""
     sys.path.insert(0, str(ROOT / "docs"))
     import _build_site
     texts = [r["note"] for r in verdict_rows() if "LaRue" in r["note"]]
     with open(ROOT / "data" / "literature.csv") as f:
         texts += [r["citation"] for r in csv.DictReader(f) if "LaRue" in r["citation"]]
     for t in texts:
-        cited = re.findall(r"\bpp?\. (\d+)(?:(?: and | ?, ?)(\d+))?", t[t.find("LaRue"):])
-        pages = [p for pair in cited for p in pair if p]
+        after = t[t.find("LaRue"):]
+        assert not re.search(r"\blines? \d+(?:-\d+)?(?:\)|;| and \d)", after), (t[:80], "give the page of every LaRue line")
         out = _build_site.prose(t)
-        for p in pages:
-            assert f'#page_{p}">{p}</a>' in out, (t[:80], p)
+        for ref, page in re.findall(r"(\blines? \d+(?:-\d+)?, p\. (\d+))", after):
+            assert f'#page_{page}">{ref}</a>' in out, (t[:80], ref)
