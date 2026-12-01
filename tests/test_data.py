@@ -22,6 +22,10 @@ import verdict  # noqa: E402  (the vocabularies live in tools/verdict.py)
 
 VERDICTS, ATTRIBUTION, PRIOR = set(verdict.VERDICTS), set(verdict.ATTRIBUTION), set(verdict.PRIOR)
 SHOWN = {"confirmed", "probable", "unresolved"}
+# Archived blind-reading rounds (packets, key, answers, scored.json); every blind row traces to one.
+_ROUND2 = ROOT / "research" / "verification-2026-11-29" / "round2"
+BLIND_ROUNDS = [_ROUND2 / sub for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search")] + [
+    ROOT / "research" / "rivals-2026-12-01" / "blind"]
 
 
 def verdict_rows():
@@ -357,10 +361,9 @@ def test_reviewed_incipits_point_at_real_pairs():
 def test_blind_rows_match_the_archived_answers():
     """Every blind row must be a pair a blind reviewer actually called the same, in the archived
     round-2 packets (key + answers), so a row cannot be added by hand under a blind label."""
-    base = ROOT / "research" / "verification-2026-11-29" / "round2"
     confirmed = set()
-    for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search"):
-        for x in json.loads((base / sub / "scored.json").read_text()):
+    for d in BLIND_ROUNDS:
+        for x in json.loads((d / "scored.json").read_text()):
             for c in x.get("same", []):
                 v = x["candidates"][c]
                 if x["kind"] in ("test", "movement") and c != x["expected"]:
@@ -375,13 +378,12 @@ def test_blind_rows_match_the_archived_answers():
 
 def test_blind_answers_are_complete():
     """Every candidate of every archived item has a verdict, or the scorer lists it as unanswered."""
-    base = ROOT / "research" / "verification-2026-11-29" / "round2"
-    for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search"):
-        packets = {it["item"]: it for p in (base / sub).glob("batch_*.json") for it in json.loads(p.read_text())}
-        for x in json.loads((base / sub / "scored.json").read_text()):
+    for d in BLIND_ROUNDS:
+        packets = {it["item"]: it for p in d.glob("batch_*.json") for it in json.loads(p.read_text())}
+        for x in json.loads((d / "scored.json").read_text()):
             if x.get("outcome") == "missing":
                 continue
-            assert set(packets[x["item"]]["candidates"]) <= set(x["reasons"]) | set(x.get("unanswered", [])), (sub, x["item"])
+            assert set(packets[x["item"]]["candidates"]) <= set(x["reasons"]) | set(x.get("unanswered", [])), (d.name, x["item"])
 
 
 def test_unqualified_new_matches_were_reread_blind():

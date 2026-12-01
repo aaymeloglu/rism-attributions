@@ -23,7 +23,8 @@ Item kinds (in key.json only):
             the composer's copies, ranked with and without key signatures, the same-numbered incipit of
             the matched copy always included; no decoys, expected: unknown
 
-  python tools/blind.py build <outdir> [--batches N]
+  python tools/blind.py build <outdir> [--batches N] [--new --controls N --review blind-YYYY-MM-DD --seed N]
+        --new builds items only for confirmed leads with no row in data/reviewed_incipits.csv yet
   python tools/blind.py movements <outdir> [--batches N]
   python tools/blind.py reread <srcdir> <outdir> <items.json>   re-issue items (same candidates, re-rendered
                                                                  notes, new IDs), e.g. after a decoder fix
@@ -114,8 +115,9 @@ def rivals(anon_id, a, exclude):
 
 
 class Builder:
-    def __init__(self, seed):
+    def __init__(self, seed, only=None, controls=30, review="blind-2026-11-30"):
         self.rnd = random.Random(seed)
+        self.only, self.controls, self.review = only, controls, review
         self.rows = json.load(open(ROOT / "data" / "attributions.json"))
         self.leads = {}
         self.by_anon = defaultdict(list)
@@ -194,7 +196,7 @@ class Builder:
         expected = letters[order.index(0)] if true else None
         if len(self.key) % 25 == 0:
             print(len(self.key), "items", flush=True)
-        self.key[iid] = {"kind": kind, "anon_id": anon_id, "composer": composer, "expected": expected, **meta,
+        self.key[iid] = {"kind": kind, "anon_id": anon_id, "composer": composer, "expected": expected, "review": self.review, **meta,
                          "candidates": {letters[k]: {"role": cands[j][0], "source": cands[j][1]["_src"],
                                                      "incipit": cands[j][1]["inc"], "agree": agree(a, cands[j][1])}
                                         for k, j in enumerate(order)}}
@@ -203,6 +205,8 @@ class Builder:
         for r in self.rows:
             for l in r["leads"]:
                 if l["verdict"] != "confirmed" or l["prior"] != "new":
+                    continue
+                if self.only is not None and (r["id"], l["composer"]) not in self.only:
                     continue
                 e = self.leads[(r["id"], l["composer"])]
                 exclude = {r["id"]} | set(e["sources"])
@@ -232,7 +236,7 @@ class Builder:
         self.rnd.shuffle(rejected_only)
         n = 0
         for r in rejected_only:
-            if n == 30:
+            if n == self.controls:
                 break
             cand = [(m["source"], m["source_inc"], m["inc"]) for e in self.by_anon[r["id"]] for m in e["incipits"] if m.get("source_inc")]
             if not cand:
@@ -247,7 +251,7 @@ class Builder:
             iid = "".join(self.rnd.choice("BCDFGHJKLMNPQRSTVWXZ") for _ in range(5))
             self.items.append({"item": iid, "anonymous": show(a),
                                "candidates": {"ABCD"[k]: show(c[1]) for k, c in enumerate(cands)}})
-            self.key[iid] = {"kind": "control", "anon_id": r["id"], "composer": "", "expected": None, "anon_incipit": anon_lab,
+            self.key[iid] = {"kind": "control", "anon_id": r["id"], "composer": "", "expected": None, "review": self.review, "anon_incipit": anon_lab,
                              "candidates": {"ABCD"[k]: {"role": c[0], "source": c[1]["_src"], "incipit": c[1]["inc"],
                                                         "agree": agree(a, c[1])} for k, c in enumerate(cands)}}
             n += 1
@@ -306,8 +310,8 @@ def movements(outdir, batches=3, seed=20261201):
     print(len(items), "movement-search items")
 
 
-def build(outdir, batches=12, seed=20261130):
-    b = Builder(seed)
+def build(outdir, batches=12, seed=20261130, only=None, controls=30, review="blind-2026-11-30"):
+    b = Builder(seed, only, controls, review)
     b.run()
     os.makedirs(outdir, exist_ok=True)
     size = -(-len(b.items) // batches)
@@ -405,14 +409,14 @@ def to_csv(dirs, path=ROOT / "data" / "reviewed_incipits.csv"):
                 continue  # decoys: a "same" here is information about the decoy, not this pair
             if x["kind"] == "movement-search" and v == "different":
                 continue  # one of several candidates; not a judgment on the anonymous incipit's match
-            pairs[(x["anon_id"], x["composer"], x["anon_incipit"])].append((cand["source"], cand["incipit"], v, x["kind"]))
+            pairs[(x["anon_id"], x["composer"], x["anon_incipit"])].append((cand["source"], cand["incipit"], v, x["kind"], x.get("review", "blind-2026-11-30")))
     with open(path) as f:
         hand = [r for r in csv.DictReader(f) if r["review"].startswith("hand")]
     handkeys = {(r["anon_id"], r["composer"], r["incipit"]) for r in hand}
     # Copies the lead's counted incipits matched: preferred when two copies are both judged the same.
     main = defaultdict(set)
     for (a, comp, inc), js in pairs.items():
-        for src, sinc, v, kind in js:
+        for src, sinc, v, kind, _ in js:
             if kind == "test" and v == "same":
                 main[(a, comp)].add(src)
     rows = []
@@ -420,14 +424,15 @@ def to_csv(dirs, path=ROOT / "data" / "reviewed_incipits.csv"):
         if (a, comp, inc) in handkeys:
             continue
         by_pair = defaultdict(list)
-        tested = {(src, sinc) for src, sinc, v, kind in js if kind == "test"}
-        for src, sinc, v, kind in js:
+        tested = {(src, sinc) for src, sinc, v, kind, _ in js if kind == "test"}
+        review = min(lab for *_, lab in js)
+        for src, sinc, v, kind, _ in js:
             by_pair[(src, sinc)].append(v)
         clean = [(p, vs) for p, vs in by_pair.items() if all(v == "same" for v in vs)]
         if clean:
             (src, sinc), vs = max(clean, key=lambda pv: (len(pv[1]), pv[0][0] in main[(a, comp)]))
             rows.append({"anon_id": a, "composer": comp, "incipit": inc, "source": src, "source_incipit": sinc,
-                         "outcome": "same", "review": "blind-2026-11-30",
+                         "outcome": "same", "review": review,
                          "note": "" if len(vs) == 1 else f"same in {len(vs)} blind readings"})
         else:
             (src, sinc), vs = max(by_pair.items(), key=lambda pv: pv[1].count("same"))
@@ -437,7 +442,7 @@ def to_csv(dirs, path=ROOT / "data" / "reviewed_incipits.csv"):
                 continue
             worst = "different" if "different" in vs else "unsure"
             rows.append({"anon_id": a, "composer": comp, "incipit": inc, "source": src, "source_incipit": sinc,
-                         "outcome": worst, "review": "blind-2026-11-30",
+                         "outcome": worst, "review": review,
                          "note": "judgments: " + ", ".join(vs) if len(set(vs)) > 1 else ""})
     with open(path, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["anon_id", "composer", "incipit", "source", "source_incipit", "outcome", "review", "note"])
@@ -448,7 +453,16 @@ def to_csv(dirs, path=ROOT / "data" / "reviewed_incipits.csv"):
 
 if __name__ == "__main__":
     if sys.argv[1] == "build":
-        build(sys.argv[2], int(sys.argv[sys.argv.index("--batches") + 1]) if "--batches" in sys.argv else 12)
+        opt = lambda name, default: sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
+        only = None
+        if "--new" in sys.argv:  # only confirmed leads with no reviewed incipit yet (a new genre or pass)
+            import csv
+            with open(ROOT / "data" / "reviewed_incipits.csv") as f:
+                done = {(r["anon_id"], r["composer"]) for r in csv.DictReader(f)}
+            only = {(r["id"], l["composer"]) for r in json.load(open(ROOT / "data" / "attributions.json"))
+                    for l in r["leads"] if (r["id"], l["composer"]) not in done}
+        build(sys.argv[2], int(opt("--batches", 12)), int(opt("--seed", 20261130)), only, int(opt("--controls", 30)),
+              opt("--review", "blind-2026-11-30"))
     elif sys.argv[1] == "reread":
         reread(sys.argv[2], sys.argv[3], set(json.load(open(sys.argv[4]))))
     elif sys.argv[1] == "movements":
