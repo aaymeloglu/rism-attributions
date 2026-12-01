@@ -89,22 +89,18 @@ EVIDENCE_FILTERS = {"several": "Two or more movements or numbers", "one": "One m
 
 LARUE_URL = ("https://publish.iupress.indiana.edu/read/a-catalogue-of-18th-century-symphonies/section/"
              "f355e6a5-e030-4b9c-8f04-cd3a6bcfc528#page_")
-# 'LaRue ... (line 9922, p. 192)' in notes; 'LaRue ..., lines 8198-8199 ... (pp. 159, 167)' in printed-source citations
-LARUE_CITE = re.compile(r"(LaRue[^.]*?\((?:lines?|[^()]*?lines?)[^()]*?\)|LaRue[^.]*?lines?[^()]*\(pp?\.[^()]*\))")
+LARUE_REF = re.compile(r"\blines? \d+(?:-\d+)?, p\. (\d+)")
 
 
 def prose(text):
-    """Escape a note or citation, and link each page of LaRue's Thematic Identifier it cites
-    ('(line 9922, p. 192)', '(lines 8198-8199 and 8634-8635, pp. 159 and 167)') to that page on
-    Manifold, where the catalogue is published openly."""
+    """Escape a note or citation, and turn each reference to LaRue's Thematic Identifier ('line 9922,
+    p. 192', 'lines 13497-13498, p. 261') into a link to that page on Manifold, where the catalogue is
+    published openly. Only text after the first mention of LaRue is linked."""
     out = html.escape(text)
-
-    def pages(m):
-        return re.sub(r"\b(pp?\. )(\d+)((?: and | ?, ?)(\d+))?",
-                      lambda p: (f'{p.group(1)}<a href="{LARUE_URL}{p.group(2)}">{p.group(2)}</a>'
-                                 + (p.group(3).replace(p.group(4), f'<a href="{LARUE_URL}{p.group(4)}">{p.group(4)}</a>') if p.group(4) else "")),
-                      m.group(0))
-    return LARUE_CITE.sub(pages, out)
+    k = out.find("LaRue")
+    if k < 0:
+        return out
+    return out[:k] + LARUE_REF.sub(lambda m: f'<a href="{LARUE_URL}{m.group(1)}">{m.group(0)}</a>', out[k:])
 
 
 def _prefix(label):
