@@ -1,0 +1,30 @@
+[{"item": "NKNFC", "candidates": {
+    "A": {"verdict": "same", "notes_agreeing": 14, "reason": "E q. (g)G F E F | G q.~G C B | C G G A F: identical pitches and rhythm for all three anonymous bars. A adds a fourth bar F D E E"},
+    "B": {"verdict": "same", "notes_agreeing": 13, "reason": "B q. (g)D C B C | D q.~D G F# | G D D E C: same line a fifth higher, rhythm identical"},
+    "C": {"verdict": "same", "notes_agreeing": 14, "reason": "E q. (g)G F E F | G q.~G C B | C G G A F: identical. Only the grace note is a sixteenth instead of an eighth"},
+    "D": {"verdict": "different", "reason": "E then A G# A A G# A neighbour-note figure in running eighths. No dotted-quarter E and no G-F-E-F turn"}}},
+   {"item": "BMNWX", "candidates": {
+    "A": {"verdict": "different", "reason": "vocal bass G C C C G G G E G G E C after 10 bars of rest. No rising D-F#-A arpeggio and no dotted figure"},
+    "B": {"verdict": "different", "reason": "repeated Bb Bb Bb, then broken-chord sixteenths in Bb. Unrelated to D F# A | D. A F# A F# D"},
+    "C": {"verdict": "different", "reason": "F# rest A F# D A F# | G rest B G D B G: falling arpeggios only. The anonymous line is D h F# A rising, then D q. A. Only a generic arpeggio is shared"},
+    "D": {"verdict": "different", "reason": "C C6 E C G C E G | C rest E G: a C-major arpeggio figure with a different rhythm and contour"}}},
+   {"item": "ZBBQS", "candidates": {
+    "A": {"verdict": "different", "reason": "continuous sixteenth scales F G F Eb D Bb C D... No dotted-quarter F followed by a run to F and the octave drop"},
+    "B": {"verdict": "different", "reason": "G e A B C D E F# s G e D q B e: a sixteenth scale in a different rhythm, then D B where the anonymous line drops an octave. Only a scale run is shared"},
+    "C": {"verdict": "different", "reason": "D rest A rest D | D h tied, then a run to D6 | D q. D e D q. D e: a different rhythm and structure"},
+    "D": {"verdict": "same", "notes_agreeing": 18, "reason": "F q. run G A Bb C D E F q F4 q | G q. run A Bb C D E F G q G4 q: identical. The run is encoded as grace notes"}}},
+   {"item": "MWTTF", "candidates": {
+    "A": {"verdict": "different", "reason": "C q Eb Db C Bb | Ab h Ab: falls with eighths and a half note. The anonymous line is A q. G e F q | E E F"},
+    "B": {"verdict": "different", "reason": "rest Bb D C Bb A A Bb | G A F# G: in 4/4 with repeated-note text declamation. No match"},
+    "C": {"verdict": "different", "reason": "D h | C Bb h A h | A Bb | G A | F# D: a chorale in half notes, different contour and rhythm"},
+    "D": {"verdict": "different", "reason": "A h G e F e | E F C A F q: starts on A5 with G F, but the rhythm is h e e rather than q. e q, and it continues E F C A F where the anonymous line has E E F | D q. E C#"}}},
+   {"item": "LGWBQ", "candidates": {
+    "A": {"verdict": "different", "reason": "F | Bb A Bb Bb A Bb repeated neighbour figure, then C D Eb Eb D C. Unrelated"},
+    "B": {"verdict": "different", "reason": "A | D C# D D C# D neighbour-note figure. No E q. G-F-E-F opening"},
+    "C": {"verdict": "same", "notes_agreeing": 15, "reason": "E q. (g)G F E F | G (q.~G) C B | C G G A F | F D E E q.: same as the anonymous line. The anonymous bar 2 is shortened in encoding (a grace A and G e instead of the tied G), so only that bar's rhythm differs"},
+    "D": {"verdict": "different", "reason": "E | A G# A A G# A neighbour figure in eighths. Unrelated"}}},
+   {"item": "RZFVT", "candidates": {
+    "A": {"verdict": "different", "reason": "vocal D D | G G B A A C | C B: no dotted-eighth plus 32nd-note figures, different line"},
+    "B": {"verdict": "different", "reason": "tenor Bb h. C h. | D C Bb | A G F: a slow 3/4 descent, unrelated"},
+    "C": {"verdict": "different", "reason": "A | D q. E F# F# E E D | D e. C# C# q: a 3/4 vocal line with sixteenth turns. Different pitches and metre"},
+    "D": {"verdict": "different", "reason": "D D G G G A B | A A rest A B C# D E D C# | D h.: an eighth-note 12/8 line, no dotted 32nd figure"}}}]

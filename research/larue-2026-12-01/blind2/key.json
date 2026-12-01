@@ -1,0 +1,212 @@
+{
+ "ZBBQS": {
+  "kind": "test",
+  "anon_id": "840002821",
+  "composer": "Dauvergne, Antoine (1713-1797)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Grave",
+  "match_source": "806250234",
+  "match_incipit": "1.1.1 Grave; Presto",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "551002435",
+    "incipit": "1.7.1 6 Var:",
+    "agree": 8
+   },
+   "B": {
+    "role": "pool",
+    "source": "240003711",
+    "incipit": "1.2.1 Allegro",
+    "agree": 8
+   },
+   "C": {
+    "role": "pool",
+    "source": "280000015",
+    "incipit": "1.1.1 Allegro di molto",
+    "agree": 8
+   },
+   "D": {
+    "role": "true",
+    "source": "806250234",
+    "incipit": "1.1.1 Grave; Presto",
+    "agree": 2
+   }
+  }
+ },
+ "LGWBQ": {
+  "kind": "test",
+  "anon_id": "500230659",
+  "composer": "Martín y Soler, Vicente (1754-1806)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro non molto",
+  "match_source": "1001127396",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "211007073",
+    "incipit": "1.3.1 Gigue.",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "201004841",
+    "incipit": "1.4.1 Presto",
+    "agree": 5
+   },
+   "C": {
+    "role": "true",
+    "source": "1001127396",
+    "incipit": "1.1.1",
+    "agree": 13
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001230370",
+    "incipit": "1.1.1",
+    "agree": 5
+   }
+  }
+ },
+ "NKNFC": {
+  "kind": "test",
+  "anon_id": "850609534",
+  "composer": "Martín y Soler, Vicente (1754-1806)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro non molto",
+  "match_source": "1001006221",
+  "match_incipit": "1.1.1 Allegro non molto",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "1001006221",
+    "incipit": "1.1.1 Allegro non molto",
+    "agree": 11
+   },
+   "B": {
+    "role": "rival",
+    "source": "250004015",
+    "incipit": "1.1.1 No. 1. Allegro",
+    "agree": 11
+   },
+   "C": {
+    "role": "rival",
+    "source": "469398900",
+    "incipit": "1.1.1 Allegro.",
+    "agree": 11
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001230370",
+    "incipit": "1.1.1",
+    "agree": 5
+   }
+  }
+ },
+ "RZFVT": {
+  "kind": "control",
+  "anon_id": "1001036244",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Nro 1. | Aria Duetto | con Flauti e Corni. | Andante.",
+  "candidates": {
+   "A": {
+    "role": "rejected",
+    "source": "400110513",
+    "incipit": "1.14.1 [p. 186: 7. Szene, Nr. 14] Air.",
+    "agree": 4
+   },
+   "B": {
+    "role": "rejected",
+    "source": "400110500",
+    "incipit": "1.14.1 [p. 103: 2. Akt, 5. Szene, Nr. 15 Arie] Allegro",
+    "agree": 4
+   },
+   "C": {
+    "role": "rejected",
+    "source": "858000024",
+    "incipit": "1.14.2",
+    "agree": 5
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "400110748",
+    "incipit": "1.7.1 [p. 116: 4. Szene, Nr. 8] Air. | Le Philisophe [links, von Liebeskind mit Bleistift:] Maikönigin N|o 7.",
+    "agree": 5
+   }
+  }
+ },
+ "MWTTF": {
+  "kind": "control",
+  "anon_id": "900001294",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001072507",
+    "incipit": "1.2.1 Moderato",
+    "agree": 5
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "1001369263",
+    "incipit": "1.1.1 In exitu Israel. All[egr]o",
+    "agree": 9
+   },
+   "C": {
+    "role": "rival",
+    "source": "240008159",
+    "incipit": "1.1.1",
+    "agree": 1
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001097477",
+    "incipit": "1.8.1 Coda",
+    "agree": 5
+   }
+  }
+ },
+ "BMNWX": {
+  "kind": "control",
+  "anon_id": "400061304",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro spiritoso",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "301006668",
+    "incipit": "1.17.2",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "250014259",
+    "incipit": "1.11.1 Nro 10. Duetto. Allegro assai",
+    "agree": 6
+   },
+   "C": {
+    "role": "pool",
+    "source": "240002462",
+    "incipit": "1.1.1 Intrada. Allegro",
+    "agree": 5
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "1001276280",
+    "incipit": "1.2.1 Gloria All[egr]o",
+    "agree": 12
+   }
+  }
+ }
+}

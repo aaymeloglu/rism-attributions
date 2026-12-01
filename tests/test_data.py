@@ -26,7 +26,8 @@ SHOWN = {"confirmed", "probable", "unresolved"}
 _ROUND2 = ROOT / "research" / "verification-2026-11-29" / "round2"
 BLIND_ROUNDS = [_ROUND2 / sub for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search")] + [
     ROOT / "research" / "rivals-2026-12-01" / "blind", ROOT / "research" / "full-comparison-2026-12-01" / "blind",
-    ROOT / "research" / "full-comparison-2026-12-01" / "blind2", ROOT / "research" / "larue-2026-12-01" / "blind"]
+    ROOT / "research" / "full-comparison-2026-12-01" / "blind2", ROOT / "research" / "larue-2026-12-01" / "blind",
+    ROOT / "research" / "larue-2026-12-01" / "blind2"]
 
 
 def verdict_rows():
@@ -413,3 +414,27 @@ def test_verdicts_are_dated():
     data = json.loads((ROOT / "data" / "attributions.json").read_text())
     for rec in data:
         assert bool(rec["identified"]) == (rec["verdict"] in ("confirmed", "probable")), rec["id"]
+
+
+def test_pae_letters():
+    """LaRue-style letters: repeats kept, a tie merges only the same letter, chords keep their first
+    note, grace notes only on request. Invented examples."""
+    import pae
+    assert pae.letters("4C+C8DD") == "CDD"
+    assert pae.letters("4F+D") == "FD"
+    assert pae.letters("4C^E+/D^EF") == "CDF"
+    assert pae.letters("8-C{gDC}E") == "CCE"
+    assert pae.letters("8-C{gDC}E", graces=True) == "CDCE"
+    assert pae.letters("4CD/i/") == "CDCD"
+
+
+def test_larue_expand_and_keys():
+    import larue
+    assert larue.expand("3GBD2C") == "GGGBDCC"
+    assert larue.expand("2F#GN2A") == "FFGAA"
+    assert larue.keys_from_signature("xFC") == {"D", "B-"}
+    assert larue.keys_from_signature("bBEA") == {"E$", "C-"}
+    assert larue.keys_from_signature("B569") == set()
+    assert not larue.same_composer("STAMITZ, Anton (1754-c.1820)", "Stamitz, Johann (1717-1757)")
+    assert larue.same_composer("TOESCHI, Cari Joseph", "Toeschi, Carl Joseph (1731-1788)")
+    assert larue.same_composer("MARTIN Y SOLER, Vicente (1754-1806)", "Martín y Soler, Vicente (1754-1806)")

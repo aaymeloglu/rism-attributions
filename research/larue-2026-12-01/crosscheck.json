@@ -531,6 +531,29 @@
   "hits": []
  },
  {
+  "id": "840002821",
+  "genre": "overtures",
+  "verdict": "confirmed",
+  "composers": [
+   "Dauvergne, Antoine (1713-1797)"
+  ],
+  "prior": "new",
+  "outcome": "agrees",
+  "hits": [
+   {
+    "line": 13676,
+    "section": 1,
+    "page": 264,
+    "key": "F",
+    "composer_code": "D243",
+    "name": "DAUVERGNE, Antoine (1713-97)",
+    "siglum": "",
+    "incipit": "1.1.1 Grave",
+    "letters_agreeing": 21
+   }
+  ]
+ },
+ {
   "id": "840002823",
   "genre": "overtures",
   "verdict": "confirmed",
@@ -1050,6 +1073,63 @@
   "prior": "new",
   "outcome": "no hit",
   "hits": []
+ },
+ {
+  "id": "500230659",
+  "genre": "symphonies",
+  "verdict": "confirmed",
+  "composers": [
+   "Martín y Soler, Vicente (1754-1806)"
+  ],
+  "prior": "new",
+  "outcome": "agrees",
+  "hits": [
+   {
+    "line": 4457,
+    "section": 1,
+    "page": 87,
+    "key": "C",
+    "composer_code": "M382",
+    "name": "MARTIN Y SOLER, Vicente (1754-1806)",
+    "siglum": "",
+    "incipit": "1.1.1 Allegro non molto",
+    "letters_agreeing": 16
+   }
+  ]
+ },
+ {
+  "id": "850609534",
+  "genre": "symphonies",
+  "verdict": "confirmed",
+  "composers": [
+   "Martín y Soler, Vicente (1754-1806)"
+  ],
+  "prior": "new",
+  "outcome": "agrees",
+  "hits": [
+   {
+    "line": 4502,
+    "section": 1,
+    "page": 87,
+    "key": "C",
+    "composer_code": "M382",
+    "name": "MARTIN Y SOLER, Vicente (1754-1806)",
+    "siglum": "",
+    "incipit": "1.1.1 Allegro non molto",
+    "letters_agreeing": 13
+   },
+   {
+    "line": 4457,
+    "section": 1,
+    "page": 87,
+    "key": "C",
+    "composer_code": "M382",
+    "name": "MARTIN Y SOLER, Vicente (1754-1806)",
+    "siglum": "",
+    "incipit": "1.1.1 Allegro non molto",
+    "letters_agreeing": 12
+   }
+  ]
  },
  {
   "id": "400066392",
