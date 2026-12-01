@@ -94,8 +94,7 @@ Every finding below was checked against the RISM records or the cited source bef
   number, so the aria may not belong to the oratorio. The attribution is uncertain.
 - **Hasse.** See above: not *Solimano*'s march, and only a manuscript heading names Hasse.
 - **Porta.** "Pensa a serbarmi o cara", with a text from Metastasio's *Ezio*, was Clitennestra's aria in the
-  Munich *Ifigenia in Aulide* of 1738. The Dresden record notes that libretto and score agree completely,
-  and a second Porta source gives it to Clitennestra too.
+  Munich *Ifigenia in Aulide* of 1738. The Dresden record notes that libretto and score agree completely.
 - **Lully.** One comparator flagged a Collasse cross-reference, but that record (1001156164) is *Achille et
   Polyxène*, whose overture Collasse wrote, not the *Temple de la Paix* overture. The anonymous Brussels copy
   is already identified in print: Gustafson (1979) inventories Brussels-926 f. 63v as Lully's *Temple de la
