@@ -23,6 +23,10 @@ conditions.
    counted incipit become leads, marked "rule": "full comparison", so each gets a verdict.
    `--triage <out.json>` writes every source's tier without writing leads.
 
+3. LaRue: for sources with no lead from either condition, a composer that Jan LaRue's Thematic
+   Identifier names for the same opening, when the RISM export holds that composer's copy with the
+   same opening (tools/larue.py search writes runs/<slug>/larue.json). Marked "rule": "LaRue".
+
 Records whose main creator is not Anonymus (RISM also lists records that only cross-reference
 Anonymus, e.g. for an interpolated movement) are excluded.
 
@@ -199,6 +203,35 @@ def full_comparison_leads(results, existing):
     return leads, triage
 
 
+def larue_leads(slug, existing):
+    """Leads from LaRue's Thematic Identifier (runs/<slug>/larue.json, written by tools/larue.py search):
+    for a source with no other lead, each named LaRue composer whose RISM copies' openings agree with
+    LaRue's letters becomes a lead on those copies, compared like any other. LaRue alone is a name,
+    not a match: a hit with no RISM copy makes no lead."""
+    path = f"runs/{slug}/larue.json"
+    if not os.path.exists(path):
+        return []
+    with open(path) as f:
+        rows = json.load(f)
+    out = []
+    for row in rows:
+        if row["anon"] in existing:
+            continue
+        by_composer = collections.defaultdict(lambda: {"sources": set(), "larue": []})
+        for h in row["hits"]:
+            for c in h.get("rism_copies", []):
+                comp = rism.creator(rism.source(c["id"]))
+                by_composer[comp]["sources"].add(c["id"])
+                cite = {k: h[k] for k in ("line", "page", "composer_code", "name", "letters_agreeing", "incipit")}
+                if cite not in by_composer[comp]["larue"]:
+                    by_composer[comp]["larue"].append(cite)
+        for comp, v in sorted(by_composer.items()):
+            out.append({"anon": row["anon"], "label": row["label"], "composer": comp,
+                        "matched": sorted({c["incipit"] for c in v["larue"]}), "sources": sorted(v["sources"]),
+                        "rule": "LaRue", "larue": v["larue"]})
+    return out
+
+
 def _pair(p, q):
     n, i, j = anchored(p, q)
     return n, i, j, sim(p, q)
@@ -331,6 +364,7 @@ def main(slug, triage_out=None):
             json.dump(triage, f, ensure_ascii=False, indent=1)
         return
     leads += extra
+    leads += larue_leads(slug, {e["anon"] for e in leads})
     with ThreadPoolExecutor(6) as ex:
         out = list(ex.map(evidence, leads))
     for e in out:
