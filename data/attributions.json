@@ -275,7 +275,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "comparator-record",
-    "note": "Already documented: comparator 1001057046 notes this copy remains anonymous and records attributions to Malzat, Ferrandini and Sammartini as well as Adam (doubtful).",
+    "note": "Already documented: comparator 1001057046 notes this copy remains anonymous and records attributions to Malzat, Ferrandini and Sammartini as well as Adam (doubtful). LaRue's Thematic Identifier (1988) lists symphonies with this opening under Martino and Graun (lines 13497-13498, p. 261; 12 letters, so possibly only a shared opening).",
     "date": "2026-09-26",
     "class": "known",
     "prior_documentation": [
@@ -5941,7 +5941,12 @@
        "timesig": "2/4",
        "data": "!''8G{6BA}{8GF}/{G,B'CD}/!f"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -6251,7 +6256,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The Grave (1.1.1) matches, rhythm included, the [Ouverture] (1.1.1) of a Dauvergne suite in London (RISM 806250236, DraD And.085). LaRue's Thematic Identifier (1988) lists this opening under Dauvergne (line 50, p. 1), which led to the RISM copy.",
+    "note": "The Grave (1.1.1) matches, rhythm included, the [Ouverture] (1.1.1) of a Dauvergne suite in London (RISM 806250236, DraD And.085). An anonymous Agen copy titled La Fête d'Amathonte (RISM 840002545) has the same opening. LaRue's Thematic Identifier (1988) lists this opening under Dauvergne (line 50, p. 1), which led to the RISM copy.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -6289,7 +6294,12 @@
        "timesig": "c/",
        "data": "'4.A{6B''CD}4E{'8.E6nG}/4.F{6AB''C}4D{'8.D6F}/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -7359,7 +7369,7 @@
       "notes": 15,
       "overlap": 15,
       "from_start": 15,
-      "counts": false,
+      "counts": true,
       "match": {
        "source": "139953",
        "incipit": "1.1.1 Allegro",
@@ -7375,12 +7385,23 @@
        "timesig": "c",
        "data": "!{'8A6A''C}!fff/{'8A''A}{A6GF}{8ED}4C/!{'8A6A''C}!fff/{'8A''E}{E6FD}{8C'B}4A/A8E"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
      }
     ],
-    "incipits_matched": [],
-    "agreeing_copies": [],
-    "agreeing_manuscripts": [],
+    "incipits_matched": [
+     "1.1.1 Allegro molto"
+    ],
+    "agreeing_copies": [
+     "139953"
+    ],
+    "agreeing_manuscripts": [
+     "US-Wc M1001.D62P [No. 1]"
+    ],
     "sources": [
      {
       "id": "139953",
@@ -10604,7 +10625,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The Allegro (1.1.1) matches, rhythm included, the Allegro (1.1.1) of Gossec's D-major symphony in Stockholm (RISM 190021557, SacG 78) and its copy 850716371: the repeated As, the D-major arpeggio and the scale to C sharp. The Prestissimo (1.3.1) shares only the arpeggio and scale figure with that Allegro. LaRue's Thematic Identifier (1988) lists this opening under Gossec (line 5972, p. 116), which led to the RISM copy.",
+    "note": "The Allegro (1.1.1) matches, rhythm included, the Allegro (1.1.1) of Gossec's D-major symphony in Stockholm (RISM 190021557, SacG 78) and its copy 850716371: the repeated As, the D-major arpeggio and the scale to C sharp. The Prestissimo (1.3.1) shares only that arpeggio and scale figure, and a blind reading judged it different; an anonymous Prestissimo in the same library (CH-SAf MusSAf.Ms.210, RISM 400112210) has the same music. LaRue's Thematic Identifier (1988) lists this opening under Gossec (line 5972, p. 116), which led to the RISM copy.",
     "date": "2026-12-01",
     "class": "strong",
     "prior_documentation": [],
@@ -10660,7 +10681,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 Minuetto",
@@ -10690,7 +10716,7 @@
       "notes": 17,
       "overlap": 10,
       "from_start": 1,
-      "counts": true,
+      "counts": false,
       "match": {
        "source": "190021557",
        "incipit": "1.1.1 Allegro",
@@ -10722,12 +10748,16 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "different",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
-     "1.1.1 Allegro",
-     "1.3.1 Prestissimo"
+     "1.1.1 Allegro"
     ],
     "agreeing_copies": [
      "190021557",
@@ -11187,7 +11217,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "new",
-    "note": "The matching copies attribute the work to Graun only conjecturally; one Stockholm copy is headed 'Sinfonie del Sigre Giuseppe Rainino', and a Prague copy (CZ-Pnm XXXIV B 219) 'Sinfonia Del Sigre Gan Batta Lampugnani'.",
+    "note": "The matching copies attribute the work to Graun only conjecturally; one Stockholm copy is headed 'Sinfonie del Sigre Giuseppe Rainino', and a Prague copy (CZ-Pnm XXXIV B 219) 'Sinfonia Del Sigre Gan Batta Lampugnani'. LaRue's Thematic Identifier (1988) lists this opening under Rainino (line 9922, p. 192).",
     "date": "2026-09-26",
     "class": "good",
     "prior_documentation": [],
@@ -12238,9 +12268,9 @@
     "composer": "Guglielmi, Pietro Alessandro (1728-1804)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "uncertain",
+    "attribution": "disputed",
     "prior": "new",
-    "note": "Matches the Sinfonia of Guglielmi's Il ratto della sposa, rhythm included, in three copies that each name Guglielmi (RISM 453011452, 706000009, 850002132); one of them notes the sinfonia also circulated, wrongly, as Sacchini's. This copy is captioned 'Overture in La Schiava', the London title of Piccinni's Gli stravaganti. The four Gli stravaganti sinfonias RISM encodes (in A and B-flat) do not match, but the overture printed under Piccinni's name as 'Overture to La schiava' (RISM A/I P 2191-2192) has no incipit to compare, so whether that print is this music is open.",
+    "note": "Matches the Sinfonia of Guglielmi's Il ratto della sposa, rhythm included, in three copies that each name Guglielmi (RISM 453011452, 706000009, 850002132); one of them notes the sinfonia also circulated, wrongly, as Sacchini's. This copy is captioned 'Overture in La Schiava', the London title of Piccinni's Gli stravaganti. The four Gli stravaganti sinfonias RISM encodes (in A and B-flat) do not match, but the overture printed under Piccinni's name as 'Overture to La schiava' (RISM A/I P 2191-2192) has no incipit to compare, so whether that print is this music is open. LaRue's Thematic Identifier (1988) lists this opening under Piccinni (line 14983, p. 289), so the composer is disputed between Guglielmi and Piccinni.",
     "date": "2026-10-03",
     "class": "good",
     "prior_documentation": [],
@@ -16500,7 +16530,12 @@
        "timesig": "3/8",
        "data": "//:''8F3-{'AB''C}{DEFG}/{AGFE}{DC'BA}{GFED}://"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -30436,7 +30471,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "comparator-record",
-    "note": "Comparator 650002967 already cites this copy (there headed 'Bach'). The work has been attributed to Bach, Hoffmann, Holzbauer, Malzat, Stamitz and Wagenseil; Wolf rejects Johann Stamitz and the heading reflects the name 'Steinmiz' on the manuscript. Composer unknown.",
+    "note": "Comparator 650002967 already cites this copy (there headed 'Bach'). The work has been attributed to Bach, Hoffmann, Holzbauer, Malzat, Stamitz and Wagenseil; Wolf rejects Johann Stamitz and the heading reflects the name 'Steinmiz' on the manuscript. Composer unknown. LaRue's Thematic Identifier (1988) lists this opening under Holzbauer (line 2212, p. 43).",
     "date": "2026-09-26",
     "class": "known",
     "prior_documentation": [
@@ -30753,7 +30788,12 @@
        "timesig": "c",
        "data": "''4GG6GB'4B''8C/6DG'4B''8C6DB'4B''8C"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -32671,7 +32711,7 @@
     "verdict": "confirmed",
     "attribution": "disputed",
     "prior": "anonymous-record",
-    "note": "The title already carries RV 303; several comparators cross-reference Tartini.",
+    "note": "The title already carries RV 303; several comparators cross-reference Tartini. LaRue's Thematic Identifier (1988) lists a symphony with this opening under Camerloher (line 16249, p. 314; 12 letters, so possibly only a shared opening).",
     "date": "2026-09-26",
     "class": "known",
     "prior_documentation": [],
@@ -33238,7 +33278,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The one encoded movement matches: Symphonies–D major (RISM 706000763, 1.1.1 Allegro assai).",
+    "note": "The one encoded movement matches: Symphonies–D major (RISM 706000763, 1.1.1 Allegro assai). LaRue's Thematic Identifier (1988) lists this opening under Wagenseil (lines 8198 and 8634, pp. 159 and 167) and, next to each, an anonymous copy at Győr (H-Gc), probably this one.",
     "date": "2026-09-26",
     "class": "plausible",
     "prior_documentation": [],
@@ -35058,7 +35098,7 @@
     "verdict": "probable",
     "attribution": "uncertain",
     "prior": "new",
-    "note": "The opening four bars agree with an excerpt copy of a symphony attributed to Andreska (qualified as alleged), repeats included; the figure is common, and the copies diverge in how often the bar repeats.",
+    "note": "The opening four bars agree with an excerpt copy of a symphony attributed to Andreska (qualified as alleged), repeats included; the figure is common, and the copies diverge in how often the bar repeats. LaRue's Thematic Identifier (1988) lists symphonies with this opening under Druschetzky and Herschel (lines 4171-4172, p. 81; 12 letters).",
     "date": "2026-09-26",
     "class": "plausible",
     "prior_documentation": [],

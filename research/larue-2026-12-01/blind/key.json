@@ -1,0 +1,390 @@
+{
+ "DJHFV": {
+  "kind": "test",
+  "anon_id": "840003128",
+  "composer": "Conti, Francesco Bartolomeo (1681c-1732)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Presto",
+  "match_source": "450024020",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001238264",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001383580",
+    "incipit": "1.2.1 [p. 16, at left underneath the 1st stave:] Rondeau",
+    "agree": 6
+   },
+   "C": {
+    "role": "true",
+    "source": "450024020",
+    "incipit": "1.1.1 Allegro",
+    "agree": 18
+   },
+   "D": {
+    "role": "pool",
+    "source": "270001909",
+    "incipit": "1.5.2",
+    "agree": 5
+   }
+  }
+ },
+ "WNBPD": {
+  "kind": "test",
+  "anon_id": "840002823",
+  "composer": "Dauvergne, Antoine (1713-1797)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Grave",
+  "match_source": "806250236",
+  "match_incipit": "1.1.1 [Ouverture]. Grave; Prestissimo",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001287072",
+    "incipit": "1.1.1",
+    "agree": 6
+   },
+   "B": {
+    "role": "true",
+    "source": "806250236",
+    "incipit": "1.1.1 [Ouverture]. Grave; Prestissimo",
+    "agree": 14
+   },
+   "C": {
+    "role": "pool",
+    "source": "469221900",
+    "incipit": "1.1.1 Allegro.",
+    "agree": 6
+   },
+   "D": {
+    "role": "rival",
+    "source": "840002545",
+    "incipit": "1.1.1 Ouverture. Grave",
+    "agree": 15
+   }
+  }
+ },
+ "XBSVW": {
+  "kind": "movement",
+  "anon_id": "500028093",
+  "composer": "Dittersdorf, Carl Ditters von (1739-1799)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro molto",
+  "match_source": "139953",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "650006664",
+    "incipit": "1.1.3",
+    "agree": 9
+   },
+   "B": {
+    "role": "pool",
+    "source": "212001669",
+    "incipit": "1.1.1 Allegro",
+    "agree": 9
+   },
+   "C": {
+    "role": "true",
+    "source": "139953",
+    "incipit": "1.1.1 Allegro",
+    "agree": 15
+   },
+   "D": {
+    "role": "pool",
+    "source": "452027068",
+    "incipit": "1.1.2",
+    "agree": 9
+   }
+  }
+ },
+ "XMLHT": {
+  "kind": "test",
+  "anon_id": "400007388",
+  "composer": "Gossec, François-Joseph (1734-1829)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "190021557",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "455036554",
+    "incipit": "1.1.1",
+    "agree": 12
+   },
+   "B": {
+    "role": "pool",
+    "source": "452511831",
+    "incipit": "1.1.1",
+    "agree": 11
+   },
+   "C": {
+    "role": "true",
+    "source": "190021557",
+    "incipit": "1.1.1 Allegro",
+    "agree": 11
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001302071",
+    "incipit": "1.1.1 Allo Con Brio",
+    "agree": 8
+   }
+  }
+ },
+ "DBLXX": {
+  "kind": "test",
+  "anon_id": "400007388",
+  "composer": "Gossec, François-Joseph (1734-1829)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.3.1 Prestissimo",
+  "match_source": "190021557",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "400112210",
+    "incipit": "1.1.1 Prestissimo",
+    "agree": 17
+   },
+   "B": {
+    "role": "pool",
+    "source": "455036554",
+    "incipit": "1.1.1",
+    "agree": 11
+   },
+   "C": {
+    "role": "pool",
+    "source": "452511831",
+    "incipit": "1.1.1",
+    "agree": 11
+   },
+   "D": {
+    "role": "true",
+    "source": "190021557",
+    "incipit": "1.1.1 Allegro",
+    "agree": 10
+   }
+  }
+ },
+ "ZWKGB": {
+  "kind": "test",
+  "anon_id": "840002375",
+  "composer": "Lampugnani, Giovanni Battista (1708-1788)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "550032338",
+  "match_incipit": "1.1.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "550280518",
+    "incipit": "1.15.1 Aria. Silvera. Andante",
+    "agree": 5
+   },
+   "B": {
+    "role": "true",
+    "source": "550032338",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 20
+   },
+   "C": {
+    "role": "pool",
+    "source": "201009258",
+    "incipit": "1.15.2",
+    "agree": 3
+   },
+   "D": {
+    "role": "pool",
+    "source": "455002332",
+    "incipit": "1.3.1 Presto",
+    "agree": 5
+   }
+  }
+ },
+ "KKTLZ": {
+  "kind": "test",
+  "anon_id": "840003129",
+  "composer": "Stamitz, Johann (1717-1757)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "553013432",
+  "match_incipit": "1.1.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "230007315",
+    "incipit": "1.6.1 N|o 6. Das klinget so herrlich. Allegretto",
+    "agree": 4
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001360842",
+    "incipit": "1.3.1 Aria And[ante]",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "270001995",
+    "incipit": "1.9.2",
+    "agree": 4
+   },
+   "D": {
+    "role": "true",
+    "source": "553013432",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 12
+   }
+  }
+ },
+ "SSQRV": {
+  "kind": "control",
+  "anon_id": "240007386",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Concerto. Allegro",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "403008681",
+    "incipit": "1.2.1 Aria",
+    "agree": 10
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001238515",
+    "incipit": "1.5.1 [p. 18: 3. Szene]",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "400110513",
+    "incipit": "1.2.1 [p. 18: 1. Szene, Nr. 2] Air. Allegro",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "280002206",
+    "incipit": "1.3.1 Allegro",
+    "agree": 5
+   }
+  }
+ },
+ "NDNDQ": {
+  "kind": "control",
+  "anon_id": "453010413",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "452507441",
+    "incipit": "1.1.2 Largo",
+    "agree": 7
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "858000059",
+    "incipit": "1.4.1 [Aria]. Largo maestoso",
+    "agree": 1
+   },
+   "C": {
+    "role": "pool",
+    "source": "250000697",
+    "incipit": "1.5.1 Coro.",
+    "agree": 6
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001317046",
+    "incipit": "1.2.1 1. Akt No. 1. Introduction Allegro affabile",
+    "agree": 6
+   }
+  }
+ },
+ "XTXWB": {
+  "kind": "control",
+  "anon_id": "190004785",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Ouverture.",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001057900",
+    "incipit": "1.1.2",
+    "agree": 3
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001238515",
+    "incipit": "1.4.1 [p. 16: 2. Szene]",
+    "agree": 4
+   },
+   "C": {
+    "role": "near-miss",
+    "source": "450111315",
+    "incipit": "1.1.1 Moderato",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001155663",
+    "incipit": "1.1.1 Ouverture",
+    "agree": 2
+   }
+  }
+ },
+ "CJKZJ": {
+  "kind": "control",
+  "anon_id": "570002608",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "270000769",
+    "incipit": "1.15.1 Aria [= Arioso]. Un poco lento ed amoroso",
+    "agree": 4
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001143962",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "C": {
+    "role": "rejected",
+    "source": "225001445",
+    "incipit": "1.41.1 Arietta col Coro. Allegretto",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001369932",
+    "incipit": "1.1.1 Allegro",
+    "agree": 6
+   }
+  }
+ }
+}

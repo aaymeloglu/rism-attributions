@@ -13,12 +13,12 @@ The results, with each anonymous copy's movements rendered next to the attribute
 | | Symphonies | Concertos | Operas | Overtures |
 |---|---|---|---|---|
 | Anonymous sources with incipits searched | 878 | 899 | 1,771 | 329 |
-| Anonymous sources with a lead, reviewed | 136 | 104 | 211 | 47 |
-| Same music as an attributed copy | 69 | 41 | 107 | 25 |
-| of which new, composer identified | 52 | 27 | 29 | 19 |
-| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 9 | 3 | 14 | 2 |
+| Anonymous sources with a lead, reviewed | 141 | 104 | 211 | 49 |
+| Same music as an attributed copy | 74 | 41 | 107 | 27 |
+| of which new, composer identified | 54 | 27 | 29 | 21 |
+| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 11 | 3 | 14 | 2 |
 | of which the anonymous title already names the work (one known composer) | 0 | 0 | 34 | 1 |
-| of which already noted in RISM | 8 | 11 | 30 | 3 |
+| of which already noted in RISM | 9 | 11 | 30 | 3 |
 | Probably the same music (transposed, arranged, partial, or part of a vocal work) | 19 | 16 | 27 | 6 |
 | Unresolved | 9 | 4 | 7 | 4 |
 | Rejected | 39 | 43 | 70 | 12 |

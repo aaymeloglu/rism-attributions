@@ -26,7 +26,7 @@ SHOWN = {"confirmed", "probable", "unresolved"}
 _ROUND2 = ROOT / "research" / "verification-2026-11-29" / "round2"
 BLIND_ROUNDS = [_ROUND2 / sub for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search")] + [
     ROOT / "research" / "rivals-2026-12-01" / "blind", ROOT / "research" / "full-comparison-2026-12-01" / "blind",
-    ROOT / "research" / "full-comparison-2026-12-01" / "blind2"]
+    ROOT / "research" / "full-comparison-2026-12-01" / "blind2", ROOT / "research" / "larue-2026-12-01" / "blind"]
 
 
 def verdict_rows():

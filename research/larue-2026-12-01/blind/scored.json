@@ -1,0 +1,554 @@
+[
+ {
+  "item": "CJKZJ",
+  "kind": "control",
+  "anon_id": "570002608",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "270000769",
+    "incipit": "1.15.1 Aria [= Arioso]. Un poco lento ed amoroso",
+    "agree": 4
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001143962",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "C": {
+    "role": "rejected",
+    "source": "225001445",
+    "incipit": "1.41.1 Arietta col Coro. Allegretto",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001369932",
+    "incipit": "1.1.1 Allegro",
+    "agree": 6
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "3/4 F E F A F E D | C Bb A; dotted rhythm and grace notes, only a general descending sequence in common",
+   "B": "C q Bb Ab G F (s) Db C rest; anonymous is F# q rest D C# B then A q G q; contour after first note and rhythm differ",
+   "C": "3/8 rising arpeggio D G B | A B C B; unrelated",
+   "D": "repeated Bb eighths Bb q. A G | repeated F; unrelated"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "DBLXX",
+  "kind": "test",
+  "anon_id": "400007388",
+  "composer": "Gossec, François-Joseph (1734-1829)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.3.1 Prestissimo",
+  "match_source": "190021557",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "400112210",
+    "incipit": "1.1.1 Prestissimo",
+    "agree": 17
+   },
+   "B": {
+    "role": "pool",
+    "source": "455036554",
+    "incipit": "1.1.1",
+    "agree": 11
+   },
+   "C": {
+    "role": "pool",
+    "source": "452511831",
+    "incipit": "1.1.1",
+    "agree": 11
+   },
+   "D": {
+    "role": "true",
+    "source": "190021557",
+    "incipit": "1.1.1 Allegro",
+    "agree": 10
+   }
+  },
+  "outcome": "different",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "D F# A | D E F# G A B C# | D A F# | D A F# | D D D identical in pitch and rhythm; candidate only adds a final D h.",
+   "B": "common time, opens with a fast scale D4-C#5 then repeated D5 D D D; shares only a scale and a descending D A F# arpeggio, rhythm and metre differ",
+   "C": "64th-note scale run then repeated D5 eighths and D A F# D; generic scale/arpeggio material, rhythm and metre differ",
+   "D": "four repeated A5 then D F# A D arpeggio in eighths and E F# G A B C# in sixteenths; same scale idea but rhythm differs and context (repeated As, common time) disagrees"
+  },
+  "notes_agreeing": {
+   "A": 19
+  }
+ },
+ {
+  "item": "DJHFV",
+  "kind": "test",
+  "anon_id": "840003128",
+  "composer": "Conti, Francesco Bartolomeo (1681c-1732)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Presto",
+  "match_source": "450024020",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001238264",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001383580",
+    "incipit": "1.2.1 [p. 16, at left underneath the 1st stave:] Rondeau",
+    "agree": 6
+   },
+   "C": {
+    "role": "true",
+    "source": "450024020",
+    "incipit": "1.1.1 Allegro",
+    "agree": 18
+   },
+   "D": {
+    "role": "pool",
+    "source": "270001909",
+    "incipit": "1.5.2",
+    "agree": 5
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "E E | A A | C. E | D C B; unrelated song tune",
+   "B": "Bb Bb Bb C Ab | G G G Ab F; repeated-note figure, unrelated",
+   "C": "G B A G F# | G B C D identical in pitch and rhythm; anonymous simply repeats these two bars",
+   "D": "bass B B | B A G F# G | F#; different contour and rhythm"
+  },
+  "notes_agreeing": {
+   "C": 9
+  }
+ },
+ {
+  "item": "KKTLZ",
+  "kind": "test",
+  "anon_id": "840003129",
+  "composer": "Stamitz, Johann (1717-1757)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "553013432",
+  "match_incipit": "1.1.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "230007315",
+    "incipit": "1.6.1 N|o 6. Das klinget so herrlich. Allegretto",
+    "agree": 4
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001360842",
+    "incipit": "1.3.1 Aria And[ante]",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "270001995",
+    "incipit": "1.9.2",
+    "agree": 4
+   },
+   "D": {
+    "role": "true",
+    "source": "553013432",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 12
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "D C | B G B B | C A C C B ... arpeggiated quarters, no G G G-B-B-C pattern",
+   "B": "F major, A Bb | C F E D C D figures; unrelated contour",
+   "C": "bass vocal G# A | B E D# C# | B C# B A G#; unrelated",
+   "D": "G G G B B C | D G B C D B B C identical in pitch and rhythm for both encoded bars"
+  },
+  "notes_agreeing": {
+   "D": 14
+  }
+ },
+ {
+  "item": "NDNDQ",
+  "kind": "control",
+  "anon_id": "453010413",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "452507441",
+    "incipit": "1.1.2 Largo",
+    "agree": 7
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "858000059",
+    "incipit": "1.4.1 [Aria]. Largo maestoso",
+    "agree": 1
+   },
+   "C": {
+    "role": "pool",
+    "source": "250000697",
+    "incipit": "1.5.1 Coro.",
+    "agree": 6
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001317046",
+    "incipit": "1.2.1 1. Akt No. 1. Introduction Allegro affabile",
+    "agree": 6
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "C5 q D5 e E5 e F5 s G5 A5 F5 | D5 q rest D5 e F5 D5 F5 D5; anon C5 q C5 q rest E4 | F4 G4 A4 B4 C5 D5 rising scale; differs from note 1 on",
+   "B": "Bb major chords and rests, 2/2, grace-note run to D6; unrelated",
+   "C": "rest F#4 G4 A4 B4 C#5 | D5 e D5 q D5 q D5 e~ | D5 F#5 E5 F#5 F#5...; shares only a generic rising eighth-note scale, anon begins with two quarter C5s and alternates quarters with scales",
+   "D": "D4 q. E4 F#4 G4 A4 B4 C#5 s | D5 e rest D5 E5 F#5 e rest F#5 G5 A5 e; generic scale run, rhythm and continuation differ from anon"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "SSQRV",
+  "kind": "control",
+  "anon_id": "240007386",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Concerto. Allegro",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "403008681",
+    "incipit": "1.2.1 Aria",
+    "agree": 10
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001238515",
+    "incipit": "1.5.1 [p. 18: 3. Szene]",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "400110513",
+    "incipit": "1.2.1 [p. 18: 1. Szene, Nr. 2] Air. Allegro",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "280002206",
+    "incipit": "1.3.1 Allegro",
+    "agree": 5
+   }
+  },
+  "outcome": "unsure",
+  "same": [],
+  "unsure": [
+   "A"
+  ],
+  "unanswered": [],
+  "reasons": {
+   "A": "pitches a tone lower track closely (C C C Clow C E D C B A G F E vs D D Dlow D F# E D C# B A G) but rhythm differs (sixteenth descent vs eighths, extra repeated note, rest); possibly the voice part of the same aria but cannot confirm",
+   "B": "F F | F E D | C. F | F C C F; unrelated",
+   "C": "B. A G F# | G F# E; unrelated",
+   "D": "D C | B A G F# | E D C B descending scale in quarters then triplets; generic scale, no repeated-D opening"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "WNBPD",
+  "kind": "test",
+  "anon_id": "840002823",
+  "composer": "Dauvergne, Antoine (1713-1797)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Grave",
+  "match_source": "806250236",
+  "match_incipit": "1.1.1 [Ouverture]. Grave; Prestissimo",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001287072",
+    "incipit": "1.1.1",
+    "agree": 6
+   },
+   "B": {
+    "role": "true",
+    "source": "806250236",
+    "incipit": "1.1.1 [Ouverture]. Grave; Prestissimo",
+    "agree": 14
+   },
+   "C": {
+    "role": "pool",
+    "source": "469221900",
+    "incipit": "1.1.1 Allegro.",
+    "agree": 6
+   },
+   "D": {
+    "role": "rival",
+    "source": "840002545",
+    "incipit": "1.1.1 Ouverture. Grave",
+    "agree": 15
+   }
+  },
+  "outcome": "same+decoy",
+  "same": [
+   "B",
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "F#5 A5 G5 F#5 E5 D5 A4 descending line, then F#4 D4 E4 F#4 G4 A4 A3; anon is A4 q. B C# D E5 q E4 e. G4 s, dotted rising pattern; no shared contour",
+   "B": "A4 q. B4 C#5 D5 E5 q E4 e. G4 s | F#4 q. A4 B4 C#5 D5 q D4 e. F#4 s: identical pitches and rhythm; only the triplet marking on the three-note runs is missing (copying/encoding difference); final E4 not encoded",
+   "C": "same material as A: F#5 A5 G5 F#5 E5 D5 A4 | F#4 D4 E4 F#4 G4 A4 A3; unrelated to anon's dotted A4-B-C#-D-E5 figure",
+   "D": "A4 q. B4 C#5 D5 (triplet) E5 q E4 e. G4 s | F#4 q. A4 B4 C#5 D5 q D4 e. F#4 s | E4 q: identical in every note and rhythm"
+  },
+  "notes_agreeing": {
+   "B": 14,
+   "D": 15
+  }
+ },
+ {
+  "item": "XBSVW",
+  "kind": "movement",
+  "anon_id": "500028093",
+  "composer": "Dittersdorf, Carl Ditters von (1739-1799)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro molto",
+  "match_source": "139953",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "650006664",
+    "incipit": "1.1.3",
+    "agree": 9
+   },
+   "B": {
+    "role": "pool",
+    "source": "212001669",
+    "incipit": "1.1.1 Allegro",
+    "agree": 9
+   },
+   "C": {
+    "role": "true",
+    "source": "139953",
+    "incipit": "1.1.1 Allegro",
+    "agree": 15
+   },
+   "D": {
+    "role": "pool",
+    "source": "452027068",
+    "incipit": "1.1.2",
+    "agree": 9
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "bass F3 A3 alternating eighths, then E3 G3; generic broken-third accompaniment, no A-A-C# sixteenth figure or melodic bar 2",
+   "B": "G5 B5 alternating eighths for two bars then F#5 A5; generic broken thirds, not anon's A4 e A4 s C#5 s figure",
+   "C": "bar 1 A4 e A4 s C#5 s x4 identical; bar 2 A4 A5 A5 G#5 F#5 E5 D5 C#5 q matches anon exactly except anon has a B5 grace note before the second A5",
+   "D": "D4 F#4 alternating eighths, then C#4 E4; generic broken-third accompaniment"
+  },
+  "notes_agreeing": {
+   "C": 20
+  }
+ },
+ {
+  "item": "XMLHT",
+  "kind": "test",
+  "anon_id": "400007388",
+  "composer": "Gossec, François-Joseph (1734-1829)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "190021557",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "455036554",
+    "incipit": "1.1.1",
+    "agree": 12
+   },
+   "B": {
+    "role": "pool",
+    "source": "452511831",
+    "incipit": "1.1.1",
+    "agree": 11
+   },
+   "C": {
+    "role": "true",
+    "source": "190021557",
+    "incipit": "1.1.1 Allegro",
+    "agree": 11
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001302071",
+    "incipit": "1.1.1 Allo Con Brio",
+    "agree": 8
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "starts with scale run D4-C#5 into D5 q D5 e. D5 s D5 q D5 q, then D5 A4 F#4 descending arpeggio; anon starts A5 x4 then A5 D4 F#4 A4 D5 and scale to C#6, D6 A5 F#5 D5, E5 x4. Shares only generic D-major scale and arpeggio; order and rhythm (dotted repeated notes) differ",
+   "B": "64th scale D4-C#5 then D5 e D5 s D5 s D5 e D5 e D5 A4 F#4 D4 | A4 e A4 s A4 s A4 e D5 e A4 q.; generic tirata and arpeggio, anon has four repeated A5 quarters then arpeggio up and scale to D6",
+   "C": "A5 q x4 | A5 e D4 F#4 A4 D5 e E5 F#5 G5 A5 B5 C#6 s: identical to anon's first two bars",
+   "D": "C major, C4 q rest C D E F 32nds G4 q rest G A B | C5 C5 B4 A4 G4; nothing in common with anon's repeated A5 and D-major arpeggio"
+  },
+  "notes_agreeing": {
+   "C": 15
+  }
+ },
+ {
+  "item": "XTXWB",
+  "kind": "control",
+  "anon_id": "190004785",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Ouverture.",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001057900",
+    "incipit": "1.1.2",
+    "agree": 3
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001238515",
+    "incipit": "1.4.1 [p. 16: 2. Szene]",
+    "agree": 4
+   },
+   "C": {
+    "role": "near-miss",
+    "source": "450111315",
+    "incipit": "1.1.1 Moderato",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001155663",
+    "incipit": "1.1.1 Ouverture",
+    "agree": 2
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "bass voice D3 D3 | G3 A3 B3 C4 q. A3 e | D4 B3 G3 q. G3 e; contour unrelated to anon C5 A4 E5 q. E5 e | E5 h.",
+   "B": "D5 h A4 h | F4 h D4 q D4 e E4 e | F4 F4 F4 D4; anon C5 A4 E5 q. E5 e | E5 h. ... A5 q. A5 e A5 q. B5 e | G#5 h; differs from note 1 on",
+   "C": "G4 | D4 Eb4 F4 | Eb4 C4 G4 | G4 h, C minor 2/4; unrelated",
+   "D": "rest, C5 s C5 s C5 q E5 q | A4 h A5 q. A5 e | A5 q. G5 e G5 q F5 E5; anon C5 A4 E5 q. E5 e | E5 h. E5 | A5 q. A5 e A5 q. B5 e | G#5 h. Some shared notes (C, E, A, dotted A5 pair) but order, rhythm and continuation (G natural, F vs B5 G#5) diverge"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "ZWKGB",
+  "kind": "test",
+  "anon_id": "840002375",
+  "composer": "Lampugnani, Giovanni Battista (1708-1788)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "550032338",
+  "match_incipit": "1.1.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "550280518",
+    "incipit": "1.15.1 Aria. Silvera. Andante",
+    "agree": 5
+   },
+   "B": {
+    "role": "true",
+    "source": "550032338",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 20
+   },
+   "C": {
+    "role": "pool",
+    "source": "201009258",
+    "incipit": "1.15.2",
+    "agree": 3
+   },
+   "D": {
+    "role": "pool",
+    "source": "455002332",
+    "incipit": "1.3.1 Presto",
+    "agree": 5
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "F major with grace notes, C Bb A G F | F E D; no 32nd-note scale runs",
+   "B": "F#5 e, rest, A B C# D E F# G 32nds | A G F# E D C# B A G F# E D 32nds identical after an initial rest",
+   "C": "soprano Bb C C Bb C | D Eb F A | Bb F; unrelated",
+   "D": "D C# B A G | F# E D C# B sixteenth descents in sequence; shares only descending scale material, rhythm differs"
+  },
+  "notes_agreeing": {
+   "B": 21
+  }
+ }
+]
