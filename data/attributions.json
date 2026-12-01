@@ -1799,9 +1799,9 @@
     "composer": "Baudron, Antoine-Laurent (1742-1822p)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "secure",
+    "attribution": "disputed",
     "prior": "new",
-    "note": "The carillon air (1.1.1) matches, transposed and with the same rhythm, the clarinet Andante '[Coeurs sensibles coeurs fidèles]' (1.1.1) arranged from Baudron's music for Le Mariage de Figaro (RISM 450066503), for 16 pitches.",
+    "note": "The carillon air (1.1.1) matches, transposed and with the same rhythm, the clarinet Andante '[Coeurs sensibles coeurs fidèles]' (1.1.1) arranged from Le Mariage de Figaro (RISM 450066503), for 16 pitches. This is the play's closing vaudeville. Several sources (Almanach musical 1858, Bonnassies 1874, Constant Pierre 1904, 'dit-on') say Beaumarchais wrote this tune himself and Baudron the rest of the music.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -12820,7 +12820,7 @@
     "verdict": "confirmed",
     "attribution": "uncertain",
     "prior": "new",
-    "note": "The opening matches, rhythm included, the Elephanten-Marsch (1.1.1) in D-B Mus.ms. 30327 (RISM 455036554), which RISM ascribes to Hasse only conjecturally: the run up to D, the dotted repeated Ds, the descent D-A-F sharp and the repeated As. This copy is a keyboard march. Two other anonymous march copies and a concerto movement have the same tune (220015565, 220015642, 225003979, 250006372).",
+    "note": "This keyboard march matches, rhythm included, the Elephanten-Marsch (1.1.1) in D-B Mus.ms. 30327 (RISM 455036554), which RISM ascribes to Hasse only conjecturally: the run up to D, the dotted repeated Ds, the descent D-A-F sharp and the repeated As. Another copy is captioned 'Elephanten March. Dell Sigr Hasse' (RISM 452511831), but the march is not the Marcia of Hasse's Solimano, whose score copies open with a different tune, and no printed source names its composer. Other anonymous copies of the tune are at Herrnhut and Leipzig (220015565, 220015642, 225003979), and it opens a concerto (250006372).",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -12901,7 +12901,7 @@
     "verdict": "confirmed",
     "attribution": "uncertain",
     "prior": "new",
-    "note": "The opening matches, rhythm included, the Elephanten-Marsch (1.1.1) in D-B Mus.ms. 30327 (RISM 455036554), which RISM ascribes to Hasse only conjecturally: the run up to D, the dotted repeated Ds, the descent D-A-F sharp and the repeated As. This copy is a keyboard march. Two other anonymous march copies and a concerto movement have the same tune (220015565, 220015642, 225003979, 250006372).",
+    "note": "This keyboard march matches, rhythm included, the Elephanten-Marsch (1.1.1) in D-B Mus.ms. 30327 (RISM 455036554), which RISM ascribes to Hasse only conjecturally: the run up to D, the dotted repeated Ds, the descent D-A-F sharp and the repeated As. Another copy is captioned 'Elephanten March. Dell Sigr Hasse' (RISM 452511831), but the march is not the Marcia of Hasse's Solimano, whose score copies open with a different tune, and no printed source names its composer. Other anonymous copies of the tune are at Herrnhut and Leipzig (220015565, 220015642, 225003979), and it opens a concerto (250006372).",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -12982,7 +12982,7 @@
     "verdict": "confirmed",
     "attribution": "uncertain",
     "prior": "anonymous-record",
-    "note": "The opening matches, rhythm included, the Elephanten-Marsch (1.1.1) in D-B Mus.ms. 30327 (RISM 455036554), which RISM ascribes to Hasse only conjecturally: the run up to D, the dotted repeated Ds, the descent D-A-F sharp and the repeated As. This record already names Hasse as doubtful and notes that the march is not in his Solimano (Dresden 1753).",
+    "note": "This march matches, rhythm included, the Elephanten-Marsch (1.1.1) in D-B Mus.ms. 30327 (RISM 455036554), which RISM ascribes to Hasse only conjecturally: the run up to D, the dotted repeated Ds, the descent D-A-F sharp and the repeated As. Another copy is captioned 'Elephanten March. Dell Sigr Hasse' (RISM 452511831), but the march is not the Marcia of Hasse's Solimano, whose score copies open with a different tune, and no printed source names its composer. This record already names Hasse as doubtful and notes that the march is not in his Solimano (Dresden 1753).",
     "date": "2026-12-01",
     "class": "known",
     "prior_documentation": [],
@@ -13027,117 +13027,6 @@
     ],
     "incipits_matched": [
      "1.1.1 Marsch."
-    ],
-    "agreeing_copies": [
-     "455036554"
-    ],
-    "agreeing_manuscripts": [
-     "D-B Mus.ms. 30327 (64)"
-    ],
-    "sources": [
-     {
-      "id": "455036554",
-      "label": "Elephanten-Marsch–D major; Manuscript copy; D-B Mus.ms. 30327 (64)"
-     }
-    ]
-   }
-  ],
-  "rism_update": "",
-  "verdict": "confirmed",
-  "identified": "2026-12-01"
- },
- {
-  "id": "250006372",
-  "genre": "concertos",
-  "label": "Concertos–D major; Manuscript copy; D-WRha AW B 1678c",
-  "shelfmark": "D-WRha AW B 1678c",
-  "leads": [
-   {
-    "composer": "Hasse, Johann Adolf (1699-1783)",
-    "identity": "",
-    "verdict": "confirmed",
-    "attribution": "uncertain",
-    "prior": "new",
-    "note": "The opening matches, rhythm included, the Elephanten-Marsch (1.1.1) in D-B Mus.ms. 30327 (RISM 455036554), which RISM ascribes to Hasse only conjecturally: the run up to D, the dotted repeated Ds, the descent D-A-F sharp and the repeated As. Here it opens the Allegro maestoso (1.1.1) of a D-major concerto; the other two incipits match nothing. Three anonymous march copies have the same tune (220015565, 220015642, 225003979).",
-    "date": "2026-12-01",
-    "class": "plausible",
-    "prior_documentation": [],
-    "attribution_flags": [
-     "455036554: composer qualified as Conjectural"
-    ],
-    "internal_matches": [],
-    "anonymous_record_authorship": [],
-    "literature": "",
-    "incipits": [
-     {
-      "incipit": "1.1.1 Allegro maestoso",
-      "voice": "vl 1 rip",
-      "text": "",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "xFC",
-       "timesig": "c",
-       "data": "3-{'DEF}{GAB''C}/4D{8.D6D}4DD/D'AF{6DEFG}/4A{8.A6A}4A"
-      },
-      "notes": 15,
-      "overlap": 15,
-      "from_start": 15,
-      "counts": true,
-      "match": {
-       "source": "455036554",
-       "incipit": "1.1.1",
-       "voice": "cemb",
-       "text": "",
-       "offset": [
-        0,
-        0
-       ],
-       "first": true,
-       "clef": "C-1",
-       "keysig": "xFC",
-       "timesig": "c",
-       "data": "{6'D3EFGAB''C}/4D{8.6DD}4DD/D'AF{6DEFG}/4A8.6{AA}4A''D/'A8.6{,AA}4A''E/"
-      },
-      "witnesses": [],
-      "review": {
-       "outcome": "same",
-       "by": "blind-2026-12-01",
-       "note": ""
-      }
-     },
-     {
-      "incipit": "1.2.1 Andantino con grazia",
-      "voice": "vl 1 rip",
-      "text": "",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "xF",
-       "timesig": "c",
-       "data": "{8.'B6''C}/8{DDC'B}{''GGFE}/{ED}2D4C/8({'B''CD})"
-      },
-      "notes": 13,
-      "overlap": 0,
-      "from_start": 0,
-      "counts": false
-     },
-     {
-      "incipit": "1.3.1 Allegro",
-      "voice": "cor 1",
-      "text": "",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "xFC",
-       "timesig": "3/8",
-       "data": "8'A/{''D'A''D}/{FDF}/4.A/G/{8FGF}/{EtDE}/4.D+/4D8-/"
-      },
-      "notes": 16,
-      "overlap": 0,
-      "from_start": 0,
-      "counts": false
-     }
-    ],
-    "incipits_matched": [
-     "1.1.1 Allegro maestoso"
     ],
     "agreeing_copies": [
      "455036554"
@@ -16015,11 +15904,11 @@
   "leads": [
    {
     "composer": "La Borde, Jean-Benjamin de (1734-1794)",
-    "identity": "",
+    "identity": "Propiac, Catherine-Joseph-Ferdinand Girard de",
     "verdict": "confirmed",
     "attribution": "uncertain",
     "prior": "new",
-    "note": "The air (1.1.1) matches, transposed and with the same rhythm, the guitar Allegretto (1.1.1) arranged from Les Trois déesses rivales (RISM 700008211). RISM qualifies that copy's ascription to La Borde as conjectural.",
+    "note": "The air (1.1.1) matches, transposed and with the same rhythm, the guitar Allegretto (1.1.1) arranged from Les Trois déesses rivales (RISM 700008211), whose text incipit is Iris's air 'Thétis par Jupiter dès longtemps cajolée'. RISM's heading names La Borde, conjecturally, but that text belongs to the 1788 Comédie-Italienne opéra-comique by Piis with music by Propiac (Grimm, Correspondance littéraire; Propiac's printed score, 1788), not to La Borde's unperformed piece of the same title. The melody has not been compared with Propiac's score.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -38526,6 +38415,117 @@
   "rism_update": "",
   "verdict": "probable",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "250006372",
+  "genre": "concertos",
+  "label": "Concertos–D major; Manuscript copy; D-WRha AW B 1678c",
+  "shelfmark": "D-WRha AW B 1678c",
+  "leads": [
+   {
+    "composer": "Hasse, Johann Adolf (1699-1783)",
+    "identity": "",
+    "verdict": "probable",
+    "attribution": "uncertain",
+    "prior": "new",
+    "note": "The opening of the Allegro maestoso (1.1.1) of this D-major concerto matches, rhythm included, the Elephanten-Marsch (1.1.1) in D-B Mus.ms. 30327 (RISM 455036554), which RISM ascribes to Hasse only conjecturally: the run up to D, the dotted repeated Ds, the descent D-A-F sharp and the repeated As. Another copy is captioned 'Elephanten March. Dell Sigr Hasse' (RISM 452511831), but the march is not the Marcia of Hasse's Solimano, whose score copies open with a different tune, and no printed source names its composer. The concerto borrows the march tune; the other two incipits match nothing, so this says nothing about who wrote the concerto.",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "455036554: composer qualified as Conjectural"
+    ],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro maestoso",
+      "voice": "vl 1 rip",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "3-{'DEF}{GAB''C}/4D{8.D6D}4DD/D'AF{6DEFG}/4A{8.A6A}4A"
+      },
+      "notes": 15,
+      "overlap": 15,
+      "from_start": 15,
+      "counts": true,
+      "match": {
+       "source": "455036554",
+       "incipit": "1.1.1",
+       "voice": "cemb",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "C-1",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "{6'D3EFGAB''C}/4D{8.6DD}4DD/D'AF{6DEFG}/4A8.6{AA}4A''D/'A8.6{,AA}4A''E/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.2.1 Andantino con grazia",
+      "voice": "vl 1 rip",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "{8.'B6''C}/8{DDC'B}{''GGFE}/{ED}2D4C/8({'B''CD})"
+      },
+      "notes": 13,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.3.1 Allegro",
+      "voice": "cor 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "3/8",
+       "data": "8'A/{''D'A''D}/{FDF}/4.A/G/{8FGF}/{EtDE}/4.D+/4D8-/"
+      },
+      "notes": 16,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro maestoso"
+    ],
+    "agreeing_copies": [
+     "455036554"
+    ],
+    "agreeing_manuscripts": [
+     "D-B Mus.ms. 30327 (64)"
+    ],
+    "sources": [
+     {
+      "id": "455036554",
+      "label": "Elephanten-Marsch–D major; Manuscript copy; D-B Mus.ms. 30327 (64)"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "probable",
+  "identified": "2026-12-01"
  },
  {
   "id": "600500479",
