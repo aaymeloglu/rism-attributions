@@ -2360,6 +2360,196 @@
   "class": "good"
  },
  {
+  "anon": "1001051209",
+  "label": "Bellezza mia cara non vidi giammai–C major (Excerpts, Arrangement); Manuscript copy; D-KBa 700,330 Nr. 117",
+  "composer": "Crisanti, Vincenzo (18/19)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "850010163"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "V",
+    "keysig": "n",
+    "text": "Bellezza mia cara non vidi giammai",
+    "notes": 14,
+    "agree": 14,
+    "overlap": 14,
+    "source": "850010163",
+    "source_inc": "1.1.1 Tema. Andante",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.31,
+    "comparator_notes": 14,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "850010163: cross-reference to Carcofolari"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "1001055468",
+  "label": "Ha un gusto da stordire; Manuscript copy; D-Dl Mus.2713-F-500",
+  "composer": "Auletta, Pietro (1698c-1771)",
+  "matched": [
+   "1.1.1 Aria Allegro"
+  ],
+  "sources": [
+   "270002421"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Aria Allegro",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 24,
+    "agree": 13,
+    "overlap": 13,
+    "source": "270002421",
+    "source_inc": "1.3.1 Air No: 3. Allegro",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.42,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [
+     {
+      "source": "270002421",
+      "source_inc": "1.3.2",
+      "source_voice": "S solo",
+      "overlap": 8,
+      "agree": 1,
+      "offset": [
+       2,
+       0
+      ],
+      "figuration": 0.71,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": false
+     }
+    ],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "xFCG",
+    "text": "Ha un gusto da stordire",
+    "notes": 16,
+    "agree": 1,
+    "overlap": 10,
+    "source": "270002421",
+    "source_inc": "1.3.1 Air No: 3. Allegro",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     2
+    ],
+    "figuration": 0.56,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [
+     {
+      "source": "270002421",
+      "source_inc": "1.3.2",
+      "source_voice": "S solo",
+      "overlap": 8,
+      "agree": 8,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.71,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": false
+     }
+    ],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Aria Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Aria Allegro -> 270002421 1.3.1 Air No: 3. Allegro"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1698,
+   1771
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "1001102497",
   "label": "La chatte metamorphosée en femme–G major; Manuscript copy; PL-KOZmzk mzk/m/4",
   "composer": "Walch, Johann Heinrich (1776-1855)",
@@ -6080,6 +6270,198 @@
   "class": "plausible"
  },
  {
+  "anon": "106434",
+  "label": "Alessandro nell'Indie (Excerpts); Manuscript copy; US-NYp Mus. Res. *MP (Italian)",
+  "composer": "Abos, Girolamo (1715-1760)",
+  "matched": [
+   "1.1.1",
+   "1.1.2"
+  ],
+  "sources": [
+   "212008310",
+   "451513308",
+   "850006945"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 18,
+    "agree": 18,
+    "overlap": 18,
+    "source": "212008310",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 21,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "212008310",
+      "source_inc": "1.1.2",
+      "source_voice": "S",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "451513308",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "S",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "850006945",
+      "source_inc": "1.2.1 Recitativo.",
+      "source_voice": "S",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "xFC",
+    "text": "Vedrai con tuo periglio",
+    "notes": 11,
+    "agree": 11,
+    "overlap": 11,
+    "source": "212008310",
+    "source_inc": "1.1.2",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "Vedrai con tuo periglio",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 20,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "850006945",
+      "source_inc": "1.2.1 Recitativo.",
+      "source_voice": "S",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "451513308",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "S",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "212008310",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "vl 1",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1715,
+   1760
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "212008310"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [
+   "Manna, Gennaro (1715-1779)"
+  ],
+  "class": "good"
+ },
+ {
   "anon": "108651",
   "label": "Iphigénie en Tauride? (Excerpts); Manuscript copy; US-NYp JOG 72-29 (vol. 2)",
   "composer": "Campra, André (1660-1744)",
@@ -6754,6 +7136,190 @@
   "class": "plausible"
  },
  {
+  "anon": "125945",
+  "label": "Operas (Excerpts, Arrangement); Manuscript copy; US-ROWphl MSS 475, Box 1, Folder 1",
+  "composer": "Duni, Egidio Romualdo (1708-1775)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "119622"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "cemb",
+    "keysig": "xF",
+    "text": "[Fillettes folettes n'allez jamais seulettes]",
+    "notes": 13,
+    "agree": 13,
+    "overlap": 13,
+    "source": "119622",
+    "source_inc": "1.1.1",
+    "source_voice": "hurdy-gurdy 1",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "[Fillettes jeunette]",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 15,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.1 / 119622 1.1.1"
+  ],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1708,
+   1775
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "119622: composer qualified as Conjectural"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "142251",
+  "label": "Artaserse (Excerpts); Manuscript copy; US-Wc M1505.A2 A79",
+  "composer": "Bertoni, Ferdinando (1725-1813)",
+  "matched": [
+   "1.2.1 Aria. Larghetto"
+  ],
+  "sources": [
+   "1001010189",
+   "840013392",
+   "850003121"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Rec:vo.",
+    "voice": "T",
+    "keysig": "n",
+    "text": "Figlio perdona alla barbara legge",
+    "notes": 10,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Aria. Larghetto",
+    "voice": "S",
+    "keysig": "bBEA",
+    "text": "Per quel paterno amplesso",
+    "notes": 20,
+    "agree": 20,
+    "overlap": 20,
+    "source": "1001010189",
+    "source_inc": "1.2.1 Aria. Larghetto",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "bBEA",
+    "source_text": "Per quel paterno amplesso",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 20,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "840013392",
+      "source_inc": "1.4.1",
+      "source_voice": "",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "850003121",
+      "source_inc": "1.2.1 Aria.",
+      "source_voice": "S",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.2.1 Aria. Larghetto"
+  ],
+  "distinct_numbers_matched": [
+   "1.2"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [
+   "1001010189 1.2.1 Aria. Larghetto"
+  ],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1725,
+   1813
+  ],
+  "copy_years": [
+   1700,
+   1799
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "1001010189"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
   "anon": "150203646",
   "label": "Ballets; Manuscript copy; DK-Kk (mu 7406.2339)",
   "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
@@ -6823,6 +7389,125 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "plausible"
+ },
+ {
+  "anon": "150203660",
+  "label": "Ballets; Manuscript copy; DK-Kk (mu 7406.2438)",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "matched": [
+   "1.1.1 Andante"
+  ],
+  "sources": [
+   "550508653",
+   "551006877",
+   "840016237",
+   "990023365"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Andante",
+    "voice": "vl",
+    "keysig": "xFCGD",
+    "text": "",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "551006877",
+    "source_inc": "1.3.1 Menuetto. Air des genies.",
+    "source_voice": "fl",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 25,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "990023365",
+      "source_inc": "1.20.1 Zemire. Danse",
+      "source_voice": "vl 1",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "550508653",
+      "source_inc": "1.3.1 Air des genies. Menuetto",
+      "source_voice": "fl",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "840016237",
+      "source_inc": "1.2.1",
+      "source_voice": "",
+      "overlap": 8,
+      "agree": 8,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Andante"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Andante -> 551006877 1.3.1 Menuetto. Air des genies."
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1741,
+   1813
+  ],
+  "copy_years": [
+   1780,
+   1780
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
  },
  {
   "anon": "150204785",
@@ -11173,6 +11858,352 @@
   "class": "strong"
  },
  {
+  "anon": "301004761",
+  "label": "Die treuen Köhler (Excerpts, Arrangement); Manuscript copy; PL-WRu 60502 Muz.",
+  "composer": "Wolf, Ernst Wilhelm (1735-1792)",
+  "matched": [
+   "1.1.1",
+   "1.1.2"
+  ],
+  "sources": [
+   "1001063889",
+   "1001179962",
+   "301000438",
+   "301002996",
+   "301005983",
+   "452518271",
+   "455034680",
+   "455036983"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "pf",
+    "keysig": "xF",
+    "text": "",
+    "notes": 11,
+    "agree": 11,
+    "overlap": 11,
+    "source": "301005983",
+    "source_inc": "1.1.1 Andante",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "452518271",
+      "source_inc": "1.2.1 Andante",
+      "source_voice": "pf",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "1001063889",
+      "source_inc": "1.1.1 Andante",
+      "source_voice": "keyb",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001063889",
+      "source_inc": "1.1.2",
+      "source_voice": "V",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "301000438",
+      "source_inc": "1.2.1 Die treuen Köhler. / Erster Act:. Andante",
+      "source_voice": "cemb with text",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "301002996",
+      "source_inc": "1.1.1 Andante",
+      "source_voice": "V",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "301005983",
+      "source_inc": "1.1.2",
+      "source_voice": "V",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "452518271",
+      "source_inc": "1.2.2",
+      "source_voice": "V",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "455034680",
+      "source_inc": "1.1.1 [I/1]. Andante",
+      "source_voice": "clav",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "pf with text",
+    "keysig": "xF",
+    "text": "Du kleines Haus wo stille Freude wohnet",
+    "notes": 16,
+    "agree": 16,
+    "overlap": 16,
+    "source": "455036983",
+    "source_inc": "1.1.2",
+    "source_voice": "pf with text",
+    "source_first": false,
+    "source_keysig": "xF",
+    "source_text": "Du kleines Haus wo stille Freude wohnet",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "455034680",
+      "source_inc": "1.1.2",
+      "source_voice": "clav with text",
+      "overlap": 16,
+      "agree": 16,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001063889",
+      "source_inc": "1.1.2",
+      "source_voice": "V",
+      "overlap": 15,
+      "agree": 15,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "301000438",
+      "source_inc": "1.2.1 Die treuen Köhler. / Erster Act:. Andante",
+      "source_voice": "cemb with text",
+      "overlap": 15,
+      "agree": 15,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "452518271",
+      "source_inc": "1.2.1 Andante",
+      "source_voice": "pf",
+      "overlap": 15,
+      "agree": 15,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "452518271",
+      "source_inc": "1.2.2",
+      "source_voice": "V",
+      "overlap": 15,
+      "agree": 15,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "455034680",
+      "source_inc": "1.1.1 [I/1]. Andante",
+      "source_voice": "clav",
+      "overlap": 15,
+      "agree": 15,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001063889",
+      "source_inc": "1.1.1 Andante",
+      "source_voice": "keyb",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "301002996",
+      "source_inc": "1.1.1 Andante",
+      "source_voice": "V",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1735,
+   1792
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "301005983",
+   "455036983"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
   "anon": "400015041",
   "label": "Babylons Pyramiden (Excerpts); Manuscript copy; CH-W Dep.MK 710",
   "composer": "Winter, Peter von (1754-1825)",
@@ -15377,6 +16408,140 @@
   "class": "plausible"
  },
  {
+  "anon": "450028817",
+  "label": "Il barbiere di Siviglia (Excerpts, Arrangement); Manuscript copy; D-KIl C Yw 2",
+  "composer": "Rossini, Gioachino (1792-1868)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "1001056939",
+   "408001471",
+   "450062946",
+   "650009607",
+   "850612187"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "pf",
+    "keysig": "n",
+    "text": "",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "408001471",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "650009607",
+      "source_inc": "1.9.1 Terzetto Allegro",
+      "source_voice": "pf",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "1001056939",
+      "source_inc": "1.6.1 Nro 6, Allegro",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "450062946",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "850612187",
+      "source_inc": "1.1.1",
+      "source_voice": "fl",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1792,
+   1868
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "408001471"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [
+   "Compilations"
+  ],
+  "class": "good"
+ },
+ {
   "anon": "450029538",
   "label": "Suites–D major; Manuscript copy; D-HRD Fü 3741a",
   "composer": "Scarlatti, Alessandro (1660-1725)",
@@ -17469,6 +18634,372 @@
   "class": "known"
  },
  {
+  "anon": "452505019",
+  "label": "Rache o welche Freuden–E♭ major; Manuscript copy; D-Hs ND VII 406 (Einlage 2)",
+  "composer": "Winter, Peter von (1754-1825)",
+  "matched": [
+   "1.1.1 [Aria]. Allegro",
+   "1.1.2"
+  ],
+  "sources": [
+   "1001016577",
+   "1001166428",
+   "201004817",
+   "201008534",
+   "240005361",
+   "270001398",
+   "301004288",
+   "990068882",
+   "990068883"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 [Aria]. Allegro",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 17,
+    "agree": 17,
+    "overlap": 17,
+    "source": "1001166428",
+    "source_inc": "1.1.1 Aria. Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 17,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "270001398",
+      "source_inc": "1.11.1 [Aria]. Allegro",
+      "source_voice": "vl 1",
+      "overlap": 17,
+      "agree": 17,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "1001016577",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "vl 1",
+      "overlap": 17,
+      "agree": 17,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "201004817",
+      "source_inc": "1.12.1 No: 11. [Aria]. Allegro",
+      "source_voice": "vl 1",
+      "overlap": 17,
+      "agree": 17,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "201008534",
+      "source_inc": "1.12.1 N|o 11.. Allegro",
+      "source_voice": "vl 1",
+      "overlap": 17,
+      "agree": 17,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "301004288",
+      "source_inc": "1.1.1 Aria. Allegro",
+      "source_voice": "vl 1",
+      "overlap": 17,
+      "agree": 17,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "990068882",
+      "source_inc": "1.12.1 No. 11. Arie. Allegro",
+      "source_voice": "pf",
+      "overlap": 17,
+      "agree": 17,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "990068883",
+      "source_inc": "1.12.1 N.|o 11. ARIA. Allegro",
+      "source_voice": "pf",
+      "overlap": 17,
+      "agree": 17,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "240005361",
+      "source_inc": "1.12.1 Aria. Allegro",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "bBEA",
+    "text": "Rache o welche Freuden",
+    "notes": 10,
+    "agree": 10,
+    "overlap": 10,
+    "source": "1001166428",
+    "source_inc": "1.1.2 Aria. Allegro",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "bBEA",
+    "source_text": "Salve Salve Regina mater misericordie",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "270001398",
+      "source_inc": "1.11.2",
+      "source_voice": "S solo",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001016577",
+      "source_inc": "1.1.2",
+      "source_voice": "S",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "240005361",
+      "source_inc": "1.12.2",
+      "source_voice": "S",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "201004817",
+      "source_inc": "1.12.2",
+      "source_voice": "S solo",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "201008534",
+      "source_inc": "1.12.2",
+      "source_voice": "S solo",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "990068882",
+      "source_inc": "1.12.2",
+      "source_voice": "S solo",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "990068883",
+      "source_inc": "1.12.2",
+      "source_voice": "S solo",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "301004288",
+      "source_inc": "1.1.2",
+      "source_voice": "S",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 [Aria]. Allegro",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [
+   "1001166428 1.1.1 Aria. Allegro",
+   "1001166428 1.1.2 Aria. Allegro"
+  ],
+  "text_mismatch": [
+   "1.1.2 / 1001166428 1.1.2 Aria. Allegro"
+  ],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1754,
+   1825
+  ],
+  "copy_years": [
+   1800,
+   1800
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "cross-reference to Tuček, František Vincenc (1755-1820) (Ascertained)"
+  ],
+  "competitors": [
+   "Cecere, Carlo (1706-1761)",
+   "Faitelli, Vigilius Blasius (1710-1768)",
+   "Fasch, Johann Friedrich (1688-1758)",
+   "Graun, Carl Heinrich (1704-1759)",
+   "Grüters, August (1841-1911)",
+   "Kleinschmidt, Nicolaus Heinrich (1765-1831)",
+   "Pavesi, Stefano (1779-1850)",
+   "Porpora, Nicola (1686-1768)",
+   "Tag, Christian Gotthilf (1735-1811)",
+   "Tischer, Johann Nikolaus (1707-1774)",
+   "Venturini, Francesco (1675c-1745)"
+  ],
+  "class": "good"
+ },
+ {
   "anon": "452505020",
   "label": "Die Braut von Stein dies weiß ich mir zu deuten; Manuscript copy; D-Hs ND VII 406 (Einlage 3)",
   "composer": "Mozart, Wolfgang Amadeus (1756-1791)",
@@ -17664,6 +19195,105 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
+ },
+ {
+  "anon": "452516171",
+  "label": "Potpourris; Manuscript copy; KWV 1130; D-LÜh Mus. N 2144",
+  "composer": "Kreutzer, Conradin (1780-1849)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "270001663",
+   "550280345"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "pf",
+    "keysig": "bB",
+    "text": "",
+    "notes": 29,
+    "agree": 22,
+    "overlap": 22,
+    "source": "550280345",
+    "source_inc": "1.6.1 N=|o 5. / QUINTETT. Allegro furioso",
+    "source_voice": "pf",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "Halt Verwegner du kannst dich erfrechen",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 22,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "270001663",
+      "source_inc": "1.10.1 Quintetto. Allegro furioso",
+      "source_voice": "vl 1",
+      "overlap": 22,
+      "agree": 22,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "550280345",
+      "source_inc": "1.5.1 N=|o 4. / DUET zwischen GABRIELE und dem JÄGER. Allegro con fuoco",
+      "source_voice": "pf",
+      "overlap": 9,
+      "agree": 1,
+      "offset": [
+       14,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Allegro -> 550280345 1.6.1 N=|o 5. / QUINTETT. Allegro furioso"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1780,
+   1849
+  ],
+  "copy_years": null,
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
  },
  {
   "anon": "452524102",
@@ -17998,6 +19628,183 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "strong"
+ },
+ {
+  "anon": "452600128",
+  "label": "Les Étrennes; Manuscript copy; D-Bhm RH 0177",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "matched": [
+   "1.8.1 L'opéra comique. Marche"
+  ],
+  "sources": [
+   "1001369886",
+   "806930468"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Ouverture. Allegro",
+    "voice": "vl",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 25,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Recitativ. Lieux que demande-vous N|o. 2..",
+    "voice": "S 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 10,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Duo. N|o. 3.. Andantino comodo",
+    "voice": "S 1",
+    "keysig": "bBE",
+    "text": "Au public",
+    "notes": 11,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 N|o. 4 Marche. All|o. Moderato",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 62,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 La Tragédie maestosa.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.6.1 La Comédie. Marche",
+    "voice": "b",
+    "keysig": "xF",
+    "text": "",
+    "notes": 15,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.7.1 Le Vaudeville.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.8.1 L'opéra comique. Marche",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 20,
+    "agree": 18,
+    "overlap": 18,
+    "source": "806930468",
+    "source_inc": "1.1.1",
+    "source_voice": "arp",
+    "source_first": true,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001369886",
+      "source_inc": "1.1.1",
+      "source_voice": "ob",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.9.1 Le Drame. Largo",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 14,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.10.1 Vaudeville.",
+    "voice": "S",
+    "keysig": "xFC",
+    "text": "Sous les auspices",
+    "notes": 11,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.8.1 L'opéra comique. Marche"
+  ],
+  "distinct_numbers_matched": [
+   "1.8"
+  ],
+  "internal_matches": [
+   "1.8.1 L'opéra comique. Marche -> 806930468 1.1.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1741,
+   1813
+  ],
+  "copy_years": [
+   1780,
+   1820
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
  },
  {
   "anon": "453004883",
@@ -18533,6 +20340,145 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "known"
+ },
+ {
+  "anon": "454600234",
+  "label": "Semiramis–G major (Excerpts); Manuscript copy; D-MGmi HA IV 167",
+  "composer": "Fischer, Johann Christian (1733-1800)",
+  "matched": [
+   "1.1.1",
+   "1.1.2"
+  ],
+  "sources": [
+   "400196147",
+   "900005251"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "cemb",
+    "keysig": "xF",
+    "text": "",
+    "notes": 17,
+    "agree": 17,
+    "overlap": 17,
+    "source": "900005251",
+    "source_inc": "1.1.1",
+    "source_voice": "i",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 17,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "400196147",
+      "source_inc": "1.1.1 Rondeau",
+      "source_voice": "vl 1",
+      "overlap": 17,
+      "agree": 17,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "xF",
+    "text": "Ecco ritorna la primavera",
+    "notes": 17,
+    "agree": 17,
+    "overlap": 17,
+    "source": "900005251",
+    "source_inc": "1.1.1",
+    "source_voice": "i",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 17,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "400196147",
+      "source_inc": "1.1.1 Rondeau",
+      "source_voice": "vl 1",
+      "overlap": 17,
+      "agree": 17,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.2 -> 900005251 1.1.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1733,
+   1800
+  ],
+  "copy_years": [
+   1747,
+   1799
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "cross-reference to Rocchetti, Venturo (1705c-1760c) (Conjectural)",
+   "Beide Arien sind in der Barchfelder Handschrift \"del Venturino\" zugeschrieben. Ein Zusammenhang mit der Musikerfamilie Venturini, die an den Höfen Hannover, Wolfenbüttel und Braunschweig tätig war (2 MGG), wäre zu prüfen."
+  ],
+  "competitors": [
+   "Cambini, Giuseppe (1746-1825)",
+   "Kachel, Jacob Christoph (1728-1795)",
+   "Mozart, Wolfgang Amadeus (1756-1791)"
+  ],
+  "class": "good"
  },
  {
   "anon": "455008450",
@@ -20117,6 +22063,631 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
+ },
+ {
+  "anon": "550282794",
+  "label": "Il trionfo di Clelia–D major (Excerpts, Arrangement); Manuscript copy; CZ-Pkřiž XXXVI B 85",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "matched": [
+   "1.1.2"
+  ],
+  "sources": [
+   "200043842",
+   "270000773"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 28,
+    "agree": 28,
+    "overlap": 28,
+    "source": "270000773",
+    "source_inc": "1.15.1 [Aria, Scena 6]. Allegro e con molto spirito",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 28,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "270000773",
+      "source_inc": "1.15.2",
+      "source_voice": "S",
+      "overlap": 27,
+      "agree": 27,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "200043842",
+      "source_inc": "1.14.1 [Aria]. Allegro",
+      "source_voice": "S",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "200043842",
+      "source_inc": "1.23.1 Scena 2, [Aria]. Largo",
+      "source_voice": "vl 1",
+      "overlap": 8,
+      "agree": 1,
+      "offset": [
+       20,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "270000773",
+      "source_inc": "1.24.1 [Aria] Scena 2. Allegretto",
+      "source_voice": "vl 1",
+      "overlap": 8,
+      "agree": 1,
+      "offset": [
+       20,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "200043842",
+      "source_inc": "1.23.2",
+      "source_voice": "A",
+      "overlap": 8,
+      "agree": 1,
+      "offset": [
+       20,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "270000773",
+      "source_inc": "1.24.2",
+      "source_voice": "A",
+      "overlap": 8,
+      "agree": 1,
+      "offset": [
+       20,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "xFC",
+    "text": "Exsultet dies clara",
+    "notes": 27,
+    "agree": 27,
+    "overlap": 27,
+    "source": "270000773",
+    "source_inc": "1.15.2",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "Tempeste il mar minaccia",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 27,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "270000773",
+      "source_inc": "1.15.1 [Aria, Scena 6]. Allegro e con molto spirito",
+      "source_voice": "vl 1",
+      "overlap": 27,
+      "agree": 27,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "200043842",
+      "source_inc": "1.14.1 [Aria]. Allegro",
+      "source_voice": "S",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Allegro -> 270000773 1.15.1 [Aria, Scena 6]. Allegro e con molto spirito",
+   "1.1.2 -> 270000773 1.15.2"
+  ],
+  "vocal_matches": [
+   "270000773 1.15.1 [Aria, Scena 6]. Allegro e con molto spirito"
+  ],
+  "text_mismatch": [
+   "1.1.2 / 270000773 1.15.2"
+  ],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1699,
+   1783
+  ],
+  "copy_years": [
+   1751,
+   1775
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "270000773"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "550403008",
+  "label": "O stellae bellae in hac die; Manuscript copy; CZ-Pu 59 R 4527",
+  "composer": "Galuppi, Baldassare (1706-1785)",
+  "matched": [
+   "1.1.1 Aria. Vivace",
+   "1.1.2"
+  ],
+  "sources": [
+   "110002948",
+   "551000779",
+   "840016260",
+   "840017101"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Aria. Vivace",
+    "voice": "vl 1",
+    "keysig": "xF",
+    "text": "",
+    "notes": 17,
+    "agree": 16,
+    "overlap": 16,
+    "source": "840016260",
+    "source_inc": "1.1.1",
+    "source_voice": "",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "Se belle tanto siete nell'ira e nel furor",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "840017101",
+      "source_inc": "1.1.1",
+      "source_voice": "",
+      "overlap": 16,
+      "agree": 16,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "551000779",
+      "source_inc": "1.1.1 Aria. A tempo giusto",
+      "source_voice": "vl 1",
+      "overlap": 16,
+      "agree": 16,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "551000779",
+      "source_inc": "1.1.2",
+      "source_voice": "B",
+      "overlap": 16,
+      "agree": 16,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "110002948",
+      "source_inc": "1.24.1 Aria Aniceto.",
+      "source_voice": "S",
+      "overlap": 15,
+      "agree": 15,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "xF",
+    "text": "O stellae bellae in hac die",
+    "notes": 18,
+    "agree": 18,
+    "overlap": 18,
+    "source": "840016260",
+    "source_inc": "1.1.1",
+    "source_voice": "",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "Se belle tanto siete nell'ira e nel furor",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.24,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "551000779",
+      "source_inc": "1.1.2",
+      "source_voice": "B",
+      "overlap": 18,
+      "agree": 18,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.24,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "840017101",
+      "source_inc": "1.1.1",
+      "source_voice": "",
+      "overlap": 16,
+      "agree": 16,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "551000779",
+      "source_inc": "1.1.1 Aria. A tempo giusto",
+      "source_voice": "vl 1",
+      "overlap": 16,
+      "agree": 16,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "110002948",
+      "source_inc": "1.24.1 Aria Aniceto.",
+      "source_voice": "S",
+      "overlap": 15,
+      "agree": 15,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Aria. Vivace",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.2 -> 840016260 1.1.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.2 / 840016260 1.1.1"
+  ],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1706,
+   1785
+  ],
+  "copy_years": [
+   1775,
+   1799
+  ],
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "551000779: cross-reference to Hasse, Johann Adolf (1699-1783) (Ascertained)"
+  ],
+  "anonymous_record_authorship": [
+   "cross-reference to Hasse, Johann Adolf (1699-1783) (Ascertained)"
+  ],
+  "competitors": [
+   "Hasse, Johann Adolf (1699-1783)"
+  ],
+  "class": "known"
+ },
+ {
+  "anon": "551001145",
+  "label": "Cessa o sancte; Manuscript copy; CZ-Pnm XL A 317",
+  "composer": "Vinci, Leonardo (1696c-1730)",
+  "matched": [
+   "1.1.1 Symphonia."
+  ],
+  "sources": [
+   "800238246",
+   "850009216",
+   "852031841"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Symphonia.",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 30,
+    "agree": 19,
+    "overlap": 19,
+    "source": "850009216",
+    "source_inc": "1.1.1 Introduzione. Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "852031841",
+      "source_inc": "1.1.1 [Sinfonia].",
+      "source_voice": "vl 1",
+      "overlap": 15,
+      "agree": 15,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "800238246",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "vl 1",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 [Recitativo]. Adagio",
+    "voice": "B",
+    "keysig": "bBE",
+    "text": "Me miserum o inferi",
+    "notes": 9,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Aria. Fresco",
+    "voice": "vl 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 28,
+    "agree": 1,
+    "overlap": 7,
+    "source": "852031841",
+    "source_inc": "1.3.1 [Aria]. Allegro",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     15
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 32,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.2",
+    "voice": "B",
+    "keysig": "n",
+    "text": "Cessa o sancte, ah cessa bellare",
+    "notes": 21,
+    "agree": 1,
+    "overlap": 5,
+    "source": "852031841",
+    "source_inc": "1.3.1 [Aria]. Allegro",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     15
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 32,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Symphonia."
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1696,
+   1730
+  ],
+  "copy_years": [
+   1750,
+   1774
+  ],
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
  },
  {
   "anon": "551001583",
@@ -24447,6 +27018,71 @@
   "class": "plausible"
  },
  {
+  "anon": "600258873",
+  "label": "Operas (Excerpts, Arrangement); Manuscript copy; A-Wn Mus. Hs. 14917",
+  "composer": "Chapelle, Pierre-David-Augustin (1756c-1821)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "400066343"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "i",
+    "keysig": "xF",
+    "text": "",
+    "notes": 13,
+    "agree": 13,
+    "overlap": 13,
+    "source": "400066343",
+    "source_inc": "1.1.1 Romance",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "Toujours de tes rigueurs",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1756,
+   1821
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "600258876",
   "label": "Operas (Excerpts, Arrangement); Manuscript copy; A-Wn Mus. Hs. 14917",
   "composer": "La Borde, Jean-Benjamin de (1734-1794)",
@@ -25041,6 +27677,70 @@
   "class": "plausible"
  },
  {
+  "anon": "703003367",
+  "label": "L' Odoacre (Excerpts); Manuscript copy; B-Bc 696/5",
+  "composer": "Varischino, Giovanni (17.sc)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "850025593"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "bB",
+    "text": "Bella se ben tu cerchi",
+    "notes": 19,
+    "agree": 13,
+    "overlap": 13,
+    "source": "850025593",
+    "source_inc": "1.1.1",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "Bella se ben tu cerchi",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "850025593"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "703003382",
   "label": "Sardanapalo (Excerpts); Manuscript copy; B-Bc 696/20",
   "composer": "Freschi, Domenico (1634-1710)",
@@ -25175,6 +27875,90 @@
   "class": "plausible"
  },
  {
+  "anon": "703003427",
+  "label": "Olimpia vendicata (Excerpts); Manuscript copy; B-Bc 698/25",
+  "composer": "Freschi, Domenico (1634-1710)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "850013797",
+   "850024869"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "n",
+    "text": "Fuggir voglio il dio d'amor",
+    "notes": 26,
+    "agree": 21,
+    "overlap": 21,
+    "source": "850013797",
+    "source_inc": "1.1.1",
+    "source_voice": "A",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "Fuggir voglio il dio d'amor",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 27,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "850024869",
+      "source_inc": "1.1.1",
+      "source_voice": "S",
+      "overlap": 8,
+      "agree": 8,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1634,
+   1710
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "850013797"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
   "anon": "703003429",
   "label": "Candaule–A minor (Excerpts); Manuscript copy; B-Bc 698/27",
   "composer": "Ziani, Pietro Andrea (1616-1684)",
@@ -25243,6 +28027,224 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "date-early"
+ },
+ {
+  "anon": "703004386",
+  "label": "Le Maître de musique (Excerpts); Manuscript copy; B-Bc 2028",
+  "composer": "Auletta, Pietro (1698c-1771)",
+  "matched": [
+   "1.1.1",
+   "1.1.2"
+  ],
+  "sources": [
+   "1001054601",
+   "1001382064",
+   "270002421",
+   "451511779",
+   "455028487"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "vl 1",
+    "keysig": "bBE",
+    "text": "",
+    "notes": 30,
+    "agree": 21,
+    "overlap": 21,
+    "source": "1001382064",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "bBE",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 21,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001054601",
+      "source_inc": "1.1.1 Atto Primo, Scena 1",
+      "source_voice": "vl 1",
+      "overlap": 17,
+      "agree": 17,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "451511779",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "vl 1",
+      "overlap": 15,
+      "agree": 15,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "455028487",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "270002421",
+      "source_inc": "1.1.1 [Acte I] Air 1. Allegro",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "T",
+    "keysig": "bBE",
+    "text": "Ah quel martire sans cesse instruire cent fois redire",
+    "notes": 14,
+    "agree": 10,
+    "overlap": 10,
+    "source": "1001382064",
+    "source_inc": "1.1.3",
+    "source_voice": "B",
+    "source_first": false,
+    "source_keysig": "bBE",
+    "source_text": "Oh che sproposito",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 10,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001054601",
+      "source_inc": "1.1.2",
+      "source_voice": "B",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "270002421",
+      "source_inc": "1.1.2",
+      "source_voice": "T solo",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "451511779",
+      "source_inc": "1.1.2",
+      "source_voice": "B",
+      "overlap": 8,
+      "agree": 8,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.2 -> 1001382064 1.1.3"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.2 / 1001382064 1.1.3"
+  ],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1698,
+   1771
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "1001382064"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [
+   "Chiti, Girolamo (1679-1759)",
+   "Compilations",
+   "Faitelli, Vigilius Blasius (1710-1768)",
+   "Fils, Anton (1733-1760)",
+   "Lotti, Antonio (1666-1740)",
+   "Scarlatti, Alessandro (1660-1725)"
+  ],
+  "class": "good"
  },
  {
   "anon": "704003663",
@@ -28157,6 +31159,75 @@
   "class": "date-impossible"
  },
  {
+  "anon": "800070158",
+  "label": "Artaxerxes (Excerpts, Arrangement); Manuscript copy; GB-Gu Bi 22 - z.29",
+  "composer": "Arne, Thomas Augustine (1710-1778)",
+  "matched": [
+   "1.1.1 Andante amoroso"
+  ],
+  "sources": [
+   "990001624"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Andante amoroso",
+    "voice": "S",
+    "keysig": "bBE",
+    "text": "Let not rage thy bosom firing",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "990001624",
+    "source_inc": "1.28.1 Andante amoroso",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "bBE",
+    "source_text": "Let not rage thy bosom firing",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 12,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Andante amoroso"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Andante amoroso -> 990001624 1.28.1 Andante amoroso"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1710,
+   1778
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "990001624"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "800087079",
   "label": "Almahide (Excerpts, Arrangement); Manuscript copy; GB-Ge R.d.54",
   "composer": "Ariosti, Attilio, OSM (1666-1729)",
@@ -29435,6 +32506,78 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "date-early"
+ },
+ {
+  "anon": "806930495",
+  "label": "Le Tonnelier (Excerpts); Manuscript copy; GB-WMl Music Manuscript 15",
+  "composer": "Audinot, Nicolas-Médard (1732-1801)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "700010052"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S 2",
+    "keysig": "xFC",
+    "text": "Tu vois ton serin dans sa cage",
+    "notes": 18,
+    "agree": 17,
+    "overlap": 17,
+    "source": "700010052",
+    "source_inc": "1.1.2",
+    "source_voice": "A",
+    "source_first": false,
+    "source_keysig": "xFCGD",
+    "source_text": "Tu vois ton serin dans sa cage",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 17,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 -> 700010052 1.1.2"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1732,
+   1801
+  ],
+  "copy_years": [
+   1770,
+   1790
+  ],
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "700010052"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
  },
  {
   "anon": "806934787",
@@ -31686,6 +34829,76 @@
   "class": "plausible"
  },
  {
+  "anon": "850007974",
+  "label": "Operas (Excerpts); Manuscript copy; I-Tf 2 IV 9",
+  "composer": "Piccinni, Niccolò (1728-1800)",
+  "matched": [
+   "1.1.1 Duetto."
+  ],
+  "sources": [
+   "1001264536"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Duetto.",
+    "voice": "A",
+    "keysig": "bBEA",
+    "text": "Pare appunto un amorino",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "1001264536",
+    "source_inc": "1.1.2",
+    "source_voice": "fag",
+    "source_first": false,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 17,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Duetto."
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Duetto. -> 1001264536 1.1.2"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1728,
+   1800
+  ],
+  "copy_years": [
+   1750,
+   1799
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "850013313",
   "label": "Rodrigo di Livorno (Excerpts); Manuscript copy; I-MOe MS Mus. F. 1547@1-@12",
   "composer": "Gasparini, Francesco (1661-1727)",
@@ -32371,6 +35584,76 @@
   "class": "plausible"
  },
  {
+  "anon": "850013811",
+  "label": "I Duo tiranni al soglio (Excerpts); Manuscript copy; I-MOe MS Mus.G.316.",
+  "composer": "Sartorio, Antonio (1630c-1680)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "850025318"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "n",
+    "text": "Se d'altri voi sarete",
+    "notes": 20,
+    "agree": 15,
+    "overlap": 15,
+    "source": "850025318",
+    "source_inc": "1.1.1",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "Se d'altri voi sarete",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 15,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1630,
+   1680
+  ],
+  "copy_years": [
+   1690,
+   1699
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "850025318"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "date-early"
+ },
+ {
   "anon": "850013813",
   "label": "Il Nerone (Excerpts); Manuscript copy; I-MOe MS Mus.G.316.",
   "composer": "Pallavicino, Carlo (1630c-1688)",
@@ -32438,6 +35721,73 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "date-early"
+ },
+ {
+  "anon": "850013823",
+  "label": "L' Odoacre (Excerpts); Manuscript copy; I-MOe MS Mus.G.319@6",
+  "composer": "Varischino, Giovanni (17.sc)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "850025593"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "n",
+    "text": "Bella se ben tu cerchi",
+    "notes": 20,
+    "agree": 13,
+    "overlap": 13,
+    "source": "850025593",
+    "source_inc": "1.1.1",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "Bella se ben tu cerchi",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1690,
+   1699
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "850025593"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
  },
  {
   "anon": "850013825",
@@ -32508,6 +35858,95 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "plausible"
+ },
+ {
+  "anon": "850013831",
+  "label": "Il ratto delle Sabine (Excerpts); Manuscript copy; I-MOe MS Mus.G.319@14",
+  "composer": "Agostini, Pietro Simone (1630-1680)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "850013682",
+   "850025550"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "n",
+    "text": "Ho nel sen la gelosia",
+    "notes": 16,
+    "agree": 16,
+    "overlap": 16,
+    "source": "850013682",
+    "source_inc": "1.1.1",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "Ho nel sen la gelosia",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 24,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "850025550",
+      "source_inc": "1.1.1",
+      "source_voice": "S",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1630,
+   1680
+  ],
+  "copy_years": [
+   1690,
+   1699
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "850013682"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "850013682: composer qualified as Conjectural"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "date-early"
  },
  {
   "anon": "850026372",
@@ -33664,6 +37103,94 @@
   "class": "plausible"
  },
  {
+  "anon": "850815864",
+  "label": "Giulio Sabino; Manuscript copy; I-Gl NN. 329",
+  "composer": "Andreozzi, Gaetano (1755-1826)",
+  "matched": [
+   "1.1.1 Maestoso"
+  ],
+  "sources": [
+   "991012767"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Maestoso",
+    "voice": "S",
+    "keysig": "n",
+    "text": "Del mio sen la pena amara",
+    "notes": 13,
+    "agree": 13,
+    "overlap": 13,
+    "source": "991012767",
+    "source_inc": "1.2.1",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "Se pietà l'affanno mio",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "991012767",
+      "source_inc": "1.1.1 Larghetto",
+      "source_voice": "pf",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Maestoso"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Maestoso -> 991012767 1.2.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.1 Maestoso / 991012767 1.2.1"
+  ],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1755,
+   1826
+  ],
+  "copy_years": [
+   1780,
+   1799
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "850815957",
   "label": "Artaserse; Manuscript copy; I-Gl NN. 321",
   "composer": "Sarti, Giuseppe (1729-1802)",
@@ -33886,6 +37413,96 @@
   ],
   "competitors": [],
   "class": "known"
+ },
+ {
+  "anon": "850816623",
+  "label": "Giulio Sabino; Manuscript copy; I-Gl NN. 330",
+  "composer": "Tarchi, Angelo (1760c-1814)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "110355"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "xFCGD",
+    "text": "Se il ciel l'abbandona non spera più",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "110355",
+    "source_inc": "1.1.1 Andantino",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 12,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "110355",
+      "source_inc": "1.1.2",
+      "source_voice": "S",
+      "overlap": 8,
+      "agree": 8,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1760,
+   1814
+  ],
+  "copy_years": [
+   1780,
+   1799
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [
+   "Bosso, Lucio (16/17)",
+   "Köhler, Siegfried (1927-1984)",
+   "Mozart, Leopold (1719-1787)",
+   "Mysliveček, Josef (1737-1781)",
+   "Reichardt, Johann Friedrich (1752-1814)"
+  ],
+  "class": "plausible"
  },
  {
   "anon": "852032643",

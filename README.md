@@ -13,17 +13,17 @@ The results, with each anonymous copy's movements rendered next to the attribute
 | | Symphonies | Concertos | Operas | Overtures |
 |---|---|---|---|---|
 | Anonymous sources with incipits searched | 878 | 899 | 1,771 | 329 |
-| Anonymous sources with a lead, reviewed | 143 | 104 | 211 | 50 |
-| Same music as an attributed copy | 76 | 41 | 107 | 28 |
-| of which new, composer identified | 56 | 27 | 29 | 22 |
-| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 11 | 3 | 14 | 2 |
-| of which the anonymous title already names the work (one known composer) | 0 | 0 | 34 | 1 |
-| of which already noted in RISM | 9 | 11 | 30 | 3 |
-| Probably the same music (transposed, arranged, partial, or part of a vocal work) | 19 | 16 | 27 | 6 |
-| Unresolved | 9 | 4 | 7 | 4 |
-| Rejected | 39 | 43 | 70 | 12 |
+| Anonymous sources with a lead, reviewed | 156 | 117 | 238 | 55 |
+| Same music as an attributed copy | 84 | 46 | 131 | 30 |
+| of which new, composer identified | 63 | 29 | 38 | 24 |
+| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 11 | 4 | 18 | 2 |
+| of which the anonymous title already names the work (one known composer) | 0 | 0 | 43 | 1 |
+| of which already noted in RISM | 10 | 13 | 32 | 3 |
+| Probably the same music (transposed, arranged, partial, or part of a vocal work) | 19 | 17 | 29 | 6 |
+| Unresolved | 10 | 5 | 8 | 4 |
+| Rejected | 43 | 49 | 70 | 15 |
 
-A source with leads in more than one genre is counted once, under the genre searched first. 15 symphony, 8 concerto, 15 opera and 3 overture
+A source with leads in more than one genre is counted once, under the genre searched first. 16 symphony, 10 concerto, 15 opera and 3 overture
 matches agree in two or more movements or numbers; the others agree in one, sometimes
 in more than one part of it. Many
 anonymous "symphonies" turn out to be opera overtures (Galuppi, Sacchini, Mysliveček, Cimarosa,

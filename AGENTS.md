@@ -51,9 +51,10 @@ Do not install anything beyond the above without asking.
 
 - **Search the next genre.**
   1. Follow "Adding a genre" in METHOD.md (`discover.py`, `leads.py`, `review.py`, `verdict.py`). The order is in `data/genres.json`.
-     - `leads.py` applies one lead rule with two conditions: the quick rule on the search hits, then a full comparison for sources the quick rule leaves without a lead (METHOD.md, step 2). Leads from the second carry `"rule": "full comparison"`; review them like any other.
+     - `leads.py` applies one lead rule with four conditions (METHOD.md, step 2): the quick rule on the search hits, a full comparison for sources the quick rule leaves without a lead, then LaRue and the local search for sources still without one. Leads from the last three carry `"rule": "full comparison"`, `"LaRue"` or `"local search"`; review them like any other.
      - The full comparison earns its keep on sources where one attributed copy matched among many hits. Where several composers share an opening it almost never finds a winner, so expect few leads from those.
      - For symphonies and overtures, also run `tools/larue.py search <slug>` before `leads.py`. It needs `tools/larue.py fetch` (LaRue's text, into `.cache/larue/`) and the RISM export (`tools/rism_export.py fetch` then `parse`, about 540 MB, into `.cache/rism-export/`). Leads from it carry `"rule": "LaRue"`. LaRue's text is CC BY-NC-SA: never commit it, or any incipit letters taken from it; cite LaRue by line, page and composer.
+     - Then run `tools/local_search.py` (one pass over the RISM export for every genre, about two minutes; needs `tools/rism_export.py fetch` and `parse`) and `leads.py` again. It writes `runs/<slug>/local.json`; leads from it carry `"rule": "local search"`. Add the new genre to `GENRES` in `tools/local_search.py`.
   2. Before a new genre's matches count as identifications, give them the blind re-read and the literature check below.
   3. Run `tests/` and fix what it flags, rather than editing the tests to pass.
 - **Has RISM changed anything.** Run `uv run python tools/recheck.py <out.json>`.

@@ -5,22 +5,24 @@
 
 RISM's own incipit search (tools/discover.py) compares only the first three bars of each movement,
 in the same key and metre, and drops an opening with more than 40 hits. This search runs over the
-export parsed by tools/rism_export.py and has none of those limits:
+export parsed by tools/rism_export.py, for the sources with no lead from the other conditions:
 - it retrieves by staff positions (pae.staff_positions: letter steps, accidentals ignored), so a copy
-  in another key or metre is found;
-- it matches openings, allowing either incipit to start up to START - 1 notes later (a pickup, or a
-  part entering after rests);
-- windows that are only a scale run or broken-chord figuration are skipped;
-- a pair found through a window is kept only if the whole incipits agree for MIN_NOTES notes (or 8
-  covering most of the shorter one), from at or near both starts, measured with pae.anchored on
-  pitch intervals with the key signatures applied, and agree in rhythm too (notation.events: pitch
-  step and duration ratio, so halved note values agree) for RHYTHM_NOTES notes, and an anonymous
-  incipit that copies by more than STOCK different composers agree with is treated as a stock figure
-  (many copies of one popular work are not).
+  in another key or metre is found, through windows of WINDOW + 1 notes at the opening, allowing
+  either incipit to start up to START - 1 notes later (a pickup, or a part entering after rests);
+  windows that are only a scale run or broken-chord figuration are skipped;
+- a pair is kept only if the incipits agree for MIN_NOTES notes (or 8 covering most of the shorter
+  one), from at or near both starts, in pitch intervals with the key signatures applied
+  (pae.anchored), and in rhythm too for RHYTHM_NOTES notes (notation.events: pitch step and
+  duration ratio, so halved note values agree);
+- the candidates are merged with RISM's own results for the source and judged by leads.py's quick
+  rule and full comparison;
+- a lead is kept only when that names a single composer and the best local copy agrees for
+  LEAD_NOTES notes or more. Calibrated on the sources with reviewed verdicts, using the local
+  candidates alone: 92 of 96 such leads named the confirmed composer, against 168 of 254 with no cut
+  (research/local-search-2026-12-01.md).
 
-This is retrieval only, favouring recall. Candidates go to tools/leads.py, which judges them with
-the same rules as RISM's own search results, together with those results, and reads them from the
-committed runs/<slug>/local.json (RISM ids and the anonymous incipits matched, nothing else).
+runs/<slug>/local.json records the export it ran on, every source's local candidates (RISM ids,
+the anonymous incipits matched, notes agreeing) and the leads kept; tools/leads.py reads the leads.
 """
 import collections
 import hashlib
@@ -36,8 +38,7 @@ import rism_export  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WINDOW = 7          # intervals, i.e. 8 notes with repeats collapsed, as in leads.matches()
-STOCK = 100000           # no cap: with rhythm checked, the lead rule turns a shared opening into a tie
-                    # one popular work are not)
+LEAD_NOTES = 12     # agreement a lead's best local copy needs (see the docstring)
 START = 3           # "opening" = the first START positions (a pickup or a note before the figure)
 NOT_COMPOSERS = ("", "Anonymus", "Compilations")
 
@@ -82,22 +83,11 @@ MIN_NOTES = 10       # agreement needed, in notes with repeats collapsed ...
 SHORT = (8, 0.8)     # ... or 8 notes covering 80% of the shorter incipit, as in leads.matches()
 
 
-def _seq(data, graces=False):
-    try:
-        return pae.dedup(pae.staff_positions(data, graces=graces))
-    except Exception:
-        return []
-
-
 def _pitch_seq(data, ks, graces=False):
     try:
         return pae.dedup(pae.pitches(data, ks, graces=graces))
     except Exception:
         return []
-
-
-def _keyless(ks):
-    return (ks or "").strip() in ("", "n")
 
 
 def _agreement(a, b):
@@ -112,7 +102,6 @@ def _agreement(a, b):
     return 0
 
 
-COUNTS = collections.Counter()
 RHYTHM_NOTES = 8     # notes agreeing in pitch step and duration ratio, from at or near both starts
 
 
@@ -181,8 +170,7 @@ def search(targets):
     Stage 1, one pass over the export: windows of WINDOW + 1 staff positions retrieve pairs, kept if
     the incipits agree in pitch intervals from at or near both starts. Stage 2: those pairs are
     decoded with rhythm (notation.events_many, cached, crash-isolated) and kept if they agree in
-    rhythm too. Last, an anonymous incipit that copies by more than STOCK composers still agree with
-    is treated as a stock figure."""
+    rhythm too."""
     start = collections.defaultdict(set)
     seqs, anon_items = {}, {}
     for r in targets:
@@ -219,34 +207,29 @@ def search(targets):
         if matched_any:
             EXPORT_INCIPITS[sid] = [{"inc": i["n"], "clef": i["g"], "keysig": i["k"], "timesig": i["t"], "data": i["p"],
                                      "voice": i.get("m", ""), "text": ""} for i in s["i"]]
-    COUNTS["pitch"] = len(pairs)
     keys = list(pairs)
     anon_keys = sorted(anon_items)
     decoded = notation.events_many([anon_items[k] for k in anon_keys] + [pairs[k][2] for k in keys], EVENTS_CACHE)
     anon_ev = dict(zip(anon_keys, decoded[:len(anon_keys)]))
     hits = collections.defaultdict(dict)
-    composers = collections.defaultdict(set)  # (anon, incipit) -> composers agreeing with it
     for k, theirs in zip(keys, decoded[len(anon_keys):]):
         anon, label, sid, _ = k
         if not _agrees_in_rhythm(anon_ev[(anon, label)], theirs):
-            COUNTS["rhythm rejected"] += 1
             continue
         composer, n, _ = pairs[k]
-        composers[(anon, label)].add(composer.split(",")[0].strip().lower())
         h = hits[anon].setdefault(sid, {"composer": composer, "incipits": set(), "notes": 0})
         h["incipits"].add(label)
         h["notes"] = max(h["notes"], n)
-    stock = {k for k, comps in composers.items() if len(comps) > STOCK}
-    out = {}
-    for anon, cands in hits.items():
-        keep = {}
-        for sid, h in cands.items():
-            labels = [l for l in h["incipits"] if (anon, l) not in stock]
-            if labels:
-                keep[sid] = {"composer": h["composer"], "incipits": sorted(labels), "notes": h["notes"]}
-        if keep:
-            out[anon] = keep
-    return out, len(stock)
+    return {anon: {sid: {**h, "incipits": sorted(h["incipits"])} for sid, h in cands.items()}
+            for anon, cands in hits.items()}
+
+
+def keep(found_leads, local):
+    """The leads kept: one composer only, with a local copy agreeing for LEAD_NOTES notes or more."""
+    if len(found_leads) != 1:
+        return []
+    notes = [local[sid]["notes"] for sid in found_leads[0]["sources"] if sid in local]
+    return found_leads if notes and max(notes) >= LEAD_NOTES else []
 
 
 GENRES = ("symphonies", "concertos", "operas", "overtures")
@@ -258,10 +241,10 @@ def main(everything=None):
     by_genre = {g: anonymous_sources(g) for g in GENRES}
     if everything:
         targets = {r["id"]: r for g in GENRES for r in by_genre[g]}
-        found, nstock = search(list(targets.values()))
+        found = search(list(targets.values()))
         with open(everything, "w") as f:
-            json.dump({k: {sid: h for sid, h in v.items()} for k, v in found.items()}, f, ensure_ascii=False, indent=0)
-        print(len(targets), "sources;", len(found), "with local candidates;", nstock, "stock windows;", dict(COUNTS))
+            json.dump(found, f, ensure_ascii=False, indent=0)
+        print(len(targets), "sources;", len(found), "with local candidates")
         return
     # Targets: sources with no lead from RISM's search or LaRue. Sources already matched through this
     # search stay in, so a rerun keeps their leads.
@@ -271,7 +254,7 @@ def main(everything=None):
             led = {e["anon"] for e in json.load(f) if e.get("rule") != "local search"}
         targets_by_genre[g] = [r for r in by_genre[g] if r["id"] not in led]
     targets = {r["id"]: r for g in GENRES for r in targets_by_genre[g]}
-    found, nstock = search(list(targets.values()))
+    found = search(list(targets.values()))
     signature = export_signature()
     import leads as L
     L.candidate_incipits = lambda cid: EXPORT_INCIPITS.get(cid) or rism.incipits(rism.source(cid))
@@ -280,15 +263,15 @@ def main(everything=None):
         for r in targets_by_genre[g]:
             if not found.get(r["id"]):
                 continue
-            rows.append({"anon": r["id"], "leads": decide(r, found[r["id"]]),
+            rows.append({"anon": r["id"], "leads": keep(decide(r, found[r["id"]]), found[r["id"]]),
                          "candidates": sorted(({"id": sid, "composer": h["composer"], "movements": h["incipits"], "notes": h["notes"]}
                                                for sid, h in found[r["id"]].items()), key=lambda c: c["id"])})
         with open(os.path.join(ROOT, "runs", g, "local.json"), "w") as f:
-            json.dump({"export": signature, "window": WINDOW, "stock": STOCK, "sources": rows}, f, ensure_ascii=False, indent=1)
+            json.dump({"export": signature, "window": WINDOW, "lead_notes": LEAD_NOTES, "sources": rows}, f,
+                      ensure_ascii=False, indent=1)
         print(g, len(by_genre[g]), "anonymous sources;", len(targets_by_genre[g]), "without a lead;", len(rows),
               "with local candidates;", sum(len(r["candidates"]) for r in rows), "candidate copies;",
               sum(1 for r in rows if r["leads"]), "sources with a lead;", sum(len(r["leads"]) for r in rows), "leads")
-    print(nstock, "stock windows")
 
 
 if __name__ == "__main__":

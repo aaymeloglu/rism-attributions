@@ -97,6 +97,180 @@
   "class": "good"
  },
  {
+  "anon": "1001042466",
+  "label": "Overtures; Manuscript copy; MEX-Mahn E26-T1-V5",
+  "composer": "Krommer, Franz (1759-1831)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "459000023",
+   "550506132"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 2",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 40,
+    "agree": 1,
+    "overlap": 12,
+    "source": "459000023",
+    "source_inc": "1.3.1 Minuetto Allegretto",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     1
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "550506132",
+      "source_inc": "1.3.1 Menuetto. Allegro",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 1,
+      "offset": [
+       0,
+       1
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Allegro -> 459000023 1.3.1 Minuetto Allegretto"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1759,
+   1831
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "1001052100",
+  "label": "Overtures; Manuscript copy; PL-Wb M.R.0645",
+  "composer": "Finck, Heinrich (1444c-1527)",
+  "matched": [
+   "1.2.2 All[egr]o"
+  ],
+  "sources": [
+   "225009028"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 And|t",
+    "voice": "fl terzino",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 6,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 All|o",
+    "voice": "fl terzino",
+    "keysig": "n",
+    "text": "",
+    "notes": 7,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.2 All[egr]o",
+    "voice": "cor 1 in F",
+    "keysig": "n",
+    "text": "",
+    "notes": 14,
+    "agree": 13,
+    "overlap": 13,
+    "source": "225009028",
+    "source_inc": "1.5.2",
+    "source_voice": "B",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "Domine fili, unigenite Jesu Christe",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.2.2 All[egr]o"
+  ],
+  "distinct_numbers_matched": [
+   "1.2"
+  ],
+  "internal_matches": [
+   "1.2.2 All[egr]o -> 225009028 1.5.2"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1444,
+   1527
+  ],
+  "copy_years": [
+   1833,
+   1849
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "date-early"
+ },
+ {
   "anon": "1001132289",
   "label": "L'Orfanella (Excerpts, Arrangement); Manuscript copy; E-MANs 145",
   "composer": "Ricci, Luigi (1805-1859)",
@@ -3546,6 +3720,93 @@
   "class": "plausible"
  },
  {
+  "anon": "400007374",
+  "label": "Overtures–D major; Manuscript copy; CH-SAf MusSAf.Ms.301",
+  "composer": "Herbain, Chevalier d' (1720-1768)",
+  "matched": [
+   "1.3.1 Allegro"
+  ],
+  "sources": [
+   "400187770"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 17,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante spiccato",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 15,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 21,
+    "agree": 2,
+    "overlap": 14,
+    "source": "400187770",
+    "source_inc": "1.1.1 Presto ma non troppo",
+    "source_voice": "V",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "Pour un coeur volage",
+    "offset": [
+     1,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 24,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.3.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.3"
+  ],
+  "internal_matches": [
+   "1.3.1 Allegro -> 400187770 1.1.1 Presto ma non troppo"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1720,
+   1768
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "400014316",
   "label": "Overtures–D major; Manuscript copy; CH-E 199,23",
   "composer": "Balbi, Ignazio (1696c-1777p)",
@@ -4619,6 +4880,86 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
+ },
+ {
+  "anon": "451026203",
+  "label": "Schlacht-Ouverture–D minor; Manuscript copy; D-DT Mus - n 5884",
+  "composer": "Lortzing, Albert (1801-1851)",
+  "matched": [
+   "1.1.1 Allegro furioso"
+  ],
+  "sources": [
+   "451502186"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro furioso",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 20,
+    "agree": 16,
+    "overlap": 16,
+    "source": "451502186",
+    "source_inc": "1.1.1 Allegro furioso",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Entre-Act. Adagio",
+    "voice": "i",
+    "keysig": "bB",
+    "text": "",
+    "notes": 9,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro furioso"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1801,
+   1851
+  ],
+  "copy_years": [
+   1800,
+   1899
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "451502186"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
  },
  {
   "anon": "451509900",
@@ -6580,6 +6921,204 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "plausible"
+ },
+ {
+  "anon": "850012899",
+  "label": "Overtures–D major; Manuscript copy; I-AN Ms. Mus. 165",
+  "composer": "Jommelli, Niccolò (1714-1774)",
+  "matched": [
+   "1.1.1 Allegro spiritoso"
+  ],
+  "sources": [
+   "107356",
+   "190014220",
+   "190015797",
+   "450009855",
+   "451014611",
+   "800247662",
+   "806435662",
+   "850008602",
+   "850008603",
+   "853001060"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro spiritoso",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 14,
+    "overlap": 14,
+    "source": "451014611",
+    "source_inc": "1.1.1 Ouvertura. Allegro spiritoso",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.31,
+    "comparator_notes": 14,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "806435662",
+      "source_inc": "1.1.1 Allegro spiritoso",
+      "source_voice": "vl 1",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.31,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "850008602",
+      "source_inc": "1.1.1 [Sinfonia].",
+      "source_voice": "vl 1",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.31,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "850008603",
+      "source_inc": "1.1.1",
+      "source_voice": "vl 1",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.31,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "107356",
+      "source_inc": "1.1.1 Overture. Allegro spiritoso",
+      "source_voice": "vl 1",
+      "overlap": 14,
+      "agree": 1,
+      "offset": [
+       0,
+       1
+      ],
+      "figuration": 0.31,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "853001060",
+      "source_inc": "1.1.1 Allegro spiritoso",
+      "source_voice": "vl 1",
+      "overlap": 14,
+      "agree": 1,
+      "offset": [
+       0,
+       1
+      ],
+      "figuration": 0.31,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "800247662",
+      "source_inc": "1.1.1 [Overture].",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.36,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "190015797",
+      "source_inc": "1.1.1 Allegro",
+      "source_voice": "vl 1",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "450009855",
+      "source_inc": "1.1.1 Allegro spiritoso",
+      "source_voice": "vl 1",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro spiritoso"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1714,
+   1774
+  ],
+  "copy_years": [
+   1747,
+   1747
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
  },
  {
   "anon": "850026318",

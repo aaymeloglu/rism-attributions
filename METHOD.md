@@ -17,7 +17,7 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
    bars are very short), filtered to the same key and time signature. A movement matching more
    than 40 records is treated as a stock figure and dropped. Output: `runs/<slug>/results.json`.
 2. **Leads** (`tools/leads.py <slug>`). A lead is one anonymous source paired with one
-   attributed composer. It is kept on any of three conditions:
+   attributed composer. It is kept on any of four conditions:
    - **Quick rule**, from the search hits alone: that composer's copies match two or more
      incipits, or one that no other named composer matches, provided two or more of the
      composer's copies match or the search returned at most two hits.
@@ -46,6 +46,21 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
      rhythm, so it cannot break a tie. LaRue's text stays in `.cache/larue/` (CC BY-NC-SA); committed
      files cite it by line, page and composer only. `tools/larue.py crosscheck` compares LaRue with every
      match on the site.
+
+   - **Local search**, for sources still without a lead: `tools/local_search.py` searches RISM's
+     monthly export (`tools/rism_export.py`) for attributed copies RISM's own search cannot return:
+     in another key or metre, starting a note or two later (a pickup, or a part entering after
+     rests), past the first three bars, or behind the 40-hit cap. Candidates are retrieved by staff
+     position (letter steps, so any key), then kept only if pitch intervals, key signatures applied,
+     agree for 10 notes from at or near both starts, and rhythm agrees too for 8 (durations compared
+     as ratios, so halved note values agree; `tools/notation.py` decodes them with Verovio). The
+     candidates are merged with RISM's own results and judged by the quick rule and the full
+     comparison; a lead is kept only when that names one composer and the best local copy agrees
+     for 12 notes or more. `runs/<slug>/local.json` records the export it ran on, the candidates and
+     the leads (`"rule": "local search"`). On the sources with reviewed verdicts, this cut named the
+     confirmed composer in 92 of 96 leads, against 168 of 254 without it; on the sources it was
+     built for, review confirmed fewer
+     ([research/local-search-2026-12-01.md](research/local-search-2026-12-01.md)).
 
    In practice the full comparison pays off for single-copy matches. Shared openings almost never
    resolve: across the four genres, 3 of the 727 sources whose opening several named composers share got a lead
