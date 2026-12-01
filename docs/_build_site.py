@@ -252,6 +252,15 @@ def filter_group(key, title, options, data, selected=None):
             + "".join(buttons) + '<button type="button" class="filter-all">All</button></div></fieldset>')
 
 
+def date_cell(iso):
+    """Day the copy was identified, e.g. 26 Sep 2026; sorts by the ISO date, undated rows last."""
+    if not iso:
+        return '<td class="identified" data-sort=""><span class="where">–</span></td>'
+    y, m, d = iso.split("-")
+    month = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()[int(m) - 1]
+    return f'<td class="identified" data-sort="{iso}"><time datetime="{iso}">{int(d)} {month} {y}</time></td>'
+
+
 def results_row(r, genre_labels):
     leads = primary_leads(r)
     # Keep one row per anonymous copy. Multiple equally ranked leads retain their own
@@ -288,6 +297,7 @@ def results_row(r, genre_labels):
             f'<td>{"".join(composers)}</td>'
             f'<td class="incipit-count">{"".join(counts)}</td>'
             f'<td data-sort="{list(LABELS).index(r["verdict"])}">{badge(r["verdict"])}{"".join(statuses)}</td>'
+            + date_cell(r.get("identified", "")) +
             f'<td class="explanation">{"".join(notes)}</td></tr>')
 
 
@@ -298,7 +308,8 @@ def results_section(data, genre_labels):
                + filter_group("attribution", "Authorship", AUTHOR_FILTERS, data)
                + filter_group("prior", "RISM record", PRIOR_FILTERS, data)
                + filter_group("evidence", "Evidence", EVIDENCE_FILTERS, data))
-    rows = [results_row(r, genre_labels) for r in data]
+    # Newest identifications first; Python's stable sort keeps the verdict/composer order within a day.
+    rows = [results_row(r, genre_labels) for r in sorted(data, key=lambda r: r.get("identified", ""), reverse=True)]
     return (
         '<section aria-labelledby="results-title"><div class="results-heading"><h2 id="results-title">Results</h2>'
         '<button type="button" id="reset-filters" hidden>Reset filters</button></div>'
@@ -307,11 +318,13 @@ def results_section(data, genre_labels):
         '<noscript><p>All copies in this table are shown. Enable JavaScript to filter and sort.</p></noscript>'
         '<div class="scroll" role="region" aria-label="Attribution results" tabindex="0">'
         '<table id="results" class="idx sortable"><colgroup><col class="col-id"><col class="col-copy"><col class="col-genre">'
-        '<col class="col-match"><col class="col-incipits"><col class="col-verdict"><col class="col-note"></colgroup>'
+        '<col class="col-match"><col class="col-incipits"><col class="col-verdict"><col class="col-date"><col class="col-note"></colgroup>'
         '<thead><tr><th scope="col" data-col="0" data-type="number">RISM ID</th><th scope="col" data-col="1">Anonymous copy</th>'
         '<th scope="col" data-col="2" title="RISM search category; the matched work may have a different genre">Genre</th><th scope="col" data-col="3">Matches</th>'
         '<th scope="col" title="Reviewed matching openings out of all encoded openings, and how many attributed copies agree">Incipits</th>'
-        '<th scope="col" data-col="5" data-type="number">Verdict</th><th scope="col">Explanation</th></tr></thead><tbody>'
+        '<th scope="col" data-col="5" data-type="number">Verdict</th>'
+        '<th scope="col" data-col="6" aria-sort="descending" title="Day the match was first recorded with its current verdict">Identified</th>'
+        '<th scope="col">Explanation</th></tr></thead><tbody>'
         + "".join(rows) + '</tbody></table></div>'
         '<p id="no-results" hidden>No copies match these filters. Select another bubble or reset the filters.</p></section>')
 

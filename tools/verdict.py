@@ -17,16 +17,18 @@ must match at least one lead for that anonymous source. From Python, for a batch
 
 Rows are kept sorted by genre, anonymous id and composer, so diffs stay readable. The
 vocabularies are the ones tests/test_data.py enforces; see METHOD.md for what each value means.
+Each row's `date` is the day the lead first reached its current verdict (set automatically).
 """
 import argparse
 import csv
+import datetime
 import json
 import os
 
 VERDICTS = ("confirmed", "probable", "unresolved", "rejected")
 ATTRIBUTION = ("secure", "disputed", "uncertain", "name-only", "modern-copy", "work-only", "shared")
 PRIOR = ("new", "anonymous-record", "comparator-record", "title-names-work")
-FIELDS = ["genre", "anon_id", "composer", "identity", "verdict", "attribution", "prior", "note"]
+FIELDS = ["genre", "anon_id", "composer", "identity", "verdict", "attribution", "prior", "note", "date"]
 GENRE_ORDER = ["symphonies", "concertos", "operas", "sonatas", "overtures", "masses", "arias"]
 
 
@@ -57,10 +59,13 @@ class Verdicts:
             raise SystemExit("every verdict needs a note")
         for e in self._leads(anon, composer):
             self.dirty.add((anon, e["composer"]))
+            old = self.rows.get((anon, e["composer"]), {})
+            # `date` is when the lead first reached its current verdict; rewording a note keeps it.
+            date = old["date"] if old.get("verdict") == verdict and old.get("date") else datetime.date.today().isoformat()
             self.rows[(anon, e["composer"])] = {
                 "genre": self.slug, "anon_id": anon, "composer": e["composer"], "identity": identity, "verdict": verdict,
                 "attribution": "" if verdict == "rejected" else attribution,
-                "prior": "" if verdict == "rejected" else prior, "note": note}
+                "prior": "" if verdict == "rejected" else prior, "note": note, "date": date}
 
     def reject(self, anon, composer, note):
         self.set(anon, composer, "rejected", note)

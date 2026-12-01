@@ -122,6 +122,10 @@ finding are different questions.
 When RISM's heading on the attributed copy names the wrong person (a father for his son), the
 reviewed composer goes in `identity`; `composer` keeps RISM's heading, and the site shows both.
 
+`date` is the day a lead first reached its current verdict; `tools/verdict.py` sets it and keeps it
+when only the note changes. The site's Identified column shows, for each same-music or probable copy,
+the earliest date among its leading candidates, and lists the newest first.
+
 The note says what matched, in the records' own terms: which incipits, which incipit of the
 attributed copy (by RISM number and title), and what that is (an overture, an aria, a keyboard
 part of a first movement, the opening of a separate duet).

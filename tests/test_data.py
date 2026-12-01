@@ -400,3 +400,13 @@ def test_literature_rows_point_at_kept_leads():
         for r in csv.DictReader(f):
             assert (r["anon_id"], r["composer"]) in kept_keys, r
             assert len(r["citation"]) >= 40, r
+
+
+def test_verdicts_are_dated():
+    """Every verdict carries the ISO day it was reached; the site's Identified column and default
+    order come from it."""
+    for r in verdict_rows():
+        assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", r["date"] or ""), f"{r['anon_id']} / {r['composer']}: missing date"
+    data = json.loads((ROOT / "data" / "attributions.json").read_text())
+    for rec in data:
+        assert bool(rec["identified"]) == (rec["verdict"] in ("confirmed", "probable")), rec["id"]

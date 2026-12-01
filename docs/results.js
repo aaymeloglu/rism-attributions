@@ -66,6 +66,7 @@
       const value = row => row.cells[column].dataset.sort ?? row.cells[column].textContent.trim();
       const ordered = Array.from(body.rows).sort((a, b) => {
         const x = value(a), y = value(b);
+        if ((x === '') !== (y === '')) return x === '' ? 1 : -1; // blanks last either way
         const comparison = th.dataset.type === 'number' ? Number(x) - Number(y) : x.localeCompare(y, undefined, {numeric:true});
         return comparison * (ascending ? 1 : -1);
       });
