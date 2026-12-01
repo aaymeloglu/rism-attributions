@@ -17,7 +17,7 @@ must match at least one lead for that anonymous source. From Python, for a batch
 
 Rows are kept sorted by genre, anonymous id and composer, so diffs stay readable. The
 vocabularies are the ones tests/test_data.py enforces; see METHOD.md for what each value means.
-Each row's `date` is the day the lead first reached its current verdict (set automatically).
+Each row's `date` is the day the lead was first identified (confirmed or probable), or else reached its\ncurrent verdict; it is set automatically.
 """
 import argparse
 import csv
@@ -30,6 +30,10 @@ ATTRIBUTION = ("secure", "disputed", "uncertain", "name-only", "modern-copy", "w
 PRIOR = ("new", "anonymous-record", "comparator-record", "title-names-work")
 FIELDS = ["genre", "anon_id", "composer", "identity", "verdict", "attribution", "prior", "note", "date"]
 GENRE_ORDER = ["symphonies", "concertos", "operas", "sonatas", "overtures", "masses", "arias"]
+
+
+def _state(verdict):
+    return "identified" if verdict in ("confirmed", "probable") else verdict
 
 
 class Verdicts:
@@ -60,8 +64,9 @@ class Verdicts:
         for e in self._leads(anon, composer):
             self.dirty.add((anon, e["composer"]))
             old = self.rows.get((anon, e["composer"]), {})
-            # `date` is when the lead first reached its current verdict; rewording a note keeps it.
-            date = old["date"] if old.get("verdict") == verdict and old.get("date") else datetime.date.today().isoformat()
+            # `date` is when the lead entered its current state: identified (confirmed or probable),
+            # unresolved or rejected. Moving between confirmed and probable, or rewording a note, keeps it.
+            date = old["date"] if old.get("date") and _state(old.get("verdict")) == _state(verdict) else datetime.date.today().isoformat()
             self.rows[(anon, e["composer"])] = {
                 "genre": self.slug, "anon_id": anon, "composer": e["composer"], "identity": identity, "verdict": verdict,
                 "attribution": "" if verdict == "rejected" else attribution,
