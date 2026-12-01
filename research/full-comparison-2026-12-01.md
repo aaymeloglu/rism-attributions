@@ -150,7 +150,13 @@ checked against the record or the cited source before it was applied.
     fifth apart. But the Vivaldi movement opens with the triad and the anonymous one with the scale, and the
     concertos' other movements differ, so the rejection stands.
   
-  They also had a literature check of their own.
+  Their literature check ([`literature2/result_1.json`](full-comparison-2026-12-01/literature2/result_1.json),
+  merged into `literature-check.json`) found no conflict:
+  - **Varischino:** the words are already in the Venice *Odoacre* libretto of 1680, so they are not a Naples
+    addition. Lodi's 1923 Estense catalogue lists both Modena copies without composer.
+  - **Vinci:** Strohm places "Le belle che s'accendono" in Vinci's *Eraclea* (1724, Act II scene 7), written
+    for Farinelli.
+  - **Ziani:** Woyke's catalogue lists "Sì bella bocca" (Act I scene 8) in aria collections headed Ziani.
 
 ## Follow-ups
 
