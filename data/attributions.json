@@ -3457,7 +3457,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The single encoded incipit, the Allegro (1.1.1), matches the Allegro (1.1.1) of a G-major symphony headed Joseph Bonnark (RISM 530011280, H-Gk) note for note, rhythm included, over both encoded bars.",
+    "note": "The single encoded incipit, the Allegro (1.1.1), matches the Allegro (1.1.1) of a G-major symphony headed Joseph Bonnark (RISM 530011280, H-Gk) note for note, rhythm included, over both encoded bars. An anonymous overture at Mons, B-Mse FSE 242 (RISM 703004635), has the same opening. Bonnark is otherwise untraced: RISM knows no other source, and the cited Győr catalogue (Bárdos 1980, no. 124) could not be consulted.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -3495,7 +3495,12 @@
        "timesig": "c",
        "data": "''4.G8D{'''DC''BA}/4.G8D4.A8D//"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -6093,7 +6098,7 @@
     "verdict": "confirmed",
     "attribution": "uncertain",
     "prior": "new",
-    "note": "The Simphonie (1.1.1) matches, transposed and with the same rhythm, the bass air 'Chanter mille fois' (1.1.1) in excerpts from Omphale (RISM 704001483), an instrumental version of the air. RISM qualifies the excerpt copy's ascription to Destouches as conjectural.",
+    "note": "The Simphonie (1.1.1) matches, transposed and with the same rhythm, the bass air 'Chanter mille fois' (1.1.1) in excerpts from Omphale (RISM 704001483), an instrumental version of the air. La Motte's libretto places 'Chantez mille fois' in the Act II divertissement of Omphale; the excerpt copy's ascription to Destouches (1701) is qualified as conjectural in RISM, and Cardonne set the same libretto in 1769, so the composer stays uncertain until the 1701 score is compared.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -6133,7 +6138,12 @@
        "timesig": "3/4",
        "data": "4-8,DEFD/2A4A/'D4.D8E/xC,nBAGAE/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -10420,7 +10430,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The oboe opening of the Allegro (1.1.1) matches, rhythm included, the flute opening (1.1.1) of an arrangement of excerpts from Grétry's La caravane du Caire (RISM 454016556, D-Mbs): repeated Ds, then the same rising repeated-note figure to B. This 'symphony' is probably the opera's overture.",
+    "note": "The oboe opening of the Allegro (1.1.1) matches, rhythm included, the flute opening (1.1.1) of an arrangement of excerpts from Grétry's La caravane du Caire (RISM 454016556, D-Mbs), captioned '[1.] Ouverture de la Caravane du Caire': repeated Ds, then the same rising repeated-note figure to B. This Sinfonia's Allegro is the opera's overture. An anonymous E-flat overture at D-MBHk (RISM 456008066) has the same opening a semitone higher.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -10458,7 +10468,12 @@
        "timesig": "c/",
        "data": "2''DD/2.D{8FF}/{FG}{GG}{xGA}{AA}/{xAB}"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -28322,7 +28337,7 @@
     "verdict": "confirmed",
     "attribution": "uncertain",
     "prior": "new",
-    "note": "The Allegro (1.1.1) matches the Allegro (1.1.1) of a D-major symphony in Stockholm (RISM 190019232) note for note, rhythm included, to the end of the encoded incipit. RISM qualifies that copy's ascription to Tartini as conjectural.",
+    "note": "The Allegro (1.1.1) matches the Allegro (1.1.1) of a D-major symphony in Stockholm (RISM 190019232) note for note, rhythm included, to the end of the encoded incipit. That copy's name 'Tartini' is in a later hand and RISM qualifies the ascription as conjectural; the work is not in Capri's or the Discover Tartini catalogue. LaRue lists the incipit under Tartini (8483) and as an anonymous Dresden copy (8484), D-Dl Mus.2-N-20,19 (RISM 212001714), whose record names Tartini.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -28362,7 +28377,12 @@
        "timesig": "c",
        "data": "6'D/4D8-6-F4F3-{DEFGAB''C}/{8D'FE''C}{D'D}4-/{6D''D'AF}{D''D'AF}4''FF/{6'A''AEC}"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [

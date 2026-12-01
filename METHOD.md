@@ -19,7 +19,20 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
 2. **Leads** (`tools/leads.py <slug>`). A lead is one anonymous source paired with one
    attributed composer, kept when that composer's copies match two or more incipits, or one
    that no other named composer matches, provided two or more of the composer's copies match or
-   the search returned at most two hits. For each lead the script records:
+   the search returned at most two hits.
+
+   **Second pass** (genres with `"rivals"` set in `data/genres.json`; symphonies so far). Many sources
+   the first rule drops share one opening with several named composers. For these, the full incipits
+   of every composer's copies are compared, and a lead is made only when one composer stands apart:
+   its copies count the most differently numbered incipits, and every rival diverges from the
+   anonymous copy on one of them, stopping at least six pitches short of the winner and before the
+   end of either incipit. A rival whose agreement runs to the end of the shorter incipit, or whose
+   copies do not encode that incipit, makes a tie, and the source gets no lead. The winner and every
+   rival with a counted incipit become leads, so the rivals get verdicts too.
+   `tools/leads.py <slug> --triage <out.json>` reports the tiers for any genre without changing its
+   leads.
+
+   For each lead the script records:
    - per incipit, every attributed incipit that agrees with it, best first, both from the start
      and with one incipit starting partway into the other (a part entering after rests). The
      reported match is the best witness that counts, so a longer agreement that fails the
