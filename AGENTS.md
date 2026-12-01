@@ -50,6 +50,8 @@ Do not install anything beyond the above without asking.
 
 - **Search the next genre.**
   1. Follow "Adding a genre" in METHOD.md (`discover.py`, `leads.py`, `review.py`, `verdict.py`). The order is in `data/genres.json`.
+     - `leads.py` applies one lead rule with two conditions: the quick rule on the search hits, then a full comparison for sources the quick rule leaves without a lead (METHOD.md, step 2). Leads from the second carry `"rule": "full comparison"`; review them like any other.
+     - The full comparison earns its keep on sources where one attributed copy matched among many hits. Where several composers share an opening it almost never finds a winner, so expect few leads from those.
   2. Before a new genre's matches count as identifications, give them the blind re-read and the literature check below.
   3. Run `tests/` and fix what it flags, rather than editing the tests to pass.
 - **Has RISM changed anything.** Run `uv run python tools/recheck.py <out.json>`.
@@ -57,9 +59,11 @@ Do not install anything beyond the above without asking.
   - Every record shows an `incipits` change, which is rendering drift. Read only the substantive fields.
   - Record a resolved copy in `data/rism_updates.csv` and move its prior to `anonymous-record`.
 - **Blind re-read.**
-  1. `uv run python tools/blind.py build <dir>` writes test and control packets. `tools/blind.py movements <dir>` writes a search for incipits the automatic comparison did not count.
+  1. `uv run python tools/blind.py build <dir>` writes test and control packets. For matches added since the last round, use `tools/blind.py build research/<round>/blind --new --controls 4 --review blind-YYYY-MM-DD`, which builds items only for confirmed leads not yet in `data/reviewed_incipits.csv`. `tools/blind.py movements <dir>` writes a search for incipits the automatic comparison did not count.
   2. Each batch goes to a separate session or subagent that sees only `prompts/blind-reader.md` and its batch file: no repository, no names, no web. If your agent cannot start one, say so; a reading made with the data in view is not blind.
   3. `tools/blind.py score <dir>` scores the answers. `tools/blind.py csv <dir> ...` rebuilds `data/reviewed_incipits.csv`: a pair counts only if every blind reading of it was "same".
+     - Pass every archived round's directory, not just the new one; `BLIND_ROUNDS` in `tests/test_data.py` lists them. Add the new round there.
+     - Check that the rebuilt file only gains rows.
   4. Check by hand every case where a reviewer also called a decoy the same. It is either another copy of the same work, a shared borrowed theme, or a conflicting attribution.
   5. If the decoder (`tools/notation.py`) changes, re-issue the affected items with `tools/blind.py reread`.
 - **Literature check.**
@@ -77,7 +81,8 @@ Do not install anything beyond the above without asking.
 - **Copies.** Several RISM records can describe one manuscript. Count shelfmarks, not records.
 - **Prior identification.** "Not noted in RISM" does not mean unknown to scholars. Check the composer's thematic catalogue, and say what could not be reached.
 - **Notes.** Cite RISM's own incipit labels and record numbers, and never computed movement numbers; the tests enforce this. Pages state current findings; history belongs in Git and `research/`.
-- **Review.** After each substantive change, have an independent reviewer (another model or a person) review it read-only, and apply only the findings that hold up against the records.
+- **Review.** After each substantive change, have an independent reviewer (another model or a person) review it read-only, and apply only the findings that hold up against the records. Re-check any fact a reviewer or research agent supplies before it goes into a note.
+- **Running Codex as the reviewer.** `codex exec` reads stdin into its prompt, so run it as `codex exec -s read-only ... < /dev/null`. Otherwise a background run waits forever on stdin.
 
 ## Checks before committing
 
