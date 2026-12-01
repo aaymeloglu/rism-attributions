@@ -34,7 +34,7 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
      counted incipit become leads, marked `"rule": "full comparison"`, so the rivals get verdicts
      too. `tools/leads.py <slug> --triage <out.json>` writes every source's outcome without
      writing leads.
-   - **LaRue**, for sources still without a lead: Jan LaRue's *Thematic Identifier* (1988) lists
+   - **LaRue**, for sources still without a lead: Jan LaRue's *Thematic Identifier* (1988, [open on Manifold](https://publish.iupress.indiana.edu/projects/a-catalogue-of-18th-century-symphonies)) lists
      16,547 symphony and overture openings as note letters, each with a composer or "ANON." and a
      siglum. `tools/larue.py search <slug>` matches each anonymous copy's first-violin first-movement
      incipits against it: at least 12 letters (8 with repeats collapsed), agreeing from the start over

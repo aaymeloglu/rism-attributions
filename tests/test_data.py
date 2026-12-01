@@ -438,3 +438,18 @@ def test_larue_expand_and_keys():
     assert not larue.same_composer("STAMITZ, Anton (1754-c.1820)", "Stamitz, Johann (1717-1757)")
     assert larue.same_composer("TOESCHI, Cari Joseph", "Toeschi, Carl Joseph (1731-1788)")
     assert larue.same_composer("MARTIN Y SOLER, Vicente (1754-1806)", "Martín y Soler, Vicente (1754-1806)")
+
+
+def test_larue_pages_are_linked():
+    """Every LaRue page a note or printed-source citation gives links to that page on Manifold."""
+    sys.path.insert(0, str(ROOT / "docs"))
+    import _build_site
+    texts = [r["note"] for r in verdict_rows() if "LaRue" in r["note"]]
+    with open(ROOT / "data" / "literature.csv") as f:
+        texts += [r["citation"] for r in csv.DictReader(f) if "LaRue" in r["citation"]]
+    for t in texts:
+        cited = re.findall(r"\bpp?\. (\d+)(?:(?: and | ?, ?)(\d+))?", t[t.find("LaRue"):])
+        pages = [p for pair in cited for p in pair if p]
+        out = _build_site.prose(t)
+        for p in pages:
+            assert f'#page_{p}">{p}</a>' in out, (t[:80], p)
