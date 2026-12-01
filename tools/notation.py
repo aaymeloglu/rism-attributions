@@ -91,3 +91,138 @@ def readable(clef, keysig, timesig, data):
                     toks.append("rest" + (f" x{el.get('num')} bars" if el.get("num") else ""))
         bars.append("  ".join(toks) or "rest")
     return "| " + " | ".join(bars) + " |"
+
+
+BEATS = {"breve": 8.0, "1": 4.0, "2": 2.0, "4": 1.0, "8": 0.5, "16": 0.25, "32": 0.125, "64": 0.0625, "128": 0.03125}
+
+
+def events(clef, keysig, timesig, data):
+    """Sounding notes as [(MIDI pitch, beats until the next note)], for rhythm-aware comparison:
+    grace notes dropped, a tied note merged with its continuation, a chord read by its first note,
+    a rest added to the note before it, leading rests dropped; tuplets scaled (3 in the time of 2)."""
+    tk = _toolkit()
+    tk.loadData(json.dumps({"clef": clef, "keysig": keysig, "timesig": timesig, "data": expand_repeats(data)}))
+    tk.renderToMIDI()
+    root = ET.fromstring(tk.getMEI())
+    parent = {child: p for p in root.iter() for child in p}
+
+    def scale(el):
+        f = 1.0
+        while el is not None:
+            if el.tag == MEI + "tuplet":
+                f *= float(el.get("numbase") or 2) / float(el.get("num") or 3)
+            el = parent.get(el)
+        return f
+
+    def grace(el):
+        while el is not None:
+            if el.get("grace") or el.tag == MEI + "graceGrp":
+                return True
+            el = parent.get(el)
+        return False
+
+    def beats(el):
+        b = BEATS.get(el.get("dur") or "", 0.0)
+        d = int(el.get("dots") or 0)
+        return b * (2 - 0.5 ** d) * scale(el)
+
+    tied = {t.get("startid", "").lstrip("#") for t in root.iter(MEI + "tie")}
+    out, tie_open = [], False
+    for el in root.iter():
+        tag = el.tag.replace(MEI, "")
+        if tag == "chord":
+            first = el.find(MEI + "note")
+            for n in el.findall(MEI + "note"):
+                n.set("_inchord", "1")
+            if first is None or grace(el):
+                continue
+            pitch = tk.getMIDIValuesForElement(first.get(XMLID)).get("pitch")
+            if tie_open and out:
+                out[-1][1] += beats(el)
+            else:
+                out.append([pitch, beats(el)])
+            tie_open = first.get(XMLID) in tied
+        elif tag == "note" and el.get("_inchord") is None:
+            if grace(el):
+                continue
+            pitch = tk.getMIDIValuesForElement(el.get(XMLID)).get("pitch")
+            if tie_open and out:
+                out[-1][1] += beats(el)
+            else:
+                out.append([pitch, beats(el)])
+            tie_open = el.get(XMLID) in tied
+        elif tag == "rest" and out:
+            out[-1][1] += beats(el)
+            tie_open = False
+    return [(p, b) for p, b in out if p]
+
+
+def _serve():
+    """Worker loop for events_many(): one JSON incipit per line in, one JSON event list per line out."""
+    import sys
+    for line in sys.stdin:
+        i = json.loads(line)
+        try:
+            ev = events(i["clef"], i["keysig"], i["timesig"], i["data"])
+        except Exception:
+            ev = []
+        sys.stdout.write(json.dumps(ev) + "\n")
+        sys.stdout.flush()
+
+
+def events_many(items, cache_path):
+    """events() for many incipits ({clef, keysig, timesig, data}), in a worker process so that an
+    incipit that crashes Verovio (it segfaults on some malformed input) costs only that incipit:
+    the worker is restarted after it and the incipit gets no events. Results are cached on disk by
+    the incipit's content. Returns a list parallel to items."""
+    import hashlib
+    import os
+    import subprocess
+    import sys
+    key = lambda i: hashlib.sha1(json.dumps([i["clef"], i["keysig"], i["timesig"], i["data"]]).encode()).hexdigest()
+    cache = {}
+    if os.path.exists(cache_path):
+        with open(cache_path) as f:
+            for line in f:
+                k, ev = json.loads(line)
+                cache[k] = ev
+    keys = [key(i) for i in items]
+    todo = []
+    seen = set()
+    for k, i in zip(keys, items):
+        if k not in cache and k not in seen:
+            seen.add(k)
+            todo.append((k, i))
+    os.makedirs(os.path.dirname(cache_path), exist_ok=True)
+    with open(cache_path, "a") as out:
+        pos = 0
+        while pos < len(todo):
+            proc = subprocess.Popen([sys.executable, os.path.abspath(__file__), "--serve"], stdin=subprocess.PIPE,
+                                    stdout=subprocess.PIPE, text=True, bufsize=1)
+            while pos < len(todo):
+                k, i = todo[pos]
+                try:
+                    proc.stdin.write(json.dumps(i) + "\n")
+                    proc.stdin.flush()
+                    line = proc.stdout.readline()
+                except BrokenPipeError:
+                    line = ""
+                if not line:  # the worker crashed on this incipit
+                    ev = []
+                    pos += 1
+                    cache[k] = ev
+                    out.write(json.dumps([k, ev]) + "\n")
+                    break
+                ev = json.loads(line)
+                cache[k] = ev
+                out.write(json.dumps([k, ev]) + "\n")
+                pos += 1
+            proc.kill()
+            proc.wait()
+    return [cache[k] for k in keys]
+
+
+if __name__ == "__main__":
+    import sys
+    if sys.argv[1:] == ["--serve"]:
+        _serve()

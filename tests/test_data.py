@@ -454,3 +454,21 @@ def test_larue_pages_are_linked():
         out = _build_site.prose(t)
         for ref, page in re.findall(r"(\blines? \d+(?:-\d+)?, p\. (\d+))", after):
             assert f'#page_{page}">{ref}</a>' in out, (t[:80], ref)
+
+
+def test_staff_positions_and_rhythm():
+    """Local search: staff positions ignore accidentals; events merge ties, scale tuplets and drop
+    graces; rhythm agreement compares duration ratios, so halved note values still agree. Invented
+    examples."""
+    import pae
+    import notation
+    import local_search
+    assert pae.staff_positions("'4CDE8F") == pae.staff_positions("'4xCDxEF") == [28, 29, 30, 31]
+    ev = notation.events("G-2", "", "4/4", "4C+8CD(6EFG)4A")
+    assert [p for p, _ in ev] == [60, 62, 64, 65, 67, 69]
+    assert ev[0][1] == 1.5 and abs(ev[2][1] - 1 / 6) < 1e-9
+    a = notation.events("G-2", "", "4/4", "4CDEF/GABC")
+    halved = notation.events("G-2", "", "2/4", "8CDEF/GABC")
+    other = notation.events("G-2", "", "4/4", "8CDEF4G8A/2BC")
+    assert local_search.rhythm_agreement(a, halved) == 8
+    assert local_search.rhythm_agreement(a, other) == 4
