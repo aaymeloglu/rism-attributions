@@ -1,0 +1,300 @@
+[
+ {
+  "item": "BMNWX",
+  "kind": "control",
+  "anon_id": "400061304",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro spiritoso",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "301006668",
+    "incipit": "1.17.2",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "250014259",
+    "incipit": "1.11.1 Nro 10. Duetto. Allegro assai",
+    "agree": 6
+   },
+   "C": {
+    "role": "pool",
+    "source": "240002462",
+    "incipit": "1.1.1 Intrada. Allegro",
+    "agree": 5
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "1001276280",
+    "incipit": "1.2.1 Gloria All[egr]o",
+    "agree": 12
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "vocal bass G C C C G G G E G G E C after 10 bars of rest. No rising D-F#-A arpeggio and no dotted figure",
+   "B": "repeated Bb Bb Bb, then broken-chord sixteenths in Bb. Unrelated to D F# A | D. A F# A F# D",
+   "C": "F# rest A F# D A F# | G rest B G D B G: falling arpeggios only. The anonymous line is D h F# A rising, then D q. A. Only a generic arpeggio is shared",
+   "D": "C C6 E C G C E G | C rest E G: a C-major arpeggio figure with a different rhythm and contour"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "LGWBQ",
+  "kind": "test",
+  "anon_id": "500230659",
+  "composer": "Martín y Soler, Vicente (1754-1806)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro non molto",
+  "match_source": "1001127396",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "211007073",
+    "incipit": "1.3.1 Gigue.",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "201004841",
+    "incipit": "1.4.1 Presto",
+    "agree": 5
+   },
+   "C": {
+    "role": "true",
+    "source": "1001127396",
+    "incipit": "1.1.1",
+    "agree": 13
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001230370",
+    "incipit": "1.1.1",
+    "agree": 5
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "F | Bb A Bb Bb A Bb repeated neighbour figure, then C D Eb Eb D C. Unrelated",
+   "B": "A | D C# D D C# D neighbour-note figure. No E q. G-F-E-F opening",
+   "C": "E q. (g)G F E F | G (q.~G) C B | C G G A F | F D E E q.: same as the anonymous line. The anonymous bar 2 is shortened in encoding (a grace A and G e instead of the tied G), so only that bar's rhythm differs",
+   "D": "E | A G# A A G# A neighbour figure in eighths. Unrelated"
+  },
+  "notes_agreeing": {
+   "C": 15
+  }
+ },
+ {
+  "item": "MWTTF",
+  "kind": "control",
+  "anon_id": "900001294",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001072507",
+    "incipit": "1.2.1 Moderato",
+    "agree": 5
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "1001369263",
+    "incipit": "1.1.1 In exitu Israel. All[egr]o",
+    "agree": 9
+   },
+   "C": {
+    "role": "rival",
+    "source": "240008159",
+    "incipit": "1.1.1",
+    "agree": 1
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001097477",
+    "incipit": "1.8.1 Coda",
+    "agree": 5
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "C q Eb Db C Bb | Ab h Ab: falls with eighths and a half note. The anonymous line is A q. G e F q | E E F",
+   "B": "rest Bb D C Bb A A Bb | G A F# G: in 4/4 with repeated-note text declamation. No match",
+   "C": "D h | C Bb h A h | A Bb | G A | F# D: a chorale in half notes, different contour and rhythm",
+   "D": "A h G e F e | E F C A F q: starts on A5 with G F, but the rhythm is h e e rather than q. e q, and it continues E F C A F where the anonymous line has E E F | D q. E C#"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "NKNFC",
+  "kind": "test",
+  "anon_id": "850609534",
+  "composer": "Martín y Soler, Vicente (1754-1806)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro non molto",
+  "match_source": "1001006221",
+  "match_incipit": "1.1.1 Allegro non molto",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "1001006221",
+    "incipit": "1.1.1 Allegro non molto",
+    "agree": 11
+   },
+   "B": {
+    "role": "rival",
+    "source": "250004015",
+    "incipit": "1.1.1 No. 1. Allegro",
+    "agree": 11
+   },
+   "C": {
+    "role": "rival",
+    "source": "469398900",
+    "incipit": "1.1.1 Allegro.",
+    "agree": 11
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001230370",
+    "incipit": "1.1.1",
+    "agree": 5
+   }
+  },
+  "outcome": "same+decoy",
+  "same": [
+   "A",
+   "B",
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "E q. (g)G F E F | G q.~G C B | C G G A F: identical pitches and rhythm for all three anonymous bars. A adds a fourth bar F D E E",
+   "B": "B q. (g)D C B C | D q.~D G F# | G D D E C: same line a fifth higher, rhythm identical",
+   "C": "E q. (g)G F E F | G q.~G C B | C G G A F: identical. Only the grace note is a sixteenth instead of an eighth",
+   "D": "E then A G# A A G# A neighbour-note figure in running eighths. No dotted-quarter E and no G-F-E-F turn"
+  },
+  "notes_agreeing": {
+   "A": 14,
+   "B": 13,
+   "C": 14
+  }
+ },
+ {
+  "item": "RZFVT",
+  "kind": "control",
+  "anon_id": "1001036244",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Nro 1. | Aria Duetto | con Flauti e Corni. | Andante.",
+  "candidates": {
+   "A": {
+    "role": "rejected",
+    "source": "400110513",
+    "incipit": "1.14.1 [p. 186: 7. Szene, Nr. 14] Air.",
+    "agree": 4
+   },
+   "B": {
+    "role": "rejected",
+    "source": "400110500",
+    "incipit": "1.14.1 [p. 103: 2. Akt, 5. Szene, Nr. 15 Arie] Allegro",
+    "agree": 4
+   },
+   "C": {
+    "role": "rejected",
+    "source": "858000024",
+    "incipit": "1.14.2",
+    "agree": 5
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "400110748",
+    "incipit": "1.7.1 [p. 116: 4. Szene, Nr. 8] Air. | Le Philisophe [links, von Liebeskind mit Bleistift:] Maikönigin N|o 7.",
+    "agree": 5
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "vocal D D | G G B A A C | C B: no dotted-eighth plus 32nd-note figures, different line",
+   "B": "tenor Bb h. C h. | D C Bb | A G F: a slow 3/4 descent, unrelated",
+   "C": "A | D q. E F# F# E E D | D e. C# C# q: a 3/4 vocal line with sixteenth turns. Different pitches and metre",
+   "D": "D D G G G A B | A A rest A B C# D E D C# | D h.: an eighth-note 12/8 line, no dotted 32nd figure"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "ZBBQS",
+  "kind": "test",
+  "anon_id": "840002821",
+  "composer": "Dauvergne, Antoine (1713-1797)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Grave",
+  "match_source": "806250234",
+  "match_incipit": "1.1.1 Grave; Presto",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "551002435",
+    "incipit": "1.7.1 6 Var:",
+    "agree": 8
+   },
+   "B": {
+    "role": "pool",
+    "source": "240003711",
+    "incipit": "1.2.1 Allegro",
+    "agree": 8
+   },
+   "C": {
+    "role": "pool",
+    "source": "280000015",
+    "incipit": "1.1.1 Allegro di molto",
+    "agree": 8
+   },
+   "D": {
+    "role": "true",
+    "source": "806250234",
+    "incipit": "1.1.1 Grave; Presto",
+    "agree": 2
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "continuous sixteenth scales F G F Eb D Bb C D... No dotted-quarter F followed by a run to F and the octave drop",
+   "B": "G e A B C D E F# s G e D q B e: a sixteenth scale in a different rhythm, then D B where the anonymous line drops an octave. Only a scale run is shared",
+   "C": "D rest A rest D | D h tied, then a run to D6 | D q. D e D q. D e: a different rhythm and structure",
+   "D": "F q. run G A Bb C D E F q F4 q | G q. run A Bb C D E F G q G4 q: identical. The run is encoded as grace notes"
+  },
+  "notes_agreeing": {
+   "D": 18
+  }
+ }
+]

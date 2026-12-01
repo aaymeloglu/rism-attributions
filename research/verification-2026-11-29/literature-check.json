@@ -1919,13 +1919,13 @@
   "catalogue": "LaRue 1988; Haberkamp, KBM 6 (Thurn und Taxis), p.184 for the comparator",
   "work_in_catalogue": "LaRue incipit 6933 (composer code P584 Piazza; OCR 'P5 84')",
   "conflict": "none-found",
-  "conflict_detail": "In LaRue, incipit 6933 'D:DEDCDEDADFGFEFGF2D' is filed under Piazza alone, and it matches this incipit note for note, grace notes included. The next entry, 6934 'DEDCDEDA2DEDCDEDAD' (ANON. S-Skma), shares the first nine notes and then diverges; whether it is a different work or a variant cannot be told from the code alone.",
+  "conflict_detail": "In LaRue, incipit 6933 'D:[LaRue incipit omitted]' is filed under Piazza alone, and it matches this incipit note for note, grace notes included. The next entry, 6934 'DEDCDEDA2DEDCDEDAD' (ANON. S-Skma), shares the first nine notes and then diverges; whether it is a different work or a variant cannot be told from the code alone.",
   "anon_copy_in_literature": "none-found",
   "anon_copy_detail": "LaRue's incipit index shows only the composer code for 6933, so whether LaRue cites the S-Skma Alströmer copy under Piazza cannot be told from the snippet.",
   "evidence": [
    {
     "source": "LaRue, A Catalogue of 18th-Century Symphonies (1988), IA catalogueof18thc00laru (full-text search hit)",
-    "snippet": "6932 D:DEDCDCEAE G943 GUGLIELMI / 6933 D:DEDCDEDADFGFEFGF2D P5 84 PIAZZA / 6934 D:DEDCDEDA2DEDCDEDAD ANON. S-Skma"
+    "snippet": "6932 D:[LaRue incipit omitted] G943 GUGLIELMI / 6933 D:[LaRue incipit omitted] P5 84 PIAZZA / 6934 D:[LaRue incipit omitted] ANON. S-Skma"
    },
    {
     "source": "RISM 450010294 (D-Rtt Piazza 1)",
@@ -1965,19 +1965,19 @@
   "anon_id": "300257516",
   "composer": "Pichl, Václav (1741-1805)",
   "catalogue": "Zakin (ZakP) in The Symphony 1720-1840 Reference Volume; LaRue 1988",
-  "work_in_catalogue": "ZakP 21 (via RISM comparator); LaRue incipit 'C:2CDEF2GAB2CBAG' under P592 Pichl",
+  "work_in_catalogue": "ZakP 21 (via RISM comparator); LaRue incipit 'C:[LaRue incipit omitted]' under P592 Pichl",
   "conflict": "none-found",
-  "conflict_detail": "LaRue files the full incipit under Pichl only, and 'Pichl 21' does not occur in Murray's Rosetti catalogue. The entry just before it, 'C:2CDEF2GAB2C R612 RITSCHELL', shares the first 11 notes and stops there; whether it is the same work or only a similar opening cannot be told from the snippet, and LaRue does not mark it as a conflict.",
+  "conflict_detail": "LaRue files the full incipit under Pichl only, and 'Pichl 21' does not occur in Murray's Rosetti catalogue. The entry just before it, 'C:[LaRue incipit omitted] R612 RITSCHELL', shares the first 11 notes and stops there; whether it is the same work or only a similar opening cannot be told from the snippet, and LaRue does not mark it as a conflict.",
   "anon_copy_in_literature": "none-found",
   "anon_copy_detail": "RISM catalogues the anonymous PL-Kd 288 copy from Mrowiec 1986 (Gidle catalogue, no. 288/3), which I could not reach.",
   "evidence": [
    {
     "source": "LaRue, A Catalogue of 18th-Century Symphonies (1988), IA catalogueof18thc00laru (full-text search hit)",
-    "snippet": "C: 3776 C: 2CDEF2GAB//4CB4DC M489 MEDERTTSCH 2CDEF2GABCGECG H708 HOFMANN 2CDEF2GAB2C R612 RTTSCHELL"
+    "snippet": "C: 3776 C: [LaRue incipit omitted]//[LaRue incipit omitted] M489 MEDERTTSCH [LaRue incipit omitted] H708 HOFMANN [LaRue incipit omitted] R612 RTTSCHELL"
    },
    {
     "source": "LaRue, A Catalogue of 18th-Century Symphonies (1988), IA catalogueof18thc00laru (full-text search hit)",
-    "snippet": "RTTSCHELL 2CDEF2GAB2CBAG P592 PICHL 2CDEF2GAB4CG4EC W767 WINEBERGER 2CDEF2GAB5C H409 HAYDN (separate highlight; 'RTTSCHELL' is OCR for Ritschell)"
+    "snippet": "RTTSCHELL [LaRue incipit omitted] P592 PICHL [LaRue incipit omitted] W767 WINEBERGER [LaRue incipit omitted] H409 HAYDN (separate highlight; 'RTTSCHELL' is OCR for Ritschell)"
    },
    {
     "source": "RISM 1001302071 (PL-Kk Kk.I.726)",
@@ -1993,13 +1993,13 @@
   "catalogue": "Zakin (ZakP) in The Symphony 1720-1840 Reference Volume; LaRue 1988",
   "work_in_catalogue": "ZakP 5, Symphony in F major ('Cybele' on the CZ-K copy); LaRue 13407",
   "conflict": "none-found",
-  "conflict_detail": "LaRue 13407 'F:FCDABCDCBABGCABC' is filed under Pichl alone and matches the incipit exactly. 'Pichl 5' does not occur in Murray's list of Pichl/Rosetti conflicts.",
+  "conflict_detail": "LaRue 13407 'F:[LaRue incipit omitted]' is filed under Pichl alone and matches the incipit exactly. 'Pichl 5' does not occur in Murray's list of Pichl/Rosetti conflicts.",
   "anon_copy_in_literature": "none-found",
   "anon_copy_detail": "RISM cites Maciejewski 1985 (Barczewo inventory, no.10) for the anonymous copy; I could not reach it.",
   "evidence": [
    {
     "source": "LaRue, A Catalogue of 18th-Century Symphonies (1988), IA catalogueof18thc00laru (full-text search hit)",
-    "snippet": "13407 F : FCDABCDCBABGCABC P592 PICHL 13408 F:FCD2B2ABG V254"
+    "snippet": "13407 F : [LaRue incipit omitted] P592 PICHL 13408 F:[LaRue incipit omitted] V254"
    },
    {
     "source": "The Symphony 1720-1840, Reference Volume: Contents of the Set and Collected Thematic Indexes (1986), IA symphony172018400000unse (full-text search hit)",
@@ -2015,7 +2015,7 @@
   "catalogue": "Angerer's Pokorný index (AngP) in The Symphony 1720-1840 Reference Volume; LaRue 1988",
   "work_in_catalogue": "AngP D62; LaRue 9696 (P761 Pokorny)",
   "conflict": "conflict",
-  "conflict_detail": "The matched copy (D-Rtt Eisenmann 2) is a Pokorný autograph, but its title page says 'Eisenmann' and the 1782 Thurn und Taxis catalogue lists it as Eisenmann no.2. Angerer's index keeps it as Pokorný's: 'Cat. Ref.: Thurn und Taxis, Eisenmann 2 ... Source: D-brd Rtt Eisenmann 2 (autograph)'. In LaRue, 9696 'D: FAG3FEFAG3FCD' (Pokorny) matches this incipit, and the next entry, 9697 'D:FAG3FEFAG3F2CFGABA', is under E360 EISENMANN with the same first 11 notes and a different continuation. The Regensburg Pokorný symphonies have a known authenticity problem. Caveat: the index columns are badly OCR'd. A scoring with '2 clno' and 'ca. 1770' appears just before the Eisenmann 2 reference, while the D62 heading follows '2 vl, vla, b, 2 fl, 2 cor ... ca. 1760' (the comparator's scoring), so how the fragments split between entries is uncertain.",
+  "conflict_detail": "The matched copy (D-Rtt Eisenmann 2) is a Pokorný autograph, but its title page says 'Eisenmann' and the 1782 Thurn und Taxis catalogue lists it as Eisenmann no.2. Angerer's index keeps it as Pokorný's: 'Cat. Ref.: Thurn und Taxis, Eisenmann 2 ... Source: D-brd Rtt Eisenmann 2 (autograph)'. In LaRue, 9696 'D: [LaRue incipit omitted]' (Pokorny) matches this incipit, and the next entry, 9697 'D:[LaRue incipit omitted]', is under E360 EISENMANN with the same first 11 notes and a different continuation. The Regensburg Pokorný symphonies have a known authenticity problem. Caveat: the index columns are badly OCR'd. A scoring with '2 clno' and 'ca. 1770' appears just before the Eisenmann 2 reference, while the D62 heading follows '2 vl, vla, b, 2 fl, 2 cor ... ca. 1760' (the comparator's scoring), so how the fragments split between entries is uncertain.",
   "anon_copy_in_literature": "none-found",
   "anon_copy_detail": "",
   "evidence": [
@@ -2033,7 +2033,7 @@
    },
    {
     "source": "LaRue, A Catalogue of 18th-Century Symphonies (1988), IA catalogueof18thc00laru (full-text search hit)",
-    "snippet": "9696 D: FAG3FEFAG3FCD P761 POKORNY 9697 D:FAG3FEFAG3F2CFGABA E360 EISENMANN 9698 D:F2ABADFADFACD"
+    "snippet": "9696 D: [LaRue incipit omitted] P761 POKORNY 9697 D:[LaRue incipit omitted] E360 EISENMANN 9698 D:[LaRue incipit omitted]"
    },
    {
     "source": "Miscellanea Musicologica (1977), GB nXzJC0BGmokC",
@@ -2115,7 +2115,7 @@
   "evidence": [
    {
     "source": "LaRue, A Catalogue of 18th-Century Symphonies (1988), IA catalogueof18thc00laru (full-text search hit)",
-    "snippet": "V465 VENTO FAFAFDEDFGAF R491 RICCI FAFAFDEDFGFABAF ANON. D/BRD-DO FAFA3F C933 CRISPI"
+    "snippet": "V465 VENTO [LaRue incipit omitted] R491 RICCI [LaRue incipit omitted] ANON. D/BRD-DO [LaRue incipit omitted] C933 CRISPI"
    },
    {
     "source": "RISM 400012916 (CH-E 13,3)",
@@ -2167,7 +2167,7 @@
    },
    {
     "source": "LaRue, A Catalogue of 18th-Century Symphonies (1988), IA catalogueof18thc00laru (full-text search hit)",
-    "snippet": "E$ : EBGAFEBGAF H708 HOFMANN 11045 E$:EBGAF2EGBDF R594 RISO 11046 E$ : EBGBABAB Z730"
+    "snippet": "E$ : [LaRue incipit omitted] H708 HOFMANN 11045 E$:[LaRue incipit omitted] R594 RISO 11046 E$ : [LaRue incipit omitted] Z730"
    }
   ],
   "confidence": "medium",
@@ -2311,11 +2311,11 @@
   "conflict": "none-found",
   "conflict_detail": "",
   "anon_copy_in_literature": "listed-anonymous",
-  "anon_copy_detail": "LaRue gives the same incipit twice: '9584 D : FAFABCDABCD S120 SACCHINI' and '9585 D: FAFABCDABCD ANON. H-Gc'. The anonymous Győr copy is thus listed but not linked to Sacchini. LaRue's siglum H-Gc differs from RISM's H-Gk, so it is probable but not certain that this is the same manuscript (AMC Sinf. 10). RISM also catalogues the copy from Bárdos 1980 no.1864.",
+  "anon_copy_detail": "LaRue gives the same incipit twice: '9584 D : [LaRue incipit omitted] S120 SACCHINI' and '9585 D: [LaRue incipit omitted] ANON. H-Gc'. The anonymous Győr copy is thus listed but not linked to Sacchini. LaRue's siglum H-Gc differs from RISM's H-Gk, so it is probable but not certain that this is the same manuscript (AMC Sinf. 10). RISM also catalogues the copy from Bárdos 1980 no.1864.",
   "evidence": [
    {
     "source": "LaRue, A Catalogue of 18th-Century Symphonies (1988), IA catalogueof18thc00laru (full-text search hit)",
-    "snippet": "A925 AUMON 9584 D : FAFABCDABCD S120 SACCHINI 9585 D: FAFABCDABCD ANON. H-Gc 9586 D:FAFAD2ADFA"
+    "snippet": "A925 AUMON 9584 D : [LaRue incipit omitted] S120 SACCHINI 9585 D: [LaRue incipit omitted] ANON. H-Gc 9586 D:[LaRue incipit omitted]"
    },
    {
     "source": "RISM 104771 (US-R M1500.S119L)",
@@ -2363,11 +2363,11 @@
   "evidence": [
    {
     "source": "LaRue, A Catalogue of 18th-Century Symphonies (1988), IA catalogueof18thc00laru (full-text search hit)",
-    "snippet": "8852 D:4DADFAF SI 89 SAMMARTINI 8853 D:4DADFAFDGECDADF A139 ABEL 8854 D:4DADFAFEGECAC ANON"
+    "snippet": "8852 D:[LaRue incipit omitted] SI 89 SAMMARTINI 8853 D:[LaRue incipit omitted] A139 ABEL 8854 D:[LaRue incipit omitted] ANON"
    },
    {
     "source": "LaRue, A Catalogue of 18th-Century Symphonies (1988), IA catalogueof18thc00laru (full-text search hit)",
-    "snippet": "ANON. USSR-Koe 8855 D:4DADFAFEGECACDA ANON. CS-Pnm/Doksy 8856 D:4DADFE2ABCD4EAEGFD B229 BARBANDT (separate highlight)"
+    "snippet": "ANON. USSR-Koe 8855 D:[LaRue incipit omitted] ANON. CS-Pnm/Doksy 8856 D:[LaRue incipit omitted] B229 BARBANDT (separate highlight)"
    },
    {
     "source": "Morrow, The Symphonic Repertoire, Vol. I (2024), GB XI37EAAAQBAJ",

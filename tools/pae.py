@@ -54,15 +54,18 @@ def expand_groups(data):
     return re.sub(r"!([^!]*)!(f+)", lambda m: m.group(1) * (1 + len(m.group(2))), data)
 
 
-def measures(data, ks="", graces=False):
+def measures(data, ks="", graces=False, names=False):
     """Pitches (MIDI numbers) per measure, with `i` measure repeats expanded. Grace notes are
     dropped unless graces=True (one copy may write out an ornament another writes as graces).
 
     An accidental holds for the same pitch letter in the same octave until the end of the measure
     (https://plaine-and-easie.info/v2/#accidentals); a barline or a key-signature change clears it.
+
+    names=True returns note letters instead of MIDI numbers, with a tied note counted once
+    (LaRue's alphabetic incipits; see letters()).
     """
     km, oc, out, cur, bar = keymap(ks), 4, [], [], {}
-    acc, grace, ingroup, chord = None, False, False, False
+    acc, grace, ingroup, chord, tie, last = None, False, False, False, None, None
     s, i = expand_groups(data), 0
     while i < len(s):
         ch = s[i]
@@ -121,12 +124,25 @@ def measures(data, ks="", graces=False):
             chord = True
             i += 1
             continue
+        if ch == "+" and names:
+            tie = last  # the letter tied over (None if that note was dropped); only the same letter is skipped
+            i += 1
+            continue
         if ch in STEP:
             if acc is not None:
                 bar[(ch, oc)] = acc
             a = bar.get((ch, oc), km.get(ch, 0))
             if (graces or not (grace or ingroup)) and not chord:
-                cur.append(12 * (oc + 1) + STEP[ch] + a)
+                if not names:
+                    cur.append(12 * (oc + 1) + STEP[ch] + a)
+                elif tie == ch:
+                    tie = None
+                else:
+                    tie = None
+                    cur.append(ch)
+                last = ch
+            else:
+                last = None
             grace = chord = False
             acc = None
             i += 1
@@ -135,6 +151,13 @@ def measures(data, ks="", graces=False):
     if cur:
         out.append(cur)
     return out
+
+
+def letters(data, graces=False):
+    """Note letters in LaRue's alphabetic-incipit sense: no octave, rhythm or accidental, repeated
+    notes kept, a tied note counted once, rests, chord notes after the first and (unless
+    graces=True) grace notes dropped. Repeats are written out."""
+    return "".join(c for m in measures(expand_repeats(data), "", graces, names=True) for c in m)
 
 
 def pitches(data, ks="", graces=False):

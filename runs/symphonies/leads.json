@@ -5589,6 +5589,156 @@
   "class": "date-early"
  },
  {
+  "anon": "400007388",
+  "label": "Symphonies–D major; Manuscript copy; CH-SAf MusSAf.Ms.445",
+  "composer": "Gossec, François-Joseph (1734-1829)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "190021557",
+   "850716371"
+  ],
+  "rule": "LaRue",
+  "larue": [
+   {
+    "line": 5972,
+    "section": 1,
+    "page": 116,
+    "composer_code": "G678",
+    "name": "GOSSEC, François-Joseph (1734-1829)",
+    "letters_agreeing": 15,
+    "incipit": "1.1.1 Allegro"
+   }
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 11,
+    "overlap": 11,
+    "source": "190021557",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "850716371",
+      "source_inc": "1.1.1 allegro",
+      "source_voice": "vl1",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Minuetto",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 12,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Prestissimo",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 17,
+    "agree": 1,
+    "overlap": 10,
+    "source": "190021557",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     1
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "850716371",
+      "source_inc": "1.1.1 allegro",
+      "source_voice": "vl1",
+      "overlap": 10,
+      "agree": 1,
+      "offset": [
+       0,
+       1
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro",
+   "1.3.1 Prestissimo"
+  ],
+  "distinct_numbers_matched": [
+   "1.1",
+   "1.3"
+  ],
+  "internal_matches": [
+   "1.3.1 Prestissimo -> 190021557 1.1.1 Allegro"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1734,
+   1829
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "strong"
+ },
+ {
   "anon": "400007392",
   "label": "Symphonies–A major; Manuscript copy; CH-SAf MusSAf.Ms.445",
   "composer": "Toeschi, Carl Joseph (1731-1788)",
@@ -6944,6 +7094,85 @@
   ],
   "competitors": [],
   "class": "strong"
+ },
+ {
+  "anon": "450009060",
+  "label": "Symphonies–F major; Manuscript copy; WarB YC 65, TerB 279/11; D-Rtt Bach 11",
+  "composer": "Bach, Johann Christian (1735-1782)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "400011432"
+  ],
+  "rule": "LaRue",
+  "larue": [
+   {
+    "line": 12845,
+    "section": 1,
+    "page": 248,
+    "composer_code": "B116",
+    "name": "BACH, Johann Christian (1735-82)",
+    "letters_agreeing": 12,
+    "incipit": "1.1.1 Allegro"
+   }
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 11,
+    "agree": 8,
+    "overlap": 8,
+    "source": "400011432",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 8,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1735,
+   1782
+  ],
+  "copy_years": [
+   1790,
+   1790
+  ],
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
  },
  {
   "anon": "450013954",
@@ -8794,6 +9023,340 @@
   "title_names_work": [],
   "prior_documentation": [],
   "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "500028093",
+  "label": "Symphonies–A major; Manuscript copy; HR-Zha LXXIV.S",
+  "composer": "Dittersdorf, Carl Ditters von (1739-1799)",
+  "matched": [
+   "1.1.1 Allegro molto"
+  ],
+  "sources": [
+   "139953",
+   "540000987"
+  ],
+  "rule": "LaRue",
+  "larue": [
+   {
+    "line": 443,
+    "section": 1,
+    "page": 9,
+    "composer_code": "D617",
+    "name": "DITTERSDORF, Carl Ditters von (1739-99)",
+    "letters_agreeing": 18,
+    "incipit": "1.1.1 Allegro molto"
+   }
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro molto",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 15,
+    "agree": 15,
+    "overlap": 15,
+    "source": "139953",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.57,
+    "comparator_notes": 31,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [
+     {
+      "source": "540000987",
+      "source_inc": "1.1.1 Allegro assai",
+      "source_voice": "vl 1",
+      "overlap": 15,
+      "agree": 15,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.57,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": false
+     }
+    ],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [],
+  "distinct_numbers_matched": [],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1739,
+   1799
+  ],
+  "copy_years": [
+   1790,
+   1799
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "weak"
+ },
+ {
+  "anon": "500230659",
+  "label": "Allegro non molto–C major; Manuscript copy; HR-Zha XXXVII.N",
+  "composer": "Martín y Soler, Vicente (1754-1806)",
+  "matched": [
+   "1.1.1 Allegro non molto"
+  ],
+  "sources": [
+   "1001006221",
+   "1001013312",
+   "1001127396",
+   "1001128637",
+   "1001131349",
+   "1001143600",
+   "1001294633",
+   "1001341788",
+   "150203050",
+   "150203051",
+   "201009434",
+   "211004751",
+   "280000084",
+   "280001961",
+   "400012507",
+   "400173249",
+   "400187468",
+   "450001406",
+   "450013124",
+   "450015240",
+   "450017755",
+   "452502369",
+   "453005360",
+   "464111792",
+   "469432500",
+   "500027251",
+   "500027254",
+   "500500552",
+   "550032531",
+   "600177009",
+   "600177011",
+   "700007263",
+   "706000049",
+   "806435672",
+   "850007215",
+   "850008697",
+   "850012050",
+   "850632809",
+   "850734043",
+   "850776915",
+   "853000816",
+   "990039615",
+   "990039629"
+  ],
+  "rule": "LaRue",
+  "larue": [
+   {
+    "line": 4457,
+    "section": 1,
+    "page": 87,
+    "composer_code": "M382",
+    "name": "MARTIN Y SOLER, Vicente (1754-1806)",
+    "letters_agreeing": 16,
+    "incipit": "1.1.1 Allegro non molto"
+   }
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro non molto",
+    "voice": "pf",
+    "keysig": "n",
+    "text": "",
+    "notes": 13,
+    "agree": 13,
+    "overlap": 13,
+    "source": "1001127396",
+    "source_inc": "1.1.1",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001131349",
+      "source_inc": "1.1.1 Allegro | non molto.",
+      "source_voice": "pf",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "1001006221",
+      "source_inc": "1.1.1 Allegro non molto",
+      "source_voice": "vl 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001013312",
+      "source_inc": "1.1.1 Sinfonia Allegro",
+      "source_voice": "vl 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001128637",
+      "source_inc": "1.1.1 Allegro non molto",
+      "source_voice": "vl 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001143600",
+      "source_inc": "1.1.1 Sinfonia, Allegro non molto",
+      "source_voice": "vl 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001294633",
+      "source_inc": "1.1.1 Sinfonia Allegro non molto Allegro Allegretto",
+      "source_voice": "vl 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001341788",
+      "source_inc": "1.1.1 N|r|o 1|o Sinfonia Allegro",
+      "source_voice": "cor inglese 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001341788",
+      "source_inc": "1.16.1 N|r|o 16. Finale [Su, su, cacciatori]",
+      "source_voice": "cor inglese 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro non molto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1754,
+   1806
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "201009434: cross-reference to Corelli, Arcangelo (1653-1713) (Ascertained)",
+   "201009434: cross-reference to Hagen, Johann (18/19) (Ascertained)"
+  ],
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
@@ -11567,6 +12130,168 @@
   "class": "plausible"
  },
  {
+  "anon": "840003128",
+  "label": "Symphonies–G major; Manuscript copy; F-AG 239(1-4)",
+  "composer": "Conti, Francesco Bartolomeo (1681c-1732)",
+  "matched": [
+   "1.1.1 Presto"
+  ],
+  "sources": [
+   "450024020"
+  ],
+  "rule": "LaRue",
+  "larue": [
+   {
+    "line": 15003,
+    "section": 1,
+    "page": 290,
+    "composer_code": "C759",
+    "name": "CONTI, Francesco Bartolomeo (1681-1732)",
+    "letters_agreeing": 18,
+    "incipit": "1.1.1 Presto"
+   }
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Presto",
+    "voice": "vl 1",
+    "keysig": "xF",
+    "text": "",
+    "notes": 19,
+    "agree": 18,
+    "overlap": 18,
+    "source": "450024020",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1681,
+   1732
+  ],
+  "copy_years": [
+   1740,
+   1770
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "450024020: cross-reference to Conti, Pietro (18.sc)"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "840003129",
+  "label": "Symphonies–G major; Manuscript copy; F-AG 294(1-7)",
+  "composer": "Stamitz, Johann (1717-1757)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "553013432"
+  ],
+  "rule": "LaRue",
+  "larue": [
+   {
+    "line": 16076,
+    "section": 1,
+    "page": 310,
+    "composer_code": "S785",
+    "name": "STAMITZ, Anton (1754-c.1820)",
+    "letters_agreeing": 12,
+    "incipit": "1.1.1"
+   }
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "vl 1",
+    "keysig": "xF",
+    "text": "",
+    "notes": 18,
+    "agree": 12,
+    "overlap": 12,
+    "source": "553013432",
+    "source_inc": "1.1.1 Allegro assai",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 12,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1717,
+   1757
+  ],
+  "copy_years": [
+   1740,
+   1770
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "553013432: copied or edited by Němec, Antonín (1894-1958); a modern copy, not a period witness"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "850002402",
   "label": "Symphonies–D minor; Manuscript copy; I-MAav Cart.2 n.15",
   "composer": "Asplmayr, Franz (1728-1786)",
@@ -13562,6 +14287,260 @@
   "title_names_work": [],
   "prior_documentation": [],
   "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "850609534",
+  "label": "Symphonies–C major; Manuscript copy; I-OS Mss.Mus.B 4728",
+  "composer": "Martín y Soler, Vicente (1754-1806)",
+  "matched": [
+   "1.1.1 Allegro non molto"
+  ],
+  "sources": [
+   "1001006221",
+   "1001013312",
+   "1001127396",
+   "1001128637",
+   "1001131349",
+   "1001143600",
+   "1001294633",
+   "1001341788",
+   "150203050",
+   "150203051",
+   "201009434",
+   "211004751",
+   "280000084",
+   "280001961",
+   "400012507",
+   "400173249",
+   "400187468",
+   "450001406",
+   "450013124",
+   "450015240",
+   "450017755",
+   "452502369",
+   "453005360",
+   "464111792",
+   "469432500",
+   "500027251",
+   "500027254",
+   "500500552",
+   "550032531",
+   "600177009",
+   "600177011",
+   "700007263",
+   "706000049",
+   "806435672",
+   "850007215",
+   "850008697",
+   "850012050",
+   "850632809",
+   "850734043",
+   "850776915",
+   "853000816",
+   "990039615",
+   "990039629"
+  ],
+  "rule": "LaRue",
+  "larue": [
+   {
+    "line": 4502,
+    "section": 1,
+    "page": 87,
+    "composer_code": "M382",
+    "name": "MARTIN Y SOLER, Vicente (1754-1806)",
+    "letters_agreeing": 13,
+    "incipit": "1.1.1 Allegro non molto"
+   },
+   {
+    "line": 4457,
+    "section": 1,
+    "page": 87,
+    "composer_code": "M382",
+    "name": "MARTIN Y SOLER, Vicente (1754-1806)",
+    "letters_agreeing": 12,
+    "incipit": "1.1.1 Allegro non molto"
+   }
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro non molto",
+    "voice": "org",
+    "keysig": "n",
+    "text": "",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "1001006221",
+    "source_inc": "1.1.1 Allegro non molto",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001013312",
+      "source_inc": "1.1.1 Sinfonia Allegro",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001127396",
+      "source_inc": "1.1.1",
+      "source_voice": "pf",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001128637",
+      "source_inc": "1.1.1 Allegro non molto",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001131349",
+      "source_inc": "1.1.1 Allegro | non molto.",
+      "source_voice": "pf",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001143600",
+      "source_inc": "1.1.1 Sinfonia, Allegro non molto",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001294633",
+      "source_inc": "1.1.1 Sinfonia Allegro non molto Allegro Allegretto",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001341788",
+      "source_inc": "1.1.1 N|r|o 1|o Sinfonia Allegro",
+      "source_voice": "cor inglese 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001341788",
+      "source_inc": "1.16.1 N|r|o 16. Finale [Su, su, cacciatori]",
+      "source_voice": "cor inglese 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro non molto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1754,
+   1806
+  ],
+  "copy_years": [
+   1701,
+   1800
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "201009434: cross-reference to Corelli, Arcangelo (1653-1713) (Ascertained)",
+   "201009434: cross-reference to Hagen, Johann (18/19) (Ascertained)"
+  ],
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
