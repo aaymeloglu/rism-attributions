@@ -5629,6 +5629,79 @@
   "class": "strong"
  },
  {
+  "anon": "1001363614",
+  "label": "Cara non più mi sprezzi; Manuscript copy; D-BENgölz [without shelfmark]",
+  "composer": "Leo, Leonardo (1694-1744)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "850034914"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "V",
+    "keysig": "xF",
+    "text": "Cara non più mi sprezzi",
+    "notes": 11,
+    "agree": 11,
+    "overlap": 11,
+    "source": "850034914",
+    "source_inc": "1.1.1 Aria.",
+    "source_voice": "vl",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [
+   "850034914 1.1.1 Aria."
+  ],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1694,
+   1744
+  ],
+  "copy_years": [
+   1740,
+   1760
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "1001363895",
   "label": "Quadrille über Thema aus der Oper Des Teufels Anteil; Print",
   "composer": "Auber, Daniel-François-Esprit (1782-1871)",
@@ -5935,6 +6008,78 @@
   "class": "weak"
  },
  {
+  "anon": "100766",
+  "label": "Le Droit du seigneur–C major (Excerpts); Manuscript copy; US-CA MS Mus 44",
+  "composer": "Freislich, Johann Balthasar Christian (1687-1764)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "250004897"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "n",
+    "text": "Vous enflammez",
+    "notes": 10,
+    "agree": 10,
+    "overlap": 10,
+    "source": "250004897",
+    "source_inc": "1.8.2",
+    "source_voice": "T solo",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "Ist das Paradies nun offen",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 -> 250004897 1.8.2"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.1 / 250004897 1.8.2"
+  ],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1687,
+   1764
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "108651",
   "label": "Iphigénie en Tauride? (Excerpts); Manuscript copy; US-NYp JOG 72-29 (vol. 2)",
   "composer": "Campra, André (1660-1744)",
@@ -5999,6 +6144,321 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "plausible"
+ },
+ {
+  "anon": "112562",
+  "label": "Non so se sdegno amor–A major (Arrangement); Manuscript copy; US-AUS Finney 11",
+  "composer": "Farinelli, Giuseppe (1769-1836)",
+  "matched": [
+   "1.1.1 Aria."
+  ],
+  "sources": [
+   "840015182"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Vinci, Leonardo (1696c-1730)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Aria.",
+    "voice": "cemb",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 19,
+    "agree": 11,
+    "overlap": 11,
+    "source": "840015182",
+    "source_inc": "1.4.1",
+    "source_voice": "",
+    "source_first": false,
+    "source_keysig": "bBE",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 12,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "V",
+    "keysig": "xFCG",
+    "text": "Non so se sdegno amor",
+    "notes": 11,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Aria."
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Aria. -> 840015182 1.4.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1769,
+   1836
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [
+   "Vinci, Leonardo (1696c-1730)"
+  ],
+  "class": "plausible"
+ },
+ {
+  "anon": "112562",
+  "label": "Non so se sdegno amor–A major (Arrangement); Manuscript copy; US-AUS Finney 11",
+  "composer": "Scheicher, Johann Georg (1746*)",
+  "matched": [
+   "1.1.1 Aria."
+  ],
+  "sources": [
+   "1001023093"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "Vinci, Leonardo (1696c-1730)",
+  "incipits": [
+   {
+    "inc": "1.1.1 Aria.",
+    "voice": "cemb",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 19,
+    "agree": 1,
+    "overlap": 11,
+    "source": "1001023093",
+    "source_inc": "1.1.2 All[egr]o molto",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     21
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 37,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "V",
+    "keysig": "xFCG",
+    "text": "Non so se sdegno amor",
+    "notes": 11,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Aria."
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Aria. -> 1001023093 1.1.2 All[egr]o molto"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1746
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "1001023093: composer qualified as Alleged"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [
+   "Vinci, Leonardo (1696c-1730)"
+  ],
+  "class": "plausible"
+ },
+ {
+  "anon": "112562",
+  "label": "Non so se sdegno amor–A major (Arrangement); Manuscript copy; US-AUS Finney 11",
+  "composer": "Vinci, Leonardo (1696c-1730)",
+  "matched": [
+   "1.1.1 Aria."
+  ],
+  "sources": [
+   "106456",
+   "108250",
+   "132668"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [
+   {
+    "composer": "Farinelli, Giuseppe (1769-1836)",
+    "status": "diverges",
+    "counts": true
+   },
+   {
+    "composer": "Scheicher, Johann Georg (1746*)",
+    "status": "diverges",
+    "counts": true
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Aria.",
+    "voice": "cemb",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 19,
+    "agree": 19,
+    "overlap": 19,
+    "source": "132668",
+    "source_inc": "1.1.1 Aria.",
+    "source_voice": "cemb",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "[Non so se sdegno amor]",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 26,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "108250",
+      "source_inc": "1.1.1 Air.",
+      "source_voice": "cemb",
+      "overlap": 16,
+      "agree": 16,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "106456",
+      "source_inc": "1.1.1 Affettuoso",
+      "source_voice": "cemb",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "V",
+    "keysig": "xFCG",
+    "text": "Non so se sdegno amor",
+    "notes": 11,
+    "agree": 11,
+    "overlap": 11,
+    "source": "106456",
+    "source_inc": "1.1.2 Affettuoso",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "xFCG",
+    "source_text": "Non so se sdegno amor",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Aria.",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [
+   "132668 1.1.1 Aria."
+  ],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1696,
+   1730
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "106456",
+   "132668"
+  ],
+  "prior_documentation": [
+   {
+    "source": "106456",
+    "text": "ungen\"], \"it\": [\"Nota generale\"], \"pt\": [\"Nota geral\"], \"fr\": [\"Remarque générale\"], \"pl\": [\"Uwaga ogólna\"]}, \"value\": {\"none\": [\"Concordance at US-AUS, Finney 11, has title \\\"Aria nel Mitridate\\\"\"]}}]}"
+   }
+  ],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
  },
  {
   "anon": "115893",
@@ -6130,6 +6590,239 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
+ },
+ {
+  "anon": "118919",
+  "label": "Le Jaloux corrigé (Excerpts, Arrangement); Manuscript copy; US-Wc M288.G14",
+  "composer": "Blavet, Michel (1700-1768)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "450114140"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "fl 1",
+    "keysig": "n",
+    "text": "[C'est un abus qui restera]",
+    "notes": 22,
+    "agree": 15,
+    "overlap": 15,
+    "source": "450114140",
+    "source_inc": "1.30.1 Vaudeville.",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "C'est un abus qui restera",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 15,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "450114140",
+      "source_inc": "1.29.1 Pas de deux.",
+      "source_voice": "dessus",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Allegro -> 450114140 1.30.1 Vaudeville."
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1700,
+   1768
+  ],
+  "copy_years": null,
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "450114140"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "StiegerO lists two operas with title \"Jaloux corrigé\", one by M. Blavet, the other by anonymus composer"
+  ],
+  "competitors": [],
+  "class": "known"
+ },
+ {
+  "anon": "121107",
+  "label": "Théodore? (Excerpts, Arrangement); Manuscript copy; US-AAu M1497.M29 17--",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "1001275228"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "xF",
+    "text": "La vieillesse dit son casse à la jeunesse",
+    "notes": 17,
+    "agree": 13,
+    "overlap": 13,
+    "source": "1001275228",
+    "source_inc": "1.1.2 La vieillesse dit sans cesse",
+    "source_voice": "v",
+    "source_first": false,
+    "source_keysig": "xFCG",
+    "source_text": "La vieillesse dit sans cesse à la jeunesse",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 -> 1001275228 1.1.2 La vieillesse dit sans cesse"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1741,
+   1813
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "1001275228"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "150203646",
+  "label": "Ballets; Manuscript copy; DK-Kk (mu 7406.2339)",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "matched": [
+   "1.1.1 Marche."
+  ],
+  "sources": [
+   "551005417"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Marche.",
+    "voice": "vl",
+    "keysig": "xF",
+    "text": "",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "551005417",
+    "source_inc": "1.1.1 Marche.",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 30,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Marche."
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1741,
+   1813
+  ],
+  "copy_years": [
+   1780,
+   1780
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
  },
  {
   "anon": "150204785",
@@ -6318,6 +7011,83 @@
   "class": "plausible"
  },
  {
+  "anon": "190026974",
+  "label": "Raton et Rosette (Excerpts, Arrangement); Manuscript copy; S-Skma DB/Sv.-R",
+  "composer": "Vadé, Jean-Joseph (1719-1757)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "1001227331"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "V",
+    "keysig": "xF",
+    "text": "Brillantes fleurs vos vives couleurs",
+    "notes": 13,
+    "agree": 13,
+    "overlap": 13,
+    "source": "1001227331",
+    "source_inc": "1.2.1 [Textteil, vol. 1, p. 100: 1. Szene] AIR: Des Sabotiers Italiens, Sous un ombrage | épais fait exprés, noté N|o 8. [Notenteil, vol. 1, p. IV:] 8",
+    "source_voice": "V",
+    "source_first": false,
+    "source_keysig": "xFCG",
+    "source_text": "Je céde au charme dont je joui",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 -> 1001227331 1.2.1 [Textteil, vol. 1, p. 100: 1. Szene] AIR: Des Sabotiers Italiens, Sous un ombrage | épais fait exprés, noté N|o 8. [Notenteil, vol. 1, p. IV:] 8"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.1 / 1001227331 1.2.1 [Textteil, vol. 1, p. 100: 1. Szene] AIR: Des Sabotiers Italiens, Sous un ombrage | épais fait exprés, noté N|o 8. [Notenteil, vol. 1, p. IV:] 8"
+  ],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1719,
+   1757
+  ],
+  "copy_years": [
+   1750,
+   1799
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "1001227331: cross-reference to Vadé, Jean-Joseph (1719-1757) (Conjectural)"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "190101521",
   "label": "Le Prix de Cythère (Excerpts); Manuscript copy; S-Skma Bs-R",
   "composer": "Favart, Charles Simon (1710-1792)",
@@ -6491,6 +7261,170 @@
   "class": "plausible"
  },
  {
+  "anon": "212008714",
+  "label": "Te lo digo si d'amigo–B♭ major; Manuscript copy; D-Dl Mus.2666-K-1",
+  "composer": "Orlandini, Giuseppe Maria (1676-1760)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "1001303654"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "bBE",
+    "text": "Te lo digo si d'amigo",
+    "notes": 22,
+    "agree": 12,
+    "overlap": 12,
+    "source": "1001303654",
+    "source_inc": "1.3.1 3. Aria",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "bBE",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001303654",
+      "source_inc": "1.3.2",
+      "source_voice": "S",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 -> 1001303654 1.3.1 3. Aria"
+  ],
+  "vocal_matches": [
+   "1001303654 1.3.1 3. Aria"
+  ],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1676,
+   1760
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [
+   {
+    "source": "1001303654",
+    "text": "kordanten Quelle D-SHs Mus.B9:10 (RISM ID Nr.: 250004604) als Komposition Orlandinis identifiziert werden. Die Arie Nr. 5 wurde in der konkordanten Quelle D-Dl Mus.2666-K-1 (RISM ID Nr.: 212008713) als Auszug aus"
+   }
+  ],
+  "attribution_flags": [
+   "1001303654: composer qualified as Conjectural"
+  ],
+  "anonymous_record_authorship": [
+   "Der Komponist, die zugehörige Oper und der italienische Originaltext der Arie konnten nicht ermittelt werden."
+  ],
+  "competitors": [],
+  "class": "known"
+ },
+ {
+  "anon": "212008719",
+  "label": "Patrona bella che gnanca che–C major; Manuscript copy; D-Dl Mus.2666-K-1",
+  "composer": "Michele, D.",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "800227234"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "n",
+    "text": "Patrona bella che gnanca che",
+    "notes": 26,
+    "agree": 1,
+    "overlap": 11,
+    "source": "800227234",
+    "source_inc": "1.1.1",
+    "source_voice": "keyb",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     1
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 15,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "Der Komponist, die zugehörige Oper und der italienische Originaltext der Arie konnten nicht ermittelt werden."
+  ],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "212008730",
   "label": "Bel viso per mi moro–G minor; Manuscript copy; D-Dl Mus.2666-K-1",
   "composer": "Schiassi, Gaetano Maria (1698-1754)",
@@ -6551,6 +7485,219 @@
   ],
   "competitors": [],
   "class": "weak"
+ },
+ {
+  "anon": "220015565",
+  "label": "Marches; Manuscript copy; D-HER Mus.J 190:2",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "455036554"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "cemb",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 11,
+    "agree": 4,
+    "overlap": 11,
+    "source": "455036554",
+    "source_inc": "1.1.1",
+    "source_voice": "cemb",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     4
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1699,
+   1783
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "455036554: composer qualified as Conjectural"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "220015642",
+  "label": "Marches–D major; Manuscript copy; D-HER Mus.J 190:3",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "455036554"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "cemb",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 11,
+    "agree": 4,
+    "overlap": 11,
+    "source": "455036554",
+    "source_inc": "1.1.1",
+    "source_voice": "cemb",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     4
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1699,
+   1783
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "455036554: composer qualified as Conjectural"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "225003979",
+  "label": "Marches–D major; Manuscript copy; D-LEm Becker III.8.28",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "matched": [
+   "1.1.1 Marsch."
+  ],
+  "sources": [
+   "455036554"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Marsch.",
+    "voice": "cemb",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 15,
+    "agree": 15,
+    "overlap": 15,
+    "source": "455036554",
+    "source_inc": "1.1.1",
+    "source_voice": "cemb",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Marsch."
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1699,
+   1783
+  ],
+  "copy_years": [
+   1750,
+   1800
+  ],
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "455036554: composer qualified as Conjectural"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
  },
  {
   "anon": "230007311",
@@ -7374,6 +8521,76 @@
    1706,
    1779
   ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "240007038",
+  "label": "Operas (Excerpts); Manuscript copy; D-SWl Mus.126",
+  "composer": "Sarti, Giuseppe (1729-1802)",
+  "matched": [
+   "1.1.1 Aria."
+  ],
+  "sources": [
+   "990057406"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Aria.",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 10,
+    "agree": 10,
+    "overlap": 10,
+    "source": "990057406",
+    "source_inc": "1.13.1",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 45,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Aria."
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Aria. -> 990057406 1.13.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1729,
+   1802
+  ],
+  "copy_years": null,
   "names_composer": false,
   "catalogue_number_in_title": false,
   "title_names_work": [],
@@ -8289,6 +9506,208 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
+ },
+ {
+  "anon": "250012025",
+  "label": "Lucio Vero? (Excerpts); Manuscript copy; RieT deest; D-GOl Mus. 2° 52b/10",
+  "composer": "Sacchini, Antonio (1730-1786)",
+  "matched": [
+   "1.1.1 Allegro; Andantino"
+  ],
+  "sources": [
+   "1001217536",
+   "104771",
+   "107777",
+   "452514062"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [
+   {
+    "composer": "Gluck, Christoph Willibald (1714-1787)",
+    "status": "diverges",
+    "counts": false
+   },
+   {
+    "composer": "Kalliwoda, Johann Wenzel (1801-1866)",
+    "status": "diverges",
+    "counts": false
+   }
+  ],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro; Andantino",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 19,
+    "agree": 12,
+    "overlap": 12,
+    "source": "1001217536",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 12,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "104771",
+      "source_inc": "1.3.1 Aria.",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "107777",
+      "source_inc": "1.3.1 Aria. Allegro",
+      "source_voice": "vl 1",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "452514062",
+      "source_inc": "1.1.1 No: 1. Aria. Allegro",
+      "source_voice": "vl 1",
+      "overlap": 7,
+      "agree": 7,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "xFC",
+    "text": "Vedrai con tuo periglio",
+    "notes": 21,
+    "agree": 8,
+    "overlap": 8,
+    "source": "104771",
+    "source_inc": "1.3.2",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "Vedrai che non pavento",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 8,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001217536",
+      "source_inc": "1.1.2",
+      "source_voice": "S",
+      "overlap": 6,
+      "agree": 6,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "452514062",
+      "source_inc": "1.1.2",
+      "source_voice": "S",
+      "overlap": 6,
+      "agree": 6,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro; Andantino",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.2 -> 104771 1.3.2"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.2 / 104771 1.3.2"
+  ],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1730,
+   1786
+  ],
+  "copy_years": [
+   1760,
+   1780
+  ],
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "1001217536",
+   "104771"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "452514062: cross-reference to Traetta, Tommaso (1727-1779) (Ascertained)"
+  ],
+  "anonymous_record_authorship": [
+   "cross-reference to Traetta, Tommaso (1727-1779) (Conjectural)",
+   "Mutmaßliche Komponisten und vermutlicher Operntitel ermittelt nach US-R M1500.S119L (RISM ID no. 000104771) - dort Sacchini zugewiesen und US-Wc M1500.T76L7 (RISM ID no. 000107777) - dort Traetta zugewiesen, sowie weiteren konkordanten Quellen mit unterschiedlicher Komponistenzuordnung und überwiege"
+  ],
+  "competitors": [],
+  "class": "known"
  },
  {
   "anon": "250015901",
@@ -10140,6 +11559,112 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "plausible"
+ },
+ {
+  "anon": "400110665",
+  "label": "Tema quell'alma audace che con insano orgolio–G major; Manuscript copy; GluckWV-online 3.1.1.1; CH-BEl SLA-Mus-JL MLHs 32a/10",
+  "composer": "Gluck, Christoph Willibald (1714-1787)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "400110502"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "T",
+    "keysig": "xF",
+    "text": "Tema quell'alma audace, che con insano orgolio",
+    "notes": 18,
+    "agree": 18,
+    "overlap": 18,
+    "source": "400110502",
+    "source_inc": "1.2.1 [p. 8:] Aria des Orcano aus Arsace (Atto I, scena 4)",
+    "source_voice": "T",
+    "source_first": false,
+    "source_keysig": "xF",
+    "source_text": "Tema quell'alma audace, che con insano orgolio",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "vl 1",
+    "keysig": "xF",
+    "text": "",
+    "notes": 14,
+    "agree": 1,
+    "overlap": 13,
+    "source": "400110502",
+    "source_inc": "1.2.1 [p. 8:] Aria des Orcano aus Arsace (Atto I, scena 4)",
+    "source_voice": "T",
+    "source_first": false,
+    "source_keysig": "xF",
+    "source_text": "Tema quell'alma audace, che con insano orgolio",
+    "offset": [
+     1,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 -> 400110502 1.2.1 [p. 8:] Aria des Orcano aus Arsace (Atto I, scena 4)",
+   "1.1.2 -> 400110502 1.2.1 [p. 8:] Aria des Orcano aus Arsace (Atto I, scena 4)"
+  ],
+  "vocal_matches": [
+   "400110502 1.2.1 [p. 8:] Aria des Orcano aus Arsace (Atto I, scena 4)"
+  ],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1714,
+   1787
+  ],
+  "copy_years": null,
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "400110502: composer qualified as Alleged",
+   "400110502: cross-reference to Bernasconi, Andrea (1706-1784) (Conjectural)",
+   "400110502: cross-reference to Gluck, Christoph Willibald (1714-1787) (Conjectural)",
+   "400110502: cross-reference to Lampugnani, Giovanni Battista (1708-1788) (Conjectural)"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
  },
  {
   "anon": "400110745",
@@ -12682,6 +14207,112 @@
   ],
   "competitors": [],
   "class": "good"
+ },
+ {
+  "anon": "400110784",
+  "label": "Tema quell'alma audace che con insano orgolio–G major; Manuscript copy; GluckWV-online 3.1.1.1; CH-BEl SLA-Mus-JL MLHs 42/20",
+  "composer": "Gluck, Christoph Willibald (1714-1787)",
+  "matched": [
+   "1.1.1 [p.131, ergänzt:] Orcano"
+  ],
+  "sources": [
+   "400110502"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 [p.131, ergänzt:] Orcano",
+    "voice": "T",
+    "keysig": "xF",
+    "text": "Tema quell'alma audace, che con insano orgolio",
+    "notes": 18,
+    "agree": 18,
+    "overlap": 18,
+    "source": "400110502",
+    "source_inc": "1.2.1 [p. 8:] Aria des Orcano aus Arsace (Atto I, scena 4)",
+    "source_voice": "T",
+    "source_first": false,
+    "source_keysig": "xF",
+    "source_text": "Tema quell'alma audace, che con insano orgolio",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "vl 1",
+    "keysig": "xF",
+    "text": "",
+    "notes": 14,
+    "agree": 1,
+    "overlap": 13,
+    "source": "400110502",
+    "source_inc": "1.2.1 [p. 8:] Aria des Orcano aus Arsace (Atto I, scena 4)",
+    "source_voice": "T",
+    "source_first": false,
+    "source_keysig": "xF",
+    "source_text": "Tema quell'alma audace, che con insano orgolio",
+    "offset": [
+     1,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 [p.131, ergänzt:] Orcano",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 [p.131, ergänzt:] Orcano -> 400110502 1.2.1 [p. 8:] Aria des Orcano aus Arsace (Atto I, scena 4)",
+   "1.1.2 -> 400110502 1.2.1 [p. 8:] Aria des Orcano aus Arsace (Atto I, scena 4)"
+  ],
+  "vocal_matches": [
+   "400110502 1.2.1 [p. 8:] Aria des Orcano aus Arsace (Atto I, scena 4)"
+  ],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1714,
+   1787
+  ],
+  "copy_years": null,
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "400110502: composer qualified as Alleged",
+   "400110502: cross-reference to Bernasconi, Andrea (1706-1784) (Conjectural)",
+   "400110502: cross-reference to Gluck, Christoph Willibald (1714-1787) (Conjectural)",
+   "400110502: cross-reference to Lampugnani, Giovanni Battista (1708-1788) (Conjectural)"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
  },
  {
   "anon": "402001531",
@@ -16472,6 +18103,74 @@
   "class": "good"
  },
  {
+  "anon": "453010122",
+  "label": "Contredanses; Manuscript copy; D-KA Don Mus.Ms. 2861",
+  "composer": "Adam, Adolphe (1803-1856)",
+  "matched": [
+   "1.1.1 Pantalon."
+  ],
+  "sources": [
+   "1001199059"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Pantalon.",
+    "voice": "pf",
+    "keysig": "n",
+    "text": "",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "1001199059",
+    "source_inc": "1.1.1 Nro 1 Allegro",
+    "source_voice": "guit",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 15,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Pantalon."
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1803,
+   1856
+  ],
+  "copy_years": null,
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
+ },
+ {
   "anon": "453010366",
   "label": "Potpourris–E♭ major; Manuscript copy; D-KA Don Mus.Ms. 2886",
   "composer": "Spontini, Gaspare (1774-1851)",
@@ -17344,6 +19043,210 @@
   "class": "weak"
  },
  {
+  "anon": "455027633",
+  "label": "Ach in ihrem Schatten keimte; Manuscript copy; D-B Mus.ms. 30132",
+  "composer": "Baumbach, Friedrich August (1753-1813)",
+  "matched": [
+   "1.1.2"
+  ],
+  "sources": [
+   "990004163"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Larghetto ed innocentemente",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 22,
+    "agree": 9,
+    "overlap": 9,
+    "source": "990004163",
+    "source_inc": "1.3.1 Larghetto ed Innocentemente",
+    "source_voice": "V",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "Ach in ihren Schatten keimte meines Lebens Rose auf",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "bB",
+    "text": "Ach in ihrem Schatten keimte meines Lebens Rose auf",
+    "notes": 20,
+    "agree": 20,
+    "overlap": 20,
+    "source": "990004163",
+    "source_inc": "1.3.1 Larghetto ed Innocentemente",
+    "source_voice": "V",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "Ach in ihren Schatten keimte meines Lebens Rose auf",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 20,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Larghetto ed innocentemente",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Larghetto ed innocentemente -> 990004163 1.3.1 Larghetto ed Innocentemente",
+   "1.1.2 -> 990004163 1.3.1 Larghetto ed Innocentemente"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.2 / 990004163 1.3.1 Larghetto ed Innocentemente"
+  ],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1753,
+   1813
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "455027643",
+  "label": "Zémire et Azor (Excerpts); Manuscript copy; D-B Mus.ms. 30132",
+  "composer": "Kalliwoda, Johann Wenzel (1801-1866)",
+  "matched": [
+   "1.1.1 Cavatina. Larghetto"
+  ],
+  "sources": [
+   "1001072507"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Cavatina. Larghetto",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 16,
+    "agree": 1,
+    "overlap": 12,
+    "source": "1001072507",
+    "source_inc": "1.2.1 Moderato",
+    "source_voice": "S coro",
+    "source_first": false,
+    "source_keysig": "bBEAD",
+    "source_text": "Zu seiner Ehre zu seinem Ruhme",
+    "offset": [
+     0,
+     1
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "bB",
+    "text": "Ah qual martire a un cor",
+    "notes": 14,
+    "agree": 1,
+    "overlap": 12,
+    "source": "1001072507",
+    "source_inc": "1.2.1 Moderato",
+    "source_voice": "S coro",
+    "source_first": false,
+    "source_keysig": "bBEAD",
+    "source_text": "Zu seiner Ehre zu seinem Ruhme",
+    "offset": [
+     0,
+     1
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Cavatina. Larghetto",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Cavatina. Larghetto -> 1001072507 1.2.1 Moderato",
+   "1.1.2 -> 1001072507 1.2.1 Moderato"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.2 / 1001072507 1.2.1 Moderato"
+  ],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1801,
+   1866
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "[at left, p.133:] Cavatina [at right, probably by other hand:] del Sigr. Gretri"
+  ],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "456011367",
   "label": "Demetrio (Excerpts); Manuscript copy; D-Mbs Mus.ms. 180",
   "composer": "Bononcini, Giovanni (1670-1747)",
@@ -17410,6 +19313,139 @@
   "life": [
    1670,
    1747
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "456011368",
+  "label": "Ezio (Excerpts); Manuscript copy; D-Mbs Mus.ms. 180",
+  "composer": "Porta, Giovanni (1675c-1755)",
+  "matched": [
+   "1.1.1 Adagio"
+  ],
+  "sources": [
+   "212008737"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Adagio",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 14,
+    "agree": 14,
+    "overlap": 14,
+    "source": "212008737",
+    "source_inc": "1.48.1 Aria. Adagio",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "212008737",
+      "source_inc": "1.48.2",
+      "source_voice": "S",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "xFCG",
+    "text": "Pensa a serbarmi o cara",
+    "notes": 9,
+    "agree": 9,
+    "overlap": 9,
+    "source": "212008737",
+    "source_inc": "1.48.2",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "xFCG",
+    "source_text": "Pensa a serbarmi o cara",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "212008737",
+      "source_inc": "1.48.1 Aria. Adagio",
+      "source_voice": "vl 1",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Adagio",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Adagio -> 212008737 1.48.1 Aria. Adagio",
+   "1.1.2 -> 212008737 1.48.2"
+  ],
+  "vocal_matches": [
+   "212008737 1.48.1 Aria. Adagio"
+  ],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1675,
+   1755
   ],
   "copy_years": null,
   "names_composer": false,
@@ -19507,6 +21543,76 @@
   ],
   "competitors": [],
   "class": "plausible"
+ },
+ {
+  "anon": "553002201",
+  "label": "Coda–F major; Print; J 277; CZ-Bm A 24620",
+  "composer": "Weber, Carl Maria von (1786-1826)",
+  "matched": [
+   "1.1.1 Coda."
+  ],
+  "sources": [
+   "1001097477"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Coda.",
+    "voice": "pf",
+    "keysig": "bB",
+    "text": "",
+    "notes": 9,
+    "agree": 9,
+    "overlap": 9,
+    "source": "1001097477",
+    "source_inc": "1.8.1 Coda",
+    "source_voice": "pf",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 24,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Coda."
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Coda. -> 1001097477 1.8.1 Coda"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1786,
+   1826
+  ],
+  "copy_years": null,
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
  },
  {
   "anon": "570001949",
@@ -22006,6 +24112,76 @@
   "class": "weak"
  },
  {
+  "anon": "600258858",
+  "label": "Operas (Excerpts, Arrangement); Manuscript copy; A-Wn Mus. Hs. 14917",
+  "composer": "Stamitz, Anton (1750-1809a)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "1001383580"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "i",
+    "keysig": "xF",
+    "text": "",
+    "notes": 10,
+    "agree": 10,
+    "overlap": 10,
+    "source": "1001383580",
+    "source_inc": "1.2.1 [p. 16, at left underneath the 1st stave:] Rondeau",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 22,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 -> 1001383580 1.2.1 [p. 16, at left underneath the 1st stave:] Rondeau"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1750,
+   1809
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "600258862",
   "label": "Operas (Excerpts, Arrangement); Manuscript copy; A-Wn Mus. Hs. 14917",
   "composer": "Gyrowetz, Adalbert (1763-1850)",
@@ -22067,6 +24243,146 @@
   "class": "weak"
  },
  {
+  "anon": "600258863",
+  "label": "Operas (Excerpts, Arrangement); Manuscript copy; A-Wn Mus. Hs. 14917",
+  "composer": "Rutini, Ferdinando (1763-1827)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "500027342"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "i",
+    "keysig": "xFC",
+    "text": "[Avec les jeux dans le village]",
+    "notes": 11,
+    "agree": 11,
+    "overlap": 11,
+    "source": "500027342",
+    "source_inc": "1.1.1 Introduzione. Allegro",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1763,
+   1827
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "500027342: cross-reference to Paisiello, Giovanni (1740-1816) (Conjectural)"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "600258865",
+  "label": "Operas (Excerpts, Arrangement); Manuscript copy; A-Wn Mus. Hs. 14917",
+  "composer": "Champein, Stanislas (1753-1830)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "702006961"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "i",
+    "keysig": "xF",
+    "text": "[On doit soixante mille francs]",
+    "notes": 7,
+    "agree": 7,
+    "overlap": 7,
+    "source": "702006961",
+    "source_inc": "1.1.1",
+    "source_voice": "carillon",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 21,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1753,
+   1830
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "702006961: composer qualified as Conjectural"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "600258870",
   "label": "Operas (Excerpts, Arrangement); Manuscript copy; A-Wn Mus. Hs. 14917",
   "composer": "Champein, Stanislas (1753-1830)",
@@ -22126,6 +24442,92 @@
   "title_names_work": [],
   "prior_documentation": [],
   "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "600258876",
+  "label": "Operas (Excerpts, Arrangement); Manuscript copy; A-Wn Mus. Hs. 14917",
+  "composer": "La Borde, Jean-Benjamin de (1734-1794)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "700008211"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "i",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 11,
+    "agree": 11,
+    "overlap": 11,
+    "source": "700008211",
+    "source_inc": "1.1.1 Allegretto",
+    "source_voice": "guit",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 12,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "700008211",
+      "source_inc": "1.1.2",
+      "source_voice": "S",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1734,
+   1794
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "700008211: composer qualified as Conjectural"
+  ],
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "plausible"
@@ -22571,6 +24973,74 @@
   "class": "known"
  },
  {
+  "anon": "702020077",
+  "label": "Airs–F major (Arrangement); Manuscript copy; F-SOM ms. 1691",
+  "composer": "Baudron, Antoine-Laurent (1742-1822p)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "450066503"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "carillon",
+    "keysig": "bB",
+    "text": "",
+    "notes": 29,
+    "agree": 16,
+    "overlap": 16,
+    "source": "450066503",
+    "source_inc": "1.1.1 Andante",
+    "source_voice": "cl 1",
+    "source_first": true,
+    "source_keysig": "bBEA",
+    "source_text": "[Coeurs sensibles coeurs fidèles]",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1742,
+   1822
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "703003382",
   "label": "Sardanapalo (Excerpts); Manuscript copy; B-Bc 696/20",
   "composer": "Freschi, Domenico (1634-1710)",
@@ -22705,6 +25175,76 @@
   "class": "plausible"
  },
  {
+  "anon": "703003429",
+  "label": "Candaule–A minor (Excerpts); Manuscript copy; B-Bc 698/27",
+  "composer": "Ziani, Pietro Andrea (1616-1684)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "850677759"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "n",
+    "text": "Sì bella bocca sì con baci",
+    "notes": 13,
+    "agree": 13,
+    "overlap": 13,
+    "source": "850677759",
+    "source_inc": "1.1.1",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "Sì bella bocca sì con baci",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1616,
+   1684
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "850677759"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "date-early"
+ },
+ {
   "anon": "704003663",
   "label": "C'est assez verser de larmes; Manuscript copy; B-Bc 27732",
   "composer": "Rameau, Jean-Philippe (1683-1764)",
@@ -22766,6 +25306,80 @@
   "title_names_work": [],
   "prior_documentation": [],
   "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "704003679",
+  "label": "Est-il sans aimer des biens qu'un coeur désire; Manuscript copy; B-Bc 27732",
+  "composer": "Favart, Charles Simon (1710-1792)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "1001231761"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "xFC",
+    "text": "Est-il sans aimer des biens qu'un coeur désire",
+    "notes": 13,
+    "agree": 13,
+    "overlap": 13,
+    "source": "1001231761",
+    "source_inc": "1.10.1 [p. 49: 17. Szene] (On danse en même tems que Flamron & | Petrine chantent l'air suiavant.)",
+    "source_voice": "V",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "Sans sçavoir aimer",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 -> 1001231761 1.10.1 [p. 49: 17. Szene] (On danse en même tems que Flamron & | Petrine chantent l'air suiavant.)"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.1 / 1001231761 1.10.1 [p. 49: 17. Szene] (On danse en même tems que Flamron & | Petrine chantent l'air suiavant.)"
+  ],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1710,
+   1792
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "1001231761: cross-reference to Lully, Jean-Baptiste (1632-1687) (Ascertained)"
+  ],
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "plausible"
@@ -26149,6 +28763,76 @@
   "class": "good"
  },
  {
+  "anon": "800260331",
+  "label": "Operas (Excerpts); Manuscript copy; GB-Lbl Harley 1268",
+  "composer": "Winter, Peter von (1754-1825)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "450040446"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "A",
+    "keysig": "n",
+    "text": "Poiché il fato vuol così",
+    "notes": 9,
+    "agree": 4,
+    "overlap": 9,
+    "source": "450040446",
+    "source_inc": "1.5.3 Larghetto",
+    "source_voice": "b",
+    "source_first": false,
+    "source_keysig": "bBE",
+    "source_text": "",
+    "offset": [
+     0,
+     3
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 15,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 -> 450040446 1.5.3 Larghetto"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1754,
+   1825
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "806155833",
   "label": "Eumene; Manuscript copy; GB-Lbl Add. 14236",
   "composer": "Monza, Carlo Ignazio (1680c-1739)",
@@ -27003,6 +29687,89 @@
   "key_label_mismatch": false,
   "life": [],
   "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "840002797",
+  "label": "Operas (Excerpts); Manuscript copy; F-AG 507(53-54)",
+  "composer": "Rameau, Jean-Philippe (1683-1764)",
+  "matched": [
+   "1.2.1 N|o 1a après la moitié d'une chaconne / Petit Chœur."
+  ],
+  "sources": [
+   "840027205"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 N|o 3C Chœur.",
+    "voice": "V",
+    "keysig": "xFC",
+    "text": "Est-il sans aimer des biens qu'un cœur désire",
+    "notes": 12,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 N|o 1a après la moitié d'une chaconne / Petit Chœur.",
+    "voice": "V",
+    "keysig": "xF",
+    "text": "D'un bonheur nouveau goûtons tous les charmes",
+    "notes": 11,
+    "agree": 11,
+    "overlap": 11,
+    "source": "840027205",
+    "source_inc": "1.1.1",
+    "source_voice": "V",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "D'un bonheur nouveau goutons tous les charmes",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.2.1 N|o 1a après la moitié d'une chaconne / Petit Chœur."
+  ],
+  "distinct_numbers_matched": [
+   "1.2"
+  ],
+  "internal_matches": [
+   "1.2.1 N|o 1a après la moitié d'une chaconne / Petit Chœur. -> 840027205 1.1.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1683,
+   1764
+  ],
+  "copy_years": [
+   1740,
+   1760
+  ],
   "names_composer": false,
   "catalogue_number_in_title": false,
   "title_names_work": [],
@@ -28488,6 +31255,83 @@
   "class": "plausible"
  },
  {
+  "anon": "850007487",
+  "label": "Operas (Excerpts); Manuscript copy; I-Tf 9 III 15-5",
+  "composer": "Görner",
+  "matched": [
+   "1.2.1 Aria."
+  ],
+  "sources": [
+   "211004535"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.2.1 Aria.",
+    "voice": "S",
+    "keysig": "bB",
+    "text": "Deh volate o miei sospiri",
+    "notes": 11,
+    "agree": 1,
+    "overlap": 9,
+    "source": "211004535",
+    "source_inc": "1.4.1 Tutti.",
+    "source_voice": "S coro",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "Christus ist mein Leben",
+    "offset": [
+     0,
+     12
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 21,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.2.1 Aria."
+  ],
+  "distinct_numbers_matched": [
+   "1.2"
+  ],
+  "internal_matches": [
+   "1.2.1 Aria. -> 211004535 1.4.1 Tutti."
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.2.1 Aria. / 211004535 1.4.1 Tutti."
+  ],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1790,
+   1799
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "211004535: composer qualified as Conjectural",
+   "211004535: cross-reference to Gebel, Georg (1709-1753) (Conjectural)",
+   "211004535: cross-reference to Görner, Johann Gottlieb (1697-1778) (Conjectural)",
+   "heading 'Görner' names no identifiable person"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "850007501",
   "label": "Operas (Excerpts); Manuscript copy; I-Tf 9 III 19-4",
   "composer": "Borghi, Giovanni Battista (1738-1796)",
@@ -29388,6 +32232,76 @@
   "class": "plausible"
  },
  {
+  "anon": "850013529",
+  "label": "L' Odoacre (Excerpts); Manuscript copy; I-MOe MS Mus.G.299@26",
+  "composer": "Varischino, Giovanni (17.sc)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "850025594"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "n",
+    "text": "Se mai dico di sì",
+    "notes": 14,
+    "agree": 11,
+    "overlap": 11,
+    "source": "850025594",
+    "source_inc": "1.1.1",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "Se mai dico di sì",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1690,
+   1699
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "850025594"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "850013795",
   "label": "Alessandro Magno in Sidone (Excerpts); Manuscript copy; I-MOe MS Mus.G.315.",
   "composer": "Ziani, Marc'Antonio (1653c-1715)",
@@ -29524,6 +32438,76 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "date-early"
+ },
+ {
+  "anon": "850013825",
+  "label": "L' Odoacre (Excerpts); Manuscript copy; I-MOe MS Mus.G.319@8",
+  "composer": "Varischino, Giovanni (17.sc)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "850025594"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "S",
+    "keysig": "n",
+    "text": "Se mai dico di sì",
+    "notes": 14,
+    "agree": 11,
+    "overlap": 11,
+    "source": "850025594",
+    "source_inc": "1.1.1",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "Se mai dico di sì",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1690,
+   1699
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "850025594"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
  },
  {
   "anon": "850026372",
@@ -29924,6 +32908,78 @@
   "class": "date-impossible"
  },
  {
+  "anon": "850722964",
+  "label": "Nina (Excerpts, Arrangement); Manuscript copy; I-VIb FF.2.6.14.13",
+  "composer": "Klerr, Johann Baptist (1830-1875)",
+  "matched": [
+   "1.1.1 allegro moderato"
+  ],
+  "sources": [
+   "270002021"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 allegro moderato",
+    "voice": "tr1",
+    "keysig": "n",
+    "text": "",
+    "notes": 12,
+    "agree": 1,
+    "overlap": 11,
+    "source": "270002021",
+    "source_inc": "1.5.1 Duetto, no.4. Sehr lebhaft",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     2
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 allegro moderato"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 allegro moderato -> 270002021 1.5.1 Duetto, no.4. Sehr lebhaft"
+  ],
+  "vocal_matches": [
+   "270002021 1.5.1 Duetto, no.4. Sehr lebhaft"
+  ],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1830,
+   1875
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "850722965",
   "label": "Lucrezia Borgia (Excerpts, Arrangement); Manuscript copy; I-VIb FF.2.6.14.13",
   "composer": "Donizetti, Gaetano (1797-1848)",
@@ -30195,6 +33251,103 @@
   "life": [
    1739,
    1799
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "850739134",
+  "label": "Il Roderico (Excerpts); Manuscript copy; I-Nc Arie 211",
+  "composer": "Clementi, Muzio (1752-1832)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "550281140"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "bc",
+    "keysig": "n",
+    "text": "",
+    "notes": 11,
+    "agree": 1,
+    "overlap": 11,
+    "source": "550281140",
+    "source_inc": "1.3.1 Allegro vivace",
+    "source_voice": "pf",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     9
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 34,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "n",
+    "text": "Chi non sà fingere non ha la pratica",
+    "notes": 9,
+    "agree": 1,
+    "overlap": 5,
+    "source": "550281140",
+    "source_inc": "1.3.1 Allegro vivace",
+    "source_voice": "pf",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     9
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 34,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 -> 550281140 1.3.1 Allegro vivace"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1752,
+   1832
   ],
   "copy_years": null,
   "names_composer": false,
@@ -30733,6 +33886,138 @@
   ],
   "competitors": [],
   "class": "known"
+ },
+ {
+  "anon": "852032643",
+  "label": "Eraclea (Excerpts); Manuscript copy; I-MC 6-D-12/11h",
+  "composer": "Vinci, Leonardo (1696c-1730)",
+  "matched": [
+   "1.1.1 Tempo giusto"
+  ],
+  "sources": [
+   "452515104"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Tempo giusto",
+    "voice": "vl",
+    "keysig": "bBE",
+    "text": "",
+    "notes": 14,
+    "agree": 14,
+    "overlap": 14,
+    "source": "452515104",
+    "source_inc": "1.1.2",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "bBE",
+    "source_text": "Le belle che s'accendono",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 20,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "452515104",
+      "source_inc": "1.1.1 Aria. A tempo giusto",
+      "source_voice": "vl 1",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "bBE",
+    "text": "Le belle che s'accendono",
+    "notes": 14,
+    "agree": 14,
+    "overlap": 14,
+    "source": "452515104",
+    "source_inc": "1.1.2",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "bBE",
+    "source_text": "Le belle che s'accendono",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 20,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "452515104",
+      "source_inc": "1.1.1 Aria. A tempo giusto",
+      "source_voice": "vl 1",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Tempo giusto",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Tempo giusto -> 452515104 1.1.2"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1696,
+   1730
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "452515104"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
  },
  {
   "anon": "852035179",
@@ -31366,6 +34651,78 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
+ },
+ {
+  "anon": "990072345",
+  "label": "Rosiére de Salency; Print",
+  "composer": "Grønland, Peter (1761-1825)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "150205900"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "V",
+    "keysig": "xFC",
+    "text": "Amusez-vous jeunes fillettes",
+    "notes": 9,
+    "agree": 1,
+    "overlap": 9,
+    "source": "150205900",
+    "source_inc": "1.1.1",
+    "source_voice": "pf with text",
+    "source_first": true,
+    "source_keysig": "bB[E]",
+    "source_text": "Dan Konning han lader en Havfrue gribe",
+    "offset": [
+     0,
+     4
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.1 / 150205900 1.1.1"
+  ],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1761,
+   1825
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "cross-reference to Grétry, André-Ernest-Modeste (1741-1813) (Conjectural)"
+  ],
+  "competitors": [],
+  "class": "plausible"
  },
  {
   "anon": "992004310",

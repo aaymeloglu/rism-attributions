@@ -430,6 +430,204 @@
   "class": "date-impossible"
  },
  {
+  "anon": "1001171135",
+  "label": "Overtures–G major; Manuscript copy; D-ROu Mus. Saec. XVII.18-51.51",
+  "composer": "Sborgi, Gasparo (1737-1819)",
+  "matched": [
+   "1.1.1 Ouverture"
+  ],
+  "sources": [
+   "149032"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1 Ouverture",
+    "voice": "vl 1 conc",
+    "keysig": "xF",
+    "text": "",
+    "notes": 10,
+    "agree": 1,
+    "overlap": 10,
+    "source": "149032",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     1
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Aria allegro",
+    "voice": "vl 1 conc",
+    "keysig": "xF",
+    "text": "",
+    "notes": 26,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Aria allegro",
+    "voice": "vl 1 conc",
+    "keysig": "xF",
+    "text": "",
+    "notes": 15,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Adagio",
+    "voice": "vl 1 conc",
+    "keysig": "xF",
+    "text": "",
+    "notes": 15,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.5.1 Menuet",
+    "voice": "vl 1 conc",
+    "keysig": "xF",
+    "text": "",
+    "notes": 22,
+    "agree": 1,
+    "overlap": 7,
+    "source": "149032",
+    "source_inc": "1.1.1 Allegro",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     3,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.6.1 Trio",
+    "voice": "vl 1 conc",
+    "keysig": "xF",
+    "text": "",
+    "notes": 24,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.7.1 Gavotte",
+    "voice": "vl 1 conc",
+    "keysig": "xF",
+    "text": "",
+    "notes": 26,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.8.1 Aria allegro",
+    "voice": "vl 1 conc",
+    "keysig": "xF",
+    "text": "",
+    "notes": 16,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.9.1 Adagio",
+    "voice": "vl 1 conc",
+    "keysig": "xF",
+    "text": "",
+    "notes": 10,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.10.11 Aria allegro",
+    "voice": "vl 1 conc",
+    "keysig": "xF",
+    "text": "",
+    "notes": 21,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.12.1 Guigue",
+    "voice": "vl 1 conc",
+    "keysig": "xF",
+    "text": "",
+    "notes": 20,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.13.1 [without title]",
+    "voice": "bc",
+    "keysig": "xF",
+    "text": "",
+    "notes": 17,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Ouverture"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1737,
+   1819
+  ],
+  "copy_years": [
+   1700,
+   1731
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "date-impossible"
+ },
+ {
   "anon": "1001171605",
   "label": "Overtures–F major; Manuscript copy; D-ROu Mus. Saec. XVII.18-51.52",
   "composer": "Chiti, Girolamo (1679-1759)",
@@ -5437,6 +5635,212 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
+ },
+ {
+  "anon": "704001070",
+  "label": "Overtures–A minor; Manuscript copy; B-Br Ms III 926 Mus",
+  "composer": "Lully, Jean-Baptiste (1632-1687)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "1001155663",
+   "1001156164",
+   "112968",
+   "120044",
+   "121557",
+   "212001117",
+   "450027766",
+   "820000156",
+   "840018292",
+   "840024992",
+   "840025012",
+   "840029733",
+   "840031158",
+   "900020920"
+  ],
+  "rule": "full comparison",
+  "tier": "B",
+  "rivals": [],
+  "rival_of": "",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "org",
+    "keysig": "n",
+    "text": "",
+    "notes": 7,
+    "agree": 7,
+    "overlap": 7,
+    "source": "1001155663",
+    "source_inc": "1.1.1 Ouverture",
+    "source_voice": "dessus 1",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "112968",
+      "source_inc": "1.1.1 Ouverture.",
+      "source_voice": "i",
+      "overlap": 7,
+      "agree": 7,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "120044",
+      "source_inc": "1.1.1 Ouverture.",
+      "source_voice": "vl 1",
+      "overlap": 7,
+      "agree": 7,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "121557",
+      "source_inc": "1.1.1 Ouverture.",
+      "source_voice": "i",
+      "overlap": 7,
+      "agree": 7,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "212001117",
+      "source_inc": "1.1.1 1. Ouverture.",
+      "source_voice": "vl 1",
+      "overlap": 7,
+      "agree": 7,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "450027766",
+      "source_inc": "1.1.1 Ouverture.",
+      "source_voice": "i 1",
+      "overlap": 7,
+      "agree": 7,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "820000156",
+      "source_inc": "1.1.1 Ouverture.",
+      "source_voice": "i",
+      "overlap": 7,
+      "agree": 7,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "840018292",
+      "source_inc": "1.1.1 Ouverture vl",
+      "source_voice": "",
+      "overlap": 7,
+      "agree": 7,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "840024992",
+      "source_inc": "1.1.1",
+      "source_voice": "",
+      "overlap": 7,
+      "agree": 7,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1632,
+   1687
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "1001156164: cross-reference to Collasse, Pascal (1649-1709) (Ascertained)"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [
+   "Compilations"
+  ],
+  "class": "date-early"
  },
  {
   "anon": "704002008",

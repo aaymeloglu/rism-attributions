@@ -2,26 +2,29 @@
 
     python tools/leads.py symphonies
 
-A lead is one (anonymous source, attributed composer) pair. It is kept when that composer's
-copies match two or more movements, or one movement where no other named composer matches
-and either two or more of the composer's copies match or the search returned at most two hits.
+A lead is one (anonymous source, attributed composer) pair. The search returns, for each
+anonymous source, the attributed copies whose openings match; a lead is kept on either of two
+conditions.
+
+1. Quick rule, from the search hits alone: the composer's copies match two or more movements, or one
+   movement that no other named composer matches, provided two or more of the composer's copies match
+   or the search returned at most two hits.
+2. Full comparison, for sources the quick rule leaves without a lead (one opening shared by several
+   named composers, or a single attributed copy among many hits): every incipit of the anonymous copy
+   is compared with all the copies of each named composer. The winner is the composer whose copies
+   count the most differently numbered incipits, then the longest agreement, and it must beat the
+   runner-up on one of those two. Every other composer (rival) must diverge on at least one of the
+   winner's counted incipits: every alignment of five or more agreeing pitches with any of its
+   incipits stops before the end of both incipits and at least six pitches short of the winner's
+   (rivals that share a stock sequence diverge at nearly the same point). A rival with an alignment
+   that runs to the end of either incipit, or with nothing comparable to the winner's incipits (its
+   copy may simply not encode that part), makes a tie, and a tie gets no lead. Tier A: the winner
+   counts two or more differently numbered incipits; tier B: one. The winner and every rival with a
+   counted incipit become leads, marked "rule": "full comparison", so each gets a verdict.
+   `--triage <out.json>` writes every source's tier without writing leads.
+
 Records whose main creator is not Anonymus (RISM also lists records that only cross-reference
 Anonymus, e.g. for an interpolated movement) are excluded.
-
-Second pass (only for genres with "rivals" set in data/genres.json, so other genres' leads stay as
-reviewed): a source whose opening several named composers share, or that only one copy matched
-among several hits, gets a lead when the full incipits single out one composer. The winner is the
-composer whose copies count the most differently numbered incipits (then the longest agreement).
-Every rival must diverge from the anonymous copy on at least one of the winner's counted incipits:
-every alignment of five or more agreeing pitches with any of its incipits stops before the end of
-both incipits and at least six pitches short of the winner's (rivals that share a stock sequence
-diverge at nearly the same point). A rival that agrees
-to the end of the shorter incipit, or that has nothing comparable to the winner's incipits (its copy
-may simply not encode that part), makes a tie, as does a runner-up level with the winner on counted
-incipits and longest agreement. A tie gets no lead. Tier A:
-the winner counts two or more differently numbered incipits; tier B: one. The winner and every
-rival with a counted incipit become leads, so each gets a verdict. `--triage <out.json>` writes
-the tiers for any genre without changing its leads.
 
 For each incipit (identified by RISM's label and instrument; see compare()) the evidence records the best
 pitch agreement with the composer's incipits, both from the start and with one incipit
@@ -131,7 +134,7 @@ def _composer_evidence(ainc, srcs):
 
 
 def rival_triage(r, existing):
-    """Second-pass verdict on one source the first rule left without a lead (see the module doc):
+    """Full-comparison verdict on one source the quick rule left without a lead (see the module doc):
     None, or {tier, winner, rivals: [{composer, status, counts}]}."""
     if r["id"] in existing or not context.anonymous_creator(rism.source(r["id"])):
         return None
@@ -178,7 +181,7 @@ def rival_triage(r, existing):
             "srcs": {c: sorted(by[c]["srcs"]) for c in by}}
 
 
-def rival_leads(results, existing):
+def full_comparison_leads(results, existing):
     leads, triage = [], {}
     for r in results:
         t = rival_triage(r, existing)
@@ -190,7 +193,7 @@ def rival_leads(results, existing):
         keep = [t["winner"]] + [x["composer"] for x in t["rivals"] if x["counts"]]
         for comp in keep:
             leads.append({"anon": r["id"], "label": r["label"], "composer": comp, "matched": t["movs"][comp],
-                          "sources": t["srcs"][comp], "pass": "rivals", "tier": t["tier"],
+                          "sources": t["srcs"][comp], "rule": "full comparison", "tier": t["tier"],
                           "rivals": [x for x in t["rivals"] if x["composer"] != comp] if comp == t["winner"] else [],
                           "rival_of": "" if comp == t["winner"] else t["winner"]})
     return leads, triage
@@ -321,16 +324,13 @@ def main(slug, triage_out=None):
     with open(f"runs/{slug}/results.json") as f:
         results = json.load(f)
     leads = build_leads(results)
-    with open("data/genres.json") as f:
-        second_pass = any(g["slug"] == slug and g.get("rivals") for g in json.load(f))
-    if triage_out or second_pass:
-        extra, triage = rival_leads(results, {e["anon"] for e in leads})
-        print("second pass:", dict(collections.Counter(t["tier"] for t in triage.values())))
-        if triage_out:
-            with open(triage_out, "w") as f:
-                json.dump(triage, f, ensure_ascii=False, indent=1)
-            return
-        leads += extra
+    extra, triage = full_comparison_leads(results, {e["anon"] for e in leads})
+    print("full comparison:", dict(collections.Counter(t["tier"] for t in triage.values())))
+    if triage_out:
+        with open(triage_out, "w") as f:
+            json.dump(triage, f, ensure_ascii=False, indent=1)
+        return
+    leads += extra
     with ThreadPoolExecutor(6) as ex:
         out = list(ex.map(evidence, leads))
     for e in out:

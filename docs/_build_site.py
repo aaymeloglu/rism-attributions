@@ -253,12 +253,10 @@ def filter_group(key, title, options, data, selected=None):
 
 
 def date_cell(iso):
-    """Day the copy was identified, e.g. 26 Sep 2026; sorts by the ISO date, undated rows last."""
+    """Day the copy was identified, as an ISO date like fragmentarium's tables; undated rows sort last."""
     if not iso:
         return '<td class="identified" data-sort=""><span class="where">–</span></td>'
-    y, m, d = iso.split("-")
-    month = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()[int(m) - 1]
-    return f'<td class="identified" data-sort="{iso}"><time datetime="{iso}">{int(d)} {month} {y}</time></td>'
+    return f'<td class="identified" data-sort="{iso}"><time datetime="{iso}">{iso}</time></td>'
 
 
 def results_row(r, genre_labels):
