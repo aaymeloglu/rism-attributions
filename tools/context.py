@@ -115,7 +115,7 @@ def prior_documentation(anon_id, anon_src, comparators):
         if not tail:
             continue
         for m in re.finditer(re.escape(tail), text):
-            if re.match(r"[\w/-]|[.,]\d", text[m.end():]) or re.search(r"[\w/-]$", text[:m.start()]):
+            if re.match(r"[\w/-]|[.,]\d", text[m.end():]) or re.search(r"[\w/-]$|\d[.,]$", text[:m.start()]):
                 continue
             window = text[max(0, m.start() - 60):m.start()]
             note = _enclosing_string(text, m.start())  # the catalogue note containing the call number

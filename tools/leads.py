@@ -25,7 +25,9 @@ conditions.
 
 3. LaRue: for sources with no lead from either condition, a composer that Jan LaRue's Thematic
    Identifier names for the same opening, when the RISM export holds that composer's copy with the
-   same opening (tools/larue.py search writes runs/<slug>/larue.json). Marked "rule": "LaRue".
+   same opening (tools/larue.py search writes runs/<slug>/larue.json). Marked "rule": "LaRue". A
+   composer whose copies the search already returned for that source is skipped: LaRue gives no
+   rhythm, so it cannot break a tie the full comparison left.
 
 Records whose main creator is not Anonymus (RISM also lists records that only cross-reference
 Anonymus, e.g. for an interpolated movement) are excluded.
@@ -203,7 +205,7 @@ def full_comparison_leads(results, existing):
     return leads, triage
 
 
-def larue_leads(slug, existing):
+def larue_leads(slug, existing, results=()):
     """Leads from LaRue's Thematic Identifier (runs/<slug>/larue.json, written by tools/larue.py search):
     for a source with no other lead, each named LaRue composer whose RISM copies' openings agree with
     LaRue's letters becomes a lead on those copies, compared like any other. LaRue alone is a name,
@@ -213,6 +215,8 @@ def larue_leads(slug, existing):
         return []
     with open(path) as f:
         rows = json.load(f)
+    import larue  # noqa: E402  (surname comparison only; leads.py never reads LaRue's text)
+    searched = {r["id"]: {c["composer"] for c in r["candidates"]} for r in results}
     out = []
     for row in rows:
         if row["anon"] in existing:
@@ -226,6 +230,10 @@ def larue_leads(slug, existing):
                 if cite not in by_composer[comp]["larue"]:
                     by_composer[comp]["larue"].append(cite)
         for comp, v in sorted(by_composer.items()):
+            # LaRue gives no rhythm, so it cannot break a tie: a composer whose copies the search already
+            # returned for this source was weighed by the full comparison, and LaRue adds nothing.
+            if any(larue.same_composer(comp, c) for c in searched.get(row["anon"], ())):
+                continue
             out.append({"anon": row["anon"], "label": row["label"], "composer": comp,
                         "matched": sorted({c["incipit"] for c in v["larue"]}), "sources": sorted(v["sources"]),
                         "rule": "LaRue", "larue": v["larue"]})
@@ -364,7 +372,7 @@ def main(slug, triage_out=None):
             json.dump(triage, f, ensure_ascii=False, indent=1)
         return
     leads += extra
-    leads += larue_leads(slug, {e["anon"] for e in leads})
+    leads += larue_leads(slug, {e["anon"] for e in leads}, results)
     with ThreadPoolExecutor(6) as ex:
         out = list(ex.map(evidence, leads))
     for e in out:

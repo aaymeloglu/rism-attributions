@@ -1355,6 +1355,80 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "450009060",
+  "genre": "symphonies",
+  "label": "Symphonies–F major; Manuscript copy; WarB YC 65, TerB 279/11; D-Rtt Bach 11",
+  "shelfmark": "D-Rtt Bach 11",
+  "leads": [
+   {
+    "composer": "Bach, Johann Christian (1735-1782)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "anonymous-record",
+    "note": "The Allegro (1.1.1) matches, rhythm included, the Allegro (1.1.1) of a J. C. Bach symphony at Einsiedeln (RISM 400011432). This record already gives Bach's catalogue numbers (WarB YC 65, TerB 279/11). LaRue's Thematic Identifier (1988) lists this opening under Bach (line 12845, p. 248), which led to the RISM copy.",
+    "date": "2026-12-01",
+    "class": "known",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c",
+       "data": "'4C/F{8GF}4F{''8C'A}/{AF}{FC}4C8-C/4F{8GF}4F"
+      },
+      "notes": 11,
+      "overlap": 8,
+      "from_start": 8,
+      "counts": true,
+      "match": {
+       "source": "400011432",
+       "incipit": "1.1.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c",
+       "data": "'4C/F{8GF}4F''{8C'A}/{AF}{FC}4C8-"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro"
+    ],
+    "agreeing_copies": [
+     "400011432"
+    ],
+    "agreeing_manuscripts": [
+     "CH-E 679,11"
+    ],
+    "sources": [
+     {
+      "id": "400011432",
+      "label": "Symphonies–F major; Manuscript copy; TerB 279/11, WarB YC 65; CH-E 679,11"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
+ },
+ {
   "id": "850026320",
   "genre": "overtures",
   "label": "Overtures–C major; Manuscript copy; I-Rc Mss. 6204",
@@ -5816,6 +5890,82 @@
   "identified": "2026-10-03"
  },
  {
+  "id": "840003128",
+  "genre": "symphonies",
+  "label": "Symphonies–G major; Manuscript copy; F-AG 239(1-4)",
+  "shelfmark": "F-AG 239(1-4)",
+  "leads": [
+   {
+    "composer": "Conti, Francesco Bartolomeo (1681c-1732)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "disputed",
+    "prior": "new",
+    "note": "The Presto (1.1.1) matches, rhythm included, the Allegro (1.1.1) of a G-major symphony at Herdringen headed Francesco Bartolomeo Conti (RISM 450024020), which RISM also cross-references to Pietro Conti. LaRue's Thematic Identifier (1988) lists this opening under Conti (line 15003, p. 290), which led to the RISM copy. Which Conti is not settled.",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "450024020: cross-reference to Conti, Pietro (18.sc)"
+    ],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Presto",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "8''G{6BA}{8GF}/{G,B'CD}/''G{6BA}{8GF}/{G,B'CD}/''G"
+      },
+      "notes": 19,
+      "overlap": 18,
+      "from_start": 18,
+      "counts": true,
+      "match": {
+       "source": "450024020",
+       "incipit": "1.1.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "!''8G{6BA}{8GF}/{G,B'CD}/!f"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Presto"
+    ],
+    "agreeing_copies": [
+     "450024020"
+    ],
+    "agreeing_manuscripts": [
+     "D-HR III 4 1/2 4|o 730"
+    ],
+    "sources": [
+     {
+      "id": "450024020",
+      "label": "Symphonies–G major; Manuscript copy; D-HR III 4 1/2 4|o 730"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
+ },
+ {
   "id": "850004869",
   "genre": "symphonies",
   "label": "Symphonies–D major; Manuscript copy; I-Fn MUS.Mss.Rostirolla.202",
@@ -6088,6 +6238,80 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "840002823",
+  "genre": "overtures",
+  "label": "Overtures–A major; Manuscript copy; F-AG 500(1-5)",
+  "shelfmark": "F-AG 500(1-5)",
+  "leads": [
+   {
+    "composer": "Dauvergne, Antoine (1713-1797)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The Grave (1.1.1) matches, rhythm included, the [Ouverture] (1.1.1) of a Dauvergne suite in London (RISM 806250236, DraD And.085). LaRue's Thematic Identifier (1988) lists this opening under Dauvergne (line 50, p. 1), which led to the RISM copy.",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Grave",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "c/",
+       "data": "4.'A{6(B''CD)}4E{8.'E6nG}/4.F{6(AB''C)}4D{8.'D6F}/4E"
+      },
+      "notes": 15,
+      "overlap": 14,
+      "from_start": 14,
+      "counts": true,
+      "match": {
+       "source": "806250236",
+       "incipit": "1.1.1 [Ouverture]. Grave; Prestissimo",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "c/",
+       "data": "'4.A{6B''CD}4E{'8.E6nG}/4.F{6AB''C}4D{'8.D6F}/"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Grave"
+    ],
+    "agreeing_copies": [
+     "806250236"
+    ],
+    "agreeing_manuscripts": [
+     "GB-Lbl Add. 50144"
+    ],
+    "sources": [
+     {
+      "id": "806250236",
+      "label": "Suites–A major; Manuscript copy; DraD And.085; GB-Lbl Add. 50144"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
  },
  {
   "id": "850010403",
@@ -7100,6 +7324,78 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "500028093",
+  "genre": "symphonies",
+  "label": "Symphonies–A major; Manuscript copy; HR-Zha LXXIV.S",
+  "shelfmark": "HR-Zha LXXIV.S",
+  "leads": [
+   {
+    "composer": "Dittersdorf, Carl Ditters von (1739-1799)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The Allegro molto (1.1.1) matches, rhythm included, the Allegro (1.1.1) of Dittersdorf's A-major symphony in Washington (RISM 139953, GraDi A4): four times A-A-C sharp, then the descent from the high A to C sharp. LaRue's Thematic Identifier (1988) lists this opening under Dittersdorf (line 443, p. 9), which led to the RISM copy.",
+    "date": "2026-12-01",
+    "class": "weak",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro molto",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "c",
+       "data": "866{'AA''C}{'AA''C}{'AA''C}{'AA''C}/{'8A''A}qB{A6GF}{8ED}4C/"
+      },
+      "notes": 15,
+      "overlap": 15,
+      "from_start": 15,
+      "counts": false,
+      "match": {
+       "source": "139953",
+       "incipit": "1.1.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "c",
+       "data": "!{'8A6A''C}!fff/{'8A''A}{A6GF}{8ED}4C/!{'8A6A''C}!fff/{'8A''E}{E6FD}{8C'B}4A/A8E"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [],
+    "agreeing_copies": [],
+    "agreeing_manuscripts": [],
+    "sources": [
+     {
+      "id": "139953",
+      "label": "Symphonies–A major; Manuscript copy; GraDi A4; US-Wc M1001.D62P [No. 1]"
+     },
+     {
+      "id": "540000987",
+      "label": "Symphonies–A major; Manuscript copy; KreD deest, GraDi A4; SI-Nf Ms. mus. 277"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
  },
  {
   "id": "250015903",
@@ -10295,6 +10591,167 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "400007388",
+  "genre": "symphonies",
+  "label": "Symphonies–D major; Manuscript copy; CH-SAf MusSAf.Ms.445",
+  "shelfmark": "CH-SAf MusSAf.Ms.445",
+  "leads": [
+   {
+    "composer": "Gossec, François-Joseph (1734-1829)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The Allegro (1.1.1) matches, rhythm included, the Allegro (1.1.1) of Gossec's D-major symphony in Stockholm (RISM 190021557, SacG 78) and its copy 850716371: the repeated As, the D-major arpeggio and the scale to C sharp. The Prestissimo (1.3.1) shares only the arpeggio and scale figure with that Allegro. LaRue's Thematic Identifier (1988) lists this opening under Gossec (line 5972, p. 116), which led to the RISM copy.",
+    "date": "2026-12-01",
+    "class": "strong",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.3.1 Prestissimo -> 190021557 1.1.1 Allegro"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "''4AAAA/{8A'DFA}''{D6EF}{GAB'''C}/4D''AFD/EEEE/"
+      },
+      "notes": 16,
+      "overlap": 11,
+      "from_start": 11,
+      "counts": true,
+      "match": {
+       "source": "190021557",
+       "incipit": "1.1.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "4''AAAA/{8A'DFA}{''D6EF}{GAB'''C}/"
+      },
+      "witnesses": [
+       {
+        "source": "850716371",
+        "source_inc": "1.1.1 allegro",
+        "source_voice": "vl1",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     },
+     {
+      "incipit": "1.2.1 Minuetto",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "3/4",
+       "data": "'2D{8AF}/{EFFG}4G/2E{8GE}/{FGGA}4A/"
+      },
+      "notes": 12,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.3.1 Prestissimo",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "3/4",
+       "data": "'4DFA/{''8D6EF}{8GAB'''C}/4D''AF/D'AF/DDD/"
+      },
+      "notes": 17,
+      "overlap": 10,
+      "from_start": 1,
+      "counts": true,
+      "match": {
+       "source": "190021557",
+       "incipit": "1.1.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        1
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "4''AAAA/{8A'DFA}{''D6EF}{GAB'''C}/"
+      },
+      "witnesses": [
+       {
+        "source": "850716371",
+        "source_inc": "1.1.1 allegro",
+        "source_voice": "vl1",
+        "overlap": 10,
+        "agree": 1,
+        "offset": [
+         0,
+         1
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro",
+     "1.3.1 Prestissimo"
+    ],
+    "agreeing_copies": [
+     "190021557",
+     "850716371"
+    ],
+    "agreeing_manuscripts": [
+     "I-VIb PER.1836.118",
+     "S-Skma Alströmer saml. 154:21"
+    ],
+    "sources": [
+     {
+      "id": "190021557",
+      "label": "Symphonies–D major; Manuscript copy; SacG 78; S-Skma Alströmer saml. 154:21"
+     },
+     {
+      "id": "850716371",
+      "label": "Symphonies–D major; Manuscript copy; I-VIb PER.1836.118"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
  },
  {
   "id": "240007379",
@@ -15985,6 +16442,80 @@
      {
       "id": "700008211",
       "label": "Les Trois déesses rivalles (Excerpts, Arrangement); Manuscript copy; B-Br Ms II 2888 Mus"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
+ },
+ {
+  "id": "840002375",
+  "genre": "overtures",
+  "label": "Overtures–D major; Manuscript copy; F-AG 210(11)-220(11)",
+  "shelfmark": "F-AG 210(11)-220(11)",
+  "leads": [
+   {
+    "composer": "Lampugnani, Giovanni Battista (1708-1788)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The opening (1.1.1) matches, rhythm included, the Allegro assai (1.1.1) of a Lampugnani overture in Prague (RISM 550032338), to the end of that incipit. LaRue's Thematic Identifier (1988) lists this opening under Lampugnani (line 9532, p. 184), which led to the RISM copy.",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "3/8",
+       "data": "8''F3-{'AB''C}{DEFG}/{AGFE}{DC'BA}{GFED}/8''F"
+      },
+      "notes": 21,
+      "overlap": 20,
+      "from_start": 20,
+      "counts": true,
+      "match": {
+       "source": "550032338",
+       "incipit": "1.1.1 Allegro assai",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "3/8",
+       "data": "//:''8F3-{'AB''C}{DEFG}/{AGFE}{DC'BA}{GFED}://"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1"
+    ],
+    "agreeing_copies": [
+     "550032338"
+    ],
+    "agreeing_manuscripts": [
+     "CZ-Pnm XXXIV B 217"
+    ],
+    "sources": [
+     {
+      "id": "550032338",
+      "label": "Overtures–D major; Manuscript copy; CZ-Pnm XXXIV B 217"
      }
     ]
    }
@@ -30169,6 +30700,82 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "840003129",
+  "genre": "symphonies",
+  "label": "Symphonies–G major; Manuscript copy; F-AG 294(1-7)",
+  "shelfmark": "F-AG 294(1-7)",
+  "leads": [
+   {
+    "composer": "Stamitz, Johann (1717-1757)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "modern-copy",
+    "prior": "new",
+    "note": "The opening (1.1.1) matches, rhythm included, the Allegro assai (1.1.1) of a Johann Stamitz symphony at Brno (RISM 553013432), a twentieth-century copy by Antonín Němec. LaRue's Thematic Identifier (1988) lists this opening under Stamitz (line 16076, p. 310), which led to the RISM copy.",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "553013432: copied or edited by Němec, Antonín (1894-1958); a modern copy, not a period witness"
+    ],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "4''GG{6GB}4'B8''C/{6DG}4'B8''C{6DB}4'B8''C/{6DG}4'B8''C{DG}"
+      },
+      "notes": 18,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "553013432",
+       "incipit": "1.1.1 Allegro assai",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "''4GG6GB'4B''8C/6DG'4B''8C6DB'4B''8C"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1"
+    ],
+    "agreeing_copies": [
+     "553013432"
+    ],
+    "agreeing_manuscripts": [
+     "CZ-Bu RKPMus-0788.767"
+    ],
+    "sources": [
+     {
+      "id": "553013432",
+      "label": "Symphonies–G major; Manuscript copy; CZ-Bu RKPMus-0788.767"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
  },
  {
   "id": "852034586",
