@@ -24,10 +24,12 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
    **Second pass** (genres with `"rivals"` set in `data/genres.json`; symphonies so far). Many sources
    the first rule drops share one opening with several named composers. For these, the full incipits
    of every composer's copies are compared, and a lead is made only when one composer stands apart:
-   its copies count the most differently numbered incipits, and every rival diverges from the
-   anonymous copy on one of them, stopping at least six pitches short of the winner and before the
-   end of either incipit. A rival whose agreement runs to the end of the shorter incipit, or whose
-   copies do not encode that incipit, makes a tie, and the source gets no lead. The winner and every
+   its copies count the most differently numbered incipits (then the longest agreement), it beats the
+   runner-up on one of those two rather than on the number of copies, and every rival diverges from
+   the anonymous copy on one of the winner's counted incipits, stopping at least six pitches short of
+   the winner and before the end of either incipit. A rival whose agreement runs to the end of the
+   shorter incipit, or that has nothing comparable (its copy may not encode that part), makes a tie,
+   and the source gets no lead. The winner and every
    rival with a counted incipit become leads, so the rivals get verdicts too.
    `tools/leads.py <slug> --triage <out.json>` reports the tiers for any genre without changing its
    leads.
