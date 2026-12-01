@@ -25,7 +25,8 @@ SHOWN = {"confirmed", "probable", "unresolved"}
 # Archived blind-reading rounds (packets, key, answers, scored.json); every blind row traces to one.
 _ROUND2 = ROOT / "research" / "verification-2026-11-29" / "round2"
 BLIND_ROUNDS = [_ROUND2 / sub for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search")] + [
-    ROOT / "research" / "rivals-2026-12-01" / "blind"]
+    ROOT / "research" / "rivals-2026-12-01" / "blind", ROOT / "research" / "full-comparison-2026-12-01" / "blind",
+    ROOT / "research" / "full-comparison-2026-12-01" / "blind2"]
 
 
 def verdict_rows():

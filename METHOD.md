@@ -17,22 +17,28 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
    bars are very short), filtered to the same key and time signature. A movement matching more
    than 40 records is treated as a stock figure and dropped. Output: `runs/<slug>/results.json`.
 2. **Leads** (`tools/leads.py <slug>`). A lead is one anonymous source paired with one
-   attributed composer, kept when that composer's copies match two or more incipits, or one
-   that no other named composer matches, provided two or more of the composer's copies match or
-   the search returned at most two hits.
+   attributed composer. It is kept on either of two conditions:
+   - **Quick rule**, from the search hits alone: that composer's copies match two or more
+     incipits, or one that no other named composer matches, provided two or more of the
+     composer's copies match or the search returned at most two hits.
+   - **Full comparison**, for sources the quick rule leaves without a lead: one opening shared by
+     several named composers, or a single attributed copy among many hits. Every incipit of the
+     anonymous copy is compared with all the copies of each named composer, and a lead is made only
+     when one composer stands apart. Its copies count the most differently numbered incipits (then
+     the longest agreement), and it beats the runner-up on one of those two, not on the number of
+     copies. Every rival diverges from the anonymous copy on one of the winner's counted incipits:
+     every alignment of five or more agreeing pitches with any of its incipits stops at least six
+     pitches short of the winner and before the end of either incipit. A rival with an alignment
+     that runs to the end of either incipit, or with nothing comparable (its copy may not encode
+     that part), makes a tie, and the source gets no lead. The winner and every rival with a
+     counted incipit become leads, marked `"rule": "full comparison"`, so the rivals get verdicts
+     too. `tools/leads.py <slug> --triage <out.json>` writes every source's outcome without
+     writing leads.
 
-   **Second pass** (genres with `"rivals"` set in `data/genres.json`; symphonies so far). Many sources
-   the first rule drops share one opening with several named composers. For these, the full incipits
-   of every composer's copies are compared, and a lead is made only when one composer stands apart:
-   its copies count the most differently numbered incipits (then the longest agreement), it beats the
-   runner-up on one of those two rather than on the number of copies, and every rival diverges from
-   the anonymous copy on one of the winner's counted incipits: every alignment of five or more agreeing
-   pitches with any of its incipits stops at least six pitches short of the winner and before the end
-   of either incipit. A rival with an alignment that runs to the end of either incipit, or that has
-   nothing comparable (its copy may not encode that part), makes a tie, and the source gets no lead. The winner and every
-   rival with a counted incipit become leads, so the rivals get verdicts too.
-   `tools/leads.py <slug> --triage <out.json>` reports the tiers for any genre without changing its
-   leads.
+   In practice the full comparison pays off for single-copy matches. Shared openings almost never
+   resolve: across the four genres, 3 of the 727 sources whose opening several named composers share got a lead
+   ([research/rivals-2026-12-01.md](research/rivals-2026-12-01.md),
+   [research/full-comparison-2026-12-01.md](research/full-comparison-2026-12-01.md)).
 
    For each lead the script records:
    - per incipit, every attributed incipit that agrees with it, best first, both from the start
@@ -109,7 +115,7 @@ finding are different questions.
 | Value | Meaning |
 |---|---|
 | confirmed | The encoded incipits agree with an attributed copy's, rhythm included, beyond the opening figure. |
-| probable | Same music, but transposed, arranged, only partly matching, or matching part of a larger or vocal work. |
+| probable | Same music, but arranged, only partly matching, or matching part of a larger or vocal work. A literal transposition that keeps the rhythm is still confirmed. |
 | unresolved | Suggestive; needs the manuscript images or a thematic catalogue. |
 | rejected | Only a contour fragment, repeated notes or a stock figure agree. |
 
