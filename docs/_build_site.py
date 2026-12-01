@@ -12,6 +12,7 @@ rendered in the browser by Verovio from the Plaine & Easie code stored in the da
 """
 import html
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -84,6 +85,26 @@ PRIOR_FILTERS = {"new": "Not noted", "anonymous-record": "Names composer", "comp
                  "title-names-work": "Names work", "": "Not assessed"}
 EVIDENCE_FILTERS = {"several": "Two or more movements or numbers", "one": "One movement or number",
                     "none": "No counted incipit", "": "Not scored"}
+
+
+LARUE_URL = ("https://publish.iupress.indiana.edu/read/a-catalogue-of-18th-century-symphonies/section/"
+             "f355e6a5-e030-4b9c-8f04-cd3a6bcfc528#page_")
+# 'LaRue ... (line 9922, p. 192)' in notes; 'LaRue ..., lines 8198-8199 ... (pp. 159, 167)' in printed-source citations
+LARUE_CITE = re.compile(r"(LaRue[^.]*?\((?:lines?|[^()]*?lines?)[^()]*?\)|LaRue[^.]*?lines?[^()]*\(pp?\.[^()]*\))")
+
+
+def prose(text):
+    """Escape a note or citation, and link each page of LaRue's Thematic Identifier it cites
+    ('(line 9922, p. 192)', '(lines 8198-8199 and 8634-8635, pp. 159 and 167)') to that page on
+    Manifold, where the catalogue is published openly."""
+    out = html.escape(text)
+
+    def pages(m):
+        return re.sub(r"\b(pp?\. )(\d+)((?: and | ?, ?)(\d+))?",
+                      lambda p: (f'{p.group(1)}<a href="{LARUE_URL}{p.group(2)}">{p.group(2)}</a>'
+                                 + (p.group(3).replace(p.group(4), f'<a href="{LARUE_URL}{p.group(4)}">{p.group(4)}</a>') if p.group(4) else "")),
+                      m.group(0))
+    return LARUE_CITE.sub(pages, out)
 
 
 def _prefix(label):
@@ -196,9 +217,9 @@ def record_page(r):
         heading = html.escape(lead.get("identity") or lead["composer"])
         if lead.get("identity"):
             heading += f" <span class='where'>(RISM heading: {html.escape(lead['composer'])})</span>"
-        parts.append(f"<h2>{heading}</h2><p>{badges(lead)}</p><p>{html.escape(lead['note'])}</p>")
+        parts.append(f"<h2>{heading}</h2><p>{badges(lead)}</p><p>{prose(lead['note'])}</p>")
         if lead.get("literature"):
-            parts.append(f"<p class='where'>Already identified in print: {html.escape(lead['literature'])}</p>")
+            parts.append(f"<p class='where'>Already identified in print: {prose(lead['literature'])}</p>")
         flags = [f"Already noted in RISM {html.escape(d['source'])}" for d in lead["prior_documentation"]]
         flags += [html.escape(f) for f in lead["attribution_flags"]]
         flags += [f"Anonymous record: {html.escape(f)}" for f in lead.get("anonymous_record_authorship", [])]
@@ -276,14 +297,14 @@ def results_row(r, genre_labels):
         prefix = f'<b>{html.escape(short_name.split(",")[0])}:</b> ' if len(displayed) > 1 else ""
         statuses.append('<div class="lead-block">' + (f'<span class="qualification">{prefix}</span>' if prefix and flags else "")
                         + ''.join(f'<span class="qualification">{html.escape(text)}</span>' for text in flags) + '</div>')
-        lit = f' <span class="where">In print: {html.escape(lead["literature"])}</span>' if lead.get("literature") else ""
-        notes.append(f'<div class="lead-block">{prefix}{html.escape(lead["note"])}{lit}</div>')
+        lit = f' <span class="where">In print: {prose(lead["literature"])}</span>' if lead.get("literature") else ""
+        notes.append(f'<div class="lead-block">{prefix}{prose(lead["note"])}{lit}</div>')
         counts.append(f'<div class="lead-block">' + (f'<span class="qualification">{prefix}</span>' if prefix else "")
                       + f'{evidence(lead, compact=True)}</div>')
     if len(leads) > len(displayed):
         composers.append(f'<span class="where">+ {len(leads) - 1} other rejected candidates</span>')
         notes.append(f'<details><summary>Other rejected candidates ({len(leads) - 1})</summary><ul>'
-                     + ''.join(f'<li><b>{html.escape(x.get("identity") or x["composer"])}</b>: {html.escape(x["note"])}</li>' for x in leads[1:]) + '</ul></details>')
+                     + ''.join(f'<li><b>{html.escape(x.get("identity") or x["composer"])}</b>: {prose(x["note"])}</li>' for x in leads[1:]) + '</ul></details>')
     lead_filters = html.escape(json.dumps([{"attribution": lead["attribution"], "prior": lead["prior"],
                                             "evidence": evidence_level(lead)} for lead in leads]))
     local = f'r/{r["id"]}.html' if r["verdict"] in SHOWN else RISM + r["id"]
