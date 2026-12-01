@@ -1,0 +1,96 @@
+[
+ {"anon_id": "840003128", "composer": "Conti, Francesco Bartolomeo (1681c-1732)",
+  "catalogue": "Williams, Francesco Bartolomeo Conti (2018) work list; Breitkopf Catalogo delle sinfonie (1762/1766) for Pietro Conti (both only via snippets)",
+  "work_in_catalogue": "not determinable from snippets",
+  "conflict": "conflict",
+  "conflict_detail": "The comparator itself is ambiguous: D-HR III 4 1/2 4o 730 (RISM 450024020, c.1770, ex Donnersberg) is headed only 'Synphonia a 4 ... Del Sig. Conti'; RISM files it under Francesco Bartolomeo Conti but adds a composer cross-reference (attribution) to 'Conti, Pietro (18.sc)'. A three-movement string symphony (Allegro 2/4, Andante g minor, Presto 3/8) on paper of c.1760-70 fits the Breitkopf-era Pietro Conti (6 symphonies in Breitkopf 1762, 1 more in 1766) better than F. B. Conti (d. 1732), but no source found states which. Williams 2018 mentions something 'attributed to Pietro Conti in ... Breitkopf'; the snippet does not show which work.",
+  "anon_copy_in_literature": "listed-anonymous",
+  "anon_copy_detail": "RISM cites Maillard, Bibliothèque musicale des ducs d'Aiguillon (1999), no. 807 for F-AG 239; the RISM record (from Maillard's cataloguing) carries it as Anonymus. Maillard's own text for no. 807 was not seen in snippets.",
+  "evidence": [
+   {"source": "RISM 450024020 (D-HR III 4 1/2 4o 730), rism.online", "snippet": "Title on source: 'Synphonia a 4. | Violino 1mo | Violino 2do | Viola | Con | Violoncello | Del Sig. Conti.' Dates 1770c. Composer cross-reference (att): Conti, Pietro (18.sc). Ref. KBM 3, p.49"},
+   {"source": "Hermine Weigel Williams, Francesco Bartolomeo Conti: His Life and Music, 2018, GB id 6KubDwAAQBAJ", "snippet": "... attributed to Pietro Conti in Johann G. I. Breitkopf, Catalogo delle sinfonie, partitie, in manuscritto nella officina musica ... (fragment; work not identified)"},
+   {"source": "Chappell White, From Vivaldi to Viotti, 1992, GB id zFlxJd07NDoC", "snippet": "Pietro Conti. Although nothing is known of his life, the Breitkopf Catalogue (1762) lists under his name six symphonies and two violin duets, and the 1766 Catalogue includes another symphony and a violin concerto."},
+   {"source": "Mary Sue Morrow, The Symphonic Repertoire vol. I, 2024, GB id XI37EAAAQBAJ", "snippet": "Symphonies for Sale by Breitkopf, 1762-1769 ... Conti, Pietro 6 1 7"},
+   {"source": "Joseph Müller, Die musikalischen Schätze der ... Bibliothek zu Königsberg, 1870, GB id YBxDAAAAcAAJ", "snippet": "... Pietro Conti (VI Sinf. Racc. I. No. III. Breitkopf Catalogo delle Sinfonie 1762 Pag. 7.)"}
+  ],
+  "confidence": "low",
+  "summary": "Which Conti is unresolved: the only attributed copy says just 'Sig. Conti' (c.1770), RISM files it under F. B. Conti with a cross-reference to Pietro Conti (a Breitkopf 1762/1766 symphonist), and no catalogue reached confirms a G-major sinfonia for either."},
+
+ {"anon_id": "840002823", "composer": "Dauvergne, Antoine (1713-1797)",
+  "catalogue": "Catalogue de l'oeuvre d'Antoine Dauvergne [Versailles] (DraD), via RISM label; Maillard 1999 for the Agen copies",
+  "work_in_catalogue": "DraD And.085 = overture of Concert IV, i.e. Concerts de simphonies op. 4 no. 2 (per RISM 806250236)",
+  "conflict": "none-found",
+  "conflict_detail": "",
+  "anon_copy_in_literature": "listed-anonymous",
+  "anon_copy_detail": "F-AG 500 is Maillard 1999 no. 595 (RISM note: 'Même ouverture en F AG 404, no.247'; 'Tournez pour le chœur'), carried as anonymous. F-AG 404 = 'La feste d'Amathonte ou Le triomphe de Vénus', Maillard no. 247, indexed by Maillard as '(anonyme)'. Its composer was not found; the shared overture does not by itself make Dauvergne the composer of the divertissement.",
+  "evidence": [
+   {"source": "RISM 806250236 (GB-Lbl Add. 50144), rism.online", "snippet": "Title on source: 'Concert IV'; Additional title: Concerts de simphonies (Excerpts); Opus: op.4/2; 1.1.1 [Ouverture]. Grave; Prestissimo; DraD And.085"},
+   {"source": "RISM 840002823 (F-AG 500), rism.online", "snippet": "Même ouverture en F AG 404, no.247 / Indication en fin de partition: 'Tournez pour le chœur' / MaillardA 1999, no.595"},
+   {"source": "J.-C. Maillard, Bibliothèque musicale des ducs d'Aiguillon, 1999, GB id Bcc7AQAAIAAJ", "snippet": "... fête d'Amathonte ou le triomphe de Vénus (anonyme) : 247 La fête de Bacchus (pastiche - compilation) : 571 ..."},
+   {"source": "J.-C. Maillard, Bibliothèque musicale des ducs d'Aiguillon, 1999, GB id Bcc7AQAAIAAJ", "snippet": "... fête d'Amathonte ou le triomphe de Vénus ] La feste d'Amathonte / ou / Le triomphe de Venus. - Ms. - [Parties]. – [1740-60]. – 29 parties ; 32 x 24 cm. 1) Ouverture Grave 2) Chœur ... Reine de la nature ô puissante Dé..."},
+   {"source": "Inventaire sommaire des archives communales antérieures à 1790, ville d'Agen, 1884, GB id 5t5LAAAAYAAJ", "snippet": "La fête d'Amathonte ou Le triomphe de Vénus (sans autre indication). Partitions instrumentales."},
+   {"source": "GB record, Dauvergne, 3rd Concert de Simphonies in B Minor, Op. 4, 1963, GB id WS8XNQAACAAJ", "snippet": "(title only; confirms op. 4 holds Concerts III-IV, so op. 4/2 = Concert IV)"}
+  ],
+  "confidence": "high",
+  "summary": "The overture is that of Dauvergne's Concert IV (Concerts de simphonies op. 4 no. 2, 1751), apparently reused as the overture of the Agen divertissement La Fête d'Amathonte, whose composer Maillard leaves anonymous and no source found names."},
+
+ {"anon_id": "500028093", "composer": "Dittersdorf, Carl Ditters von (1739-1799)",
+  "catalogue": "Grave (GraDi), via RISM labels only; Grave's dissertation not reachable",
+  "work_in_catalogue": "GraDi A4 (from RISM labels; also SI-Nf Ms. mus. 277, 'KreD deest, GraDi A4')",
+  "conflict": "none-found",
+  "conflict_detail": "",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "",
+  "evidence": [
+   {"source": "RISM 139953 (US-Wc M1001.D62P [No. 1]), rism.online", "snippet": "Symphonies–A major; Manuscript copy; GraDi A4; composer Dittersdorf"},
+   {"source": "RISM 540000987 (SI-Nf Ms. mus. 277), rism.online", "snippet": "Symphonies–A major; Manuscript copy; KreD deest, GraDi A4; composer Dittersdorf"}
+  ],
+  "confidence": "medium",
+  "summary": "Two RISM copies (Washington, Ljubljana) attribute GraDi A4 to Dittersdorf; no conflicting attribution or printed listing of the Zagreb copy was found, but Grave's catalogue itself could not be read."},
+
+ {"anon_id": "400007388", "composer": "Gossec, François-Joseph (1734-1829)",
+  "catalogue": "Brook, La symphonie française (1962) / Saceanu (SacG) in The Symphony 1720-1840 Reference Volume, via RISM; Morrow 2024",
+  "work_in_catalogue": "SacG 78 = Brook 1962 vol. 2 p. 314 no. 78 (per RISM); Brussels copy marked 'S. Periodique #38. P. Chevardiere'",
+  "conflict": "none-found",
+  "conflict_detail": "",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "",
+  "evidence": [
+   {"source": "RISM 702000432 (B-Bc 73087), rism.online", "snippet": "[caption title, vl 1:] Simphonia Prima [corrected into:] Gossei | Violino Primo | [by later hand in pencil:] =S. Periodique #38. P. Chevardiere; SacG 78; dated 1766"},
+   {"source": "RISM 190021557 (S-Skma Alströmer saml. 154:21), rism.online", "snippet": "Sinfonie | par | Gossec.; SacG 78; BrookS 1962, vol.2, p.314, no.78"},
+   {"source": "Mary Sue Morrow, The Symphonic Repertoire vol. I, 2024, GB id XI37EAAAQBAJ", "snippet": "Gossec's Symphonies ... 'Symphonie périodique' No. 38 ... (fragment of a table; ties the periodical number to Gossec only)"}
+  ],
+  "confidence": "high",
+  "summary": "Two attributed copies (Stockholm, Brussels, the latter linked to La Chevardière's Symphonie périodique no. 38) and Brook/Saceanu no. 78 give it to Gossec; no conflict and no printed listing of the Sarnen copy found."},
+
+ {"anon_id": "840002375", "composer": "Lampugnani, Giovanni Battista (1708-1788)",
+  "catalogue": null,
+  "work_in_catalogue": "not determinable; the Prague comparator carries no catalogue number, and no opera title was found",
+  "conflict": "none-found",
+  "conflict_detail": "",
+  "anon_copy_in_literature": "listed-anonymous",
+  "anon_copy_detail": "RISM cites Maillard 1999 no. 591 for F-AG 210(11)-220(11) (within '19 Instrumental pieces', title 'Overtur.'); carried as Anonymus.",
+  "evidence": [
+   {"source": "RISM 550032338 (CZ-Pnm XXXIV B 217), rism.online", "snippet": "Apertura Del Sigre Lampugnani.; Allegro assai 3/8 / Andante assai c/ / Presto 3/8; vl 1, 2, vla, b, cor 1, 2"},
+   {"source": "RISM incipit search on the opening, rism.online", "snippet": "Only the Prague and Agen copies match; other Lampugnani D-major symphonies/overtures (VitL D6 D-DS Mus.ms 8, VitL D7 CH-Zz, CH-SAf Ms.847, CH-Bu kr IV 90) have different openings."}
+  ],
+  "confidence": "medium",
+  "summary": "Attribution rests on one Prague copy headed 'Apertura Del Sigre Lampugnani'; no opera was identified, no thematic catalogue was reachable (RISM's VitL numbers do not cover this work), and no conflict was found."},
+
+ {"anon_id": "840003129", "composer": "Stamitz, Johann (1717-1757)",
+  "catalogue": "Eugene K. Wolf, The Symphonies of Johann Stamitz (1978 diss. / 1981 book), via snippets",
+  "work_in_catalogue": "probably Wolf G-5 (Riemann DTB G-dur 5; 'Gradenwitz Dr Op. VIII.3'): snippet gives Allegro/Andante/Minuetto/Prestissimo, 2 fl, 2 hn, 'almost certainly authentic', matching Agen's plan and scoring and the Brno copy's 'Ouverture No. 3'; incipit not seen",
+  "conflict": "conflict",
+  "conflict_detail": "Same opening in B-Bc 7907 (RISM 702003474), a G-major symphony attributed to Johann Erhard Steinmetz (dust cover 'Symphonia ... di Sigl. Steinmetz'; four movements Allegro/Andante/Menuet/Presto; set has 2 fl, 2 cor). Bar 2 of its incipit differs slightly from Agen and Brno, and only first-movement incipits could be compared. Wolf lists this Brussels source: '7907 / [3] (ex-Schwerin): Sinhonia / ... Flauto Primo / Flauto Secundo / Alto Viola / Corno Primo / Corno Secundo / Col Basso / Del. Sing. Steinmetz'. Wolf's verdict on the entry it sits under appears to be 'almost certainly authentic' (G-5) but the snippets do not prove the 7907 source is listed under G-5.",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "Wolf's library sigla include 'F-AG Agen, Archives départementales', so Wolf may list an Agen source, but no snippet ties F-AG 294 to a Wolf number. RISM cites Maillard 1999 no. 808 for F-AG 294, carried as anonymous.",
+  "evidence": [
+   {"source": "RISM 553013432 (CZ-Bu RKPMus-0788.767), rism.online", "snippet": "Sinfonia - Ouverture No. 3 in G | a | due Violini | due Oboe | Alto Viola | due Corni a Basso | Del Sig. Stamitz; copyist Antonín Němec, 1958; Allegro assai / Andantino (g) / Menuetto / Prestissimo"},
+   {"source": "RISM 702003474 (B-Bc 7907), rism.online", "snippet": "[dust cover title:] Symphonia | Violino Primo | Violino Secundo | Flauto Primo | Flauto Secundo | Viola e | Basso | ... di Sigl. Steinmetz; composer Steinmetz, Johann Erhard; 1.1.1 Allegro 4''GG6{GB}4'B8''C/..."},
+   {"source": "Eugene K. Wolf, The Symphonies of Johann Stamitz, 1978, GB id YBc6AAAAIAAJ", "snippet": "G - 5 DTB G - dur 5 ; Gradenwitz Dr Op . VIII.3 . All : Andante Minnetto Prestissimo ... Instrumentation : 2 f1 , 2 hn . Authenticity : almost certainly authentic ... Steinmetz / A."},
+   {"source": "Eugene K. Wolf, The Symphonies of Johann Stamitz, 1978, GB id YBc6AAAAIAAJ", "snippet": "... 7907 / [3] (ex - Schwerin) : Sinhonia / Violino Primo : / Violino Secundo : / Flauto Primo : / Flauto Secundo : / Alto Viola : / Corno Primo : / Corno Secundo : / Col / Basso : / Del . Sing . / Steinmetz"},
+   {"source": "Eugene K. Wolf, The Symphonies of Johann Stamitz, 1981, GB id 60UIAQAAMAAJ", "snippet": "... Agen, Archives départementales F - BO Bordeaux ... (list of library sigla)"}
+  ],
+  "confidence": "medium",
+  "summary": "Probably Wolf G-5, which Wolf calls 'almost certainly authentic', but a Brussels copy of the same opening is attributed to Johann Erhard Steinmetz, and Wolf lists that copy, so the attribution has a recorded conflict even if Wolf resolves it for Stamitz."}
+]
