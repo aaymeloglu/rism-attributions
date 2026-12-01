@@ -17,7 +17,7 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
    bars are very short), filtered to the same key and time signature. A movement matching more
    than 40 records is treated as a stock figure and dropped. Output: `runs/<slug>/results.json`.
 2. **Leads** (`tools/leads.py <slug>`). A lead is one anonymous source paired with one
-   attributed composer. It is kept on either of two conditions:
+   attributed composer. It is kept on any of three conditions:
    - **Quick rule**, from the search hits alone: that composer's copies match two or more
      incipits, or one that no other named composer matches, provided two or more of the
      composer's copies match or the search returned at most two hits.
@@ -34,11 +34,24 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
      counted incipit become leads, marked `"rule": "full comparison"`, so the rivals get verdicts
      too. `tools/leads.py <slug> --triage <out.json>` writes every source's outcome without
      writing leads.
+   - **LaRue**, for sources still without a lead: Jan LaRue's *Thematic Identifier* (1988) lists
+     16,547 symphony and overture openings as note letters, each with a composer or "ANON." and a
+     siglum. `tools/larue.py search <slug>` matches each anonymous copy's first-violin first-movement
+     incipits against it: at least 12 letters (8 with repeats collapsed), agreeing from the start over
+     the whole of the shorter string, in the copy's label key or the major or relative minor of its key
+     signature. For each composer LaRue names, it shortlists that composer's RISM copies with the same
+     opening from RISM's monthly export (`tools/rism_export.py`). `leads.py` makes a lead on those copies
+     (`"rule": "LaRue"`), compared like any other. A LaRue name alone, with no RISM copy, makes no lead,
+     and neither does a composer RISM's own search had already returned for that source: LaRue gives no
+     rhythm, so it cannot break a tie. LaRue's text stays in `.cache/larue/` (CC BY-NC-SA); committed
+     files cite it by line, page and composer only. `tools/larue.py crosscheck` compares LaRue with every
+     match on the site.
 
    In practice the full comparison pays off for single-copy matches. Shared openings almost never
    resolve: across the four genres, 3 of the 727 sources whose opening several named composers share got a lead
    ([research/rivals-2026-12-01.md](research/rivals-2026-12-01.md),
    [research/full-comparison-2026-12-01.md](research/full-comparison-2026-12-01.md)).
+
 
    For each lead the script records:
    - per incipit, every attributed incipit that agrees with it, best first, both from the start

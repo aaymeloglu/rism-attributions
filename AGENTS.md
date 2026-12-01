@@ -45,6 +45,7 @@ Do not install anything beyond the above without asking.
 - `data/rism_updates.csv`: anonymous records RISM has since changed.
 - `research/`: reports of each check, with their raw evidence. [research/verification-2026-11-29.md](research/verification-2026-11-29.md) is the model for a verification round.
 - `prompts/`: the instructions given to blind readers and literature agents.
+- `runs/<slug>/larue.json`: LaRue hits for unmatched sources (citations and RISM ids only), written by `tools/larue.py search`.
 
 ## Where to begin, by request
 
@@ -52,6 +53,7 @@ Do not install anything beyond the above without asking.
   1. Follow "Adding a genre" in METHOD.md (`discover.py`, `leads.py`, `review.py`, `verdict.py`). The order is in `data/genres.json`.
      - `leads.py` applies one lead rule with two conditions: the quick rule on the search hits, then a full comparison for sources the quick rule leaves without a lead (METHOD.md, step 2). Leads from the second carry `"rule": "full comparison"`; review them like any other.
      - The full comparison earns its keep on sources where one attributed copy matched among many hits. Where several composers share an opening it almost never finds a winner, so expect few leads from those.
+     - For symphonies and overtures, also run `tools/larue.py search <slug>` before `leads.py`. It needs `tools/larue.py fetch` (LaRue's text, into `.cache/larue/`) and the RISM export (`tools/rism_export.py fetch` then `parse`, about 540 MB, into `.cache/rism-export/`). Leads from it carry `"rule": "LaRue"`. LaRue's text is CC BY-NC-SA: never commit it, or any incipit letters taken from it; cite LaRue by line, page and composer.
   2. Before a new genre's matches count as identifications, give them the blind re-read and the literature check below.
   3. Run `tests/` and fix what it flags, rather than editing the tests to pass.
 - **Has RISM changed anything.** Run `uv run python tools/recheck.py <out.json>`.
@@ -66,6 +68,7 @@ Do not install anything beyond the above without asking.
      - Check that the rebuilt file only gains rows.
   4. Check by hand every case where a reviewer also called a decoy the same. It is either another copy of the same work, a shared borrowed theme, or a conflicting attribution.
   5. If the decoder (`tools/notation.py`) changes, re-issue the affected items with `tools/blind.py reread`.
+- **Has LaRue anything to say.** `uv run python tools/larue.py crosscheck <out.json>` lists, for every symphony and overture match, whether LaRue names our composer, another composer, or only an anonymous copy. A different name is a conflict for the literature check; an anonymous LaRue line at our copy's library beside the named line may mean LaRue had already placed the copy.
 - **Literature check.**
   1. `uv run python tools/literature.py groups <dir>` writes the input files.
   2. Give each group to a research session with `prompts/literature-check.md`.
