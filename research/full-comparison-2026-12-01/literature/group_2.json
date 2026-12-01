@@ -1,0 +1,103 @@
+[
+ {
+  "anon_id": "500028014",
+  "genre": "concertos",
+  "anon_label": "Concertos–B♭ major; Manuscript copy; HR-Zha XXXIV.2A",
+  "composer": "Lang, Johann Georg (1723c-1798)",
+  "attribution": "secure",
+  "note": "The harpsichord entry (1.1.1), after 22 bars' rest, matches the harpsichord entry (1.1.3) of Lang's B-flat concerto in Stams (RISM 650005245, DavL 30), after 21 bars' rest: the same broken-chord groups chord for chord, to the end of the Stams incipit.",
+  "comparators": [
+   {
+    "id": "650005245",
+    "label": "Concertos–B♭ major; Manuscript copy; DavL 30; A-ST Mus.ms. 1589",
+    "references": [
+     "The keyboard concertos of Johann Georg Lang (1722-1798) (diss., typescript). [DavL, 30]",
+     "The Breitkopf thematic catalogue. The six parts and sixteen supplements 1762-1787. [BrookB 1966, suppl.15: 1782-1784, clm.824]",
+     "Registrum Musicalium Stamsensium. Sub auspiciis D. D. Sebastiani Abbatis. Opera Fr. Stephani Paluselli p. t. Chori-Directoris. 1791. [PaluselliS 1791, deest]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "1001363614",
+  "genre": "operas",
+  "anon_label": "Cara non più mi sprezzi; Manuscript copy; D-BENgölz [without shelfmark]",
+  "composer": "Leo, Leonardo (1694-1744)",
+  "attribution": "secure",
+  "note": "The voice opening of 'Cara non più mi sprezzi' (1.1.1) matches, transposed and with the same rhythm, the violin opening of the Aria (1.1.1) in excerpts from Leo's S Elena al Calvario (RISM 850034914, KraL Anh.6), to the end of the encoded incipit; the aria's text is not given there.",
+  "comparators": [
+   {
+    "id": "850034914",
+    "label": "S Elena al Calvario (Excerpts); Manuscript copy; KraL Anh.6; I-Bof ms 22h",
+    "references": [
+     "Die Kirchenmusik von Leonardo Leo (1694-1744). Ein Beitrag zur Musikgeschichte Neapels im 18. Jahrhundert. [KraL, Anh.6]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "704001070",
+  "genre": "overtures",
+  "anon_label": "Overtures–A minor; Manuscript copy; B-Br Ms III 926 Mus",
+  "composer": "Lully, Jean-Baptiste (1632-1687)",
+  "attribution": "secure",
+  "note": "The organ incipit (1.1.1) matches, rhythm included, the Ouverture (1.1.1) of Lully's Le Temple de la Paix (LWV 69) in six copies, among them RISM 1001155663, 112968, 120044 and 121557: the upbeat Cs, the leap to A and the dotted descent. One copy (1001156164) also names Collasse, who copied and arranged Lully's music; the overture is Lully's.",
+  "comparators": [
+   {
+    "id": "1001155663",
+    "label": "Le Temple de la Paix (Excerpts, Arrangement); Manuscript copy; LWV 69; D-ROu Mus. Saec. XVII.18-25",
+    "references": [
+     "Chronologisch-thematisches Verzeichnis sämtlicher Werke von Jean-Baptiste Lully (=LWV). [LWV, 69]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "456011368",
+  "genre": "operas",
+  "anon_label": "Ezio (Excerpts); Manuscript copy; D-Mbs Mus.ms. 180",
+  "composer": "Porta, Giovanni (1675c-1755)",
+  "attribution": "uncertain",
+  "note": "Both incipits match the Aria 'Pensa a serbarmi o cara' (1.48.1, 1.48.2) in the Dresden score of Porta's Ifigenia in Aulide (RISM 212008737), same words and rhythm. The text is Metastasio's, from Ezio, as this record's title says; an Ezio aria in the Ifigenia score may be an insertion, so whether Porta wrote it is not settled.",
+  "comparators": [
+   {
+    "id": "212008737",
+    "label": "Ifigenia in Aulide; Manuscript copy; D-Dl Mus.2444-F-3",
+    "references": [
+     "CATALOGO / DE LIBRI / MUSICALI [CatNumeriNegri, p.130, no.XLIII]",
+     "CATA / LOGO / DELLA / MUSICA [CatMariaAntonia, p.127, Schrank 3/7]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "840002797",
+  "genre": "operas",
+  "anon_label": "Operas (Excerpts); Manuscript copy; F-AG 507(53-54)",
+  "composer": "Rameau, Jean-Philippe (1683-1764)",
+  "attribution": "secure",
+  "note": "'D'un bonheur nouveau goûtons' (1.2.1) matches, same words and rhythm, the air (1.1.1) in excerpts from Rameau's Le Temple de la Gloire (RISM 840027205). The other incipit, the Chœur 'Est-il sans aimer des biens' (1.1.1), matches nothing here.",
+  "comparators": [
+   {
+    "id": "840027205",
+    "label": "Le Temple de la Gloire (Excerpts); Manuscript copy; F-Po FONDS LA SALLE-37 (1-20)",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "240007038",
+  "genre": "operas",
+  "anon_label": "Operas (Excerpts); Manuscript copy; D-SWl Mus.126",
+  "composer": "Sarti, Giuseppe (1729-1802)",
+  "attribution": "secure",
+  "note": "The violin opening of the Aria (1.1.1) matches, rhythm included, an incipit (1.13.1) of the printed excerpts from Sarti's Ciro riconosciuto (RISM 990057406), to the end of the encoded incipit.",
+  "comparators": [
+   {
+    "id": "990057406",
+    "label": "Ciro riconosciuto (Excerpts); Print",
+    "references": []
+   }
+  ]
+ }
+]

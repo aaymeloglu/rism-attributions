@@ -1,0 +1,786 @@
+{
+ "BGVKW": {
+  "kind": "test",
+  "anon_id": "702020077",
+  "composer": "Baudron, Antoine-Laurent (1742-1822p)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "450066503",
+  "match_incipit": "1.1.1 Andante",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "450066503",
+    "incipit": "1.1.1 Andante",
+    "agree": 14
+   },
+   "B": {
+    "role": "pool",
+    "source": "106468",
+    "incipit": "1.1.1 Song. Allegretto",
+    "agree": 6
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001266334",
+    "incipit": "1.1.1 Cavatina Allegretto",
+    "agree": 6
+   },
+   "D": {
+    "role": "rival",
+    "source": "1001096898",
+    "incipit": "1.1.1",
+    "agree": 14
+   }
+  }
+ },
+ "TWCNG": {
+  "kind": "test",
+  "anon_id": "455027633",
+  "composer": "Baumbach, Friedrich August (1753-1813)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Larghetto ed innocentemente",
+  "match_source": "990004163",
+  "match_incipit": "1.3.1 Larghetto ed Innocentemente",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001239303",
+    "incipit": "1.17.1 [Textteil, p. 36: 7. Szene] RONDE POUR LES FEMMES. | L'Air est à la fin. [Notenteil, p. 56:] RONDE, page 36.",
+    "agree": 4
+   },
+   "B": {
+    "role": "pool",
+    "source": "126696",
+    "incipit": "1.1.1 Contradanza.",
+    "agree": 4
+   },
+   "C": {
+    "role": "true",
+    "source": "990004163",
+    "incipit": "1.3.1 Larghetto ed Innocentemente",
+    "agree": 9
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001090852",
+    "incipit": "1.6.2 Nr 5. Chór Allegro",
+    "agree": 4
+   }
+  }
+ },
+ "NMPTR": {
+  "kind": "test",
+  "anon_id": "455027633",
+  "composer": "Baumbach, Friedrich August (1753-1813)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.2",
+  "match_source": "990004163",
+  "match_incipit": "1.3.1 Larghetto ed Innocentemente",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001017015",
+    "incipit": "1.1.1 Romance [IV/3] Allegretto",
+    "agree": 3
+   },
+   "B": {
+    "role": "pool",
+    "source": "270001995",
+    "incipit": "1.12.1 Schluss-Gesang, no.11. Allegro",
+    "agree": 4
+   },
+   "C": {
+    "role": "true",
+    "source": "990004163",
+    "incipit": "1.3.1 Larghetto ed Innocentemente",
+    "agree": 19
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001239303",
+    "incipit": "1.17.1 [Textteil, p. 36: 7. Szene] RONDE POUR LES FEMMES. | L'Air est à la fin. [Notenteil, p. 56:] RONDE, page 36.",
+    "agree": 4
+   }
+  }
+ },
+ "RFQWX": {
+  "kind": "test",
+  "anon_id": "600258865",
+  "composer": "Champein, Stanislas (1753-1830)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "702006961",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "702006961",
+    "incipit": "1.1.1",
+    "agree": 7
+   },
+   "B": {
+    "role": "rival",
+    "source": "402001828",
+    "incipit": "1.1.1 n|o 428. Allegro",
+    "agree": 7
+   },
+   "C": {
+    "role": "pool",
+    "source": "211007199",
+    "incipit": "1.3.1 Rondo.",
+    "agree": 3
+   },
+   "D": {
+    "role": "rival",
+    "source": "700009908",
+    "incipit": "1.1.2",
+    "agree": 7
+   }
+  }
+ },
+ "HPJLT": {
+  "kind": "test",
+  "anon_id": "150203646",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Marche.",
+  "match_source": "551005417",
+  "match_incipit": "1.1.1 Marche.",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "551005417",
+    "incipit": "1.1.1 Marche.",
+    "agree": 12
+   },
+   "B": {
+    "role": "rival",
+    "source": "702003337",
+    "incipit": "1.1.1",
+    "agree": 12
+   },
+   "C": {
+    "role": "rival",
+    "source": "900022913",
+    "incipit": "1.1.1",
+    "agree": 12
+   },
+   "D": {
+    "role": "rival",
+    "source": "702006120",
+    "incipit": "1.1.1",
+    "agree": 12
+   }
+  }
+ },
+ "NKDFL": {
+  "kind": "test",
+  "anon_id": "220015565",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "455036554",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "225003979",
+    "incipit": "1.1.1 Marsch.",
+    "agree": 8
+   },
+   "B": {
+    "role": "rival",
+    "source": "220015642",
+    "incipit": "1.1.1",
+    "agree": 8
+   },
+   "C": {
+    "role": "true",
+    "source": "455036554",
+    "incipit": "1.1.1",
+    "agree": 8
+   },
+   "D": {
+    "role": "rival",
+    "source": "250006372",
+    "incipit": "1.1.1 Allegro maestoso",
+    "agree": 8
+   }
+  }
+ },
+ "QZSLL": {
+  "kind": "test",
+  "anon_id": "220015642",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "455036554",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "455036554",
+    "incipit": "1.1.1",
+    "agree": 11
+   },
+   "B": {
+    "role": "rival",
+    "source": "220015565",
+    "incipit": "1.1.1",
+    "agree": 8
+   },
+   "C": {
+    "role": "rival",
+    "source": "225003979",
+    "incipit": "1.1.1 Marsch.",
+    "agree": 11
+   },
+   "D": {
+    "role": "rival",
+    "source": "250006372",
+    "incipit": "1.1.1 Allegro maestoso",
+    "agree": 11
+   }
+  }
+ },
+ "SBQJS": {
+  "kind": "test",
+  "anon_id": "250006372",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro maestoso",
+  "match_source": "455036554",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001386832",
+    "incipit": "1.1.1 Allegro",
+    "agree": 11
+   },
+   "B": {
+    "role": "rival",
+    "source": "225003979",
+    "incipit": "1.1.1 Marsch.",
+    "agree": 15
+   },
+   "C": {
+    "role": "true",
+    "source": "455036554",
+    "incipit": "1.1.1",
+    "agree": 15
+   },
+   "D": {
+    "role": "pool",
+    "source": "452511831",
+    "incipit": "1.1.1",
+    "agree": 11
+   }
+  }
+ },
+ "WFFDW": {
+  "kind": "movement",
+  "anon_id": "250006372",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.2.1 Andantino con grazia",
+  "match_source": "455036554",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001056315",
+    "incipit": "1.2.1 Andante",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001174801",
+    "incipit": "1.51.1 [Aria] Largo",
+    "agree": 6
+   },
+   "C": {
+    "role": "true",
+    "source": "455036554",
+    "incipit": "1.1.1",
+    "agree": 3
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001369932",
+    "incipit": "1.1.1 Allegro",
+    "agree": 6
+   }
+  }
+ },
+ "SXKKQ": {
+  "kind": "movement",
+  "anon_id": "250006372",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.3.1 Allegro",
+  "match_source": "455036554",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "702001010",
+    "incipit": "1.3.1 [aria]. Vivace",
+    "agree": 11
+   },
+   "B": {
+    "role": "pool-metre",
+    "source": "1001369353",
+    "incipit": "1.1.1 Vivace",
+    "agree": 2
+   },
+   "C": {
+    "role": "true",
+    "source": "455036554",
+    "incipit": "1.1.1",
+    "agree": 3
+   },
+   "D": {
+    "role": "rival",
+    "source": "301004255",
+    "incipit": "1.1.2",
+    "agree": 10
+   }
+  }
+ },
+ "RSHVJ": {
+  "kind": "test",
+  "anon_id": "600258876",
+  "composer": "La Borde, Jean-Benjamin de (1734-1794)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "700008211",
+  "match_incipit": "1.1.1 Allegretto",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "451008187",
+    "incipit": "1.1.1",
+    "agree": 8
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001090852",
+    "incipit": "1.6.2 Nr 5. Chór Allegro",
+    "agree": 3
+   },
+   "C": {
+    "role": "true",
+    "source": "700008211",
+    "incipit": "1.1.1 Allegretto",
+    "agree": 11
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001010113",
+    "incipit": "1.3.1 cl solo",
+    "agree": 3
+   }
+  }
+ },
+ "QZRQV": {
+  "kind": "test",
+  "anon_id": "500028014",
+  "composer": "Lang, Johann Georg (1723c-1798)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "650005245",
+  "match_incipit": "1.1.3",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001189733",
+    "incipit": "1.3.1 All[egr]o",
+    "agree": 12
+   },
+   "B": {
+    "role": "true",
+    "source": "650005245",
+    "incipit": "1.1.3",
+    "agree": 15
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001170328",
+    "incipit": "1.1.1",
+    "agree": 12
+   },
+   "D": {
+    "role": "pool",
+    "source": "450006994",
+    "incipit": "1.3.1 [Aria]. Allegro",
+    "agree": 7
+   }
+  }
+ },
+ "LGJDR": {
+  "kind": "test",
+  "anon_id": "1001363614",
+  "composer": "Leo, Leonardo (1694-1744)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "850034914",
+  "match_incipit": "1.1.1 Aria.",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "800159655",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "B": {
+    "role": "rival",
+    "source": "150204163",
+    "incipit": "1.1.1",
+    "agree": 11
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001384045",
+    "incipit": "1.2.1 Allegro",
+    "agree": 4
+   },
+   "D": {
+    "role": "true",
+    "source": "850034914",
+    "incipit": "1.1.1 Aria.",
+    "agree": 11
+   }
+  }
+ },
+ "HBFKT": {
+  "kind": "test",
+  "anon_id": "704001070",
+  "composer": "Lully, Jean-Baptiste (1632-1687)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "1001155663",
+  "match_incipit": "1.1.1 Ouverture",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001238515",
+    "incipit": "1.9.1 [p. 34: 4. Szene]",
+    "agree": 2
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001238475",
+    "incipit": "1.3.1 [Textteil, p. 11: 4. Szene] AIR. Quand elle coud, elle est contente. N|o 3. [Notenteil, p. 47:] N|o 3.",
+    "agree": 2
+   },
+   "C": {
+    "role": "rival",
+    "source": "702000633",
+    "incipit": "1.1.1 Ouverture du Temple de la paix.",
+    "agree": 7
+   },
+   "D": {
+    "role": "true",
+    "source": "1001155663",
+    "incipit": "1.1.1 Ouverture",
+    "agree": 7
+   }
+  }
+ },
+ "RLMQV": {
+  "kind": "test",
+  "anon_id": "456011368",
+  "composer": "Porta, Giovanni (1675c-1755)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Adagio",
+  "match_source": "212008737",
+  "match_incipit": "1.48.1 Aria. Adagio",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001284367",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "B": {
+    "role": "true",
+    "source": "212008737",
+    "incipit": "1.48.1 Aria. Adagio",
+    "agree": 14
+   },
+   "C": {
+    "role": "rival",
+    "source": "540002844",
+    "incipit": "1.1.2 Adagio",
+    "agree": 14
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001143962",
+    "incipit": "1.1.1",
+    "agree": 5
+   }
+  }
+ },
+ "ZPCXZ": {
+  "kind": "test",
+  "anon_id": "456011368",
+  "composer": "Porta, Giovanni (1675c-1755)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.2",
+  "match_source": "212008737",
+  "match_incipit": "1.48.2",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001056315",
+    "incipit": "1.2.1 Andante",
+    "agree": 4
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001181512",
+    "incipit": "1.1.1 OUVERTURE de | GAZZA LADRA. Maestoso Marciale.",
+    "agree": 4
+   },
+   "C": {
+    "role": "true",
+    "source": "212008737",
+    "incipit": "1.48.2",
+    "agree": 9
+   },
+   "D": {
+    "role": "pool",
+    "source": "141483",
+    "incipit": "1.1.1 Presto con brio",
+    "agree": 5
+   }
+  }
+ },
+ "QQRDQ": {
+  "kind": "test",
+  "anon_id": "840002797",
+  "composer": "Rameau, Jean-Philippe (1683-1764)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.2.1 N|o 1a après la moitié d'une chaconne / Petit Chœur.",
+  "match_source": "840027205",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "570004449",
+    "incipit": "1.2.1 Andante",
+    "agree": 6
+   },
+   "B": {
+    "role": "rival",
+    "source": "840002521",
+    "incipit": "1.1.1 Petit Chœur.",
+    "agree": 11
+   },
+   "C": {
+    "role": "true",
+    "source": "840027205",
+    "incipit": "1.1.1",
+    "agree": 11
+   },
+   "D": {
+    "role": "rival",
+    "source": "840002937",
+    "incipit": "1.1.1 [Duo et Choeur].",
+    "agree": 11
+   }
+  }
+ },
+ "ZWRKS": {
+  "kind": "test",
+  "anon_id": "240007038",
+  "composer": "Sarti, Giuseppe (1729-1802)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Aria.",
+  "match_source": "990057406",
+  "match_incipit": "1.13.1",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "990057406",
+    "incipit": "1.13.1",
+    "agree": 9
+   },
+   "B": {
+    "role": "rival",
+    "source": "455027762",
+    "incipit": "1.1.1 Adagio",
+    "agree": 3
+   },
+   "C": {
+    "role": "pool",
+    "source": "270002403",
+    "incipit": "1.13.1 no. 10. Allegretto",
+    "agree": 6
+   },
+   "D": {
+    "role": "pool",
+    "source": "211011239",
+    "incipit": "1.173.1 [Aria].",
+    "agree": 6
+   }
+  }
+ },
+ "LDKWV": {
+  "kind": "control",
+  "anon_id": "704002019",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "201004134",
+    "incipit": "1.30.1 [Aria]. Andantino",
+    "agree": 3
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001011005",
+    "incipit": "1.2.1 T[ardo] Allabreve",
+    "agree": 4
+   },
+   "C": {
+    "role": "near-miss",
+    "source": "1001189733",
+    "incipit": "1.3.1 All[egr]o",
+    "agree": 24
+   },
+   "D": {
+    "role": "pool",
+    "source": "990004179",
+    "incipit": "1.29.1 Mit Affect",
+    "agree": 3
+   }
+  }
+ },
+ "TLLKZ": {
+  "kind": "control",
+  "anon_id": "850027204",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro moderato",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "456015403",
+    "incipit": "1.2.1 Nr. 1 (Coro). Allegro",
+    "agree": 9
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "451501533",
+    "incipit": "1.2.1 Allegro",
+    "agree": 9
+   },
+   "C": {
+    "role": "pool",
+    "source": "270001995",
+    "incipit": "1.10.1 Chor, no.9. Allegro vivace",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "211010918",
+    "incipit": "1.1.1 Allegro",
+    "agree": 4
+   }
+  }
+ },
+ "CPRCQ": {
+  "kind": "control",
+  "anon_id": "190001798",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Adagio",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "302003973",
+    "incipit": "1.1.2",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "455042078",
+    "incipit": "1.1.1 Allegretto",
+    "agree": 5
+   },
+   "C": {
+    "role": "pool",
+    "source": "850668539",
+    "incipit": "1.1.2",
+    "agree": 7
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "1001112380",
+    "incipit": "1.1.1 Allegro moderato.",
+    "agree": 14
+   }
+  }
+ },
+ "VZKDL": {
+  "kind": "control",
+  "anon_id": "850739131",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "900010981",
+    "incipit": "1.1.1 Sinfonia. Vivace",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "455031311",
+    "incipit": "1.4.1 Allegro",
+    "agree": 5
+   },
+   "C": {
+    "role": "pool",
+    "source": "119002",
+    "incipit": "1.2.2",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "454600170",
+    "incipit": "1.1.1 Allegro Maestoso",
+    "agree": 5
+   }
+  }
+ }
+}

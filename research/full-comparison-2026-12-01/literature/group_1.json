@@ -1,0 +1,124 @@
+[
+ {
+  "anon_id": "702020077",
+  "genre": "operas",
+  "anon_label": "Airs–F major (Arrangement); Manuscript copy; F-SOM ms. 1691",
+  "composer": "Baudron, Antoine-Laurent (1742-1822p)",
+  "attribution": "secure",
+  "note": "The carillon air (1.1.1) matches, transposed and with the same rhythm, the clarinet Andante '[Coeurs sensibles coeurs fidèles]' (1.1.1) arranged from Baudron's music for Le Mariage de Figaro (RISM 450066503), for 16 pitches.",
+  "comparators": [
+   {
+    "id": "450066503",
+    "label": "Le Mariage de Figaro–E♭ major (Excerpts, Arrangement); Manuscript copy; D-BAR Ba 120 Bü 352",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "455027633",
+  "genre": "operas",
+  "anon_label": "Ach in ihrem Schatten keimte; Manuscript copy; D-B Mus.ms. 30132",
+  "composer": "Baumbach, Friedrich August (1753-1813)",
+  "attribution": "secure",
+  "note": "Both incipits match the Larghetto (1.3.1) of Baumbach's Theresens Klagen (RISM 990004163), 'Ach in ihren Schatten keimte', rhythm included; the text differs by one letter (ihrem/ihren).",
+  "comparators": [
+   {
+    "id": "990004163",
+    "label": "Theresens Klagen über den Tod ihrer unglücklichen Mutter Maria Antonia–E♭ major; Print",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "600258865",
+  "genre": "operas",
+  "anon_label": "Operas (Excerpts, Arrangement); Manuscript copy; A-Wn Mus. Hs. 14917",
+  "composer": "Champein, Stanislas (1753-1830)",
+  "attribution": "uncertain",
+  "note": "The air '[On doit soixante mille francs]' (1.1.1) matches, rhythm included, the carillon arrangement from Les Dettes (RISM 702006961, 1.1.1), the opéra-comique these words come from. RISM qualifies the carillon copy's ascription to Champein as conjectural.",
+  "comparators": [
+   {
+    "id": "702006961",
+    "label": "Les Dettes–G major (Excerpts, Arrangement); Manuscript copy; F-SOM ms. 1691",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "150203646",
+  "genre": "operas",
+  "anon_label": "Ballets; Manuscript copy; DK-Kk (mu 7406.2339)",
+  "composer": "Grétry, André-Ernest-Modeste (1741-1813)",
+  "attribution": "secure",
+  "note": "The Marche (1.1.1) matches the Marche (1.1.1) of excerpts from Grétry's La Rosière de Salency (RISM 551005417, CZ-Pnm) note for note, rhythm included, to the end of the encoded incipit.",
+  "comparators": [
+   {
+    "id": "551005417",
+    "label": "La Rosière de Salency (Excerpts); Manuscript copy; CZ-Pnm XLII A 353",
+    "references": [
+     "Catalogus collectionis operum artis musicae comitis Clam-Gallas. [ŠediváC 2018, no. 581]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "220015565",
+  "genre": "operas",
+  "anon_label": "Marches; Manuscript copy; D-HER Mus.J 190:2",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "attribution": "uncertain",
+  "note": "The opening matches, rhythm included, the Elephanten-Marsch (1.1.1) in D-B Mus.ms. 30327 (RISM 455036554), which RISM ascribes to Hasse only conjecturally: the run up to D, the dotted repeated Ds, the descent D-A-F sharp and the repeated As. This copy is a keyboard march. Two other anonymous march copies and a concerto movement have the same tune (220015565, 220015642, 225003979, 250006372).",
+  "comparators": [
+   {
+    "id": "455036554",
+    "label": "Elephanten-Marsch–D major; Manuscript copy; D-B Mus.ms. 30327 (64)",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "220015642",
+  "genre": "operas",
+  "anon_label": "Marches–D major; Manuscript copy; D-HER Mus.J 190:3",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "attribution": "uncertain",
+  "note": "The opening matches, rhythm included, the Elephanten-Marsch (1.1.1) in D-B Mus.ms. 30327 (RISM 455036554), which RISM ascribes to Hasse only conjecturally: the run up to D, the dotted repeated Ds, the descent D-A-F sharp and the repeated As. This copy is a keyboard march. Two other anonymous march copies and a concerto movement have the same tune (220015565, 220015642, 225003979, 250006372).",
+  "comparators": [
+   {
+    "id": "455036554",
+    "label": "Elephanten-Marsch–D major; Manuscript copy; D-B Mus.ms. 30327 (64)",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "250006372",
+  "genre": "concertos",
+  "anon_label": "Concertos–D major; Manuscript copy; D-WRha AW B 1678c",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "attribution": "uncertain",
+  "note": "The opening matches, rhythm included, the Elephanten-Marsch (1.1.1) in D-B Mus.ms. 30327 (RISM 455036554), which RISM ascribes to Hasse only conjecturally: the run up to D, the dotted repeated Ds, the descent D-A-F sharp and the repeated As. Here it opens the Allegro maestoso (1.1.1) of a D-major concerto; the other two incipits match nothing. Three anonymous march copies have the same tune (220015565, 220015642, 225003979).",
+  "comparators": [
+   {
+    "id": "455036554",
+    "label": "Elephanten-Marsch–D major; Manuscript copy; D-B Mus.ms. 30327 (64)",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "600258876",
+  "genre": "operas",
+  "anon_label": "Operas (Excerpts, Arrangement); Manuscript copy; A-Wn Mus. Hs. 14917",
+  "composer": "La Borde, Jean-Benjamin de (1734-1794)",
+  "attribution": "uncertain",
+  "note": "The air (1.1.1) matches, transposed and with the same rhythm, the guitar Allegretto (1.1.1) arranged from Les Trois déesses rivales (RISM 700008211). RISM qualifies that copy's ascription to La Borde as conjectural.",
+  "comparators": [
+   {
+    "id": "700008211",
+    "label": "Les Trois déesses rivalles (Excerpts, Arrangement); Manuscript copy; B-Br Ms II 2888 Mus",
+    "references": []
+   }
+  ]
+ }
+]
