@@ -115,7 +115,7 @@ finding are different questions.
 | Value | Meaning |
 |---|---|
 | confirmed | The encoded incipits agree with an attributed copy's, rhythm included, beyond the opening figure. |
-| probable | Same music, but transposed, arranged, only partly matching, or matching part of a larger or vocal work. |
+| probable | Same music, but arranged, only partly matching, or matching part of a larger or vocal work. A literal transposition that keeps the rhythm is still confirmed. |
 | unresolved | Suggestive; needs the manuscript images or a thematic catalogue. |
 | rejected | Only a contour fragment, repeated notes or a stock figure agree. |
 
