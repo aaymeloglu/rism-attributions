@@ -6,7 +6,8 @@ For every anonymous source with a confirmed or rejected lead (leaving out the so
 itself produced leads for, listed in runs/<slug>/local.json), runs tools/local_search.py with RISM's
 own candidates left out, applies leads.py's quick rule and full comparison to the local candidates
 alone, and records whether each lead names the confirmed composer, a rejected one, or another.
-Prints the counts; with --write, replaces calibration.json beside this file. Scoring is by surname, so
+Prints retrieval recall (is the confirmed, or a rejected, composer among the local candidates at all)
+and the lead counts; with --write, replaces calibration.json beside this file. Scoring is by surname, so
 a namesake (a bare 'Toeschi' for Carl Joseph Toeschi) counts as the confirmed composer.
 """
 import collections
@@ -38,6 +39,15 @@ def main():
     reviewed = {k: v for k, v in A.items() if k not in own and any(l["verdict"] in ("confirmed", "rejected") for l in v["leads"])}
     targets = {r["id"]: r for g in LS.GENRES for r in LS.anonymous_sources(g) if r["id"] in reviewed}
     found = LS.search(list(targets.values()))
+    recall = collections.Counter()
+    for aid in targets:
+        local = {surname(h["composer"]) for h in found.get(aid, {}).values()}
+        for l in reviewed[aid]["leads"]:
+            if l["verdict"] in ("confirmed", "rejected"):
+                recall[(l["verdict"], surname(l.get("identity") or l["composer"]) in local)] += 1
+    print("retrieval: confirmed composer among the local candidates for", recall[("confirmed", True)], "of",
+          recall[("confirmed", True)] + recall[("confirmed", False)], "confirmed leads; rejected composer for",
+          recall[("rejected", True)], "of", recall[("rejected", True)] + recall[("rejected", False)], "rejected leads")
     L.candidate_incipits = lambda cid: LS.EXPORT_INCIPITS.get(cid) or rism.incipits(rism.source(cid))
     rows = []
     for aid, r in targets.items():

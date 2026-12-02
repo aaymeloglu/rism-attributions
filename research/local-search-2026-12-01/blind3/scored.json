@@ -1,0 +1,148 @@
+[
+ {
+  "item": "BRXVD",
+  "kind": "control",
+  "anon_id": "456011367",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegretto",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "806156954",
+    "incipit": "1.2.1 [Aria].",
+    "agree": 9
+   },
+   "B": {
+    "role": "pool",
+    "source": "455026783",
+    "incipit": "1.1.3",
+    "agree": 5
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001011005",
+    "incipit": "1.2.1 T[ardo] Allabreve",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001239303",
+    "incipit": "1.1.1 [Textteil, p. 3: 1. Szene] AIR: Noté, N|o 1. [Notenteil, p. 41:] N|o 1.",
+    "agree": 4
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "Anonymous: D (held 3 beats) B A | G, rest, then a quick G-F#-E-D run down to D. A: Bb F | D C Bb | Bb A G in even quarter-note and eighth-note motion, with no long held opening note, then broken-octave eighths. The rhythm and contour differ from the start.",
+   "B": "B is a bass line in continuous eighths: G G Gb E D Bb C D, repeated. Nothing matches the anonymous held D followed by B A G.",
+   "C": "After 6 bars of rest, C enters E5 G5 | E5 D C D B | C B A G in quarters. The anonymous line opens with D held for 3 beats, then B A G. The pitches and rhythm differ.",
+   "D": "D is a vocal bass part: D F# D | A A A | C# C# A, then eighth-note runs. There is no long held note followed by B A G, so both contour and rhythm differ."
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "VFKPN",
+  "kind": "control",
+  "anon_id": "400003780",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "1001223055",
+    "incipit": "1.1.1 Allegro",
+    "agree": 6
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001295610",
+    "incipit": "1.1.1 Sinfonia Allegro spiritoso",
+    "agree": 7
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001110376",
+    "incipit": "1.1.1 Allegro",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001094247",
+    "incipit": "1.1.2 Con spirito",
+    "agree": 5
+   }
+  },
+  "outcome": "unsure",
+  "same": [],
+  "unsure": [
+   "A"
+  ],
+  "unanswered": [],
+  "reasons": {
+   "A": "Anon: F#5 D5 A4 F#4 (eighths with rests) | D4 h. (D) E D E | F#4. A has the same descending sequence F#5 D5 A4 F#4 D4, then long D4, E4 with D-E grace turn, then F#4, so about 8 pitches agree in order. But A starts with a distinctive rising upbeat and a two-octave arpeggio up to G6 that the anonymous lacks. A's F#5 falls on the last eighth of bar 3, not on a downbeat, and its long notes are twice as long (D4 e + D4 w, E4 w against D4 h., E4 e). The shared part could be the generic topos of a descending tonic arpeggio, a held tonic and an E trill resolving to F#.",
+   "B": "A5 q. F#5 e D5 q, D5 e, then an E D E F# turn: dotted-quarter rhythm against the anonymous's separated eighths, and the line is too short. Only the D-major triad is shared.",
+   "C": "C4 q C4 h C4 q repeated notes in C major; no arpeggio descent and no shared contour",
+   "D": "Bb A Bb Bb' 32nd-note tremolo figure, then a descending Bb scale; unrelated pitches and rhythm"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "WSXNL",
+  "kind": "test",
+  "anon_id": "850814842",
+  "composer": "Borghi, Giovanni Battista (1738-1796)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.2.2 Largo",
+  "match_source": "851000310",
+  "match_incipit": "1.2.1 Aria. Largo",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "300605117",
+    "incipit": "1.1.1 INTRODUCTION. Largo",
+    "agree": 3
+   },
+   "B": {
+    "role": "rival",
+    "source": "452020504",
+    "incipit": "1.1.1 Poco lento",
+    "agree": 4
+   },
+   "C": {
+    "role": "true",
+    "source": "851000310",
+    "incipit": "1.2.1 Aria. Largo",
+    "agree": 11
+   },
+   "D": {
+    "role": "rival",
+    "source": "310002219",
+    "incipit": "1.1.1",
+    "agree": 3
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "only B3 D#4 | D#4 F#4 in 3/4 with long notes after 19 bars of rest; nothing like the dotted F A A C | Bb G A ... line",
+   "B": "E G# G# B then a long held B and B A in 3/4; the anonymous line is dotted F A A C | Bb G A A G ... in cut time",
+   "C": "F A A C | Bb G A (rest) A G (grace C) Bb A G | E E: identical pitches and rhythm, and the same text (quel/qual). It only has fewer rest bars before the entry",
+   "D": "tenor F3 breve | A3 A3 whole notes | C4 breve, a different text (Jerusalem convertere) in long chant-like values; no rhythmic or melodic agreement"
+  },
+  "notes_agreeing": {
+   "C": 14
+  }
+ }
+]

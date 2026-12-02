@@ -1,0 +1,48 @@
+[
+ {
+  "item": "BRXVD",
+  "anonymous": {
+   "clef": "G-2",
+   "key_signature": "xF",
+   "time_signature": "c",
+   "voice": "vl 1",
+   "pae": "2''D+4D8'BA/4G8.6-''G(8FED)4'D/",
+   "notes": "| D5 h~  D5 q  B4 e  A4 e | G4 q  rest e.  G5 s  F#5 e(3:2)  E5 e(3:2)  D5 e(3:2)  D4 q |"
+  },
+  "candidates": {
+   "A": {
+    "clef": "F-4",
+    "key_signature": "bBE",
+    "time_signature": "2",
+    "voice": "bc",
+    "pae": "4,BF/D{8C,,B}/4,B{8AG}/{8F,,F,F,,F}/{8,E,,F,E,,F}/{8,D,,F,D,,F}/{8,C,,F,C,,F}/{B,C}{DE}/4FF/B,,B",
+    "notes": "| Bb3 q  F3 q | D3 q  C3 e  Bb2 e | Bb3 q  A3 e  G3 e | F3 e  F2 e  F3 e  F2 e | Eb3 e  F2 e  Eb3 e  F2 e | D3 e  F2 e  D3 e  F2 e | C3 e  F2 e  C3 e  F2 e | Bb2 e  C3 e  D3 e  Eb3 e | F3 q  F3 q | Bb3 q  Bb2 q |"
+   },
+   "B": {
+    "clef": "F-4",
+    "key_signature": "bB",
+    "time_signature": "c",
+    "voice": "bc",
+    "pae": "{8,,G,GxFE}{D,,B,CD}/{,,G,GxFE}{D,,B,CD}/{,,G,GBF}{BDbEF}/{,,B,BAG}{FGbED}/",
+    "notes": "| G2 e  G3 e  Gb3 e  E3 e  D3 e  Bb2 e  C3 e  D3 e | G2 e  G3 e  Gb3 e  E3 e  D3 e  Bb2 e  C3 e  D3 e | G2 e  G3 e  Bb3 e  F3 e  Bb3 e  D3 e  Eb3 e  F3 e | Bb2 e  Bb3 e  A3 e  G3 e  F3 e  G3 e  Eb3 e  D3 e |"
+   },
+   "C": {
+    "clef": "G-2",
+    "key_signature": "n",
+    "time_signature": "c",
+    "voice": "vl 1",
+    "pae": "=6/2-4''EG/E8{DC}4D'B/''C'BAG/A''C'B''G/'B''G'A''xF/2G'G/",
+    "notes": "| rest x6 bars | rest h  E5 q  G5 q | E5 q  D5 e  C5 e  D5 q  B4 q | C5 q  B4 q  A4 q  G4 q | A4 q  C5 q  B4 q  G5 q | B4 q  G5 q  A4 q  F#5 q | G5 h  G4 h |"
+   },
+   "D": {
+    "clef": "F-4",
+    "key_signature": "xFC",
+    "time_signature": "c",
+    "voice": "V",
+    "pae": "4-8-,DFD/4AAA/'CC,A/8{FED}{FE}G/i/{FEDEFG}/2.A/4.A",
+    "notes": "| rest q  rest e  D3 e  F#3 e  D3 e | A3 q  A3 q  A3 q | C#4 q  C#4 q  A3 q | F#3 e  E3 e  D3 e  F#3 e  E3 e  G3 e | F#3 e  E3 e  D3 e  F#3 e  E3 e  G3 e | F#3 e  E3 e  D3 e  E3 e  F#3 e  G3 e | A3 h. | A3 q. |",
+    "text": "L'amour troublé par le bruit des trompettes"
+   }
+  }
+ }
+]

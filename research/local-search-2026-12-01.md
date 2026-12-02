@@ -93,12 +93,13 @@ left as they are, both costing recall or noted in a verdict rather than adding f
 
 ## Blind re-read
 
-[`blind/`](local-search-2026-12-01/blind) and [`blind2/`](local-search-2026-12-01/blind2): 31 test items,
-6 controls, 8 movement probes. Every test item was read "same" for the expected copy; in 7 the reader also
+[`blind/`](local-search-2026-12-01/blind), [`blind2/`](local-search-2026-12-01/blind2) and
+[`blind3/`](local-search-2026-12-01/blind3): 32 test items, 8 controls, 8 movement probes. Every test item was
+read "same" for the expected copy; in 7 the reader also
 called a decoy the same, and each decoy shares the music: a Carulli rondo on the Rossini tune, a compilation
 with it, Genast's insertion aria for the Calife (which its record says draws on the overture), a contrafactum
 of the Abos aria under Manna that RISM marks misattributed, and the Fischer minuet in quartets under Davaux, a
-keyboard piece under Holzmann and a trio naming Fischer. No control was called the same. Two of the eight
+keyboard piece under Holzmann and a trio naming Fischer. No control was called the same (one drew an "unsure"). Two of the eight
 movement probes (Pleyel) were read the same. In the Auletta aria only the violin pair was read the same, and
 the note cites only that.
 
