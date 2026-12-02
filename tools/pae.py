@@ -8,7 +8,7 @@ note-for-note musical one; the side-by-side rendering on the site is what a revi
 """
 import re
 
-CHANGE = {"%": re.compile(r"%[CFG]-?\d"), "$": re.compile(r"\$(n|[xb][A-G]+)?"), "@": re.compile(r"@(c/?|\d+/\d+|\d+)")}
+CHANGE = {"%": re.compile(r"%[CFG][-+]?\d"), "$": re.compile(r"\$(n|[xb][A-G]+)?"), "@": re.compile(r"@(c/?|\d+/\d+|\d+)")}
 STEP = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 
 
@@ -54,7 +54,7 @@ def expand_groups(data):
     return re.sub(r"!([^!]*)!(f+)", lambda m: m.group(1) * (1 + len(m.group(2))), data)
 
 
-def measures(data, ks="", graces=False, names=False):
+def measures(data, ks="", graces=False, names=False, diatonic=False):
     """Pitches (MIDI numbers) per measure, with `i` measure repeats expanded. Grace notes are
     dropped unless graces=True (one copy may write out an ornament another writes as graces).
 
@@ -62,7 +62,9 @@ def measures(data, ks="", graces=False, names=False):
     (https://plaine-and-easie.info/v2/#accidentals); a barline or a key-signature change clears it.
 
     names=True returns note letters instead of MIDI numbers, with a tied note counted once
-    (LaRue's alphabetic incipits; see letters()).
+    (LaRue's alphabetic incipits; see letters()). diatonic=True returns staff positions (7 per
+    octave), ignoring accidentals and key signature: a copy encoded without its key signature has the
+    same staff positions as one with it.
     """
     km, oc, out, cur, bar = keymap(ks), 4, [], [], {}
     acc, grace, ingroup, chord, tie, last = None, False, False, False, None, None
@@ -133,7 +135,9 @@ def measures(data, ks="", graces=False, names=False):
                 bar[(ch, oc)] = acc
             a = bar.get((ch, oc), km.get(ch, 0))
             if (graces or not (grace or ingroup)) and not chord:
-                if not names:
+                if diatonic:
+                    cur.append(7 * oc + "CDEFGAB".index(ch))
+                elif not names:
                     cur.append(12 * (oc + 1) + STEP[ch] + a)
                 elif tie == ch:
                     tie = None
@@ -158,6 +162,11 @@ def letters(data, graces=False):
     notes kept, a tied note counted once, rests, chord notes after the first and (unless
     graces=True) grace notes dropped. Repeats are written out."""
     return "".join(c for m in measures(expand_repeats(data), "", graces, names=True) for c in m)
+
+
+def staff_positions(data, graces=False):
+    """Staff positions (7 per octave, accidentals ignored), repeats written out; see measures()."""
+    return [p for m in measures(data, "", graces, diatonic=True) for p in m]
 
 
 def pitches(data, ks="", graces=False):

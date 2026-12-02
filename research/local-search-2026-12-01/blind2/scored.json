@@ -1,0 +1,246 @@
+[
+ {
+  "item": "BJTGM",
+  "kind": "control",
+  "anon_id": "469359400",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro.",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "136107",
+    "incipit": "1.1.1 Aria.",
+    "agree": 4
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "551001337",
+    "incipit": "1.3.1 Mater Christi.",
+    "agree": 14
+   },
+   "C": {
+    "role": "pool",
+    "source": "270001302",
+    "incipit": "1.2.1 Andantino",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001097477",
+    "incipit": "1.8.1 Coda",
+    "agree": 4
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon: G5 D5 B4 | G4 D6 C6 B5 | D5 A4 F#4 | D4 C6 B5 A5 | G4 D4 A3 | G3, all descending arpeggio steps in quarters. A: G4 dotted q, B C D G | A D rest D D E F# | G G rest B B A G | F# D A F# D. Rising stepwise sixteenth figures in a different rhythm. The only overlap is the generic descending D-major arpeggio F# D A F# D",
+   "B": "2/4 in C major: C5 G4 E4 C4 | G5 F5 E5 | G4 D4 B3 G3 | F5 E5 D5. These are descending arpeggios in a dotted rhythm, followed by stepwise descents. Anon is in 3/4 in G: G D B G | D C B | D A F# D | C B A. Only the generic falling-arpeggio idea is shared. Metre and rhythm differ",
+   "C": "C opens with the same G5 D5 B4 G4 arpeggio, but its notes are separated by rests. It continues A4 B4 C5 B4 A4 B4 C5 B4 C5 B4 A4 | G4 G4 G4. Anon continues D6 C6 B5 | D5 A4 F#4 D4 | C6 B5 A5 | G4 D4 A3 G3. They diverge right after the opening triad",
+   "D": "D is in F with one flat: grace A4 to A5 h, G5 F5 | E5 F5 C5 A4 F4 | D6 C6 Bb5 G5 E5. A long note followed by stepwise and arpeggio descents. No sustained agreement in pitch or rhythm with anon's G D B G | D C B | D A F# D"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "CFFQG",
+  "kind": "test",
+  "anon_id": "850739282",
+  "composer": "Pollarolo, Carlo Francesco (1653c-1723)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.2",
+  "match_source": "850746701",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "212002916",
+    "incipit": "1.9.1 Menuet 2.",
+    "agree": 10
+   },
+   "B": {
+    "role": "true",
+    "source": "850746701",
+    "incipit": "1.1.1",
+    "agree": 13
+   },
+   "C": {
+    "role": "rival",
+    "source": "806155092",
+    "incipit": "1.2.1 Aria.",
+    "agree": 10
+   },
+   "D": {
+    "role": "rival",
+    "source": "1001284727",
+    "incipit": "1.1.1 Deciso",
+    "agree": 10
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon D q E e | F e. E s D e (6/8) vs A D q. E s F s E q | D h (3/4): same D E F E D contour but rhythm disagrees; then A has G E F# G where anon has G F E F E",
+   "B": "both rest 4 bars, D q E e F e. E s D e; rests; rest e D E F e. E s D e | G F E F: identical pitches and rhythm (B only differs in barring and stops before the final E); same text 'Stelle rigide...'",
+   "C": "C has G A Bb A G in even eighths then G q in common time against anon's dotted 6/8 D q E e F e. E s D e; the text 'Onde chiare' differs and the contour and rhythm diverge",
+   "D": "horn part A B C e e e B q A q in common time, a sequence (A B C B A, D E F E D); rhythm disagrees with anon's dotted 6/8 figure and there is no G F E F continuation"
+  },
+  "notes_agreeing": {
+   "B": 14
+  }
+ },
+ {
+  "item": "SMWTW",
+  "kind": "control",
+  "anon_id": "280000037",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "550280518",
+    "incipit": "1.47.1 Aria. Silvera. Largo",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "123153",
+    "incipit": "1.1.1 Andantino grazioso",
+    "agree": 9
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001302071",
+    "incipit": "1.1.1 Allo Con Brio",
+    "agree": 9
+   },
+   "D": {
+    "role": "pool",
+    "source": "131164",
+    "incipit": "1.1.1 Recitativo. Allegro",
+    "agree": 8
+   }
+  },
+  "outcome": "none",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "3/4 with rests and grace notes: r A Bb | C Bb A G F | D E F. Anonymous is continuous eighths in common time: E D C# D D F# E D | C# D E D C# B A G#. Contour and rhythm differ from the start.",
+   "B": "dotted-sixteenth pickup C# D, then sixteenths F# E D C# B A G# | G# A, then a rest and a leap F# A. Anonymous runs in even eighths, E D C# D D F# E D then a rising scale A B C# D E F# G# A. They share only a generic descending A-major scale fragment, and the rhythms disagree.",
+   "C": "C major: quarter C, rest, 32nd-note run C D E F, then G. Anonymous is an eighth-note line E D C# D. Pitches and rhythm differ.",
+   "D": "a held D (half note), then a sixteenth scale up to D, then leaps D5 A5 D6 A5 F#5 and chords. Anonymous is a stepwise eighth-note line E D C# D D F# E D. No agreement."
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "SPFSZ",
+  "kind": "test",
+  "anon_id": "122421",
+  "composer": "Mondonville, Jean-Joseph Cassanéa de (1711-1772)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 air.",
+  "match_source": "120162",
+  "match_incipit": "1.1.1 Ariette.",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "400109647",
+    "incipit": "1.1.1 Moderato",
+    "agree": 9
+   },
+   "B": {
+    "role": "pool-metre",
+    "source": "858000031",
+    "incipit": "1.23.1 [Aria]. Larghetto",
+    "agree": 1
+   },
+   "C": {
+    "role": "rival",
+    "source": "201008161",
+    "incipit": "1.8.1 Die Seligpreisungen. In ruhiger Bewegung",
+    "agree": 10
+   },
+   "D": {
+    "role": "true",
+    "source": "120162",
+    "incipit": "1.1.1 Ariette.",
+    "agree": 12
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "F G Bb | A G | F Bb D | C Bb in 3/4: anonymous is A | B D. C# B | A ... D F# | E A G | F# E; contour and rhythm differ from the second note on",
+   "B": "C | C G Eb then repeated eighth accompaniment figures D F D F; no relation to the anonymous A B D C# B A line",
+   "C": "E F# A~A G# F# E | E A C#~C# B B | B: a rising bass line in 6/4 with ties; the anonymous rises A B then leaps to dotted D C# B, so rhythm and contour differ",
+   "D": "A | B D. C# B | A D F# | E A G | F# E: same pitches and rhythm as the anonymous (A | B h D q. C# s B s | A h. D e F# e | E h A q G q | F# h E q). The anonymous's grace notes before E and F# are missing, and the cadence ends E(g) D instead of E q. Same tune, different text (probably a contrafactum)"
+  },
+  "notes_agreeing": {
+   "D": 12
+  }
+ },
+ {
+  "item": "VRXPZ",
+  "kind": "movement",
+  "anon_id": "850739282",
+  "composer": "Pollarolo, Carlo Francesco (1653c-1723)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "850746701",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001006221",
+    "incipit": "1.1.1 Allegro non molto",
+    "agree": 4
+   },
+   "B": {
+    "role": "true",
+    "source": "850746701",
+    "incipit": "1.1.1",
+    "agree": 3
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001127396",
+    "incipit": "1.1.1",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "220039395",
+    "incipit": "1.2.1 Var: I",
+    "agree": 4
+   }
+  },
+  "outcome": "different",
+  "same": [],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anonymous bass is D C# - D A - | Bb G - A D - | D A - Bb F - (paired eighths with rests); A is a violin melody E(q.) G F E F | G(q.) G C B | C G G A F, with no rests and a different contour and rhythm from the first note",
+   "B": "tenor D(q) E F(e.) E(s) D(e), a stepwise rising and falling line with dotted rhythm; anonymous drops D to C# then rests, then leaps D to A. Rhythm and contour disagree",
+   "C": "same melody as A: E(q.) G F E F | G(q.) G C B | C G G A F | F D E E. It does not match the anonymous bass's D C# / D A eighth pairs with rests",
+   "D": "keyboard pickup D5 then continuous sixteenths B C C# D B G G# A B C A F#; anonymous has eighth-note pairs separated by rests (D C#, D A, Bb G). No shared line"
+  },
+  "notes_agreeing": {}
+ }
+]

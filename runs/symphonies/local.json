@@ -1,0 +1,991 @@
+{
+ "export": {
+  "file": "source-latest.xml.gz",
+  "sha1": "dee8ec5e5cd695375bf0227a5c4865d7c70bd40b",
+  "size": 563456802,
+  "parsed_sha1": "52bfdd03508796842bebe8df37ffb1263c6f2ebb"
+ },
+ "window": 7,
+ "lead_notes": 12,
+ "sources": [
+  {
+   "anon": "400014399",
+   "leads": [
+    {
+     "composer": "Rosetti, Antonio",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "1001317362",
+      "650002265"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001317362",
+     "composer": "Rosetti, Antonio",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "650002265",
+     "composer": "Rosetti, Antonio",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "180000002",
+   "leads": [
+    {
+     "composer": "Schulz",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "190007052",
+      "240007348"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "190007052",
+     "composer": "Schulz",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "240007348",
+     "composer": "Schulz",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 14
+    }
+   ]
+  },
+  {
+   "anon": "302002418",
+   "leads": [
+    {
+     "composer": "Pleyel, Ignace",
+     "matched": [
+      "1.1.1 Allegro molto. Allegro molto",
+      "1.4.1 Rondo Allegro. Allegro"
+     ],
+     "sources": [
+      "1001234538",
+      "454501386"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001043736",
+     "composer": "Caldara, Antonio",
+     "movements": [
+      "1.4.1 Rondo Allegro. Allegro"
+     ],
+     "notes": 8
+    },
+    {
+     "id": "1001234538",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.4.1 Rondo Allegro. Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "212006105",
+     "composer": "Gasparini, Francesco",
+     "movements": [
+      "1.4.1 Rondo Allegro. Allegro"
+     ],
+     "notes": 8
+    }
+   ]
+  },
+  {
+   "anon": "300257520",
+   "leads": [
+    {
+     "composer": "Haydn, Michael",
+     "matched": [
+      "1.1.1 Grave"
+     ],
+     "sources": [
+      "280002398"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "280002398",
+     "composer": "Haydn, Michael",
+     "movements": [
+      "1.1.1 Grave"
+     ],
+     "notes": 20
+    }
+   ]
+  },
+  {
+   "anon": "800261848",
+   "leads": [
+    {
+     "composer": "Cambini, Giuseppe",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "250000116"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "250000116",
+     "composer": "Cambini, Giuseppe",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "850007656",
+   "leads": [
+    {
+     "composer": "Cotti, Luigi",
+     "matched": [
+      "1.1.1 Allegro con brio"
+     ],
+     "sources": [
+      "850007033"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "850007033",
+     "composer": "Cotti, Luigi",
+     "movements": [
+      "1.1.1 Allegro con brio"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "850779373",
+   "leads": [
+    {
+     "composer": "Boieldieu, Adrien",
+     "matched": [
+      "1.1.1 Andante"
+     ],
+     "sources": [
+      "1001039528",
+      "1001043055",
+      "1001058556",
+      "1001060722",
+      "1001080310",
+      "1001085438",
+      "1001087295",
+      "1001096057",
+      "1001131344",
+      "1001146149",
+      "1001157979",
+      "1001236212",
+      "1001369700",
+      "150201909",
+      "201004546",
+      "250001820",
+      "250015918",
+      "280000353",
+      "302002289",
+      "400090091",
+      "450001635",
+      "450023941",
+      "450035736",
+      "450065498",
+      "451025899",
+      "451501394",
+      "451504457",
+      "451504463",
+      "455002807",
+      "700009837",
+      "700009968",
+      "704001140",
+      "850620448",
+      "850777454",
+      "850779847",
+      "900024050"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001039528",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001043055",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001058556",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001060722",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001080310",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001085438",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001087295",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001096057",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001131344",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001146149",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001157979",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001236212",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001369700",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "150201909",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "201004546",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "250001820",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "250015918",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "280000353",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "302002289",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "400090091",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "450001635",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "450023941",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "450035736",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "450065498",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "451025899",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "451501394",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "451504457",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "451504463",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "455002807",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "700009837",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "700009968",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "704001140",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "850620448",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "850777454",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "850779847",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "900024050",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "190001898",
+   "leads": [
+    {
+     "composer": "Brioschi, Antonio",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "450001788",
+      "850011973"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "450001788",
+     "composer": "Brioschi, Antonio",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "850011973",
+     "composer": "Brioschi, Antonio",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 14
+    }
+   ]
+  },
+  {
+   "anon": "212002057",
+   "leads": [
+    {
+     "composer": "Schmid, Ferdinand",
+     "matched": [
+      "1.3.1 Allegro"
+     ],
+     "sources": [
+      "550268407"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "550268407",
+     "composer": "Schmid, Ferdinand",
+     "movements": [
+      "1.3.1 Allegro"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "600094112",
+   "leads": [
+    {
+     "composer": "Benedetti, Pietro Paolo",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "1001397278"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001397278",
+     "composer": "Benedetti, Pietro Paolo",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "1001035005",
+   "leads": [
+    {
+     "composer": "Vallotti, Francesco Antonio, OFMConv",
+     "matched": [
+      "1.1.1 Symphonia. Allegro"
+     ],
+     "sources": [
+      "850017816"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001034921",
+     "composer": "Braun, Johann Christoph",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "455041801",
+     "composer": "Hindermann, Martinianus, OFM",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 8
+    },
+    {
+     "id": "850017816",
+     "composer": "Vallotti, Francesco Antonio, OFMConv",
+     "movements": [
+      "1.1.1 Symphonia. Allegro"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "850779443",
+   "leads": [
+    {
+     "composer": "Boieldieu, Adrien",
+     "matched": [
+      "1.1.1 And.no"
+     ],
+     "sources": [
+      "1001039528",
+      "1001043055",
+      "1001058556",
+      "1001060722",
+      "1001080310",
+      "1001085438",
+      "1001087295",
+      "1001096057",
+      "1001131344",
+      "1001146149",
+      "1001157979",
+      "1001236212",
+      "1001369700",
+      "150201909",
+      "201004546",
+      "250001820",
+      "250015918",
+      "280000353",
+      "302002289",
+      "400090091",
+      "450001635",
+      "450023941",
+      "450035736",
+      "450065498",
+      "451025899",
+      "451501394",
+      "451504457",
+      "451504463",
+      "455002807",
+      "700009837",
+      "700009968",
+      "704001140",
+      "850620448",
+      "850777454",
+      "850779847",
+      "900024050"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001039528",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001043055",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001058556",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001060722",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001080310",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001085438",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001087295",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001096057",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001131344",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001146149",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001157979",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001236212",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001369700",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "150201909",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "201004546",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "250001820",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "250015918",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "280000353",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "302002289",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "400090091",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "450001635",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "450023941",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "450035736",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "450065498",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "451025899",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "451501394",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "451504457",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "451504463",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "455002807",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "700009837",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "700009968",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "704001140",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "850620448",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "850777454",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "850779847",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "900024050",
+     "composer": "Boieldieu, Adrien",
+     "movements": [
+      "1.1.1 And.no"
+     ],
+     "notes": 13
+    }
+   ]
+  }
+ ]
+}

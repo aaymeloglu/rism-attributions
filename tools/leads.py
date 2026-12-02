@@ -29,6 +29,11 @@ conditions.
    composer whose copies the search already returned for that source is skipped: LaRue gives no
    rhythm, so it cannot break a tie the full comparison left.
 
+4. Local search: for sources still without a lead, attributed copies found by searching RISM's
+   export locally (tools/local_search.py), in any key or metre, pitch and rhythm agreeing from the
+   start, merged with RISM's own results and judged by conditions 1 and 2 on the union; the leads
+   that come out are written to runs/<slug>/local.json. Marked "rule": "local search".
+
 Records whose main creator is not Anonymus (RISM also lists records that only cross-reference
 Anonymus, e.g. for an interpolated movement) are excluded.
 
@@ -101,6 +106,12 @@ def _number(label):
     return m.group(0).rsplit(".", 1)[0] if m else label
 
 
+def candidate_incipits(cid):
+    """A candidate copy's incipits; tools/local_search.py points this at RISM's export while it
+    applies the lead rule, so it need not fetch thousands of records from the API."""
+    return rism.incipits(rism.source(cid))
+
+
 def _alignments(p, q):
     """Every anchored alignment of two pitch sequences (one starting at its own first pitch, the other
     anywhere): [(pitches agreeing, reaches the end of either sequence)]. Unlike anchored(), keeps
@@ -121,7 +132,7 @@ def _composer_evidence(ainc, srcs):
     """Per anonymous incipit, the composer's evidence: whether an incipit counts (compare/matches),
     the counted overlap, the longest agreement of five or more pitches in any alignment of any of the
     composer's incipits, and whether any such alignment runs to the end of either incipit."""
-    cands = [(cid, rism.incipits(rism.source(cid))) for cid in sorted(srcs)]
+    cands = [(cid, candidate_incipits(cid)) for cid in sorted(srcs)]
     out = []
     for inc in ainc:
         m = compare(inc, cands)
@@ -237,6 +248,29 @@ def larue_leads(slug, existing, results=()):
             out.append({"anon": row["anon"], "label": row["label"], "composer": comp,
                         "matched": sorted({c["incipit"] for c in v["larue"]}), "sources": sorted(v["sources"]),
                         "rule": "LaRue", "larue": v["larue"]})
+    return out
+
+
+def local_leads(slug, existing, results):
+    """Leads from the local search of RISM's export (runs/<slug>/local.json, written by
+    tools/local_search.py), for sources with no lead from the other conditions. The search has already
+    merged its candidates with RISM's own results and applied conditions 1 and 2 to the union, and
+    kept a lead only when that names one composer (by RISM's dated heading) with a local copy agreeing
+    for 12 notes or more; local.json lists the leads that came out, and this only fetches those
+    copies' headings. Marked "rule": "local search"."""
+    path = f"runs/{slug}/local.json"
+    if not os.path.exists(path):
+        return []
+    with open(path) as f:
+        rows = {row["anon"]: row for row in json.load(f)["sources"]}
+    labels = {r["id"]: r["label"] for r in results}
+    out = []
+    for anon, row in sorted(rows.items()):
+        if anon in existing or anon not in labels:
+            continue
+        for lead in row.get("leads", []):
+            out.append({"anon": anon, "label": labels[anon], "composer": rism.creator(rism.source(lead["sources"][0])),
+                        "matched": lead["matched"], "sources": lead["sources"], "rule": "local search"})
     return out
 
 
@@ -373,6 +407,7 @@ def main(slug, triage_out=None):
         return
     leads += extra
     leads += larue_leads(slug, {e["anon"] for e in leads}, results)
+    leads += local_leads(slug, {e["anon"] for e in leads}, results)
     with ThreadPoolExecutor(6) as ex:
         out = list(ex.map(evidence, leads))
     for e in out:

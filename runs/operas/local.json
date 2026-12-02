@@ -1,0 +1,1450 @@
+{
+ "export": {
+  "file": "source-latest.xml.gz",
+  "sha1": "dee8ec5e5cd695375bf0227a5c4865d7c70bd40b",
+  "size": 563456802,
+  "parsed_sha1": "52bfdd03508796842bebe8df37ffb1263c6f2ebb"
+ },
+ "window": 7,
+ "lead_notes": 12,
+ "sources": [
+  {
+   "anon": "150203660",
+   "leads": [
+    {
+     "composer": "Grétry, André-Ernest-Modeste",
+     "matched": [
+      "1.1.1 Andante"
+     ],
+     "sources": [
+      "550508653",
+      "551006877",
+      "840016237",
+      "990023365"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "550508653",
+     "composer": "Grétry, André-Ernest-Modeste",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 11
+    },
+    {
+     "id": "551006877",
+     "composer": "Grétry, André-Ernest-Modeste",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "840016237",
+     "composer": "Grétry, André-Ernest-Modeste",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 8
+    },
+    {
+     "id": "990023365",
+     "composer": "Grétry, André-Ernest-Modeste",
+     "movements": [
+      "1.1.1 Andante"
+     ],
+     "notes": 11
+    }
+   ]
+  },
+  {
+   "anon": "106434",
+   "leads": [
+    {
+     "composer": "Abos, Girolamo",
+     "matched": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "sources": [
+      "212008310",
+      "451513308",
+      "850006945"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "212008310",
+     "composer": "Abos, Girolamo",
+     "movements": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "notes": 18
+    },
+    {
+     "id": "300000819",
+     "composer": "Manna, Gennaro",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 11
+    },
+    {
+     "id": "451513308",
+     "composer": "Abos, Girolamo",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "850006945",
+     "composer": "Abos, Girolamo",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 11
+    }
+   ]
+  },
+  {
+   "anon": "301004761",
+   "leads": [
+    {
+     "composer": "Wolf, Ernst Wilhelm",
+     "matched": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "sources": [
+      "1001063889",
+      "1001179962",
+      "301000438",
+      "301002996",
+      "301005983",
+      "452518271",
+      "455034680",
+      "455036983"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001063889",
+     "composer": "Wolf, Ernst Wilhelm",
+     "movements": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "notes": 15
+    },
+    {
+     "id": "1001179962",
+     "composer": "Wolf, Ernst Wilhelm",
+     "movements": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "notes": 11
+    },
+    {
+     "id": "301000438",
+     "composer": "Wolf, Ernst Wilhelm",
+     "movements": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "notes": 15
+    },
+    {
+     "id": "301002996",
+     "composer": "Wolf, Ernst Wilhelm",
+     "movements": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "301005983",
+     "composer": "Wolf, Ernst Wilhelm",
+     "movements": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "452518271",
+     "composer": "Wolf, Ernst Wilhelm",
+     "movements": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "notes": 15
+    },
+    {
+     "id": "455034680",
+     "composer": "Wolf, Ernst Wilhelm",
+     "movements": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "455036983",
+     "composer": "Wolf, Ernst Wilhelm",
+     "movements": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "notes": 16
+    }
+   ]
+  },
+  {
+   "anon": "402002076",
+   "leads": [
+    {
+     "composer": "Monsigny, Pierre-Alexandre",
+     "matched": [
+      "1.1.1 n|o 676. Allegro"
+     ],
+     "sources": [
+      "1001236392",
+      "1001260880",
+      "270002588",
+      "840002266"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001236392",
+     "composer": "Monsigny, Pierre-Alexandre",
+     "movements": [
+      "1.1.1 n|o 676. Allegro"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "1001260880",
+     "composer": "Monsigny, Pierre-Alexandre",
+     "movements": [
+      "1.1.1 n|o 676. Allegro"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "270002588",
+     "composer": "Monsigny, Pierre-Alexandre",
+     "movements": [
+      "1.1.1 n|o 676. Allegro"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "840002266",
+     "composer": "Monsigny, Pierre-Alexandre",
+     "movements": [
+      "1.1.1 n|o 676. Allegro"
+     ],
+     "notes": 14
+    }
+   ]
+  },
+  {
+   "anon": "450028817",
+   "leads": [
+    {
+     "composer": "Rossini, Gioachino",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "1001056939",
+      "408001471",
+      "450062946",
+      "650009607",
+      "850612187"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001056939",
+     "composer": "Rossini, Gioachino",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "408001471",
+     "composer": "Rossini, Gioachino",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "450062946",
+     "composer": "Rossini, Gioachino",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "650009607",
+     "composer": "Rossini, Gioachino",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "850612187",
+     "composer": "Rossini, Gioachino",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "452600128",
+   "leads": [
+    {
+     "composer": "Grétry, André-Ernest-Modeste",
+     "matched": [
+      "1.8.1 L'opéra comique. Marche"
+     ],
+     "sources": [
+      "1001369886",
+      "806930468"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001204793",
+     "composer": "Reichardt, Johann Friedrich",
+     "movements": [
+      "1.10.1 Vaudeville."
+     ],
+     "notes": 8
+    },
+    {
+     "id": "1001338693",
+     "composer": "Abraham",
+     "movements": [
+      "1.7.1 Le Vaudeville."
+     ],
+     "notes": 20
+    },
+    {
+     "id": "1001369886",
+     "composer": "Grétry, André-Ernest-Modeste",
+     "movements": [
+      "1.8.1 L'opéra comique. Marche"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "1001387361",
+     "composer": "Roeser, Valentin",
+     "movements": [
+      "1.7.1 Le Vaudeville."
+     ],
+     "notes": 10
+    },
+    {
+     "id": "132325",
+     "composer": "Dezède, Nicolas",
+     "movements": [
+      "1.7.1 Le Vaudeville."
+     ],
+     "notes": 15
+    },
+    {
+     "id": "200022031",
+     "composer": "Dezède, Nicolas",
+     "movements": [
+      "1.7.1 Le Vaudeville."
+     ],
+     "notes": 10
+    },
+    {
+     "id": "400173512",
+     "composer": "Iten, Wolfgang, OSB",
+     "movements": [
+      "1.10.1 Vaudeville."
+     ],
+     "notes": 10
+    },
+    {
+     "id": "402001928",
+     "composer": "Dezède, Nicolas",
+     "movements": [
+      "1.7.1 Le Vaudeville."
+     ],
+     "notes": 15
+    },
+    {
+     "id": "452008791",
+     "composer": "Dezède, Nicolas",
+     "movements": [
+      "1.7.1 Le Vaudeville."
+     ],
+     "notes": 9
+    },
+    {
+     "id": "550266416",
+     "composer": "Davaux, Jean-Baptiste",
+     "movements": [
+      "1.7.1 Le Vaudeville."
+     ],
+     "notes": 10
+    },
+    {
+     "id": "651003034",
+     "composer": "Holzmann, Joseph Alois",
+     "movements": [
+      "1.10.1 Vaudeville."
+     ],
+     "notes": 8
+    },
+    {
+     "id": "806930468",
+     "composer": "Grétry, André-Ernest-Modeste",
+     "movements": [
+      "1.8.1 L'opéra comique. Marche"
+     ],
+     "notes": 18
+    },
+    {
+     "id": "840026323",
+     "composer": "Pollet, Charles-François-Alexandre-Victor",
+     "movements": [
+      "1.7.1 Le Vaudeville."
+     ],
+     "notes": 15
+    },
+    {
+     "id": "840026493",
+     "composer": "Beauvarlet-Charpentier, Jacques-Marie",
+     "movements": [
+      "1.7.1 Le Vaudeville."
+     ],
+     "notes": 15
+    },
+    {
+     "id": "840026996",
+     "composer": "Dezède, Nicolas",
+     "movements": [
+      "1.7.1 Le Vaudeville."
+     ],
+     "notes": 15
+    },
+    {
+     "id": "990014064",
+     "composer": "Dezède, Nicolas",
+     "movements": [
+      "1.7.1 Le Vaudeville."
+     ],
+     "notes": 10
+    },
+    {
+     "id": "992002415",
+     "composer": "Dezède, Nicolas",
+     "movements": [
+      "1.7.1 Le Vaudeville."
+     ],
+     "notes": 9
+    }
+   ]
+  },
+  {
+   "anon": "452516171",
+   "leads": [
+    {
+     "composer": "Kreutzer, Conradin",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "270001663",
+      "550280345"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "270001663",
+     "composer": "Kreutzer, Conradin",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 22
+    },
+    {
+     "id": "550280345",
+     "composer": "Kreutzer, Conradin",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 22
+    }
+   ]
+  },
+  {
+   "anon": "454600234",
+   "leads": [
+    {
+     "composer": "Fischer, Johann Christian",
+     "matched": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "sources": [
+      "400196147",
+      "900005251"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "900005251",
+     "composer": "Fischer, Johann Christian",
+     "movements": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "notes": 17
+    }
+   ]
+  },
+  {
+   "anon": "452505019",
+   "leads": [
+    {
+     "composer": "Winter, Peter von",
+     "matched": [
+      "1.1.1 [Aria]. Allegro",
+      "1.1.2"
+     ],
+     "sources": [
+      "1001016577",
+      "1001166428",
+      "201004817",
+      "201008534",
+      "240005361",
+      "270001398",
+      "301004288",
+      "990068882",
+      "990068883"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001016577",
+     "composer": "Winter, Peter von",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "1001046173",
+     "composer": "Mayr, Johann Simon",
+     "movements": [
+      "1.1.1 [Aria]. Allegro"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001166428",
+     "composer": "Winter, Peter von",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "201004817",
+     "composer": "Winter, Peter von",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "201008534",
+     "composer": "Winter, Peter von",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "240005361",
+     "composer": "Winter, Peter von",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "270001398",
+     "composer": "Winter, Peter von",
+     "movements": [
+      "1.1.1 [Aria]. Allegro",
+      "1.1.2"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "301004288",
+     "composer": "Winter, Peter von",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "990068882",
+     "composer": "Winter, Peter von",
+     "movements": [
+      "1.1.1 [Aria]. Allegro"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "990068883",
+     "composer": "Winter, Peter von",
+     "movements": [
+      "1.1.1 [Aria]. Allegro"
+     ],
+     "notes": 17
+    }
+   ]
+  },
+  {
+   "anon": "806930495",
+   "leads": [
+    {
+     "composer": "Audinot, Nicolas-Médard",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "700010052"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "700010052",
+     "composer": "Audinot, Nicolas-Médard",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 17
+    }
+   ]
+  },
+  {
+   "anon": "800070158",
+   "leads": [
+    {
+     "composer": "Arne, Thomas Augustine",
+     "matched": [
+      "1.1.1 Andante amoroso"
+     ],
+     "sources": [
+      "990001624"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "990001624",
+     "composer": "Arne, Thomas Augustine",
+     "movements": [
+      "1.1.1 Andante amoroso"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "703004386",
+   "leads": [
+    {
+     "composer": "Auletta, Pietro",
+     "matched": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "sources": [
+      "1001054601",
+      "1001382064",
+      "270002421",
+      "451511779",
+      "455028487"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001054601",
+     "composer": "Auletta, Pietro",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "1001382064",
+     "composer": "Auletta, Pietro",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 21
+    },
+    {
+     "id": "140127",
+     "composer": "Fils, Anton",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "270002421",
+     "composer": "Auletta, Pietro",
+     "movements": [
+      "1.1.1",
+      "1.1.2"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "451511779",
+     "composer": "Auletta, Pietro",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 15
+    },
+    {
+     "id": "455028487",
+     "composer": "Auletta, Pietro",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "469095000",
+     "composer": "Pergolesi, Giovanni Battista",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "703003367",
+   "leads": [
+    {
+     "composer": "Varischino, Giovanni",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "850025593"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "850025593",
+     "composer": "Varischino, Giovanni",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "703003427",
+   "leads": [
+    {
+     "composer": "Freschi, Domenico",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "850013797",
+      "850024869"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "850013797",
+     "composer": "Freschi, Domenico",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 21
+    },
+    {
+     "id": "850024869",
+     "composer": "Freschi, Domenico",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 8
+    }
+   ]
+  },
+  {
+   "anon": "850013831",
+   "leads": [
+    {
+     "composer": "Agostini, Pietro Simone",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "850013682",
+      "850025550"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "850013682",
+     "composer": "Agostini, Pietro Simone",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "850025550",
+     "composer": "Agostini, Pietro Simone",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "850007974",
+   "leads": [
+    {
+     "composer": "Piccinni, Niccolò",
+     "matched": [
+      "1.1.1 Duetto."
+     ],
+     "sources": [
+      "1001264536"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001264536",
+     "composer": "Piccinni, Niccolò",
+     "movements": [
+      "1.1.1 Duetto."
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "142251",
+   "leads": [
+    {
+     "composer": "Bertoni, Ferdinando",
+     "matched": [
+      "1.2.1 Aria. Larghetto"
+     ],
+     "sources": [
+      "1001010189",
+      "840013392",
+      "850003121"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001010189",
+     "composer": "Bertoni, Ferdinando",
+     "movements": [
+      "1.2.1 Aria. Larghetto"
+     ],
+     "notes": 20
+    },
+    {
+     "id": "840013392",
+     "composer": "Bertoni, Ferdinando",
+     "movements": [
+      "1.2.1 Aria. Larghetto"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "850003121",
+     "composer": "Bertoni, Ferdinando",
+     "movements": [
+      "1.2.1 Aria. Larghetto"
+     ],
+     "notes": 11
+    }
+   ]
+  },
+  {
+   "anon": "122421",
+   "leads": [
+    {
+     "composer": "Mondonville, Jean-Joseph Cassanéa de",
+     "matched": [
+      "1.1.1 air."
+     ],
+     "sources": [
+      "120162",
+      "453501267",
+      "840027221",
+      "900020352"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "120162",
+     "composer": "Mondonville, Jean-Joseph Cassanéa de",
+     "movements": [
+      "1.1.1 air."
+     ],
+     "notes": 13
+    },
+    {
+     "id": "453501267",
+     "composer": "Mondonville, Jean-Joseph Cassanéa de",
+     "movements": [
+      "1.1.1 air."
+     ],
+     "notes": 10
+    },
+    {
+     "id": "840027221",
+     "composer": "Mondonville, Jean-Joseph Cassanéa de",
+     "movements": [
+      "1.1.1 air."
+     ],
+     "notes": 13
+    },
+    {
+     "id": "900020352",
+     "composer": "Mondonville, Jean-Joseph Cassanéa de",
+     "movements": [
+      "1.1.1 air."
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "125945",
+   "leads": [
+    {
+     "composer": "Duni, Egidio Romualdo",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "119622"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "119622",
+     "composer": "Duni, Egidio Romualdo",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "225003985",
+   "leads": [
+    {
+     "composer": "Terradellas, Domingo",
+     "matched": [
+      "1.1.1 Aria.",
+      "1.1.2"
+     ],
+     "sources": [
+      "1001249998",
+      "212008604"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001249998",
+     "composer": "Terradellas, Domingo",
+     "movements": [
+      "1.1.1 Aria.",
+      "1.1.2"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "212008604",
+     "composer": "Terradellas, Domingo",
+     "movements": [
+      "1.1.1 Aria.",
+      "1.1.2"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "600258873",
+   "leads": [
+    {
+     "composer": "Chapelle, Pierre-David-Augustin",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "400066343"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "400066343",
+     "composer": "Chapelle, Pierre-David-Augustin",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "850013811",
+   "leads": [
+    {
+     "composer": "Sartorio, Antonio",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "850025318"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "850025318",
+     "composer": "Sartorio, Antonio",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 15
+    }
+   ]
+  },
+  {
+   "anon": "850013823",
+   "leads": [
+    {
+     "composer": "Varischino, Giovanni",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "850025593"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "850025593",
+     "composer": "Varischino, Giovanni",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "551001145",
+   "leads": [
+    {
+     "composer": "Vinci, Leonardo",
+     "matched": [
+      "1.1.1 Symphonia."
+     ],
+     "sources": [
+      "800238246",
+      "850009216",
+      "852031841"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "800238246",
+     "composer": "Vinci, Leonardo",
+     "movements": [
+      "1.1.1 Symphonia."
+     ],
+     "notes": 14
+    },
+    {
+     "id": "850009216",
+     "composer": "Vinci, Leonardo",
+     "movements": [
+      "1.1.1 Symphonia."
+     ],
+     "notes": 19
+    },
+    {
+     "id": "852031841",
+     "composer": "Vinci, Leonardo",
+     "movements": [
+      "1.1.1 Symphonia."
+     ],
+     "notes": 15
+    }
+   ]
+  },
+  {
+   "anon": "550403008",
+   "leads": [
+    {
+     "composer": "Galuppi, Baldassare",
+     "matched": [
+      "1.1.1 Aria. Vivace",
+      "1.1.2"
+     ],
+     "sources": [
+      "110002948",
+      "551000779",
+      "840016260",
+      "840017101"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "110002948",
+     "composer": "Galuppi, Baldassare",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 15
+    },
+    {
+     "id": "135950",
+     "composer": "Bini, Pasquale",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "551000779",
+     "composer": "Galuppi, Baldassare",
+     "movements": [
+      "1.1.1 Aria. Vivace",
+      "1.1.2"
+     ],
+     "notes": 18
+    },
+    {
+     "id": "600077235",
+     "composer": "Hasse, Johann Adolf",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 18
+    },
+    {
+     "id": "806153976",
+     "composer": "De Majo, Giuseppe",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "840016260",
+     "composer": "Galuppi, Baldassare",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 18
+    },
+    {
+     "id": "840017101",
+     "composer": "Galuppi, Baldassare",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 16
+    }
+   ]
+  },
+  {
+   "anon": "550282794",
+   "leads": [
+    {
+     "composer": "Hasse, Johann Adolf",
+     "matched": [
+      "1.1.2"
+     ],
+     "sources": [
+      "200043842",
+      "270000773"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "200043842",
+     "composer": "Hasse, Johann Adolf",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "270000773",
+     "composer": "Hasse, Johann Adolf",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 27
+    }
+   ]
+  },
+  {
+   "anon": "1001055468",
+   "leads": [
+    {
+     "composer": "Auletta, Pietro",
+     "matched": [
+      "1.1.1 Aria Allegro"
+     ],
+     "sources": [
+      "270002421"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "270002421",
+     "composer": "Auletta, Pietro",
+     "movements": [
+      "1.1.1 Aria Allegro"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "1001051209",
+   "leads": [
+    {
+     "composer": "Crisanti, Vincenzo",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "850010163"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "850010163",
+     "composer": "Crisanti, Vincenzo",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 14
+    }
+   ]
+  },
+  {
+   "anon": "850739282",
+   "leads": [
+    {
+     "composer": "Pollarolo, Carlo Francesco",
+     "matched": [
+      "1.1.2"
+     ],
+     "sources": [
+      "850746701"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "850746701",
+     "composer": "Pollarolo, Carlo Francesco",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "1001238494",
+   "leads": [
+    {
+     "composer": "Martini, Johann Paul Aegidius",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "270003084"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "270003084",
+     "composer": "Martini, Johann Paul Aegidius",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "850814842",
+   "leads": [
+    {
+     "composer": "Borghi, Giovanni Battista",
+     "matched": [
+      "1.2.2 Largo"
+     ],
+     "sources": [
+      "851000310"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "851000310",
+     "composer": "Borghi, Giovanni Battista",
+     "movements": [
+      "1.2.2 Largo"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "850816623",
+   "leads": [
+    {
+     "composer": "Tarchi, Angelo",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "110355"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "110355",
+     "composer": "Tarchi, Angelo",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "850815864",
+   "leads": [
+    {
+     "composer": "Andreozzi, Gaetano",
+     "matched": [
+      "1.1.1 Maestoso"
+     ],
+     "sources": [
+      "991012767"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "991012767",
+     "composer": "Andreozzi, Gaetano",
+     "movements": [
+      "1.1.1 Maestoso"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "850817530",
+   "leads": [
+    {
+     "composer": "Giordani, Giuseppe",
+     "matched": [
+      "1.1.1 Andante con moto"
+     ],
+     "sources": [
+      "850814061"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "850814061",
+     "composer": "Giordani, Giuseppe",
+     "movements": [
+      "1.1.1 Andante con moto"
+     ],
+     "notes": 12
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1235 @@
+{
+ "export": {
+  "file": "source-latest.xml.gz",
+  "sha1": "dee8ec5e5cd695375bf0227a5c4865d7c70bd40b",
+  "size": 563456802,
+  "parsed_sha1": "52bfdd03508796842bebe8df37ffb1263c6f2ebb"
+ },
+ "window": 7,
+ "lead_notes": 12,
+ "sources": [
+  {
+   "anon": "190001687",
+   "leads": [
+    {
+     "composer": "Habermann",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "300512488"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "300512488",
+     "composer": "Habermann",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 24
+    }
+   ]
+  },
+  {
+   "anon": "190001694",
+   "leads": [
+    {
+     "composer": "Hertel, Johann Christian",
+     "matched": [
+      "1.1.1 Vivace"
+     ],
+     "sources": [
+      "240002426"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "240002426",
+     "composer": "Hertel, Johann Christian",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 14
+    }
+   ]
+  },
+  {
+   "anon": "190001712",
+   "leads": [
+    {
+     "composer": "Kunzen, Adolph Carl",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "240002949"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "240002949",
+     "composer": "Kunzen, Adolph Carl",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 15
+    }
+   ]
+  },
+  {
+   "anon": "450029536",
+   "leads": [
+    {
+     "composer": "Graupner, Christoph",
+     "matched": [
+      "1.1.2"
+     ],
+     "sources": [
+      "450006972"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "450006972",
+     "composer": "Graupner, Christoph",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "453011454",
+   "leads": [
+    {
+     "composer": "Telemann, Georg Philipp",
+     "matched": [
+      "1.2.1 Larghetto"
+     ],
+     "sources": [
+      "225004592",
+      "450004680",
+      "452513325",
+      "467004703"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "225004592",
+     "composer": "Telemann, Georg Philipp",
+     "movements": [
+      "1.2.1 Larghetto"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "300033499",
+     "composer": "Żebrowski, Marcin Józef, OSPPE",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "450004680",
+     "composer": "Telemann, Georg Philipp",
+     "movements": [
+      "1.2.1 Larghetto"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "452513325",
+     "composer": "Telemann, Georg Philipp",
+     "movements": [
+      "1.2.1 Larghetto"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "467004703",
+     "composer": "Telemann, Georg Philipp",
+     "movements": [
+      "1.2.1 Larghetto"
+     ],
+     "notes": 14
+    }
+   ]
+  },
+  {
+   "anon": "453002969",
+   "leads": [
+    {
+     "composer": "Jommelli, Niccolò",
+     "matched": [
+      "1.1.1 Largo"
+     ],
+     "sources": [
+      "453002190"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "453002190",
+     "composer": "Jommelli, Niccolò",
+     "movements": [
+      "1.1.1 Largo"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "455026472",
+   "leads": [
+    {
+     "composer": "Cramer, Franz Seraph",
+     "matched": [
+      "1.1.1 Allegro brillante"
+     ],
+     "sources": [
+      "1001322986"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001322986",
+     "composer": "Cramer, Franz Seraph",
+     "movements": [
+      "1.1.1 Allegro brillante"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "806549979",
+   "leads": [
+    {
+     "composer": "Valentine, Robert",
+     "matched": [
+      "1.1.1 CONCERTO V. Adagio"
+     ],
+     "sources": [
+      "190025921"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "190025921",
+     "composer": "Valentine, Robert",
+     "movements": [
+      "1.1.1 CONCERTO V. Adagio"
+     ],
+     "notes": 21
+    }
+   ]
+  },
+  {
+   "anon": "806549976",
+   "leads": [
+    {
+     "composer": "Faitelli, Vigilius Blasius",
+     "matched": [
+      "1.2.1 Allegro"
+     ],
+     "sources": [
+      "1001094247"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001094247",
+     "composer": "Faitelli, Vigilius Blasius",
+     "movements": [
+      "1.2.1 Allegro"
+     ],
+     "notes": 16
+    }
+   ]
+  },
+  {
+   "anon": "190001705",
+   "leads": [
+    {
+     "composer": "Stölzel",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "302002414"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "302002414",
+     "composer": "Stölzel",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 23
+    }
+   ]
+  },
+  {
+   "anon": "212003416",
+   "leads": [
+    {
+     "composer": "Graupner, Christoph",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "450006972"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "450006972",
+     "composer": "Graupner, Christoph",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "212003556",
+   "leads": [
+    {
+     "composer": "Suhl, Johann Matthias",
+     "matched": [
+      "1.2.1 Adagio",
+      "1.3.1 Allegro ma non presto"
+     ],
+     "sources": [
+      "240004855"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "240004855",
+     "composer": "Suhl, Johann Matthias",
+     "movements": [
+      "1.2.1 Adagio",
+      "1.3.1 Allegro ma non presto"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "212003561",
+   "leads": [
+    {
+     "composer": "Ariosti, Attilio, OSM",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "250004715"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "250004715",
+     "composer": "Ariosti, Attilio, OSM",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "212003560",
+   "leads": [
+    {
+     "composer": "Daffner, Franz",
+     "matched": [
+      "1.1.1 Vivace",
+      "1.2.1 Adagio"
+     ],
+     "sources": [
+      "454014938",
+      "454014976"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001023259",
+     "composer": "Bach, Carl Philipp Emanuel",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "1001037352",
+     "composer": "Kobrich, Johann Anton",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "1001065665",
+     "composer": "Küffner, Joseph",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "1001087263",
+     "composer": "Vignetti, P.",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "1001125210",
+     "composer": "Darcier, Joseph",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "1001129833",
+     "composer": "Bądarzewska, Tekla",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001134568",
+     "composer": "Jomelli, Niccolò",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "1001144414",
+     "composer": "Hummel, Johann Nepomuk",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 11
+    },
+    {
+     "id": "1001169008",
+     "composer": "Telemann, Georg Philipp",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 18
+    },
+    {
+     "id": "1001179654",
+     "composer": "Naumann, Johann Gottlieb",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 11
+    },
+    {
+     "id": "1001182449",
+     "composer": "Zannetti, Francesco",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "1001203623",
+     "composer": "Silva, João Cordeiro da",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "1001257667",
+     "composer": "Knecht, Justin Heinrich",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001323249",
+     "composer": "Keller, Heinrich Michael",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "1001344516",
+     "composer": "Albero, Sebastián de",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "1001349770",
+     "composer": "Albero, Sebastián de",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "1001360941",
+     "composer": "Ceruti, Roque",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "1001360942",
+     "composer": "Ceruti, Roque",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "110003166",
+     "composer": "Baldi, João José",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "110356",
+     "composer": "Sacchini, Antonio",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "120005",
+     "composer": "Fenaroli, Fedele",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "123565",
+     "composer": "Rameau, Jean-Philippe",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "136685",
+     "composer": "Eccles, John",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "190009655",
+     "composer": "Basset, Vicente",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "211007289",
+     "composer": "Binder, August Siegmund",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "211008297",
+     "composer": "Morlacchi, Francesco",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "212001334",
+     "composer": "Valentini, Giuseppe",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "212003201",
+     "composer": "Negrillo",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "212006422",
+     "composer": "Heinichen, Johann David",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "212009100",
+     "composer": "Milano, Giacomo Francesco",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "240003598",
+     "composer": "Prowo, Pierre",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "240007179",
+     "composer": "Kunzen, Adolph Carl",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 11
+    },
+    {
+     "id": "240009034",
+     "composer": "Weigl, Joseph",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "240009035",
+     "composer": "Weigl, Joseph",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "241742",
+     "composer": "Grimm, Daniel Johann, Moravians",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 15
+    },
+    {
+     "id": "250007108",
+     "composer": "Witt, Christian Friedrich",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "250008389",
+     "composer": "Witt, Christian Friedrich",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 15
+    },
+    {
+     "id": "300000336",
+     "composer": "Gennadi, Kajetanus, OCD",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "301000195",
+     "composer": "Bach, Carl Philipp Emanuel",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "301001933",
+     "composer": "Bach, Johann Ludwig",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "301002448",
+     "composer": "Boccherini, Luigi",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "302005490",
+     "composer": "Gronau, Daniel Magnus",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "303000120",
+     "composer": "Bauer, Joseph Anton",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "310000771",
+     "composer": "Durante, Francesco",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "410001776",
+     "composer": "Breitenbach, Franz Joseph",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 8
+    },
+    {
+     "id": "450002069",
+     "composer": "Graupner, Christoph",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "450005555",
+     "composer": "Wundsch, Heinrich",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "450007455",
+     "composer": "Bach, Carl Philipp Emanuel",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "450029745",
+     "composer": "Christadler, Joseph",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "450059514",
+     "composer": "Jommelli, Niccolò",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "450061215",
+     "composer": "Nicolai, Valentin",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "450063812",
+     "composer": "Bach, Carl Philipp Emanuel",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "450064254",
+     "composer": "Binder, Christlieb Siegmund",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "450110163",
+     "composer": "Sauerbrey, Johann Gottlob",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "451018340",
+     "composer": "Simonetti, Andrea",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "452504075",
+     "composer": "Bach, Carl Philipp Emanuel",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "452509846",
+     "composer": "Schumann, Clara",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "452520286",
+     "composer": "Schürmann, Georg Caspar",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "453000448",
+     "composer": "Liebhold",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "453003365",
+     "composer": "Molter, Johann Melchior",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "454014938",
+     "composer": "Daffner, Franz",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "454014976",
+     "composer": "Daffner, Franz",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "454015500",
+     "composer": "Nicolini, Giuseppe",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "455006328",
+     "composer": "Henkel, Heinrich",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 15
+    },
+    {
+     "id": "455006994",
+     "composer": "Henkel, Heinrich",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 15
+    },
+    {
+     "id": "455012972",
+     "composer": "Duntz, Georg Eberhard",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "455040012",
+     "composer": "Hoffmeister, Franz Anton",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "456005020",
+     "composer": "Glaser, Johann Wendelin",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "466000060",
+     "composer": "Stölzel, Gottfried Heinrich",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "467034100",
+     "composer": "Bach, Carl Philipp Emanuel",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "469025600",
+     "composer": "Bach, Carl Philipp Emanuel",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "469249500",
+     "composer": "Rolle, Johann Heinrich",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "550266040",
+     "composer": "Andreska, Vincenc",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "553000333",
+     "composer": "Krimer, Jakub Josef",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "570000077",
+     "composer": "Caldara, Antonio",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 15
+    },
+    {
+     "id": "570002260",
+     "composer": "Kobrich, Johann Anton",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "570002588",
+     "composer": "Budinský, František Xaver, SJ",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 8
+    },
+    {
+     "id": "650002115",
+     "composer": "Zach, Jan",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 18
+    },
+    {
+     "id": "650010210",
+     "composer": "Knecht, Justin Heinrich",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "650010219",
+     "composer": "Ladurner, Josef Alois",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "650013840",
+     "composer": "Weigl, Joseph",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 18
+    },
+    {
+     "id": "652000052",
+     "composer": "Schöpf, Franz",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "659000949",
+     "composer": "Seeti",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "701000089",
+     "composer": "Scarlatti, Alessandro",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 18
+    },
+    {
+     "id": "701002523",
+     "composer": "Lang, Johann Georg",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "800263255",
+     "composer": "Prat, Thomas",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "806550200",
+     "composer": "Purcell, Henry",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "850020633",
+     "composer": "Fenaroli, Fedele",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "850028384",
+     "composer": "Locatelli, Pietro Antonio",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "850606315",
+     "composer": "Provesi, Ferdinando",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "850625103",
+     "composer": "Martini, Giovanni Battista, OFMConv",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "850780232",
+     "composer": "Bach, Johann Christian",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 8
+    },
+    {
+     "id": "852034070",
+     "composer": "Galuppi, Baldassare",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "854001232",
+     "composer": "Ziretti, Giuseppe",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "854004685",
+     "composer": "Rossini, Gioachino",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "858000050",
+     "composer": "Cimarosa, Domenico",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
+     "id": "900006115",
+     "composer": "Schall, Claus Nielsen",
+     "movements": [
+      "1.2.1 Adagio"
+     ],
+     "notes": 16
+    },
+    {
+     "id": "990003087",
+     "composer": "Bach, Carl Philipp Emanuel",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
+    }
+   ]
+  },
+  {
+   "anon": "212003585",
+   "leads": [
+    {
+     "composer": "Graupner, Christoph",
+     "matched": [
+      "1.1.1 Allegro non molte"
+     ],
+     "sources": [
+      "450006972"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "450006972",
+     "composer": "Graupner, Christoph",
+     "movements": [
+      "1.1.1 Allegro non molte"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "212003586",
+   "leads": [
+    {
+     "composer": "Graupner, Christoph",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "450006972"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "450006972",
+     "composer": "Graupner, Christoph",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "212003239",
+   "leads": [
+    {
+     "composer": "Pisendel, Johann Georg",
+     "matched": [
+      "1.2.1 allegro"
+     ],
+     "sources": [
+      "212003237"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "212003237",
+     "composer": "Pisendel, Johann Georg",
+     "movements": [
+      "1.2.1 allegro"
+     ],
+     "notes": 13
+    }
+   ]
+  }
+ ]
+}

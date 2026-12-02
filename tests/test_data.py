@@ -27,7 +27,7 @@ _ROUND2 = ROOT / "research" / "verification-2026-11-29" / "round2"
 BLIND_ROUNDS = [_ROUND2 / sub for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search")] + [
     ROOT / "research" / "rivals-2026-12-01" / "blind", ROOT / "research" / "full-comparison-2026-12-01" / "blind",
     ROOT / "research" / "full-comparison-2026-12-01" / "blind2", ROOT / "research" / "larue-2026-12-01" / "blind",
-    ROOT / "research" / "larue-2026-12-01" / "blind2"]
+    ROOT / "research" / "larue-2026-12-01" / "blind2", ROOT / "research" / "local-search-2026-12-01" / "blind", ROOT / "research" / "local-search-2026-12-01" / "blind2", ROOT / "research" / "local-search-2026-12-01" / "blind3"]
 
 
 def verdict_rows():
@@ -454,3 +454,52 @@ def test_larue_pages_are_linked():
         out = _build_site.prose(t)
         for ref, page in re.findall(r"(\blines? \d+(?:-\d+)?, p\. (\d+))", after):
             assert f'#page_{page}">{ref}</a>' in out, (t[:80], ref)
+
+
+def test_staff_positions_and_rhythm():
+    """Local search: staff positions ignore accidentals; events merge ties, scale tuplets and drop
+    graces; rhythm agreement compares duration ratios, so halved note values still agree. Invented
+    examples."""
+    import pae
+    import notation
+    import local_search
+    assert pae.staff_positions("'4CDE8F") == pae.staff_positions("'4xCDxEF") == [28, 29, 30, 31]
+    ev = notation.events("G-2", "", "4/4", "4C+8CD(6EFG)4A")
+    assert [p for p, _ in ev] == [60, 62, 64, 65, 67, 69]
+    assert ev[0][1] == 1.5 and abs(ev[2][1] - 1 / 6) < 1e-9
+    a = notation.events("G-2", "", "4/4", "4CDEF/GABC")
+    halved = notation.events("G-2", "", "2/4", "8CDEF/GABC")
+    other = notation.events("G-2", "", "4/4", "8CDEF4G8A/2BC")
+    assert local_search.rhythm_agreement(a, halved) == 8
+    assert local_search.rhythm_agreement(a, other) == 4
+
+
+def test_local_search_edge_cases():
+    """Fixes from review: mensural durations are read, a duration the decoder cannot read never
+    agrees, whole-bar rests count, a clef change with '+' is not a note, and a longer agreement later
+    in an incipit does not hide one at the opening. Invented examples."""
+    import pae
+    import notation
+    import local_search
+    assert pae.staff_positions("4CDF/%C+3ACE") == pae.staff_positions("4CDF/ACE")
+    assert local_search.rhythm_agreement([(60, 1.0), (62, 0.0), (64, 0.0), (65, 1.0)], [(60, 1.0), (62, 1.0), (64, 2.0), (65, 1.0)]) < 4
+    rest = notation.events("G-2", "", "4/4", "4CDEF/=2/4GABC")
+    plain = notation.events("G-2", "", "4/4", "4CDEF/GABC")
+    assert rest[3][1] == 9.0 and plain[3][1] == 1.0
+    opening = [60, 62, 64, 65, 67, 69, 71, 72, 74, 76]
+    later = opening + [50, 53, 57] + [40 + k for k in range(20)]
+    other = [61, 63] + [40 + k for k in range(20)]
+    assert local_search._agreement(opening, later) == 10
+    assert local_search._agreement(opening, other) == 0
+
+
+def test_local_search_rhythm_unknowns():
+    """From the second review: a long note followed by a rest is not a quarter note, and a metre change
+    sets the length of a following whole-bar rest. Invented examples."""
+    import notation
+    import local_search
+    long_rest = notation.events("G-2", "", "c/", "4CEGD/0F4-AEB/4GCAD")
+    plain = notation.events("G-2", "", "c/", "4CEGD/4FAEB/4GCAD")
+    assert local_search.rhythm_agreement(long_rest, plain) < 8
+    changed = notation.events("G-2", "", "c", "2E@3/4=/4A")
+    assert changed[0][1] == 5.0

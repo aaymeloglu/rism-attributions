@@ -1,0 +1,1434 @@
+{
+ "HQXMW": {
+  "kind": "test",
+  "anon_id": "106434",
+  "composer": "Abos, Girolamo (1715-1760)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "212008310",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "211007011",
+    "incipit": "1.2.1",
+    "agree": 9
+   },
+   "B": {
+    "role": "true",
+    "source": "212008310",
+    "incipit": "1.1.1 Allegro",
+    "agree": 18
+   },
+   "C": {
+    "role": "rival",
+    "source": "300000819",
+    "incipit": "1.1.2 Allegro moderato",
+    "agree": 9
+   },
+   "D": {
+    "role": "rival",
+    "source": "705000514",
+    "incipit": "1.1.1 Aria. Allegro con spirito",
+    "agree": 8
+   }
+  }
+ },
+ "KBSGG": {
+  "kind": "test",
+  "anon_id": "106434",
+  "composer": "Abos, Girolamo (1715-1760)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.2",
+  "match_source": "212008310",
+  "match_incipit": "1.1.2",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "452014947",
+    "incipit": "1.1.2",
+    "agree": 6
+   },
+   "B": {
+    "role": "true",
+    "source": "212008310",
+    "incipit": "1.1.2",
+    "agree": 11
+   },
+   "C": {
+    "role": "rival",
+    "source": "300000819",
+    "incipit": "1.1.2 Allegro moderato",
+    "agree": 11
+   },
+   "D": {
+    "role": "rival",
+    "source": "301000404",
+    "incipit": "1.12.1 No: 8. Geschwind Marsch.. Allegro molto",
+    "agree": 7
+   }
+  }
+ },
+ "ZXCFX": {
+  "kind": "test",
+  "anon_id": "1001055468",
+  "composer": "Auletta, Pietro (1698c-1771)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Aria Allegro",
+  "match_source": "270002421",
+  "match_incipit": "1.3.1 Air No: 3. Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "212009106",
+    "incipit": "1.16.1 Seconda Parte Sinfonia. Allegro",
+    "agree": 6
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001223112",
+    "incipit": "1.1.1 Largo Preludio",
+    "agree": 7
+   },
+   "C": {
+    "role": "true",
+    "source": "270002421",
+    "incipit": "1.3.1 Air No: 3. Allegro",
+    "agree": 13
+   },
+   "D": {
+    "role": "pool",
+    "source": "119908",
+    "incipit": "1.1.1 Sinfonia. Allegro",
+    "agree": 7
+   }
+  }
+ },
+ "JDPTG": {
+  "kind": "movement",
+  "anon_id": "1001055468",
+  "composer": "Auletta, Pietro (1698c-1771)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.2",
+  "match_source": "270002421",
+  "match_incipit": "1.3.1 Air No: 3. Allegro",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "455013282",
+    "incipit": "1.1.1 Vivace",
+    "agree": 9
+   },
+   "B": {
+    "role": "rival",
+    "source": "452003422",
+    "incipit": "1.1.1",
+    "agree": 9
+   },
+   "C": {
+    "role": "rival",
+    "source": "452003413",
+    "incipit": "1.1.2",
+    "agree": 9
+   },
+   "D": {
+    "role": "true",
+    "source": "270002421",
+    "incipit": "1.3.1 Air No: 3. Allegro",
+    "agree": 10
+   }
+  }
+ },
+ "GHCLN": {
+  "kind": "test",
+  "anon_id": "142251",
+  "composer": "Bertoni, Ferdinando (1725-1813)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.2.1 Aria. Larghetto",
+  "match_source": "1001010189",
+  "match_incipit": "1.2.1 Aria. Larghetto",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "452513377",
+    "incipit": "1.1.1 Chor.",
+    "agree": 5
+   },
+   "B": {
+    "role": "rival",
+    "source": "270001917",
+    "incipit": "1.26.2",
+    "agree": 4
+   },
+   "C": {
+    "role": "rival",
+    "source": "450054005",
+    "incipit": "1.1.1",
+    "agree": 4
+   },
+   "D": {
+    "role": "true",
+    "source": "1001010189",
+    "incipit": "1.2.1 Aria. Larghetto",
+    "agree": 16
+   }
+  }
+ },
+ "ZXHRC": {
+  "kind": "test",
+  "anon_id": "850779373",
+  "composer": "Boieldieu, Adrien (1775-1834)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Andante",
+  "match_source": "1001039528",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "301001389",
+    "incipit": "1.22.3",
+    "agree": 11
+   },
+   "B": {
+    "role": "true",
+    "source": "1001039528",
+    "incipit": "1.1.1",
+    "agree": 13
+   },
+   "C": {
+    "role": "rival",
+    "source": "301001387",
+    "incipit": "1.23.2",
+    "agree": 11
+   },
+   "D": {
+    "role": "rival",
+    "source": "280000354",
+    "incipit": "1.1.1 Aria. Andante",
+    "agree": 13
+   }
+  }
+ },
+ "FDRBT": {
+  "kind": "test",
+  "anon_id": "850779443",
+  "composer": "Boieldieu, Adrien (1775-1834)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 And.no",
+  "match_source": "1001039528",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "301001389",
+    "incipit": "1.22.3",
+    "agree": 11
+   },
+   "B": {
+    "role": "true",
+    "source": "1001039528",
+    "incipit": "1.1.1",
+    "agree": 13
+   },
+   "C": {
+    "role": "rival",
+    "source": "280000354",
+    "incipit": "1.1.1 Aria. Andante",
+    "agree": 13
+   },
+   "D": {
+    "role": "rival",
+    "source": "301001387",
+    "incipit": "1.23.2",
+    "agree": 11
+   }
+  }
+ },
+ "DGDSQ": {
+  "kind": "test",
+  "anon_id": "190001898",
+  "composer": "Brioschi, Antonio (18.sc)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "450001788",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001021122",
+    "incipit": "1.1.1 Allegro",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001138783",
+    "incipit": "1.1.1 Andantino",
+    "agree": 5
+   },
+   "C": {
+    "role": "true",
+    "source": "450001788",
+    "incipit": "1.1.1 Allegro",
+    "agree": 14
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001251945",
+    "incipit": "1.1.2",
+    "agree": 5
+   }
+  }
+ },
+ "WBBSN": {
+  "kind": "test",
+  "anon_id": "800261848",
+  "composer": "Cambini, Giuseppe (1746-1825)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "250000116",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "250000116",
+    "incipit": "1.1.1 Allegro",
+    "agree": 12
+   },
+   "B": {
+    "role": "rival",
+    "source": "1001265750",
+    "incipit": "1.1.1 Aria Andante",
+    "agree": 9
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001009326",
+    "incipit": "1.31.1 Andante",
+    "agree": 9
+   },
+   "D": {
+    "role": "pool-metre",
+    "source": "469221900",
+    "incipit": "1.1.1 Allegro.",
+    "agree": 3
+   }
+  }
+ },
+ "CFGRD": {
+  "kind": "test",
+  "anon_id": "600258873",
+  "composer": "Chapelle, Pierre-David-Augustin (1756c-1821)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "400066343",
+  "match_incipit": "1.1.1 Romance",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "126696",
+    "incipit": "1.1.1 Contradanza.",
+    "agree": 3
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001234538",
+    "incipit": "1.2.1 Andantino gratioso",
+    "agree": 3
+   },
+   "C": {
+    "role": "true",
+    "source": "400066343",
+    "incipit": "1.1.1 Romance",
+    "agree": 13
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001090852",
+    "incipit": "1.6.2 Nr 5. Chór Allegro",
+    "agree": 3
+   }
+  }
+ },
+ "KKRPS": {
+  "kind": "test",
+  "anon_id": "850007656",
+  "composer": "Cotti, Luigi (18.sc)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro con brio",
+  "match_source": "850007033",
+  "match_incipit": "1.1.1 Sinfonia. Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "270003091",
+    "incipit": "1.3.2",
+    "agree": 9
+   },
+   "B": {
+    "role": "true",
+    "source": "850007033",
+    "incipit": "1.1.1 Sinfonia. Allegro assai",
+    "agree": 12
+   },
+   "C": {
+    "role": "rival",
+    "source": "452515143",
+    "incipit": "1.1.1 Allegro",
+    "agree": 9
+   },
+   "D": {
+    "role": "rival",
+    "source": "212000155",
+    "incipit": "1.1.1 Allegro",
+    "agree": 9
+   }
+  }
+ },
+ "LWJKL": {
+  "kind": "test",
+  "anon_id": "455026472",
+  "composer": "Cramer, Franz Seraph (1783-1835)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro brillante",
+  "match_source": "1001322986",
+  "match_incipit": "1.1.1 All.|o| brillante",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "403008999",
+    "incipit": "1.3.1 Scherzo",
+    "agree": 8
+   },
+   "B": {
+    "role": "true",
+    "source": "1001322986",
+    "incipit": "1.1.1 All.|o| brillante",
+    "agree": 12
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001141554",
+    "incipit": "1.1.1 Ein Walzer. Allegretto",
+    "agree": 10
+   },
+   "D": {
+    "role": "rival",
+    "source": "211009010",
+    "incipit": "1.1.1 Moderato",
+    "agree": 8
+   }
+  }
+ },
+ "ZQMSD": {
+  "kind": "movement",
+  "anon_id": "455026472",
+  "composer": "Cramer, Franz Seraph (1783-1835)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.3.1 Allegretto",
+  "match_source": "1001322986",
+  "match_incipit": "1.1.2 All.|o| brillante",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "1001322986",
+    "incipit": "1.1.2 All.|o| brillante",
+    "agree": 3
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001267325",
+    "incipit": "1.1.1 Moderato.",
+    "agree": 6
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001284367",
+    "incipit": "1.1.1",
+    "agree": 6
+   },
+   "D": {
+    "role": "pool",
+    "source": "452014247",
+    "incipit": "1.1.1",
+    "agree": 6
+   }
+  }
+ },
+ "JBKHT": {
+  "kind": "test",
+  "anon_id": "1001051209",
+  "composer": "Crisanti, Vincenzo (18/19)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "850010163",
+  "match_incipit": "1.1.1 Tema. Andante",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "201004548",
+    "incipit": "1.4.1 Terzetto. No: 3..",
+    "agree": 6
+   },
+   "B": {
+    "role": "true",
+    "source": "850010163",
+    "incipit": "1.1.1 Tema. Andante",
+    "agree": 14
+   },
+   "C": {
+    "role": "rival",
+    "source": "201008535",
+    "incipit": "1.4.1 N|o 3. Terzetto. Andante agitato; Allegretto",
+    "agree": 6
+   },
+   "D": {
+    "role": "rival",
+    "source": "270001696",
+    "incipit": "1.3.2",
+    "agree": 7
+   }
+  }
+ },
+ "WXZGT": {
+  "kind": "test",
+  "anon_id": "125945",
+  "composer": "Duni, Egidio Romualdo (1708-1775)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "119622",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "403004945",
+    "incipit": "1.3.1 Vivace Studenten-Lied",
+    "agree": 8
+   },
+   "B": {
+    "role": "rival",
+    "source": "270001982",
+    "incipit": "1.19.2",
+    "agree": 8
+   },
+   "C": {
+    "role": "true",
+    "source": "119622",
+    "incipit": "1.1.1",
+    "agree": 13
+   },
+   "D": {
+    "role": "rival",
+    "source": "410001775",
+    "incipit": "1.1.1 Sehr belebt",
+    "agree": 8
+   }
+  }
+ },
+ "QFSZJ": {
+  "kind": "test",
+  "anon_id": "454600234",
+  "composer": "Fischer, Johann Christian (1733-1800)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "900005251",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "400196010",
+    "incipit": "1.1.1 alla francese",
+    "agree": 6
+   },
+   "B": {
+    "role": "rival",
+    "source": "550266415",
+    "incipit": "1.1.1 Grazioso",
+    "agree": 5
+   },
+   "C": {
+    "role": "true",
+    "source": "900005251",
+    "incipit": "1.1.1",
+    "agree": 16
+   },
+   "D": {
+    "role": "rival",
+    "source": "553014778",
+    "incipit": "1.1.1 Grazioso tempo di Menuetto",
+    "agree": 5
+   }
+  }
+ },
+ "LPBHX": {
+  "kind": "test",
+  "anon_id": "454600234",
+  "composer": "Fischer, Johann Christian (1733-1800)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.2",
+  "match_source": "900005251",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "900005251",
+    "incipit": "1.1.1",
+    "agree": 16
+   },
+   "B": {
+    "role": "rival",
+    "source": "651003032",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "C": {
+    "role": "rival",
+    "source": "400196010",
+    "incipit": "1.1.1 alla francese",
+    "agree": 6
+   },
+   "D": {
+    "role": "rival",
+    "source": "1001110189",
+    "incipit": "1.1.1 Andante sostenuto",
+    "agree": 5
+   }
+  }
+ },
+ "VVHRD": {
+  "kind": "test",
+  "anon_id": "703003427",
+  "composer": "Freschi, Domenico (1634-1710)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "850013797",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "800265787",
+    "incipit": "1.1.1",
+    "agree": 6
+   },
+   "B": {
+    "role": "true",
+    "source": "850013797",
+    "incipit": "1.1.1",
+    "agree": 21
+   },
+   "C": {
+    "role": "rival",
+    "source": "450015609",
+    "incipit": "1.1.1",
+    "agree": 6
+   },
+   "D": {
+    "role": "rival",
+    "source": "850013700",
+    "incipit": "1.1.1",
+    "agree": 7
+   }
+  }
+ },
+ "JQMMG": {
+  "kind": "test",
+  "anon_id": "550282794",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "270000773",
+  "match_incipit": "1.15.1 [Aria, Scena 6]. Allegro e con molto spirito",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001280681",
+    "incipit": "1.16.1 Aria. Andantino gratioso",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "310000314",
+    "incipit": "1.1.1",
+    "agree": 9
+   },
+   "C": {
+    "role": "pool",
+    "source": "123153",
+    "incipit": "1.1.1 Andantino grazioso",
+    "agree": 8
+   },
+   "D": {
+    "role": "true",
+    "source": "270000773",
+    "incipit": "1.15.1 [Aria, Scena 6]. Allegro e con molto spirito",
+    "agree": 28
+   }
+  }
+ },
+ "FLZXR": {
+  "kind": "test",
+  "anon_id": "550282794",
+  "composer": "Hasse, Johann Adolf (1699-1783)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.2",
+  "match_source": "270000773",
+  "match_incipit": "1.15.2",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "270001099",
+    "incipit": "1.2.3",
+    "agree": 2
+   },
+   "B": {
+    "role": "true",
+    "source": "270000773",
+    "incipit": "1.15.2",
+    "agree": 27
+   },
+   "C": {
+    "role": "rival",
+    "source": "403000954",
+    "incipit": "1.1.1 Gemäßigt",
+    "agree": 3
+   },
+   "D": {
+    "role": "rival",
+    "source": "201004367",
+    "incipit": "1.1.1 Prima parte.",
+    "agree": 2
+   }
+  }
+ },
+ "KFVTZ": {
+  "kind": "test",
+  "anon_id": "300257520",
+  "composer": "Haydn, Michael (1737-1806)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Grave",
+  "match_source": "280002398",
+  "match_incipit": "1.1.1 Grave",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "280002398",
+    "incipit": "1.1.1 Grave",
+    "agree": 20
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001264536",
+    "incipit": "1.1.2",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001223112",
+    "incipit": "1.1.1 Largo Preludio",
+    "agree": 8
+   },
+   "D": {
+    "role": "pool",
+    "source": "850009216",
+    "incipit": "1.1.1 Introduzione. Allegro",
+    "agree": 5
+   }
+  }
+ },
+ "HTMDK": {
+  "kind": "test",
+  "anon_id": "850012899",
+  "composer": "Jommelli, Niccolò (1714-1774)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro spiritoso",
+  "match_source": "451014611",
+  "match_incipit": "1.1.1 Ouvertura. Allegro spiritoso",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "990057406",
+    "incipit": "1.13.1",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "400012564",
+    "incipit": "1.1.1 Allegro",
+    "agree": 7
+   },
+   "C": {
+    "role": "true",
+    "source": "451014611",
+    "incipit": "1.1.1 Ouvertura. Allegro spiritoso",
+    "agree": 14
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001318302",
+    "incipit": "1.2.1 andante comodo",
+    "agree": 6
+   }
+  }
+ },
+ "CZWBJ": {
+  "kind": "test",
+  "anon_id": "451026203",
+  "composer": "Lortzing, Albert (1801-1851)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro furioso",
+  "match_source": "451502186",
+  "match_incipit": "1.1.1 Allegro furioso",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "451502186",
+    "incipit": "1.1.1 Allegro furioso",
+    "agree": 16
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001110376",
+    "incipit": "1.3.1 Allegro ma non troppo",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "452019425",
+    "incipit": "1.1.1 Allegro",
+    "agree": 7
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001118651",
+    "incipit": "1.1.1",
+    "agree": 4
+   }
+  }
+ },
+ "PXHRB": {
+  "kind": "movement",
+  "anon_id": "451026203",
+  "composer": "Lortzing, Albert (1801-1851)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.2.1 Entre-Act. Adagio",
+  "match_source": "451502186",
+  "match_incipit": "1.1.1 Allegro furioso",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "451502186",
+    "incipit": "1.1.1 Allegro furioso",
+    "agree": 3
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001110376",
+    "incipit": "1.1.1 Allegro",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001091677",
+    "incipit": "1.1.1 Aria 2da",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "550280525",
+    "incipit": "1.66.1 Moderato",
+    "agree": 4
+   }
+  }
+ },
+ "GBXVQ": {
+  "kind": "test",
+  "anon_id": "850007974",
+  "composer": "Piccinni, Niccolò (1728-1800)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Duetto.",
+  "match_source": "1001264536",
+  "match_incipit": "1.1.2",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "450001406",
+    "incipit": "1.26.1 No. 8.",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "550280525",
+    "incipit": "1.10.1 Allegro",
+    "agree": 5
+   },
+   "C": {
+    "role": "true",
+    "source": "1001264536",
+    "incipit": "1.1.2",
+    "agree": 12
+   },
+   "D": {
+    "role": "pool",
+    "source": "402000881",
+    "incipit": "1.1.1 Ruhig",
+    "agree": 5
+   }
+  }
+ },
+ "ZBWVK": {
+  "kind": "movement",
+  "anon_id": "302002418",
+  "composer": "Pleyel, Ignace (1757-1831)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro molto. Allegro molto",
+  "match_source": "1001234538",
+  "match_incipit": "1.1.1 Allegro molto",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "1001293410",
+    "incipit": "1.1.2 Andantino espressivo.",
+    "agree": 32
+   },
+   "B": {
+    "role": "rival",
+    "source": "225007376",
+    "incipit": "1.1.1 N|o 6.. Allegretto",
+    "agree": 32
+   },
+   "C": {
+    "role": "rival",
+    "source": "410000200",
+    "incipit": "1.1.1 Largo",
+    "agree": 32
+   },
+   "D": {
+    "role": "true",
+    "source": "1001234538",
+    "incipit": "1.1.1 Allegro molto",
+    "agree": 32
+   }
+  }
+ },
+ "CVNXV": {
+  "kind": "movement",
+  "anon_id": "302002418",
+  "composer": "Pleyel, Ignace (1757-1831)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.2.1 Andantino grazioso. Andantino grazioso",
+  "match_source": "1001234538",
+  "match_incipit": "1.2.1 Andantino gratioso",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "230008400",
+    "incipit": "1.2.1 Var: 1.",
+    "agree": 5
+   },
+   "B": {
+    "role": "true",
+    "source": "1001234538",
+    "incipit": "1.2.1 Andantino gratioso",
+    "agree": 6
+   },
+   "C": {
+    "role": "pool",
+    "source": "850601495",
+    "incipit": "1.2.2 Larghetto",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001239303",
+    "incipit": "1.17.1 [Textteil, p. 36: 7. Szene] RONDE POUR LES FEMMES. | L'Air est à la fin. [Notenteil, p. 56:] RONDE, page 36.",
+    "agree": 3
+   }
+  }
+ },
+ "XWCJP": {
+  "kind": "test",
+  "anon_id": "302002418",
+  "composer": "Pleyel, Ignace (1757-1831)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.4.1 Rondo Allegro. Allegro",
+  "match_source": "1001234538",
+  "match_incipit": "1.4.1 Rondo: Allegro",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "302001144",
+    "incipit": "1.1.1",
+    "agree": 14
+   },
+   "B": {
+    "role": "true",
+    "source": "1001234538",
+    "incipit": "1.4.1 Rondo: Allegro",
+    "agree": 13
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001112532",
+    "incipit": "1.3.1 No III.",
+    "agree": 12
+   },
+   "D": {
+    "role": "rival",
+    "source": "302000863",
+    "incipit": "1.1.1",
+    "agree": 14
+   }
+  }
+ },
+ "DSBMF": {
+  "kind": "test",
+  "anon_id": "450028817",
+  "composer": "Rossini, Gioachino (1792-1868)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "408001471",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "408001471",
+    "incipit": "1.1.1 Allegro",
+    "agree": 12
+   },
+   "B": {
+    "role": "rival",
+    "source": "454016982",
+    "incipit": "1.1.1 Allegretto grazioso",
+    "agree": 10
+   },
+   "C": {
+    "role": "rival",
+    "source": "303005031",
+    "incipit": "1.1.1 Kyrie",
+    "agree": 8
+   },
+   "D": {
+    "role": "rival",
+    "source": "270001893",
+    "incipit": "1.12.2",
+    "agree": 12
+   }
+  }
+ },
+ "WNSPV": {
+  "kind": "test",
+  "anon_id": "190001705",
+  "composer": "Stölzel",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "302002414",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "108540",
+    "incipit": "1.1.1 Chorus.",
+    "agree": 5
+   },
+   "B": {
+    "role": "true",
+    "source": "302002414",
+    "incipit": "1.1.1",
+    "agree": 23
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001348967",
+    "incipit": "1.2.1 [p. 4, underneath the 11th stave:] Allegretto",
+    "agree": 6
+   },
+   "D": {
+    "role": "pool",
+    "source": "220012351",
+    "incipit": "1.1.1",
+    "agree": 6
+   }
+  }
+ },
+ "PQPHS": {
+  "kind": "test",
+  "anon_id": "850816623",
+  "composer": "Tarchi, Angelo (1760c-1814)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "110355",
+  "match_incipit": "1.1.1 Andantino",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "450025250",
+    "incipit": "1.1.1 Allegro",
+    "agree": 6
+   },
+   "B": {
+    "role": "rival",
+    "source": "290001210",
+    "incipit": "1.1.1 Die ganze Familie.",
+    "agree": 6
+   },
+   "C": {
+    "role": "true",
+    "source": "110355",
+    "incipit": "1.1.1 Andantino",
+    "agree": 12
+   },
+   "D": {
+    "role": "rival",
+    "source": "1001398388",
+    "incipit": "1.1.1",
+    "agree": 6
+   }
+  }
+ },
+ "DDBNM": {
+  "kind": "test",
+  "anon_id": "806549979",
+  "composer": "Valentine, Robert (1674-1747)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 CONCERTO V. Adagio",
+  "match_source": "190025921",
+  "match_incipit": "1.1.1 Adagio",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001174801",
+    "incipit": "1.51.1 [Aria] Largo",
+    "agree": 5
+   },
+   "B": {
+    "role": "true",
+    "source": "190025921",
+    "incipit": "1.1.1 Adagio",
+    "agree": 21
+   },
+   "C": {
+    "role": "pool",
+    "source": "140206",
+    "incipit": "1.1.1 Allegro",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001118651",
+    "incipit": "1.1.1",
+    "agree": 5
+   }
+  }
+ },
+ "JCRFB": {
+  "kind": "movement",
+  "anon_id": "806549979",
+  "composer": "Valentine, Robert (1674-1747)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.2.1 Allegro",
+  "match_source": "190025921",
+  "match_incipit": "1.1.1 Adagio",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "211006682",
+    "incipit": "1.1.1 [No] 79.",
+    "agree": 5
+   },
+   "B": {
+    "role": "true",
+    "source": "190025921",
+    "incipit": "1.1.1 Adagio",
+    "agree": 3
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001380070",
+    "incipit": "1.7.1 Cantabile",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "119908",
+    "incipit": "1.1.1 Sinfonia. Allegro",
+    "agree": 5
+   }
+  }
+ },
+ "VLPHT": {
+  "kind": "movement",
+  "anon_id": "806549979",
+  "composer": "Valentine, Robert (1674-1747)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.3.1 Adagio",
+  "match_source": "190025921",
+  "match_incipit": "1.1.1 Adagio",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "190025921",
+    "incipit": "1.1.1 Adagio",
+    "agree": 3
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001128070",
+    "incipit": "1.5.1 N|o 5. DAS MENSCHLICHE LEBEN. Haug. Munter, entschlossen",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001112380",
+    "incipit": "1.1.1 Allegro moderato.",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "100000023",
+    "incipit": "1.1.1",
+    "agree": 4
+   }
+  }
+ },
+ "ZWLXH": {
+  "kind": "test",
+  "anon_id": "452505019",
+  "composer": "Winter, Peter von (1754-1825)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 [Aria]. Allegro",
+  "match_source": "1001166428",
+  "match_incipit": "1.1.1 Aria. Allegro",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "1001166428",
+    "incipit": "1.1.1 Aria. Allegro",
+    "agree": 17
+   },
+   "B": {
+    "role": "rival",
+    "source": "212001890",
+    "incipit": "1.1.1 Ouvert:[ure].",
+    "agree": 17
+   },
+   "C": {
+    "role": "rival",
+    "source": "201004660",
+    "incipit": "1.6.1 No 6.. Allegro",
+    "agree": 17
+   },
+   "D": {
+    "role": "rival",
+    "source": "701003274",
+    "incipit": "1.2.1 Allegro",
+    "agree": 17
+   }
+  }
+ },
+ "VCJNM": {
+  "kind": "test",
+  "anon_id": "452505019",
+  "composer": "Winter, Peter von (1754-1825)",
+  "expected": "C",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.2",
+  "match_source": "1001166428",
+  "match_incipit": "1.1.2 Aria. Allegro",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "450001199",
+    "incipit": "1.2.1 Aria.",
+    "agree": 7
+   },
+   "B": {
+    "role": "rival",
+    "source": "451506574",
+    "incipit": "1.2.1 Larghetto",
+    "agree": 7
+   },
+   "C": {
+    "role": "true",
+    "source": "1001166428",
+    "incipit": "1.1.2 Aria. Allegro",
+    "agree": 9
+   },
+   "D": {
+    "role": "rival",
+    "source": "452023941",
+    "incipit": "1.2.1 Aria. Larghetto",
+    "agree": 7
+   }
+  }
+ },
+ "KFZRG": {
+  "kind": "control",
+  "anon_id": "1001118376",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.2.1 Adagio",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "1001264387",
+    "incipit": "1.1.1 [No.] 51. Aria Allegro con spirito",
+    "agree": 16
+   },
+   "B": {
+    "role": "rival",
+    "source": "850008677",
+    "incipit": "1.1.1 Introduzzione. Allegro",
+    "agree": 24
+   },
+   "C": {
+    "role": "rival",
+    "source": "852024361",
+    "incipit": "1.1.1 Sinfonia. Allegro",
+    "agree": 24
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "450055071",
+    "incipit": "1.1.2",
+    "agree": 16
+   }
+  }
+ },
+ "WFBSZ": {
+  "kind": "control",
+  "anon_id": "850739134",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "408004068",
+    "incipit": "1.1.1 Allegro vivace",
+    "agree": 11
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "550281140",
+    "incipit": "1.3.1 Allegro vivace",
+    "agree": 11
+   },
+   "C": {
+    "role": "rival",
+    "source": "201001688",
+    "incipit": "1.1.1 Allegro vivace",
+    "agree": 11
+   },
+   "D": {
+    "role": "pool",
+    "source": "990012077",
+    "incipit": "1.1.1 Ouverture. Larghetto",
+    "agree": 7
+   }
+  }
+ },
+ "NQKRS": {
+  "kind": "control",
+  "anon_id": "451512024",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.2.1 [Aria]. Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "137274",
+    "incipit": "1.1.1",
+    "agree": 4
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001397278",
+    "incipit": "1.1.1",
+    "agree": 9
+   },
+   "C": {
+    "role": "near-miss",
+    "source": "270001563",
+    "incipit": "1.9.1 [Aria]. Allegro moderato",
+    "agree": 14
+   },
+   "D": {
+    "role": "rival",
+    "source": "270001598",
+    "incipit": "1.16.1 [Aria]. Allegro moderato",
+    "agree": 14
+   }
+  }
+ },
+ "CRMJP": {
+  "kind": "control",
+  "anon_id": "850739131",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "900010981",
+    "incipit": "1.1.1 Sinfonia. Vivace",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "455031311",
+    "incipit": "1.4.1 Allegro",
+    "agree": 5
+   },
+   "C": {
+    "role": "pool",
+    "source": "119002",
+    "incipit": "1.2.2",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "454600170",
+    "incipit": "1.1.1 Allegro Maestoso",
+    "agree": 5
+   }
+  }
+ }
+}

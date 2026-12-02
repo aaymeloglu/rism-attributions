@@ -1,0 +1,21 @@
+[
+ {"anon_id": "850814842",
+  "composer": "Borghi, Giovanni Battista (1738-1796)",
+  "catalogue": "No thematic catalogue for G.B. Borghi found; consulted Sartori, I libretti italiani a stampa, and work lists for Giuseppe Giordani (MGG 1994, La musica 1968, Enciclopedia dello spettacolo 1954)",
+  "work_in_catalogue": "not determinable from snippets; no Borghi opera titled Nicomede found. Nicomede (E. Manfredi, Genoa, S. Agostino, carnival 1790) is Giuseppe Giordani's, with Giovanni Maria Rubinelli as Alciade",
+  "conflict": "conflict",
+  "conflict_detail": "The aria is attributed to two composers. I-Mc Mus. Tr. ms. 198 (RISM 851000310) reads 'Aria Deh qual pianto a me celate Cantata dal Sig.r Rubinelli Del Sig.r Giovanni Battista Borghi', preceded by a different recitative, 'Ah no senti ben mio'. The anonymous I-Gl copy (RISM 850814842) is described as 'Recitativo acc. di Alciade-S \"Ah! Mio diletto figlio\" e rondò \"Deh quel pianto a me celate\" dal \"Nicomede\" di Giordani (attr. incerta dal libretto)'. The role fits: Sartori lists Rubinelli as Alciade in the Genoa 1790 Nicomede, and Giordani as that opera's composer. Rubinelli and Maria Marchetti Fantozzi also created Borghi's La morte di Semiramide (Milan, Scala, 9 Feb 1791). So the rondò may be Rubinelli's insert aria, moving from Borghi into Giordani's opera or the other way. No source found states which composer wrote it.",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "No printed catalogue or study found citing I-Gl NN. 156A-B. The only attribution is the I-Gl/RISM record itself, which conjecturally gives the opera as Giordani's Nicomede, based on the libretto.",
+  "evidence": [
+   {"source": "RISM 850814842 (I-Gl NN. 156A-B), rism.online", "snippet": "Recitativo acc. di Alciade-S \"Ah! Mio diletto figlio\" e rondò \"Deh quel pianto a me celate\" dal \"Nicomede\" di Giordani (attr. incerta dal libretto)."},
+   {"source": "RISM 851000310 (I-Mc Mus. Tr. ms. 198), rism.online", "snippet": "Aria Deh qual pianto a me celate Cantata dal Sig|r Rubinelli Del Sig|r Giovanni Battista Borghi [recit. 'Ah no senti ben mio']"},
+   {"source": "Sartori, I libretti italiani a stampa dalle origini al 1800: L-Q, 1990, GB TiEKAQAAMAAJ", "snippet": "NICOMEDE ... Genova nel Teatro da S. Agostino il carnevale del 1790 ... Rubinelli ( Alciade ) ; Maria Marchetti Fan- tozzi"},
+   {"source": "Sartori, I libretti italiani a stampa, index of singers, 2024, GB WC4zEQAAQBAJ", "snippet": "1790. GENOVA . \"Alciade\" in : Nicomede 1791. MILANO \"Giulio Cesare\" in : La Morte di Cesare \"Arsace\" in : La ... ( RUBINELLI )"},
+   {"source": "Die Musik in Geschichte und Gegenwart, 1994, GB qr0zAQAAIAAJ (Giordani, Giuseppe work list)", "snippet": "Nicomede ( E. Man- fredi ) , dpm 3 Akte ( Karneval 1790 Genua , S. Agostino ) ... Giordani wurde oftmals mit Tommaso Giordani verwechselt"},
+   {"source": "La musica italiana nel Settecento, 1978, GB 81w5AAAAMAAJ", "snippet": "Nicomede del Manfredi , Sant'Agostino di Genova , carnevale 1790"},
+   {"source": "Le morte di Semiramide (libretto), 1791, GB dkq6te2KZfMC", "snippet": "Giovanni Battista Borghi. PERSONAGGI . SEMIRAMIDE ... Signora Maria Marchetti Fantozzi . ARSACE ... Sig . Giovanni Rubinelli"}
+  ],
+  "confidence": "medium",
+  "summary": "The rondò 'Deh quel/qual pianto a me celate' was sung by Rubinelli as Alciade in Nicomede, which is Giuseppe Giordani's opera (Genoa, carnival 1790), not Borghi's; no Borghi Nicomede was found. Only the Milan copy credits the aria to Borghi, and nothing found shows whether it is a Borghi insert aria that Rubinelli carried into Giordani's opera or Giordani's own number misattributed in Milan. The anonymous Genoa copy is not cited in any printed literature found."}
+]
