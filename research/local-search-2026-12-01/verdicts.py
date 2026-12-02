@@ -13,9 +13,9 @@ V = {
          "Vallotti's responsory Si quaeris miracula (RISM 850017816): repeated quavers, then a falling semiquaver scale, rising a step "
          "each bar. It is a common sequence, and the Adagio (incipit 1.2.1) does not match; relationship open."),
         ("180000002", "Schulz", C, "name-only", "comparator-record",
-         "The Allegro (incipit 1.1.1) matches the Allegro of RISM 190007052 (S-HÄ) over four bars, rhythm included, in common time "
-         "against alla breve. RISM gives both attributed copies to 'Schulz' only conjecturally, a bare surname read from 'Schiultz [?]', "
-         "and the record of RISM 240007348 already notes this Hague copy."),
+         "The Allegro (incipit 1.1.1) matches the Allegro of RISM 190007052 (S-HÄ) over its two encoded bars, rhythm included, in "
+         "common time against alla breve. RISM gives both attributed copies to 'Schulz' only conjecturally, a bare surname read from "
+         "'Schiultz [?]', and the record of RISM 240007348 already notes this Hague copy."),
         ("190001898", "Brioschi", C, "secure", "new",
          "The Allegro (incipit 1.1.1) matches the Allegro of Brioschi's E-flat symphony in Darmstadt (RISM 450001788) and Venice "
          "(RISM 850011973) for two bars, rhythm included; in the third bar the anonymous copy has D-C where they repeat E-C. RISM files "
@@ -23,13 +23,10 @@ V = {
         ("212002057", "Schmid", "rejected", "", "",
          "Only a rising scale to repeated top notes agrees, with an aria (incipit 1.5.1 of RISM 550268407)"),
         ("300257520", "Haydn, Michael", C, "secure", "new",
-         "The Grave (incipit 1.1.1) matches the Grave of the Sondershausen symphony (RISM 280002398) over 20 pitches, triplets "
+         "The Grave (incipit 1.1.1) matches the Grave of the Sondershausen symphony (RISM 280002398) over 20 pitches, rhythm "
          "included: Michael Haydn's Symphony no. 27 in B-flat (MH 358, Perger 18, Salzburg 1784), whose first movement opens with "
          "a Grave. Hoboken listed it as I:B-flat1 among symphonies attributed to Joseph Haydn."),
-        ("301009290", "Händel", "rejected", "", "",
-         "The anonymous copy is the Andante with variations of Haydn's Symphony Hob. I:94, as its own record says; only scale runs "
-         "agree with the Handel incipits"),
-        ("302002418", "Pleyel", C, "secure", "new",
+                ("302002418", "Pleyel", C, "secure", "new",
          "The second-violin incipits of three movements agree with Pleyel's D major symphony, rhythm included: the Andantino grazioso "
          "(incipit 1.2.1) and the Rondo (incipit 1.4.1) with RISM 1001234538 (PL-Osem), and the tremolo opening of the Allegro molto "
          "(incipit 1.1.1) with incipit 1.1.2 of RISM 454501386 (BenP 133). The Rondo's fourth bar ends E-F where the Osieczna copy has E-G."),
@@ -37,9 +34,10 @@ V = {
          "Only a broken-chord figure agrees, in another metre, with a finale (incipit 1.3.1 of RISM 650002265)"),
         ("600094112", "Benedetti", "rejected", "", "",
          "Only a falling scale with a turn agrees, in another metre and rhythm, with a vocal piece"),
-        ("800261848", "Cambini", C, "secure", "new",
+        ("800261848", "Cambini", P, "secure", "new",
          "The principal violin's Allegro (incipit 1.1.1) matches the first violin of Cambini's E major symphonie concertante (RISM "
-         "250000116, D-WRl) for its first four bars, rhythm included."),
+         "250000116, D-WRl) for four bars, rhythm included, but those bars are two held notes, one arpeggiated bar and its repeat, and "
+         "the anonymous encoding stops before the comparator goes further."),
         ("850007656", "Cotti", C, "secure", "new",
          "The Allegro con brio (incipit 1.1.1) matches the Sinfonia (incipit 1.1.1) of Cotti's untitled opera score in the same library "
          "(RISM 850007033, I-Tf 3 I 2-8) over four bars, rhythm included; the symphony is probably that opera's sinfonia."),
@@ -52,9 +50,9 @@ V = {
     ],
     "concertos": [
         ("190001687", "Habermann", P, "name-only", "new",
-         "The oboe's opening (incipit 1.1.1) is, an octave lower, what the bass soloist sings at his entry in the Easter aria Victoriam "
-         "cantate under 'Habermann' (incipit 1.1.1 of RISM 300512488, after 24 bars' rest), rhythm included, over two bars: a "
-         "contrafactum or a borrowing either way. 'Habermann' is a bare surname in RISM."),
+         "The oboe's opening (incipit 1.1.1) matches the Fresco (incipit 1.1.2) of the Easter aria Victoriam cantate under 'Habermann' "
+         "(RISM 300512488) over two bars, rhythm included, and the bass soloist sings the same opening an octave lower at his entry "
+         "(incipit 1.1.1, after 24 bars' rest): a contrafactum or a borrowing either way. 'Habermann' is a bare surname in RISM."),
         ("190001694", "Hertel", "rejected", "", "",
          "Only one bar of a decorated F major chord, repeated, agrees, and the comparator is a Grave"),
         ("190001705", "Stölzel", C, "name-only", "new",
@@ -73,15 +71,22 @@ V = {
          "All three movements (incipits 1.1.1, 1.2.1 and 1.3.1) match the Schwerin concerto under Suhl (RISM 240004855), rhythm "
          "included. The anonymous copy's key signature has two flats for its E-flat major title, an older notation. Its record already "
          "cross-references Suhl and Exaudet as alleged composers, and the Schwerin copy cross-references Exaudet."),
-        ("212003560", "Daffner", "rejected", "", "", "Only scale runs agree, with organ versets and cadences"),
+        ("212003560", "Daffner", "rejected", "", "",
+         "Only stock figures agree: scale runs, and a broken-triad sequence with an organ cadence"),
         ("212003561", "Ariosti", "rejected", "", "", "Only an octave-leap figure in an aria's continuo agrees"),
-        ("240001508", "Praetorius", "rejected", "", "", "Only a short stepwise line agrees, with a chorale"),
-        ("450029536", "Graupner", "rejected", "", "", "Only a broken C major chord agrees, in another metre, with a cantata"),
+                ("450029536", "Graupner", "rejected", "", "", "Only a broken C major chord agrees, in another metre, with a cantata"),
         ("455026472", "Cramer", C, "secure", "new",
          "The clarinet's entry in the Allegro brillante (incipit 1.1.1) matches Cramer's Concertino for clarinet (Breitkopf & Härtel, "
          "RISM 1001322986) over five bars, rhythm included: the chromatic rise from E-flat and the dotted arpeggio. The title "
          "'Concertino pour le Clarinette' names only the genre, not Cramer's setting."),
-        ("455041958", "Molinaro", "rejected", "", "", "Only a short stepwise line agrees, with a motet"),
+                ("212003416", "Graupner", "rejected", "", "", "Only a rising broken chord agrees, in another metre, with a cantata"),
+        ("212003585", "Graupner", "rejected", "", "", "Only a rising broken chord agrees, in another metre, with a cantata"),
+        ("212003586", "Graupner", "rejected", "", "", "Only a rising broken chord agrees, in another metre, with a cantata"),
+        ("453002969", "Jommelli", P, "secure", "new",
+         "The Largo (incipits 1.1.1 and 1.1.2) is, rhythm and rests included, the Larghetto in Karlsruhe excerpts from Jommelli's "
+         "Sofonisba in the same library (RISM 453002190) over four bars; whether the concerto arranges the opera or the reverse is open."),
+        ("453011454", "Telemann", "rejected", "", "",
+         "Only a one-bar minor-key motif and its repeat agree, with a cantata movement in another tempo, and the lines then diverge"),
         ("806549979", "Valentine", C, "secure", "new",
          "The Adagio of 'Concerto V' (incipit 1.1.1) matches the Adagio of Valentine's concerto grosso in G, no. 5 of a set in "
          "Uppsala (RISM 190025921), over two bars and 21 pitches, rhythm included."),
@@ -92,10 +97,13 @@ V = {
          "Carciofolari' (incipit 1.1.1 of RISM 850010163). Crisanti wrote the variations, not the tune, so the match names the tune, "
          "not its composer."),
         ("1001055468", "Auletta", C, "secure", "new",
-         "The aria's violin opening and voice (incipits 1.1.1 and 1.1.2) match Air no. 3 (incipit 1.3.1) of the Dresden score of Le "
-         "Maître de musique (RISM 270002421), a tone lower there, rhythm included. 'Ha un gusto da stordire' is Lauretta's aria in Act "
-         "I, scene 1 of Auletta's Orazio, which the Paris Il maestro di musica (1752) took over; older catalogues give it to Pergolesi "
-         "with that pasticcio, but Walker (1952) assigns it to Auletta, followed by Zedler and others (2023)."),
+         "The violin opening (incipit 1.1.1) matches Air no. 3 (incipit 1.3.1) of the Dresden score of Le Maître de musique (RISM "
+         "270002421), a tone lower there, rhythm included; the voice (incipit 1.1.2) enters differently. 'Ha un gusto da stordire' is "
+         "Lauretta's aria in Act I, scene 1 of Auletta's Orazio, which the Paris Il maestro di musica (1752) took over; older catalogues "
+         "give it to Pergolesi with that pasticcio, but Walker (1952) assigns it to Auletta, followed by Zedler and others (2023)."),
+        ("1001238494", "Martini", C, "secure", "title-names-work",
+         "The air (incipit 1.1.1) is the Rondo no. 3 'Singt und tanzt in bunten Reihen' from Martini's Le droit du seigneur (incipit "
+         "1.4.2 of RISM 270003084, in German), transposed, rhythm included; the title already names the opera."),
         ("106434", "Abos", C, "secure", "new",
          "'Vedrai con tuo periglio' (incipits 1.1.1 and 1.1.2) matches the aria in Dresden excerpts from Abos's Alessandro nell'Indie "
          "(RISM 212008310) in the violin and the voice, rhythm included; a Hamburg copy (RISM 451513308) dates it 1750, for Caffarelli. "
@@ -110,17 +118,29 @@ V = {
          "The aria 'Per quel paterno amplesso' (incipit 1.2.1) matches the aria in excerpts from Bertoni's Artaserse (incipit 1.2.1 of "
          "RISM 1001010189, HolB 11/8) over 20 pitches, rhythm included; another copy (RISM 850003121) dates it spring 1776, for "
          "Pacchierotti. Metastasio's Artaserse was set by many composers; this is Bertoni's setting."),
+        ("122421", "Mondonville", C, "secure", "new",
+         "The air 'De tous les coeurs' (incipit 1.1.1) from Le Trompeur trompé has, under different words, the music of the ariette "
+         "'Du dieu des coeurs on adore' from Mondonville's Titon et l'Aurore (RISM 120162 and other copies), in 2/4 against 2/2, rhythm "
+         "included: a parody of Mondonville's ariette."),
         ("150203660", "Grétry", C, "secure", "title-names-work",
          "This 'Entree til Zemire og Azor' (incipit 1.1.1) is the minuet Air des génies from Grétry's Zémire et Azor: it matches the "
          "flute's Menuetto (incipit 1.3.1 of RISM 551006877) and other arrangements, a third higher and in 3/8 against 3/4, rhythm "
          "otherwise included. The title already names the opera."),
+        ("225003985", "Terradellas", C, "uncertain", "comparator-record",
+         "The aria 'Per pietà bell'idol mio' (incipits 1.1.1 and 1.1.2) matches the first violin (incipit 1.1.1) of Dresden excerpts "
+         "from Artaserse (RISM 1001249998) and of RISM 212008604, rhythm included, a semitone higher; the words are Arbace's from "
+         "Metastasio's Artaserse, though the title here says Ezio. RISM gives 212008604 to Terradellas only conjecturally, and its record "
+         "already cites this Leipzig copy."),
         ("301004761", "Wolf", C, "secure", "title-names-work",
          "Both incipits (1.1.1, and 1.1.2, 'Du kleines Haus wo stille Freude') match the aria in other arrangements from Wolf's Die "
          "treuen Köhler (RISM 301005983, 455036983 and others), rhythm included; the title already names the opera."),
         ("450028817", "Rossini", C, "secure", "new",
          "The piano piece (incipit 1.1.1) matches a Terzetto (incipit 1.9.1 of RISM 650009607) and other piano arrangements from "
-         "Rossini's Il barbiere di Siviglia (RISM 408001471), a fourth lower and in 2/4 against common time, rhythm included. The title "
+         "Rossini's Il barbiere di Siviglia (RISM 408001471), a fifth higher and in 2/4 against common time, rhythm included. The title "
          "names the opera, which Paisiello also set; this is Rossini's setting."),
+        ("402002076", "Monsigny", C, "secure", "title-names-work",
+         "The air (incipit 1.1.1) matches an arrangement from Monsigny's Le roi et le fermier (RISM 1001236392) and the entr'acte of "
+         "Act 2 in scores (RISM 270002588, 840002266) over 14 pitches, a fourth higher, rhythm included; the title already names the opera."),
         ("452505019", "Winter", C, "secure", "new",
          "The aria (incipits 1.1.1 and 1.1.2) matches an aria in Winter's scores of Das unterbrochene Opferfest in Dresden (incipit "
          "1.11.1 of RISM 270001398) and Leipzig (incipit 1.12.1 of RISM 201004817), rhythm included, and a Salve regina contrafactum "
@@ -175,7 +195,15 @@ V = {
          "Le Tonnelier drew on several hands (another of its airs here is under Leone), so this duet's own composer is not settled."),
         ("850007974", "Piccinni", C, "secure", "new",
          "The duet 'Pare appunto un amorino' (incipit 1.1.1) is the duet from Piccinni's Le contadine bizzarre: it matches the bassoon "
-         "part, which carries a voice line (incipit 1.1.2 of RISM 1001264536), in a Dresden wind arrangement of it, triplets included."),
+         "part, which carries a voice line (incipit 1.1.2 of RISM 1001264536), in a Dresden wind arrangement of it, rhythm included."),
+        ("850739282", "Pollarolo", C, "secure", "new",
+         "The tenor aria 'Stelle rigide' (incipit 1.1.2) matches the aria (incipit 1.1.1) in Naples excerpts from Pollarolo's Il "
+         "Roderico (RISM 850746701) over 13 pitches, rhythm included, the words differing only in spelling; the title names the opera, "
+         "and this is Pollarolo's setting."),
+        ("850817530", "Giordani", C, "secure", "anonymous-record",
+         "The aria 'D'un cor che teme vicino danno' (incipit 1.1.1) matches the copy of it in the same library under Giuseppe "
+         "Giordani (incipit 1.1.2 of RISM 850814061), rhythm included; the anonymous record, identified from the libretto, already "
+         "cross-references Giordani conjecturally."),
         ("850013811", "Sartorio", C, "secure", "title-names-work",
          "The aria 'Se d'altri voi sarete' (incipit 1.1.1) matches the aria in the Venice excerpts from Sartorio's I duo tiranni al "
          "soglio (RISM 850025318) over 15 pitches, rhythm included; the title already names the opera."),
@@ -191,21 +219,21 @@ V = {
          "'Se pietà l'affanno mio' in a print from Andreozzi's Sofronia ed Olindo (incipit 1.2.1 of RISM 991012767) over 13 pitches; "
          "the anonymous copy is a number from an opera Giulio Sabino, so the relationship is open."),
         ("850816623", "Tarchi", C, "secure", "new",
-         "'Se il ciel l'abbandona' (incipit 1.1.1), Voadice's aria from Act 2 of an opera Giulio Sabino, matches the aria 'Se il ciel "
-         "m'abbandona' headed 'Del Sig. Tarchi' (RISM 110355), a semitone higher, rhythm included. Giulio Sabino was set by several "
-         "composers, Sarti among them; this is Tarchi's aria, whether from his own setting or an insertion."),
+         "'Se il ciel l'abbandona' (incipit 1.1.1), Voadice's aria from an Act 2 that RISM places, probably, in an opera Giulio Sabino, "
+         "matches the aria 'Se il ciel m'abbandona' headed 'Del Sig. Tarchi' (RISM 110355), a semitone higher, rhythm included. Giulio "
+         "Sabino was set by Sarti (Venice 1781), Cherubini (London 1786) and Tarchi (Turin 1790)."),
     ],
     "overtures": [
         ("1001042466", "Krommer", "rejected", "", "", "Only a repeated octave figure agrees, in another metre, with a minuet"),
-        ("1001052100", "Finck", "rejected", "", "", "Only a horn-call line agrees, with a mass movement"),
-        ("400007374", "Herbain", "rejected", "", "", "Only a falling scale agrees, with a song"),
-        ("451026203", "Lortzing", C, "secure", "new",
+                ("400007374", "Herbain", "rejected", "", "", "Only a falling scale agrees, with a song"),
+        ("451026203", "Lortzing", P, "secure", "new",
          "The Allegro furioso (incipit 1.1.1) matches Lortzing's autograph 'Entre-Act Schlacht Ouvertüre' for Graf Benjowski in the "
-         "same library (incipit 1.1.1 of RISM 451502186, LoWV deest) over two bars, triplets included. 'Schlacht-Ouverture' is a "
-         "generic title, a battle overture, not one particular setting, so the find is new."),
+         "same library (incipit 1.1.1 of RISM 451502186, LoWV deest), triplets included, but that encoding is one bar and half its "
+         "repetition; the shared title, tempo and Detmold provenance support it. 'Schlacht-Ouverture' is a generic title, a battle "
+         "overture, not one particular setting, so the find is new."),
         ("850012899", "Jommelli", C, "secure", "new",
          "The Allegro spiritoso (incipit 1.1.1) matches the overture of Jommelli's Caio Mario (RISM 451014611, HelN 149) and other "
-         "copies over 14 pitches, rhythm included; the attributed copies have a grace note before the first note."),
+         "copies over 14 pitches, rhythm included; the Münster copy begins with a grace note."),
     ],
 }
 

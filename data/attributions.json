@@ -1836,7 +1836,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The aria's violin opening and voice (incipits 1.1.1 and 1.1.2) match Air no. 3 (incipit 1.3.1) of the Dresden score of Le Maître de musique (RISM 270002421), a tone lower there, rhythm included. 'Ha un gusto da stordire' is Lauretta's aria in Act I, scene 1 of Auletta's Orazio, which the Paris Il maestro di musica (1752) took over; older catalogues give it to Pergolesi with that pasticcio, but Walker (1952) assigns it to Auletta, followed by Zedler and others (2023).",
+    "note": "The violin opening (incipit 1.1.1) matches Air no. 3 (incipit 1.3.1) of the Dresden score of Le Maître de musique (RISM 270002421), a tone lower there, rhythm included; the voice (incipit 1.1.2) enters differently. 'Ha un gusto da stordire' is Lauretta's aria in Act I, scene 1 of Auletta's Orazio, which the Paris Il maestro di musica (1752) took over; older catalogues give it to Pergolesi with that pasticcio, but Walker (1952) assigns it to Auletta, followed by Zedler and others (2023).",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -5844,85 +5844,6 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-09-26"
- },
- {
-  "id": "800261848",
-  "genre": "symphonies",
-  "label": "Symphonies–E major; Manuscript copy; GB-Lbl R.M.21.d.13.",
-  "shelfmark": "GB-Lbl R.M.21.d.13.",
-  "leads": [
-   {
-    "composer": "Cambini, Giuseppe (1746-1825)",
-    "identity": "",
-    "verdict": "confirmed",
-    "attribution": "secure",
-    "prior": "new",
-    "note": "The principal violin's Allegro (incipit 1.1.1) matches the first violin of Cambini's E major symphonie concertante (RISM 250000116, D-WRl) for its first four bars, rhythm included.",
-    "date": "2026-12-01",
-    "class": "plausible",
-    "prior_documentation": [],
-    "attribution_flags": [],
-    "internal_matches": [],
-    "anonymous_record_authorship": [],
-    "literature": "",
-    "incipits": [
-     {
-      "incipit": "1.1.1 Allegro",
-      "voice": "vl princ 1",
-      "text": "",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "xFCGD",
-       "timesig": "c",
-       "data": "1'G/A/{8BG}4E4.8''EC/i/"
-      },
-      "notes": 12,
-      "overlap": 12,
-      "from_start": 12,
-      "counts": true,
-      "match": {
-       "source": "250000116",
-       "incipit": "1.1.1 Allegro",
-       "voice": "vl 1",
-       "text": "",
-       "offset": [
-        0,
-        0
-       ],
-       "first": true,
-       "clef": "G-2",
-       "keysig": "xFCGD",
-       "timesig": "c/",
-       "data": "'1G/A/{8BG}4E''4.E8C/'{BG}4E''4.E8C/{8'BG}2.E/''2E{8GFED}/q8D4C'2B4xB/"
-      },
-      "witnesses": [],
-      "review": {
-       "outcome": "same",
-       "by": "blind-2026-12-01",
-       "note": ""
-      }
-     }
-    ],
-    "incipits_matched": [
-     "1.1.1 Allegro"
-    ],
-    "agreeing_copies": [
-     "250000116"
-    ],
-    "agreeing_manuscripts": [
-     "D-WRl HMA 3822"
-    ],
-    "sources": [
-     {
-      "id": "250000116",
-      "label": "Symphonies concertantes–E major; Manuscript copy; ParCa B9; D-WRl HMA 3822"
-     }
-    ]
-   }
-  ],
-  "rism_update": "",
-  "verdict": "confirmed",
-  "identified": "2026-12-01"
  },
  {
   "id": "108651",
@@ -12985,6 +12906,82 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "850817530",
+  "genre": "operas",
+  "label": "Nicomede–G major (Excerpts); Manuscript copy; I-Gl NN. 399",
+  "shelfmark": "I-Gl NN. 399",
+  "leads": [
+   {
+    "composer": "Giordani, Giuseppe (1751-1798)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "anonymous-record",
+    "note": "The aria 'D'un cor che teme vicino danno' (incipit 1.1.1) matches the copy of it in the same library under Giuseppe Giordani (incipit 1.1.2 of RISM 850814061), rhythm included; the anonymous record, identified from the libretto, already cross-references Giordani conjecturally.",
+    "date": "2026-12-01",
+    "class": "known",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 Andante con moto -> 850814061 1.1.2 Andante con moto"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Andante con moto",
+      "voice": "S",
+      "text": "D'un cor che teme vicino danno",
+      "anon": {
+       "clef": "C-1",
+       "keysig": "xF",
+       "timesig": "3/4",
+       "data": "=17/''4D4.D8C/gD4C'B-/G4.G8A/{8.A6B}4B-/2.-/4--8-''E/gE4.D{'6B''D}"
+      },
+      "notes": 12,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "850814061",
+       "incipit": "1.1.2 Andante con moto",
+       "voice": "S",
+       "text": "D'un cor che teme vicino danno",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "3/4",
+       "data": "=17/''4D4.D8C/gD4C'B-/G4.G8A/{8.A6B}4B-/2.-/4--8-''E/gE4.D{'6B''D}"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Andante con moto"
+    ],
+    "agreeing_copies": [
+     "850814061"
+    ],
+    "agreeing_manuscripts": [
+     "I-Gl NN. 124H"
+    ],
+    "sources": [
+     {
+      "id": "850814061",
+      "label": "D'un cor che teme vicino danno–G major (Excerpts); Manuscript copy; I-Gl NN. 124H"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
+ },
+ {
   "id": "400110665",
   "genre": "operas",
   "label": "Tema quell'alma audace che con insano orgolio–G major; Manuscript copy; GluckWV-online 3.1.1.1; CH-BEl SLA-Mus-JL MLHs 32a/10",
@@ -17186,7 +17183,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The Grave (incipit 1.1.1) matches the Grave of the Sondershausen symphony (RISM 280002398) over 20 pitches, triplets included: Michael Haydn's Symphony no. 27 in B-flat (MH 358, Perger 18, Salzburg 1784), whose first movement opens with a Grave. Hoboken listed it as I:B-flat1 among symphonies attributed to Joseph Haydn.",
+    "note": "The Grave (incipit 1.1.1) matches the Grave of the Sondershausen symphony (RISM 280002398) over 20 pitches, rhythm included: Michael Haydn's Symphony no. 27 in B-flat (MH 358, Perger 18, Salzburg 1784), whose first movement opens with a Grave. Hoboken listed it as I:B-flat1 among symphonies attributed to Joseph Haydn.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -18791,7 +18788,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The Allegro spiritoso (incipit 1.1.1) matches the overture of Jommelli's Caio Mario (RISM 451014611, HelN 149) and other copies over 14 pitches, rhythm included; the attributed copies have a grace note before the first note.",
+    "note": "The Allegro spiritoso (incipit 1.1.1) matches the overture of Jommelli's Caio Mario (RISM 451014611, HelN 149) and other copies over 14 pitches, rhythm included; the Münster copy begins with a grace note.",
     "date": "2026-12-01",
     "class": "good",
     "prior_documentation": [],
@@ -20535,100 +20532,6 @@
   "identified": "2026-09-26"
  },
  {
-  "id": "451026203",
-  "genre": "overtures",
-  "label": "Schlacht-Ouverture–D minor; Manuscript copy; D-DT Mus - n 5884",
-  "shelfmark": "D-DT Mus - n 5884",
-  "leads": [
-   {
-    "composer": "Lortzing, Albert (1801-1851)",
-    "identity": "",
-    "verdict": "confirmed",
-    "attribution": "secure",
-    "prior": "new",
-    "note": "The Allegro furioso (incipit 1.1.1) matches Lortzing's autograph 'Entre-Act Schlacht Ouvertüre' for Graf Benjowski in the same library (incipit 1.1.1 of RISM 451502186, LoWV deest) over two bars, triplets included. 'Schlacht-Ouverture' is a generic title, a battle overture, not one particular setting, so the find is new.",
-    "date": "2026-12-01",
-    "class": "plausible",
-    "prior_documentation": [],
-    "attribution_flags": [],
-    "internal_matches": [],
-    "anonymous_record_authorship": [],
-    "literature": "",
-    "incipits": [
-     {
-      "incipit": "1.1.1 Allegro furioso",
-      "voice": "vl 1",
-      "text": "",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "bB",
-       "timesig": "c",
-       "data": "{(8'DFE)}{(DFE)}{(DFA)}{(''DDD)}/{('DFE)}{(DFE)}{(DFA)}{(''DDD)}/"
-      },
-      "notes": 20,
-      "overlap": 16,
-      "from_start": 16,
-      "counts": true,
-      "match": {
-       "source": "451502186",
-       "incipit": "1.1.1 Allegro furioso",
-       "voice": "vl 1",
-       "text": "",
-       "offset": [
-        0,
-        0
-       ],
-       "first": true,
-       "clef": "G-2",
-       "keysig": "bB",
-       "timesig": "c",
-       "data": "(8'DFE)(8DFE)(8DFA)(8''DDD)/(8'DFE)(8DFE)"
-      },
-      "witnesses": [],
-      "review": {
-       "outcome": "same",
-       "by": "blind-2026-12-01",
-       "note": ""
-      }
-     },
-     {
-      "incipit": "1.2.1 Entre-Act. Adagio",
-      "voice": "i",
-      "text": "",
-      "anon": {
-       "clef": "G-2",
-       "keysig": "bB",
-       "timesig": "c",
-       "data": "''4bD/CC'BnB/''C-2(G)/A4GA/"
-      },
-      "notes": 9,
-      "overlap": 0,
-      "from_start": 0,
-      "counts": false
-     }
-    ],
-    "incipits_matched": [
-     "1.1.1 Allegro furioso"
-    ],
-    "agreeing_copies": [
-     "451502186"
-    ],
-    "agreeing_manuscripts": [
-     "D-DT Mus - L 97"
-    ],
-    "sources": [
-     {
-      "id": "451502186",
-      "label": "Graf Benjowski; Autograph manuscript; LoWV deest; D-DT Mus - L 97"
-     }
-    ]
-   }
-  ],
-  "rism_update": "",
-  "verdict": "confirmed",
-  "identified": "2026-12-01"
- },
- {
   "id": "551005403",
   "genre": "operas",
   "label": "Marches; Manuscript copy; CZ-Pnm XLII A 346",
@@ -21434,6 +21337,98 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "1001238494",
+  "genre": "operas",
+  "label": "Le droit du seigneur–G major (Excerpts, Arrangement); Manuscript copy; D-Mbs Mus.Schott.As 800",
+  "shelfmark": "D-Mbs Mus.Schott.As 800",
+  "leads": [
+   {
+    "composer": "Martini, Johann Paul Aegidius (1741-1816)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "title-names-work",
+    "note": "The air (incipit 1.1.1) is the Rondo no. 3 'Singt und tanzt in bunten Reihen' from Martini's Le droit du seigneur (incipit 1.4.2 of RISM 270003084, in German), transposed, rhythm included; the title already names the opera.",
+    "date": "2026-12-01",
+    "class": "known",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 -> 270003084 1.4.2"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1",
+      "voice": "dessus 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "6/8",
+       "data": "48'GF/EFGA/4.D4G8F/48EFGA/4.G4G8F/"
+      },
+      "notes": 15,
+      "overlap": 13,
+      "from_start": 13,
+      "counts": true,
+      "match": {
+       "source": "270003084",
+       "incipit": "1.4.2",
+       "voice": "B",
+       "text": "Singt und tanzt in bunten Reihn",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "F-4",
+       "keysig": "xFCG",
+       "timesig": "6/8",
+       "data": "4-8-,4A8G/4F8G4A8B/4.E4A8G/4F8G4A8B/4.E"
+      },
+      "witnesses": [
+       {
+        "source": "270003084",
+        "source_inc": "1.4.1 Rondo. No: 3..",
+        "source_voice": "vl 1",
+        "overlap": 13,
+        "agree": 1,
+        "offset": [
+         0,
+         1
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1"
+    ],
+    "agreeing_copies": [
+     "270003084"
+    ],
+    "agreeing_manuscripts": [
+     "D-Dl Mus.3479-F-6"
+    ],
+    "sources": [
+     {
+      "id": "270003084",
+      "label": "Le Droit du seigneur; Manuscript copy; D-Dl Mus.3479-F-6"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
  },
  {
   "id": "452502371",
@@ -23111,6 +23106,287 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "122421",
+  "genre": "operas",
+  "label": "Le Trompeur trompé (Excerpts, Arrangement); Manuscript copy; US-BEm MS 775",
+  "shelfmark": "US-BEm MS 775",
+  "leads": [
+   {
+    "composer": "Mondonville, Jean-Joseph Cassanéa de (1711-1772)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The air 'De tous les coeurs' (incipit 1.1.1) from Le Trompeur trompé has, under different words, the music of the ariette 'Du dieu des coeurs on adore' from Mondonville's Titon et l'Aurore (RISM 120162 and other copies), in 2/4 against 2/2, rhythm included: a parody of Mondonville's ariette.",
+    "date": "2026-12-01",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 air.",
+      "voice": "S",
+      "text": "De tous les coeurs c'est au tien",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "2/4",
+       "data": "8-/=/2-4-'A/2B''4.D{6C'B}/2.A''8DF/qF2E'4A''G/q8G2F4E"
+      },
+      "notes": 13,
+      "overlap": 13,
+      "from_start": 13,
+      "counts": true,
+      "match": {
+       "source": "120162",
+       "incipit": "1.1.1 Ariette.",
+       "voice": "V",
+       "text": "Du dieu des coeurs on adore l'empire",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "2/2",
+       "data": "'4A/2B''4.D{6C'B}/2.A''8DF/2E'4A''G/2Fq8E4D"
+      },
+      "witnesses": [
+       {
+        "source": "840027221",
+        "source_inc": "1.1.1",
+        "source_voice": "",
+        "overlap": 13,
+        "agree": 13,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "900020352",
+        "source_inc": "1.1.1",
+        "source_voice": "Hautecontre",
+        "overlap": 13,
+        "agree": 13,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "453501267",
+        "source_inc": "1.1.2",
+        "source_voice": "A",
+        "overlap": 10,
+        "agree": 10,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       }
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 air."
+    ],
+    "agreeing_copies": [
+     "120162",
+     "453501267",
+     "840027221",
+     "900020352"
+    ],
+    "agreeing_manuscripts": [
+     "D-B Mus.ms. 14580",
+     "F-Po MAT-145 (1)",
+     "US-BEm MS 125",
+     "US-CAward M1507.L84 P58 1701"
+    ],
+    "sources": [
+     {
+      "id": "120162",
+      "label": "Titon et l'Aurore (Excerpts); Manuscript copy; US-BEm MS 125"
+     },
+     {
+      "id": "453501267",
+      "label": "Titon et l'Aurore–E major (Excerpts); Manuscript copy; D-B Mus.ms. 14580"
+     },
+     {
+      "id": "840027221",
+      "label": "Titon et l'Aurore (Excerpts); Manuscript copy; F-Po MAT-145 (1)"
+     },
+     {
+      "id": "900020352",
+      "label": "Titon et l'Aurore (Excerpts, Arrangement); Manuscript copy; US-CAward M1507.L84 P58 1701"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
+ },
+ {
+  "id": "402002076",
+  "genre": "operas",
+  "label": "Le roi et le fermier (Excerpts, Arrangement); Print",
+  "shelfmark": "Print",
+  "leads": [
+   {
+    "composer": "Monsigny, Pierre-Alexandre (1729-1817)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "title-names-work",
+    "note": "The air (incipit 1.1.1) matches an arrangement from Monsigny's Le roi et le fermier (RISM 1001236392) and the entr'acte of Act 2 in scores (RISM 270002588, 840002266) over 14 pitches, a fourth higher, rhythm included; the title already names the opera.",
+    "date": "2026-12-01",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 n|o 676. Allegro",
+      "voice": "V",
+      "text": "[Le jour chantant l'amour]",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "6/8",
+       "data": "'8G/''4C8D4E8D/4.CG/8FDFECE/4.D://"
+      },
+      "notes": 14,
+      "overlap": 14,
+      "from_start": 14,
+      "counts": true,
+      "match": {
+       "source": "1001236392",
+       "incipit": "1.1.1",
+       "voice": "dessus 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "6/8",
+       "data": "8'D/48GABA/4.G''D/8{C'A''C}{'BGB}/{AGA}4A8D/"
+      },
+      "witnesses": [
+       {
+        "source": "1001260880",
+        "source_inc": "1.1.1 [without indication]",
+        "source_voice": "vl 1",
+        "overlap": 14,
+        "agree": 14,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "270002588",
+        "source_inc": "1.17.1 Entre Acte.",
+        "source_voice": "vl 1",
+        "overlap": 14,
+        "agree": 14,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "840002266",
+        "source_inc": "1.14.1 [Entr'acte, Act 2] / Air de chasse.",
+        "source_voice": "vl 1",
+        "overlap": 14,
+        "agree": 14,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 n|o 676. Allegro"
+    ],
+    "agreeing_copies": [
+     "1001236392",
+     "1001260880",
+     "270002588",
+     "840002266"
+    ],
+    "agreeing_manuscripts": [
+     "D-Dl Mus.3271-F-502",
+     "D-Mbs Mus.Schott.As 800",
+     "D-ROu Mus. Saec. XVIII-47.21a",
+     "F-Ome Ms. res. 3-Fonds ENM"
+    ],
+    "sources": [
+     {
+      "id": "1001236392",
+      "label": "Le roi et le fermier–G major (Excerpts, Arrangement); Manuscript copy; D-Mbs Mus.Schott.As 800"
+     },
+     {
+      "id": "1001260880",
+      "label": "Le roi et le fermier (Excerpts); Manuscript copy; D-ROu Mus. Saec. XVIII-47.21a"
+     },
+     {
+      "id": "270002588",
+      "label": "Le Roi et le fermier; Manuscript copy; D-Dl Mus.3271-F-502"
+     },
+     {
+      "id": "840002266",
+      "label": "Le Roi et le fermier (Excerpts); Manuscript copy; F-Ome Ms. res. 3-Fonds ENM"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
  },
  {
   "id": "450060124",
@@ -28562,7 +28838,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The duet 'Pare appunto un amorino' (incipit 1.1.1) is the duet from Piccinni's Le contadine bizzarre: it matches the bassoon part, which carries a voice line (incipit 1.1.2 of RISM 1001264536), in a Dresden wind arrangement of it, triplets included.",
+    "note": "The duet 'Pare appunto un amorino' (incipit 1.1.1) is the duet from Piccinni's Le contadine bizzarre: it matches the bassoon part, which carries a voice line (incipit 1.1.2 of RISM 1001264536), in a Dresden wind arrangement of it, rhythm included.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -29913,6 +30189,102 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "850739282",
+  "genre": "operas",
+  "label": "Il Roderico (Excerpts); Manuscript copy; I-Nc Arie 211",
+  "shelfmark": "I-Nc Arie 211",
+  "leads": [
+   {
+    "composer": "Pollarolo, Carlo Francesco (1653c-1723)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The tenor aria 'Stelle rigide' (incipit 1.1.2) matches the aria (incipit 1.1.1) in Naples excerpts from Pollarolo's Il Roderico (RISM 850746701) over 13 pitches, rhythm included, the words differing only in spelling; the title names the opera, and this is Pollarolo's setting.",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.2 -> 850746701 1.1.1"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1",
+      "voice": "bc",
+      "text": "",
+      "anon": {
+       "clef": "F-4",
+       "keysig": "n",
+       "timesig": "6/8",
+       "data": "{8'DxC}-{D,A}-/{bBG}-{AD}-/{'D,A}-{bBF}-"
+      },
+      "notes": 12,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.1.2",
+      "voice": "T",
+      "text": "Stelle rigide che in cielo ardete risolvete",
+      "anon": {
+       "clef": "C-4",
+       "keysig": "n",
+       "timesig": "6/8",
+       "data": "=4/4'D8E/8.F6E8D/=2/8-DE8.F6E8D/GFEFE-/"
+      },
+      "notes": 14,
+      "overlap": 13,
+      "from_start": 13,
+      "counts": true,
+      "match": {
+       "source": "850746701",
+       "incipit": "1.1.1",
+       "voice": "T",
+       "text": "Stelle rigide ch'in ciel ardete risolvete",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "C-4",
+       "keysig": "n",
+       "timesig": "6/8",
+       "data": "=4/4'D8E8.F6E8D/2.-/2.-/8-DE8.F6E8D/GFEF"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.2"
+    ],
+    "agreeing_copies": [
+     "850746701"
+    ],
+    "agreeing_manuscripts": [
+     "I-Nc 33.4.10@03"
+    ],
+    "sources": [
+     {
+      "id": "850746701",
+      "label": "Il Roderico (Excerpts); Manuscript copy; I-Nc 33.4.10@03"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
  },
  {
   "id": "850739442",
@@ -31588,7 +31960,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The piano piece (incipit 1.1.1) matches a Terzetto (incipit 1.9.1 of RISM 650009607) and other piano arrangements from Rossini's Il barbiere di Siviglia (RISM 408001471), a fourth lower and in 2/4 against common time, rhythm included. The title names the opera, which Paisiello also set; this is Rossini's setting.",
+    "note": "The piano piece (incipit 1.1.1) matches a Terzetto (incipit 1.9.1 of RISM 650009607) and other piano arrangements from Rossini's Il barbiere di Siviglia (RISM 408001471), a fifth higher and in 2/4 against common time, rhythm included. The title names the opera, which Paisiello also set; this is Rossini's setting.",
     "date": "2026-12-01",
     "class": "good",
     "prior_documentation": [],
@@ -34629,7 +35001,7 @@
     "verdict": "confirmed",
     "attribution": "name-only",
     "prior": "comparator-record",
-    "note": "The Allegro (incipit 1.1.1) matches the Allegro of RISM 190007052 (S-HÄ) over four bars, rhythm included, in common time against alla breve. RISM gives both attributed copies to 'Schulz' only conjecturally, a bare surname read from 'Schiultz [?]', and the record of RISM 240007348 already notes this Hague copy.",
+    "note": "The Allegro (incipit 1.1.1) matches the Allegro of RISM 190007052 (S-HÄ) over its two encoded bars, rhythm included, in common time against alla breve. RISM gives both attributed copies to 'Schulz' only conjecturally, a bare surname read from 'Schiultz [?]', and the record of RISM 240007348 already notes this Hague copy.",
     "date": "2026-12-01",
     "class": "known",
     "prior_documentation": [
@@ -36063,7 +36435,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "'Se il ciel l'abbandona' (incipit 1.1.1), Voadice's aria from Act 2 of an opera Giulio Sabino, matches the aria 'Se il ciel m'abbandona' headed 'Del Sig. Tarchi' (RISM 110355), a semitone higher, rhythm included. Giulio Sabino was set by several composers, Sarti among them; this is Tarchi's aria, whether from his own setting or an insertion.",
+    "note": "'Se il ciel l'abbandona' (incipit 1.1.1), Voadice's aria from an Act 2 that RISM places, probably, in an opera Giulio Sabino, matches the aria 'Se il ciel m'abbandona' headed 'Del Sig. Tarchi' (RISM 110355), a semitone higher, rhythm included. Giulio Sabino was set by Sarti (Venice 1781), Cherubini (London 1786) and Tarchi (Turin 1790).",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -36408,6 +36780,159 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "225003985",
+  "genre": "operas",
+  "label": "Ezio–A major (Excerpts, Arrangement); Manuscript copy; D-LEm Becker III.8.28",
+  "shelfmark": "D-LEm Becker III.8.28",
+  "leads": [
+   {
+    "composer": "Terradellas, Domingo (1711-1751)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "uncertain",
+    "prior": "comparator-record",
+    "note": "The aria 'Per pietà bell'idol mio' (incipits 1.1.1 and 1.1.2) matches the first violin (incipit 1.1.1) of Dresden excerpts from Artaserse (RISM 1001249998) and of RISM 212008604, rhythm included, a semitone higher; the words are Arbace's from Metastasio's Artaserse, though the title here says Ezio. RISM gives 212008604 to Terradellas only conjecturally, and its record already cites this Leipzig copy.",
+    "date": "2026-12-01",
+    "class": "known",
+    "prior_documentation": [
+     {
+      "source": "212008604",
+      "text": "bretto zu den Aufführungen der von Terradellas vertonten Oper 1744 in Venezia enthält aber diese Arie nicht. Ein Manuskript in D-LEm Becker III.8.28, RISM A/II 225003985, enthält die gleiche, dort ano"
+     }
+    ],
+    "attribution_flags": [
+     "212008604: composer qualified as Conjectural"
+    ],
+    "internal_matches": [
+     "1.1.2 -> 1001249998 1.1.1"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Aria.",
+      "voice": "cemb",
+      "text": "",
+      "anon": {
+       "clef": "C-1",
+       "keysig": "xFCG",
+       "timesig": "3/8",
+       "data": "4At{(6''CDE)}/4Dt8C/{(6FED)}q8C4'Bt/{8AE}-"
+      },
+      "notes": 13,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "1001249998",
+       "incipit": "1.1.1",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "3/8",
+       "data": "'4B({6''DEF})/8qF4E8D/({6GFE})8qD4C/'{6BA8B}-/'4B({6''DEF})/8qF4E8D/({6GFE})8qD4C/{'6B''BABDnE}/"
+      },
+      "witnesses": [
+       {
+        "source": "212008604",
+        "source_inc": "1.1.1",
+        "source_voice": "vl 1",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     },
+     {
+      "incipit": "1.1.2",
+      "voice": "S",
+      "text": "Per pietà bell'idol mio",
+      "anon": {
+       "clef": "C-1",
+       "keysig": "xFCG",
+       "timesig": "3/8",
+       "data": "/=24/4A{(6''CDE)}/4D8C/{(6FED)}q8C4'Bt/8AE-"
+      },
+      "notes": 13,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "1001249998",
+       "incipit": "1.1.1",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "3/8",
+       "data": "'4B({6''DEF})/8qF4E8D/({6GFE})8qD4C/'{6BA8B}-/'4B({6''DEF})/8qF4E8D/({6GFE})8qD4C/{'6B''BABDnE}/"
+      },
+      "witnesses": [
+       {
+        "source": "212008604",
+        "source_inc": "1.1.1",
+        "source_voice": "vl 1",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Aria.",
+     "1.1.2"
+    ],
+    "agreeing_copies": [
+     "1001249998",
+     "212008604"
+    ],
+    "agreeing_manuscripts": [
+     "D-Dl Mus.1-F-28,3",
+     "D-Dl Mus.1-F-28,3a"
+    ],
+    "sources": [
+     {
+      "id": "1001249998",
+      "label": "Artaserse–B♭ major (Excerpts); Manuscript copy; D-Dl Mus.1-F-28,3a"
+     },
+     {
+      "id": "212008604",
+      "label": "Per pietà bell'idol mio–B♭ major; Manuscript copy; D-Dl Mus.1-F-28,3"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
  },
  {
   "id": "400007392",
@@ -42024,6 +42549,85 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "800261848",
+  "genre": "symphonies",
+  "label": "Symphonies–E major; Manuscript copy; GB-Lbl R.M.21.d.13.",
+  "shelfmark": "GB-Lbl R.M.21.d.13.",
+  "leads": [
+   {
+    "composer": "Cambini, Giuseppe (1746-1825)",
+    "identity": "",
+    "verdict": "probable",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The principal violin's Allegro (incipit 1.1.1) matches the first violin of Cambini's E major symphonie concertante (RISM 250000116, D-WRl) for four bars, rhythm included, but those bars are two held notes, one arpeggiated bar and its repeat, and the anonymous encoding stops before the comparator goes further.",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro",
+      "voice": "vl princ 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFCGD",
+       "timesig": "c",
+       "data": "1'G/A/{8BG}4E4.8''EC/i/"
+      },
+      "notes": 12,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "250000116",
+       "incipit": "1.1.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFCGD",
+       "timesig": "c/",
+       "data": "'1G/A/{8BG}4E''4.E8C/'{BG}4E''4.E8C/{8'BG}2.E/''2E{8GFED}/q8D4C'2B4xB/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro"
+    ],
+    "agreeing_copies": [
+     "250000116"
+    ],
+    "agreeing_manuscripts": [
+     "D-WRl HMA 3822"
+    ],
+    "sources": [
+     {
+      "id": "250000116",
+      "label": "Symphonies concertantes–E major; Manuscript copy; ParCa B9; D-WRl HMA 3822"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "probable",
+  "identified": "2026-12-01"
+ },
+ {
   "id": "600258870",
   "genre": "operas",
   "label": "Operas (Excerpts, Arrangement); Manuscript copy; A-Wn Mus. Hs. 14917",
@@ -45376,7 +45980,7 @@
     "verdict": "probable",
     "attribution": "name-only",
     "prior": "new",
-    "note": "The oboe's opening (incipit 1.1.1) is, an octave lower, what the bass soloist sings at his entry in the Easter aria Victoriam cantate under 'Habermann' (incipit 1.1.1 of RISM 300512488, after 24 bars' rest), rhythm included, over two bars: a contrafactum or a borrowing either way. 'Habermann' is a bare surname in RISM.",
+    "note": "The oboe's opening (incipit 1.1.1) matches the Fresco (incipit 1.1.2) of the Easter aria Victoriam cantate under 'Habermann' (RISM 300512488) over two bars, rhythm included, and the bass soloist sings the same opening an octave lower at his entry (incipit 1.1.1, after 24 bars' rest): a contrafactum or a borrowing either way. 'Habermann' is a bare surname in RISM.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -46248,6 +46852,111 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "453002969",
+  "genre": "concertos",
+  "label": "Concertos–D major; Manuscript copy; GroF 885; D-KA Mus. Hs. 1070",
+  "shelfmark": "D-KA Mus. Hs. 1070",
+  "leads": [
+   {
+    "composer": "Jommelli, Niccolò (1714-1774)",
+    "identity": "",
+    "verdict": "probable",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The Largo (incipits 1.1.1 and 1.1.2) is, rhythm and rests included, the Larghetto in Karlsruhe excerpts from Jommelli's Sofonisba in the same library (RISM 453002190) over four bars; whether the concerto arranges the opera or the reverse is open.",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Largo",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "6/8",
+       "data": "4.'A4-8-/=2/{8AAA}A{6FGAB}/4A8-{AAA}/B{6B''CD'B}q8A4.G/"
+      },
+      "notes": 12,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "453002190",
+       "incipit": "1.1.1 Larghetto",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "6/8",
+       "data": "4.'A4-8-/=2/{8AAA}A{6FGAB}/4A8-{AAA}/B{6B''CD'B}q8A4.G/"
+      },
+      "witnesses": [
+       {
+        "source": "453002190",
+        "source_inc": "1.1.2",
+        "source_voice": "fl 1",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     },
+     {
+      "incipit": "1.1.2",
+      "voice": "fl 2",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "6/8",
+       "data": "{8''FFF}F{6DEFG}/4F8-{FFF}/G{6GABG}q8F4.E/D4-8-/"
+      },
+      "notes": 12,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Largo"
+    ],
+    "agreeing_copies": [
+     "453002190"
+    ],
+    "agreeing_manuscripts": [
+     "D-KA Mus. Hs. 216"
+    ],
+    "sources": [
+     {
+      "id": "453002190",
+      "label": "Sofonisba (Excerpts); Manuscript copy; D-KA Mus. Hs. 216"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "probable",
+  "identified": "2026-12-01"
+ },
+ {
   "id": "900010737",
   "genre": "operas",
   "label": "Semiramide; Manuscript copy; US-Wc M1500 .S475 Case",
@@ -46678,6 +47387,100 @@
   "rism_update": "",
   "verdict": "probable",
   "identified": "2026-10-03"
+ },
+ {
+  "id": "451026203",
+  "genre": "overtures",
+  "label": "Schlacht-Ouverture–D minor; Manuscript copy; D-DT Mus - n 5884",
+  "shelfmark": "D-DT Mus - n 5884",
+  "leads": [
+   {
+    "composer": "Lortzing, Albert (1801-1851)",
+    "identity": "",
+    "verdict": "probable",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The Allegro furioso (incipit 1.1.1) matches Lortzing's autograph 'Entre-Act Schlacht Ouvertüre' for Graf Benjowski in the same library (incipit 1.1.1 of RISM 451502186, LoWV deest), triplets included, but that encoding is one bar and half its repetition; the shared title, tempo and Detmold provenance support it. 'Schlacht-Ouverture' is a generic title, a battle overture, not one particular setting, so the find is new.",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro furioso",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c",
+       "data": "{(8'DFE)}{(DFE)}{(DFA)}{(''DDD)}/{('DFE)}{(DFE)}{(DFA)}{(''DDD)}/"
+      },
+      "notes": 20,
+      "overlap": 16,
+      "from_start": 16,
+      "counts": true,
+      "match": {
+       "source": "451502186",
+       "incipit": "1.1.1 Allegro furioso",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c",
+       "data": "(8'DFE)(8DFE)(8DFA)(8''DDD)/(8'DFE)(8DFE)"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-01",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.2.1 Entre-Act. Adagio",
+      "voice": "i",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c",
+       "data": "''4bD/CC'BnB/''C-2(G)/A4GA/"
+      },
+      "notes": 9,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro furioso"
+    ],
+    "agreeing_copies": [
+     "451502186"
+    ],
+    "agreeing_manuscripts": [
+     "D-DT Mus - L 97"
+    ],
+    "sources": [
+     {
+      "id": "451502186",
+      "label": "Graf Benjowski; Autograph manuscript; LoWV deest; D-DT Mus - L 97"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "probable",
+  "identified": "2026-12-01"
  },
  {
   "id": "806426578",
@@ -56178,7 +56981,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "Only scale runs agree, with organ versets and cadences",
+    "note": "Only stock figures agree: scale runs, and a broken-triad sequence with an organ cadence",
     "date": "2026-12-01",
     "class": "date-impossible",
     "prior_documentation": [],
@@ -56478,34 +57281,6 @@
     "prior_documentation": [],
     "attribution_flags": [],
     "internal_matches": [],
-    "anonymous_record_authorship": [],
-    "literature": ""
-   }
-  ],
-  "rism_update": "",
-  "verdict": "rejected",
-  "identified": ""
- },
- {
-  "id": "1001052100",
-  "genre": "overtures",
-  "label": "Overtures; Manuscript copy; PL-Wb M.R.0645",
-  "shelfmark": "PL-Wb M.R.0645",
-  "leads": [
-   {
-    "composer": "Finck, Heinrich (1444c-1527)",
-    "identity": "",
-    "verdict": "rejected",
-    "attribution": "",
-    "prior": "",
-    "note": "Only a horn-call line agrees, with a mass movement",
-    "date": "2026-12-01",
-    "class": "date-early",
-    "prior_documentation": [],
-    "attribution_flags": [],
-    "internal_matches": [
-     "1.2.2 All[egr]o -> 225009028 1.5.2"
-    ],
     "anonymous_record_authorship": [],
     "literature": ""
    }
@@ -56849,6 +57624,99 @@
      "1.2.1 Adagio -> 200042801 1.5.2"
     ],
     "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "212003416",
+  "genre": "concertos",
+  "label": "Concertos–A major; Manuscript copy; D-Dl Mus.2-O-7b",
+  "shelfmark": "D-Dl Mus.2-O-7b",
+  "leads": [
+   {
+    "composer": "Graupner, Christoph (1683-1760)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Only a rising broken chord agrees, in another metre, with a cantata",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [
+     "cross-reference to Pisendel, Johann Georg (1687-1755) (Conjectural)",
+     "cross-reference to Vivaldi, Antonio (1678-1741) (Conjectural)",
+     "cross-reference to Cattaneo, Francesco Maria (1697-1758) (Conjectural)",
+     "Mutmaßliche Komponistenzuschreibungen laut TalbotM 2012."
+    ],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "212003585",
+  "genre": "concertos",
+  "label": "Concertos–A major; Manuscript copy; D-Dl Mus.2-O-7c",
+  "shelfmark": "D-Dl Mus.2-O-7c",
+  "leads": [
+   {
+    "composer": "Graupner, Christoph (1683-1760)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Only a rising broken chord agrees, in another metre, with a cantata",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [
+     "cross-reference to Vivaldi, Antonio (1678-1741) (Conjectural)",
+     "cross-reference to Pisendel, Johann Georg (1687-1755) (Conjectural)",
+     "cross-reference to Cattaneo, Francesco Maria (1697-1758) (Conjectural)",
+     "Mutmaßliche Komponistenzuschreibungen laut TalbotM 2012."
+    ],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "212003586",
+  "genre": "concertos",
+  "label": "Concertos–A major; Manuscript copy; D-Dl Mus.2-O-7a",
+  "shelfmark": "D-Dl Mus.2-O-7a",
+  "leads": [
+   {
+    "composer": "Graupner, Christoph (1683-1760)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Only a rising broken chord agrees, in another metre, with a cantata",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [
+     "cross-reference to Vivaldi, Antonio (1678-1741) (Conjectural)",
+     "cross-reference to Pisendel, Johann Georg (1687-1755) (Conjectural)",
+     "cross-reference to Cattaneo, Francesco Maria (1697-1758) (Conjectural)",
+     "Mutmaßliche Komponistenzuschreibungen laut TalbotM 2012."
+    ],
     "literature": ""
    }
   ],
@@ -57460,37 +58328,6 @@
     "attribution_flags": [],
     "internal_matches": [],
     "anonymous_record_authorship": [],
-    "literature": ""
-   }
-  ],
-  "rism_update": "",
-  "verdict": "rejected",
-  "identified": ""
- },
- {
-  "id": "301009290",
-  "genre": "symphonies",
-  "label": "Variations–C major; Manuscript copy; Hob I:94/2; PL-WRu 60402 Muz.",
-  "shelfmark": "PL-WRu 60402 Muz.",
-  "leads": [
-   {
-    "composer": "Händel, Georg Friedrich (1685-1759)",
-    "identity": "",
-    "verdict": "rejected",
-    "attribution": "",
-    "prior": "",
-    "note": "The anonymous copy is the Andante with variations of Haydn's Symphony Hob. I:94, as its own record says; only scale runs agree with the Handel incipits",
-    "date": "2026-12-01",
-    "class": "known",
-    "prior_documentation": [],
-    "attribution_flags": [],
-    "internal_matches": [
-     "1.3.1 Var. 2.). -> 804002619 1.1.1 Sinfonia. Andante",
-     "1.4.1 Var: 3. ). -> 250013892 1.3.1 Tutti. Tempo giusto"
-    ],
-    "anonymous_record_authorship": [
-     "cross-reference to Haydn, Joseph (1732-1809) (Ascertained)"
-    ],
     "literature": ""
    }
   ],
@@ -58164,32 +59001,6 @@
   "identified": ""
  },
  {
-  "id": "455041958",
-  "genre": "concertos",
-  "label": "Fugues–B♭ major; Manuscript copy; D-Mbs Mus.ms. 16171",
-  "shelfmark": "D-Mbs Mus.ms. 16171",
-  "leads": [
-   {
-    "composer": "Molinaro, Simone (1565c-1615c)",
-    "identity": "",
-    "verdict": "rejected",
-    "attribution": "",
-    "prior": "",
-    "note": "Only a short stepwise line agrees, with a motet",
-    "date": "2026-12-01",
-    "class": "date-early",
-    "prior_documentation": [],
-    "attribution_flags": [],
-    "internal_matches": [],
-    "anonymous_record_authorship": [],
-    "literature": ""
-   }
-  ],
-  "rism_update": "",
-  "verdict": "rejected",
-  "identified": ""
- },
- {
   "id": "240007370",
   "genre": "concertos",
   "label": "Concertos–E major; Manuscript copy; D-SWl Mus.316",
@@ -58779,34 +59590,6 @@
      "cross-reference to Mahaut, Antoine (1719c-1775p) (Conjectural)",
      "Die nachträgliche Zuschreibung an Mahaut ist vermutlich irrig, da das Papier wahrscheinlich auf die Zeit um 1720 zu datieren ist"
     ],
-    "literature": ""
-   }
-  ],
-  "rism_update": "",
-  "verdict": "rejected",
-  "identified": ""
- },
- {
-  "id": "240001508",
-  "genre": "concertos",
-  "label": "Concertos–E major; Manuscript copy; D-SWl Mus.349/20",
-  "shelfmark": "D-SWl Mus.349/20",
-  "leads": [
-   {
-    "composer": "Praetorius, Michael (1571-1621)",
-    "identity": "",
-    "verdict": "rejected",
-    "attribution": "",
-    "prior": "",
-    "note": "Only a short stepwise line agrees, with a chorale",
-    "date": "2026-12-01",
-    "class": "date-early",
-    "prior_documentation": [],
-    "attribution_flags": [],
-    "internal_matches": [
-     "1.2.1 Aria. Andante -> 1001185105 1.1.1"
-    ],
-    "anonymous_record_authorship": [],
     "literature": ""
    }
   ],
@@ -59410,6 +60193,34 @@
     "attribution_flags": [],
     "internal_matches": [
      "1.1.1 Concerto. Allegro -> 403008681 1.2.1 Aria"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "453011454",
+  "genre": "concertos",
+  "label": "Concertos–F major; Manuscript copy; D-MMm 620",
+  "shelfmark": "D-MMm 620",
+  "leads": [
+   {
+    "composer": "Telemann, Georg Philipp (1681-1767)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Only a one-bar minor-key motif and its repeat agree, with a cantata movement in another tempo, and the lines then diverge",
+    "date": "2026-12-01",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.2.1 Larghetto -> 450004680 1.1.1 Vivace"
     ],
     "anonymous_record_authorship": [],
     "literature": ""

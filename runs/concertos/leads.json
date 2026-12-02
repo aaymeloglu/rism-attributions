@@ -4595,6 +4595,99 @@
   "class": "known"
  },
  {
+  "anon": "212003416",
+  "label": "Concertos–A major; Manuscript copy; D-Dl Mus.2-O-7b",
+  "composer": "Graupner, Christoph (1683-1760)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "450006972"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl solo",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 15,
+    "agree": 2,
+    "overlap": 12,
+    "source": "450006972",
+    "source_inc": "1.1.1",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     2
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Largo",
+    "voice": "vl solo",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 9,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Allegro",
+    "voice": "vl solo",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 16,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1683,
+   1760
+  ],
+  "copy_years": [
+   1687,
+   1763
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "cross-reference to Pisendel, Johann Georg (1687-1755) (Conjectural)",
+   "cross-reference to Vivaldi, Antonio (1678-1741) (Conjectural)",
+   "cross-reference to Cattaneo, Francesco Maria (1697-1758) (Conjectural)",
+   "Mutmaßliche Komponistenzuschreibungen laut TalbotM 2012."
+  ],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "212003556",
   "label": "Concertos–E♭ major; Manuscript copy; D-Dl Mus.2-O-1,5",
   "composer": "Suhl, Johann Matthias (18.sc)",
@@ -5019,6 +5112,192 @@
   "class": "weak"
  },
  {
+  "anon": "212003585",
+  "label": "Concertos–A major; Manuscript copy; D-Dl Mus.2-O-7c",
+  "composer": "Graupner, Christoph (1683-1760)",
+  "matched": [
+   "1.1.1 Allegro non molte"
+  ],
+  "sources": [
+   "450006972"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro non molte",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 21,
+    "agree": 2,
+    "overlap": 12,
+    "source": "450006972",
+    "source_inc": "1.1.1",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     2
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Largo",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 18,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro non molte"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1683,
+   1760
+  ],
+  "copy_years": [
+   1725,
+   1773
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "cross-reference to Vivaldi, Antonio (1678-1741) (Conjectural)",
+   "cross-reference to Pisendel, Johann Georg (1687-1755) (Conjectural)",
+   "cross-reference to Cattaneo, Francesco Maria (1697-1758) (Conjectural)",
+   "Mutmaßliche Komponistenzuschreibungen laut TalbotM 2012."
+  ],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "212003586",
+  "label": "Concertos–A major; Manuscript copy; D-Dl Mus.2-O-7a",
+  "composer": "Graupner, Christoph (1683-1760)",
+  "matched": [
+   "1.1.1 Allegro"
+  ],
+  "sources": [
+   "450006972"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 21,
+    "agree": 2,
+    "overlap": 12,
+    "source": "450006972",
+    "source_inc": "1.1.1",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     2
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 18,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Largo",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 16,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 16,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1683,
+   1760
+  ],
+  "copy_years": [
+   1720,
+   1735
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "cross-reference to Vivaldi, Antonio (1678-1741) (Conjectural)",
+   "cross-reference to Pisendel, Johann Georg (1687-1755) (Conjectural)",
+   "cross-reference to Cattaneo, Francesco Maria (1697-1758) (Conjectural)",
+   "Mutmaßliche Komponistenzuschreibungen laut TalbotM 2012."
+  ],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "212003595",
   "label": "Concertos–B♭ major; Manuscript copy; D-Dl Mus.2-O-1,19",
   "composer": "Dall'Oglio, Domenico (1700c-1764)",
@@ -5118,126 +5397,6 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "weak"
- },
- {
-  "anon": "240001508",
-  "label": "Concertos–E major; Manuscript copy; D-SWl Mus.349/20",
-  "composer": "Praetorius, Michael (1571-1621)",
-  "matched": [
-   "1.2.1 Aria. Andante"
-  ],
-  "sources": [
-   "1001185105"
-  ],
-  "rule": "local search",
-  "incipits": [
-   {
-    "inc": "1.1.1 Allegro",
-    "voice": "fl 1",
-    "keysig": "xFCGD",
-    "text": "",
-    "notes": 12,
-    "agree": 0,
-    "overlap": 0,
-    "source": null
-   },
-   {
-    "inc": "1.2.1 Aria. Andante",
-    "voice": "fl 1",
-    "keysig": "xFCGD",
-    "text": "",
-    "notes": 15,
-    "agree": 12,
-    "overlap": 12,
-    "source": "1001185105",
-    "source_inc": "1.1.1",
-    "source_voice": "V 1",
-    "source_first": true,
-    "source_keysig": "bB",
-    "source_text": "Kommt her zu mir spricht Gottes Sohn",
-    "offset": [
-     0,
-     0
-    ],
-    "figuration": 0.0,
-    "comparator_notes": 12,
-    "same_key": false,
-    "same_voice": false,
-    "eligible": true,
-    "witnesses": [],
-    "failed_witnesses": [],
-    "text_agreement": ""
-   },
-   {
-    "inc": "1.3.1 Boure.",
-    "voice": "fl 1",
-    "keysig": "xFCGD",
-    "text": "",
-    "notes": 15,
-    "agree": 0,
-    "overlap": 0,
-    "source": null
-   },
-   {
-    "inc": "1.4.1 March.",
-    "voice": "fl 1",
-    "keysig": "xFCGD",
-    "text": "",
-    "notes": 13,
-    "agree": 0,
-    "overlap": 0,
-    "source": null
-   },
-   {
-    "inc": "1.5.1 Menuett Alternativ / Trio.",
-    "voice": "fl 1",
-    "keysig": "xFCGD",
-    "text": "",
-    "notes": 15,
-    "agree": 0,
-    "overlap": 0,
-    "source": null
-   },
-   {
-    "inc": "1.6.1 Polonese.",
-    "voice": "fl 1",
-    "keysig": "xFCGD",
-    "text": "",
-    "notes": 10,
-    "agree": 0,
-    "overlap": 0,
-    "source": null
-   }
-  ],
-  "incipits_matched": [
-   "1.2.1 Aria. Andante"
-  ],
-  "distinct_numbers_matched": [
-   "1.2"
-  ],
-  "internal_matches": [
-   "1.2.1 Aria. Andante -> 1001185105 1.1.1"
-  ],
-  "vocal_matches": [],
-  "text_mismatch": [],
-  "transposed": true,
-  "key_label_mismatch": false,
-  "life": [
-   1571,
-   1621
-  ],
-  "copy_years": [
-   1700,
-   1749
-  ],
-  "names_composer": false,
-  "catalogue_number_in_title": false,
-  "title_names_work": [],
-  "prior_documentation": [],
-  "attribution_flags": [],
-  "anonymous_record_authorship": [],
-  "competitors": [],
-  "class": "date-early"
  },
  {
   "anon": "240004852",
@@ -8156,6 +8315,266 @@
   "class": "plausible"
  },
  {
+  "anon": "453002969",
+  "label": "Concertos–D major; Manuscript copy; GroF 885; D-KA Mus. Hs. 1070",
+  "composer": "Jommelli, Niccolò (1714-1774)",
+  "matched": [
+   "1.1.1 Largo"
+  ],
+  "sources": [
+   "453002190"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Largo",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "453002190",
+    "source_inc": "1.1.1 Larghetto",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 12,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "453002190",
+      "source_inc": "1.1.2",
+      "source_voice": "fl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "fl 2",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 12,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Largo"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1714,
+   1774
+  ],
+  "copy_years": [
+   1745,
+   1750
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "453011454",
+  "label": "Concertos–F major; Manuscript copy; D-MMm 620",
+  "composer": "Telemann, Georg Philipp (1681-1767)",
+  "matched": [
+   "1.2.1 Larghetto"
+  ],
+  "sources": [
+   "225004592",
+   "450004680",
+   "452513325",
+   "467004703"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 18,
+    "agree": 1,
+    "overlap": 6,
+    "source": "467004703",
+    "source_inc": "1.2.1 Aria.",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "bBE",
+    "source_text": "Jesu komm in meine Seele",
+    "offset": [
+     8,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 9,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "fondamento",
+    "keysig": "bB",
+    "text": "",
+    "notes": 11,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Larghetto",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 18,
+    "agree": 1,
+    "overlap": 14,
+    "source": "450004680",
+    "source_inc": "1.1.1 Vivace",
+    "source_voice": "vla",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     1
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 27,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "225004592",
+      "source_inc": "1.1.1 [Coro].",
+      "source_voice": "Coro S",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "452513325",
+      "source_inc": "1.1.1",
+      "source_voice": "S c",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "467004703",
+      "source_inc": "1.1.1",
+      "source_voice": "S",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Presto",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 19,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.2.1 Larghetto"
+  ],
+  "distinct_numbers_matched": [
+   "1.2"
+  ],
+  "internal_matches": [
+   "1.2.1 Larghetto -> 450004680 1.1.1 Vivace"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1681,
+   1767
+  ],
+  "copy_years": [
+   1770,
+   1770
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
   "anon": "454009597",
   "label": "Concertos–G major; Manuscript copy; D-MT Mus.ms. 227",
   "composer": "Kempter, Karl (1819-1871)",
@@ -8448,71 +8867,6 @@
    "Volckmar, Wilhelm Adam Valentin (1812-1887)"
   ],
   "class": "plausible"
- },
- {
-  "anon": "455041958",
-  "label": "Fugues–B♭ major; Manuscript copy; D-Mbs Mus.ms. 16171",
-  "composer": "Molinaro, Simone (1565c-1615c)",
-  "matched": [
-   "1.1.1 Fuga. [without tempo]"
-  ],
-  "sources": [
-   "1001118651"
-  ],
-  "rule": "local search",
-  "incipits": [
-   {
-    "inc": "1.1.1 Fuga. [without tempo]",
-    "voice": "vla da gamba",
-    "keysig": "bBE",
-    "text": "",
-    "notes": 20,
-    "agree": 1,
-    "overlap": 12,
-    "source": "1001118651",
-    "source_inc": "1.1.1",
-    "source_voice": "S",
-    "source_first": true,
-    "source_keysig": "n",
-    "source_text": "Vidit Dominus Petrum et Andream",
-    "offset": [
-     2,
-     0
-    ],
-    "figuration": 0.0,
-    "comparator_notes": 12,
-    "same_key": false,
-    "same_voice": false,
-    "eligible": true,
-    "witnesses": [],
-    "failed_witnesses": [],
-    "text_agreement": ""
-   }
-  ],
-  "incipits_matched": [
-   "1.1.1 Fuga. [without tempo]"
-  ],
-  "distinct_numbers_matched": [
-   "1.1"
-  ],
-  "internal_matches": [],
-  "vocal_matches": [],
-  "text_mismatch": [],
-  "transposed": true,
-  "key_label_mismatch": false,
-  "life": [
-   1565,
-   1615
-  ],
-  "copy_years": null,
-  "names_composer": false,
-  "catalogue_number_in_title": false,
-  "title_names_work": [],
-  "prior_documentation": [],
-  "attribution_flags": [],
-  "anonymous_record_authorship": [],
-  "competitors": [],
-  "class": "date-early"
  },
  {
   "anon": "456007461",

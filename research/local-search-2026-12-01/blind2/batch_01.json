@@ -1,0 +1,49 @@
+[
+ {
+  "item": "SPFSZ",
+  "anonymous": {
+   "clef": "G-2",
+   "key_signature": "xFC",
+   "time_signature": "2/4",
+   "voice": "S",
+   "pae": "8-/=/2-4-'A/2B''4.D{6C'B}/2.A''8DF/qF2E'4A''G/q8G2F4E",
+   "notes": "| rest e | rest | rest h  rest q  A4 q | B4 h  D5 q.  C#5 s  B4 s | A4 h.  D5 e  F#5 e | F#5 e(g)  E5 h  A4 q  G5 q | G5 e(g)  F#5 h  E5 q |",
+   "text": "De tous les coeurs c'est au tien"
+  },
+  "candidates": {
+   "A": {
+    "clef": "G-2",
+    "key_signature": "bB",
+    "time_signature": "3/4",
+    "voice": "org",
+    "pae": "'4FGB/2A4G/FB''D/2C'4B/",
+    "notes": "| F4 q  G4 q  Bb4 q | A4 h  G4 q | F4 q  Bb4 q  D5 q | C5 h  Bb4 q |"
+   },
+   "B": {
+    "clef": "G-2",
+    "key_signature": "bBEA",
+    "time_signature": "2/2",
+    "voice": "vl 1",
+    "pae": "'6C/4C2G4E/!{8DFDF}!f/i/!{EGEG}!f/!{8DFDF}!f/",
+    "notes": "| C4 s | C4 q  G4 h  Eb4 q | D4 e  F4 e  D4 e  F4 e  D4 e  F4 e  D4 e  F4 e | D4 e  F4 e  D4 e  F4 e  D4 e  F4 e  D4 e  F4 e | Eb4 e  G4 e  Eb4 e  G4 e  Eb4 e  G4 e  Eb4 e  G4 e | D4 e  F4 e  D4 e  F4 e  D4 e  F4 e  D4 e  F4 e |"
+   },
+   "C": {
+    "clef": "F-4",
+    "key_signature": "xFCG",
+    "time_signature": "6/4",
+    "voice": "org",
+    "pae": "4,EFA+A{8GF}4E+/EA'C+C{8,BB}/2.B4E/",
+    "notes": "| E3 q  F#3 q  A3 q~  A3 q  G#3 e  F#3 e  E3 q~ | E3 q  A3 q  C#4 q~  C#4 q  B3 e  B3 e | B3 h.  E3 q |"
+   },
+   "D": {
+    "clef": "G-2",
+    "key_signature": "xFC",
+    "time_signature": "2/2",
+    "voice": "V",
+    "pae": "'4A/2B''4.D{6C'B}/2.A''8DF/2E'4A''G/2Fq8E4D",
+    "notes": "| A4 q | B4 h  D5 q.  C#5 s  B4 s | A4 h.  D5 e  F#5 e | E5 h  A4 q  G5 q | F#5 h  E5 e(g)  D5 q |",
+    "text": "Du dieu des coeurs on adore l'empire"
+   }
+  }
+ }
+]

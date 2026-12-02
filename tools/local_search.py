@@ -65,13 +65,19 @@ def _windows(data, graces=False):
     return out
 
 
-def export_signature():
-    st = os.stat(rism_export.XML)
+def _sha1(path):
     h = hashlib.sha1()
-    with open(rism_export.XML, "rb") as f:
+    with open(path, "rb") as f:
         for chunk in iter(lambda: f.read(1 << 22), b""):
             h.update(chunk)
-    return {"file": "source-latest.xml.gz", "sha1": h.hexdigest(), "size": st.st_size}
+    return h.hexdigest()
+
+
+def export_signature():
+    """The export downloaded and the parsed file actually searched (they differ after an interrupted
+    re-parse)."""
+    return {"file": "source-latest.xml.gz", "sha1": _sha1(rism_export.XML), "size": os.stat(rism_export.XML).st_size,
+            "parsed_sha1": _sha1(rism_export.JSONL)}
 
 
 def anonymous_sources(slug):
@@ -92,12 +98,16 @@ def _pitch_seq(data, ks, graces=False):
 
 
 def _agreement(a, b):
-    """Notes agreeing, with one sequence matched from its own start against a point near the start
-    of the other (pae.anchored, offset at most START - 1: a pickup or a part entering a note or two
-    later); 0 if it does not reach the bar above."""
-    n, i, j = pae.anchored(a, b)
-    if max(i, j) >= START:
-        return 0
+    """Notes agreeing in pitch intervals, with one sequence matched from its own start against the
+    other's start or a point up to START - 1 notes into it (a pickup, or a part entering a note or
+    two later); 0 if it does not reach the bar above. Like pae.anchored, but only near the starts, so
+    a longer agreement later in an incipit cannot hide one at the opening."""
+    a, b = pae.dedup(a), pae.dedup(b)
+    ia, ib = pae.intervals(a), pae.intervals(b)
+    best = 0
+    for i, j in [(0, 0)] + [(k, 0) for k in range(1, START)] + [(0, k) for k in range(1, START)]:
+        best = max(best, pae.lcp(ia[i:], ib[j:]))
+    n = best + 1 if best else 0
     if n >= MIN_NOTES or (n >= SHORT[0] and n >= SHORT[1] * min(len(a), len(b))):
         return n
     return 0
@@ -118,7 +128,12 @@ def _tokens(ev):
     dropped, since an incipit often stops mid-note."""
     out = []
     for k in range(1, len(ev)):
-        ratio = round(ev[k - 1][1] / ev[k][1], 3) if ev[k][1] and k < len(ev) - 1 else None
+        if k == len(ev) - 1:
+            ratio = None
+        elif ev[k][1] and ev[k - 1][1]:
+            ratio = round(ev[k - 1][1] / ev[k][1], 3)
+        else:
+            ratio = float("nan")  # a duration the decoder could not read: never agrees
         out.append((ev[k][0] - ev[k - 1][0], ratio))
     return out
 
@@ -197,9 +212,9 @@ def search(targets):
                     found |= start.get(w, set())
             if not found:
                 continue
-            theirs = _pitch_seq(inc["p"], inc["k"])
+            theirs = [_pitch_seq(inc["p"], inc["k"], g) for g in (False, True)]  # graces dropped and kept, as for ours
             for anon, label, graces in found:
-                n = _agreement(seqs[(anon, label, graces)], theirs)
+                n = max(_agreement(seqs[(anon, label, graces)], t) for t in theirs)
                 if n:
                     matched_any = True
                     k = (anon, label, sid, inc["n"])
@@ -226,11 +241,17 @@ def search(targets):
 
 
 def keep(found_leads, local):
-    """The leads kept: one composer only, with a local copy agreeing for LEAD_NOTES notes or more."""
+    """The leads kept: one composer only, with a local copy agreeing for LEAD_NOTES notes or more.
+    decide() groups composers by name without dates, so the lead's copies are checked against RISM's
+    own headings: two people of one name (two Vinzenz Mascheks) are two composers, and no lead."""
     if len(found_leads) != 1:
         return []
     notes = [local[sid]["notes"] for sid in found_leads[0]["sources"] if sid in local]
-    return found_leads if notes and max(notes) >= LEAD_NOTES else []
+    if not notes or max(notes) < LEAD_NOTES:
+        return []
+    if len({rism.creator(rism.source(sid)) for sid in found_leads[0]["sources"]}) > 1:
+        return []
+    return found_leads
 
 
 GENRES = ("symphonies", "concertos", "operas", "overtures")

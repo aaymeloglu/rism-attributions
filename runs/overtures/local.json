@@ -2,7 +2,8 @@
  "export": {
   "file": "source-latest.xml.gz",
   "sha1": "dee8ec5e5cd695375bf0227a5c4865d7c70bd40b",
-  "size": 563456802
+  "size": 563456802,
+  "parsed_sha1": "52bfdd03508796842bebe8df37ffb1263c6f2ebb"
  },
  "window": 7,
  "lead_notes": 12,
@@ -85,30 +86,6 @@
       "1.1.1 Allegro"
      ],
      "notes": 12
-    }
-   ]
-  },
-  {
-   "anon": "1001052100",
-   "leads": [
-    {
-     "composer": "Finck, Heinrich",
-     "matched": [
-      "1.2.2 All[egr]o"
-     ],
-     "sources": [
-      "225009028"
-     ]
-    }
-   ],
-   "candidates": [
-    {
-     "id": "225009028",
-     "composer": "Finck, Heinrich",
-     "movements": [
-      "1.2.2 All[egr]o"
-     ],
-     "notes": 13
     }
    ]
   },

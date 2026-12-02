@@ -254,9 +254,10 @@ def larue_leads(slug, existing, results=()):
 def local_leads(slug, existing, results):
     """Leads from the local search of RISM's export (runs/<slug>/local.json, written by
     tools/local_search.py), for sources with no lead from the other conditions. The search has already
-    merged its candidates with RISM's own results and applied conditions 1 and 2 to the union, so a
-    shared opening ends in a tie; local.json lists the leads that came out, and this only fetches
-    those copies' headings. Marked "rule": "local search"."""
+    merged its candidates with RISM's own results and applied conditions 1 and 2 to the union, and
+    kept a lead only when that names one composer (by RISM's dated heading) with a local copy agreeing
+    for 12 notes or more; local.json lists the leads that came out, and this only fetches those
+    copies' headings. Marked "rule": "local search"."""
     path = f"runs/{slug}/local.json"
     if not os.path.exists(path):
         return []

@@ -3095,6 +3095,91 @@
   "class": "good"
  },
  {
+  "anon": "1001238494",
+  "label": "Le droit du seigneur–G major (Excerpts, Arrangement); Manuscript copy; D-Mbs Mus.Schott.As 800",
+  "composer": "Martini, Johann Paul Aegidius (1741-1816)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "270003084"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "dessus 1",
+    "keysig": "xF",
+    "text": "",
+    "notes": 15,
+    "agree": 13,
+    "overlap": 13,
+    "source": "270003084",
+    "source_inc": "1.4.2",
+    "source_voice": "B",
+    "source_first": false,
+    "source_keysig": "xFCG",
+    "source_text": "Singt und tanzt in bunten Reihn",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "270003084",
+      "source_inc": "1.4.1 Rondo. No: 3..",
+      "source_voice": "vl 1",
+      "overlap": 13,
+      "agree": 1,
+      "offset": [
+       0,
+       1
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 -> 270003084 1.4.2"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1741,
+   1816
+  ],
+  "copy_years": null,
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "270003084"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
+ },
+ {
   "anon": "1001305374",
   "label": "Vocal pieces; Manuscript copy; E-Mn MP/3829/12",
   "composer": "Farinelli, Giuseppe (1769-1836)",
@@ -7136,6 +7221,135 @@
   "class": "plausible"
  },
  {
+  "anon": "122421",
+  "label": "Le Trompeur trompé (Excerpts, Arrangement); Manuscript copy; US-BEm MS 775",
+  "composer": "Mondonville, Jean-Joseph Cassanéa de (1711-1772)",
+  "matched": [
+   "1.1.1 air."
+  ],
+  "sources": [
+   "120162",
+   "453501267",
+   "840027221",
+   "900020352"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 air.",
+    "voice": "S",
+    "keysig": "xFC",
+    "text": "De tous les coeurs c'est au tien",
+    "notes": 13,
+    "agree": 13,
+    "overlap": 13,
+    "source": "120162",
+    "source_inc": "1.1.1 Ariette.",
+    "source_voice": "V",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "Du dieu des coeurs on adore l'empire",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "840027221",
+      "source_inc": "1.1.1",
+      "source_voice": "",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "900020352",
+      "source_inc": "1.1.1",
+      "source_voice": "Hautecontre",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "453501267",
+      "source_inc": "1.1.2",
+      "source_voice": "A",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 air."
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.1 air. / 120162 1.1.1 Ariette."
+  ],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1711,
+   1772
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [
+   "Beumer, Henri (1831*)",
+   "Blaise, Adolphe-Benoît (1737-1772)",
+   "Cajon, Antoine-François (1741c-1791c)",
+   "Czech, Martin (18/19)",
+   "Eijken, Johan Albert van (1823-1868)",
+   "Fischer, Michael Gotthard (1773-1829)",
+   "Gläser, Paul (1871-1937)",
+   "Harasser, Urban (1816-1884)",
+   "Naumann, Johann Gottlieb (1741-1801)",
+   "Steuerlein, Johann (1547-1613)",
+   "Telemann, Georg Philipp (1681-1767)",
+   "Wranitzky, Anton (1761-1820)"
+  ],
+  "class": "good"
+ },
+ {
   "anon": "125945",
   "label": "Operas (Excerpts, Arrangement); Manuscript copy; US-ROWphl MSS 475, Box 1, Folder 1",
   "composer": "Duni, Egidio Romualdo (1708-1775)",
@@ -8379,6 +8593,145 @@
   "prior_documentation": [],
   "attribution_flags": [
    "455036554: composer qualified as Conjectural"
+  ],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
+ },
+ {
+  "anon": "225003985",
+  "label": "Ezio–A major (Excerpts, Arrangement); Manuscript copy; D-LEm Becker III.8.28",
+  "composer": "Terradellas, Domingo (1711-1751)",
+  "matched": [
+   "1.1.1 Aria.",
+   "1.1.2"
+  ],
+  "sources": [
+   "1001249998",
+   "212008604"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Aria.",
+    "voice": "cemb",
+    "keysig": "xFCG",
+    "text": "",
+    "notes": 13,
+    "agree": 12,
+    "overlap": 12,
+    "source": "1001249998",
+    "source_inc": "1.1.1",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "bBE",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 30,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "212008604",
+      "source_inc": "1.1.1",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "S",
+    "keysig": "xFCG",
+    "text": "Per pietà bell'idol mio",
+    "notes": 13,
+    "agree": 12,
+    "overlap": 12,
+    "source": "1001249998",
+    "source_inc": "1.1.1",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "bBE",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 30,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "212008604",
+      "source_inc": "1.1.1",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 12,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Aria.",
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.2 -> 1001249998 1.1.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1711,
+   1751
+  ],
+  "copy_years": [
+   1750,
+   1800
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [
+   {
+    "source": "212008604",
+    "text": "bretto zu den Aufführungen der von Terradellas vertonten Oper 1744 in Venezia enthält aber diese Arie nicht. Ein Manuskript in D-LEm Becker III.8.28, RISM A/II 225003985, enthält die gleiche, dort ano"
+   }
+  ],
+  "attribution_flags": [
+   "212008604: composer qualified as Conjectural"
   ],
   "anonymous_record_authorship": [],
   "competitors": [],
@@ -15558,6 +15911,122 @@
   "catalogue_number_in_title": false,
   "title_names_work": [
    "1001023033"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
+  "anon": "402002076",
+  "label": "Le roi et le fermier (Excerpts, Arrangement); Print",
+  "composer": "Monsigny, Pierre-Alexandre (1729-1817)",
+  "matched": [
+   "1.1.1 n|o 676. Allegro"
+  ],
+  "sources": [
+   "1001236392",
+   "1001260880",
+   "270002588",
+   "840002266"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 n|o 676. Allegro",
+    "voice": "V",
+    "keysig": "n",
+    "text": "[Le jour chantant l'amour]",
+    "notes": 14,
+    "agree": 14,
+    "overlap": 14,
+    "source": "1001236392",
+    "source_inc": "1.1.1",
+    "source_voice": "dessus 1",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 17,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001260880",
+      "source_inc": "1.1.1 [without indication]",
+      "source_voice": "vl 1",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "270002588",
+      "source_inc": "1.17.1 Entre Acte.",
+      "source_voice": "vl 1",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "840002266",
+      "source_inc": "1.14.1 [Entr'acte, Act 2] / Air de chasse.",
+      "source_voice": "vl 1",
+      "overlap": 14,
+      "agree": 14,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 n|o 676. Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1729,
+   1817
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "1001236392"
   ],
   "prior_documentation": [],
   "attribution_flags": [],
@@ -36870,6 +37339,142 @@
   "class": "known"
  },
  {
+  "anon": "850739282",
+  "label": "Il Roderico (Excerpts); Manuscript copy; I-Nc Arie 211",
+  "composer": "Pollarolo, Carlo Francesco (1653c-1723)",
+  "matched": [
+   "1.1.2"
+  ],
+  "sources": [
+   "850746701"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "bc",
+    "keysig": "n",
+    "text": "",
+    "notes": 12,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "T",
+    "keysig": "n",
+    "text": "Stelle rigide che in cielo ardete risolvete",
+    "notes": 14,
+    "agree": 13,
+    "overlap": 13,
+    "source": "850746701",
+    "source_inc": "1.1.1",
+    "source_voice": "T",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "Stelle rigide ch'in ciel ardete risolvete",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.2"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.2 -> 850746701 1.1.1"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [
+   "1.1.2 / 850746701 1.1.1"
+  ],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1653,
+   1723
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [
+   "850746701"
+  ],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [
+   "Ahle, Johann Rudolph (1625-1673)",
+   "Albarelli, Luigi (1707+)",
+   "Bach, Johann Sebastian (1685-1750)",
+   "Bellini, Vincenzo (1801-1835)",
+   "Betscher, Nikolaus, OPraem (1745-1811)",
+   "Biber, Karl Heinrich (1681-1749)",
+   "Böttcher, Johann Christian (18.sc)",
+   "Caldara, Antonio (1670c-1736)",
+   "Croft, William (1678-1727)",
+   "Dechety",
+   "Detsch, Karl (1859-1939)",
+   "Donizetti, Gaetano (1797-1848)",
+   "Dreyer, Johann Melchior (1747-1824)",
+   "Enßlin, Johann David (18.sc)",
+   "Fasch, Johann Friedrich (1688-1758)",
+   "Ferradini, Antonio (1718c-1779)",
+   "Freislich, Johann Balthasar Christian (1687-1764)",
+   "Furlanetto, Bonaventura (1738-1817)",
+   "Gazzaniga, Giuseppe (1743-1818)",
+   "Grast, Franz Gabriel (1803-1871)",
+   "Hauser, Josef Valentin (1811-1885)",
+   "Heinichen, Johann David (1683-1729)",
+   "Hoffmann, Ernst Theodor Amadeus (1776-1822)",
+   "Händel, Georg Friedrich (1685-1759)",
+   "Isouard, Nicolas (1775-1818)",
+   "Keller, Max (1770-1855)",
+   "Königsperger, Marianus, OSB (1708-1769)",
+   "Lalande, Michel-Richard de (1657-1726)",
+   "Lasso, Orlando di (1532c-1594)",
+   "Mahler, Gustav (1860-1911)",
+   "Mederitsch, Johann Gallus (1752-1835)",
+   "Morago, Estêvão Lopes, OFM (1575c-1630p)",
+   "Paisiello, Giovanni (1740-1816)",
+   "Pallavicino, Carlo (1630c-1688)",
+   "Pergolesi, Giovanni Battista (1710-1736)",
+   "Perotti, Giovanni Agostino (1770-1855)",
+   "Perti, Giacomo Antonio (1661-1756)",
+   "Piccinni, Niccolò (1728-1800)",
+   "Reis, José António dos (18.sc)",
+   "Rubinstein, Arthur (1887-1982)",
+   "Salieri, Antonio (1750-1825)",
+   "Sarti, Giuseppe (1729-1802)",
+   "Scarlatti, Alessandro (1660-1725)",
+   "Scarlatti, Domenico (1685-1757)",
+   "Siri, Camillo (1870+)",
+   "Stradella, Alessandro (1639-1682)",
+   "Stuntz, Joseph Hartmann (1793-1859)",
+   "Telemann, Georg Philipp (1681-1767)",
+   "Thurner, Friedrich Eugen (1785-1827)",
+   "Vallotti, Francesco Antonio, OFMConv (1697-1780)",
+   "Varotti, Albino, OFMConv (1925-2018)",
+   "Wineberger, Paul (1758-1821)",
+   "Załuski, Karol (1834-1919)",
+   "Łusakowski, Jan (1860-1917)"
+  ],
+  "class": "plausible"
+ },
+ {
   "anon": "850739442",
   "label": "Il Roderico (Excerpts); Manuscript copy; GiaS 10-48; I-Nc Arie 211",
   "composer": "Pollarolo, Carlo Francesco (1653c-1723)",
@@ -37503,6 +38108,76 @@
    "Reichardt, Johann Friedrich (1752-1814)"
   ],
   "class": "plausible"
+ },
+ {
+  "anon": "850817530",
+  "label": "Nicomede–G major (Excerpts); Manuscript copy; I-Gl NN. 399",
+  "composer": "Giordani, Giuseppe (1751-1798)",
+  "matched": [
+   "1.1.1 Andante con moto"
+  ],
+  "sources": [
+   "850814061"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Andante con moto",
+    "voice": "S",
+    "keysig": "xF",
+    "text": "D'un cor che teme vicino danno",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "850814061",
+    "source_inc": "1.1.2 Andante con moto",
+    "source_voice": "S",
+    "source_first": false,
+    "source_keysig": "xF",
+    "source_text": "D'un cor che teme vicino danno",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 12,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "same"
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Andante con moto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Andante con moto -> 850814061 1.1.2 Andante con moto"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1751,
+   1798
+  ],
+  "copy_years": [
+   1790,
+   1799
+  ],
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "known"
  },
  {
   "anon": "852032643",

@@ -8,7 +8,7 @@ note-for-note musical one; the side-by-side rendering on the site is what a revi
 """
 import re
 
-CHANGE = {"%": re.compile(r"%[CFG]-?\d"), "$": re.compile(r"\$(n|[xb][A-G]+)?"), "@": re.compile(r"@(c/?|\d+/\d+|\d+)")}
+CHANGE = {"%": re.compile(r"%[CFG][-+]?\d"), "$": re.compile(r"\$(n|[xb][A-G]+)?"), "@": re.compile(r"@(c/?|\d+/\d+|\d+)")}
 STEP = {"C": 0, "D": 2, "E": 4, "F": 5, "G": 7, "A": 9, "B": 11}
 
 

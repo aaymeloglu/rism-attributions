@@ -27,7 +27,7 @@ _ROUND2 = ROOT / "research" / "verification-2026-11-29" / "round2"
 BLIND_ROUNDS = [_ROUND2 / sub for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search")] + [
     ROOT / "research" / "rivals-2026-12-01" / "blind", ROOT / "research" / "full-comparison-2026-12-01" / "blind",
     ROOT / "research" / "full-comparison-2026-12-01" / "blind2", ROOT / "research" / "larue-2026-12-01" / "blind",
-    ROOT / "research" / "larue-2026-12-01" / "blind2", ROOT / "research" / "local-search-2026-12-01" / "blind"]
+    ROOT / "research" / "larue-2026-12-01" / "blind2", ROOT / "research" / "local-search-2026-12-01" / "blind", ROOT / "research" / "local-search-2026-12-01" / "blind2"]
 
 
 def verdict_rows():
@@ -472,3 +472,22 @@ def test_staff_positions_and_rhythm():
     other = notation.events("G-2", "", "4/4", "8CDEF4G8A/2BC")
     assert local_search.rhythm_agreement(a, halved) == 8
     assert local_search.rhythm_agreement(a, other) == 4
+
+
+def test_local_search_edge_cases():
+    """Fixes from review: mensural durations are read, a duration the decoder cannot read never
+    agrees, whole-bar rests count, a clef change with '+' is not a note, and a longer agreement later
+    in an incipit does not hide one at the opening. Invented examples."""
+    import pae
+    import notation
+    import local_search
+    assert pae.staff_positions("4CDF/%C+3ACE") == pae.staff_positions("4CDF/ACE")
+    assert local_search.rhythm_agreement([(60, 1.0), (62, 0.0), (64, 0.0), (65, 1.0)], [(60, 1.0), (62, 1.0), (64, 2.0), (65, 1.0)]) < 4
+    rest = notation.events("G-2", "", "4/4", "4CDEF/=2/4GABC")
+    plain = notation.events("G-2", "", "4/4", "4CDEF/GABC")
+    assert rest[3][1] == 9.0 and plain[3][1] == 1.0
+    opening = [60, 62, 64, 65, 67, 69, 71, 72, 74, 76]
+    later = opening + [50, 53, 57] + [40 + k for k in range(20)]
+    other = [61, 63] + [40 + k for k in range(20)]
+    assert local_search._agreement(opening, later) == 10
+    assert local_search._agreement(opening, other) == 0

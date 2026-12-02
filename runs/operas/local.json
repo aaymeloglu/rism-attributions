@@ -2,7 +2,8 @@
  "export": {
   "file": "source-latest.xml.gz",
   "sha1": "dee8ec5e5cd695375bf0227a5c4865d7c70bd40b",
-  "size": 563456802
+  "size": 563456802,
+  "parsed_sha1": "52bfdd03508796842bebe8df37ffb1263c6f2ebb"
  },
  "window": 7,
  "lead_notes": 12,
@@ -139,7 +140,7 @@
       "1.1.1",
       "1.1.2"
      ],
-     "notes": 13
+     "notes": 15
     },
     {
      "id": "1001179962",
@@ -148,7 +149,7 @@
       "1.1.1",
       "1.1.2"
      ],
-     "notes": 10
+     "notes": 11
     },
     {
      "id": "301000438",
@@ -157,7 +158,7 @@
       "1.1.1",
       "1.1.2"
      ],
-     "notes": 13
+     "notes": 15
     },
     {
      "id": "301002996",
@@ -166,7 +167,7 @@
       "1.1.1",
       "1.1.2"
      ],
-     "notes": 11
+     "notes": 12
     },
     {
      "id": "301005983",
@@ -175,7 +176,7 @@
       "1.1.1",
       "1.1.2"
      ],
-     "notes": 11
+     "notes": 12
     },
     {
      "id": "452518271",
@@ -184,7 +185,7 @@
       "1.1.1",
       "1.1.2"
      ],
-     "notes": 13
+     "notes": 15
     },
     {
      "id": "455034680",
@@ -193,7 +194,7 @@
       "1.1.1",
       "1.1.2"
      ],
-     "notes": 14
+     "notes": 16
     },
     {
      "id": "455036983",
@@ -201,6 +202,57 @@
      "movements": [
       "1.1.1",
       "1.1.2"
+     ],
+     "notes": 16
+    }
+   ]
+  },
+  {
+   "anon": "402002076",
+   "leads": [
+    {
+     "composer": "Monsigny, Pierre-Alexandre",
+     "matched": [
+      "1.1.1 n|o 676. Allegro"
+     ],
+     "sources": [
+      "1001236392",
+      "1001260880",
+      "270002588",
+      "840002266"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001236392",
+     "composer": "Monsigny, Pierre-Alexandre",
+     "movements": [
+      "1.1.1 n|o 676. Allegro"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "1001260880",
+     "composer": "Monsigny, Pierre-Alexandre",
+     "movements": [
+      "1.1.1 n|o 676. Allegro"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "270002588",
+     "composer": "Monsigny, Pierre-Alexandre",
+     "movements": [
+      "1.1.1 n|o 676. Allegro"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "840002266",
+     "composer": "Monsigny, Pierre-Alexandre",
+     "movements": [
+      "1.1.1 n|o 676. Allegro"
      ],
      "notes": 14
     }
@@ -375,7 +427,7 @@
      "movements": [
       "1.8.1 L'opéra comique. Marche"
      ],
-     "notes": 13
+     "notes": 18
     },
     {
      "id": "840026323",
@@ -653,14 +705,6 @@
    ],
    "candidates": [
     {
-     "id": "1001047864",
-     "composer": "P. F. B.",
-     "movements": [
-      "1.1.1"
-     ],
-     "notes": 8
-    },
-    {
      "id": "1001054601",
      "composer": "Auletta, Pietro",
      "movements": [
@@ -855,7 +899,7 @@
      "movements": [
       "1.2.1 Aria. Larghetto"
      ],
-     "notes": 16
+     "notes": 20
     },
     {
      "id": "840013392",
@@ -872,6 +916,57 @@
       "1.2.1 Aria. Larghetto"
      ],
      "notes": 11
+    }
+   ]
+  },
+  {
+   "anon": "122421",
+   "leads": [
+    {
+     "composer": "Mondonville, Jean-Joseph Cassanéa de",
+     "matched": [
+      "1.1.1 air."
+     ],
+     "sources": [
+      "120162",
+      "453501267",
+      "840027221",
+      "900020352"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "120162",
+     "composer": "Mondonville, Jean-Joseph Cassanéa de",
+     "movements": [
+      "1.1.1 air."
+     ],
+     "notes": 13
+    },
+    {
+     "id": "453501267",
+     "composer": "Mondonville, Jean-Joseph Cassanéa de",
+     "movements": [
+      "1.1.1 air."
+     ],
+     "notes": 10
+    },
+    {
+     "id": "840027221",
+     "composer": "Mondonville, Jean-Joseph Cassanéa de",
+     "movements": [
+      "1.1.1 air."
+     ],
+     "notes": 13
+    },
+    {
+     "id": "900020352",
+     "composer": "Mondonville, Jean-Joseph Cassanéa de",
+     "movements": [
+      "1.1.1 air."
+     ],
+     "notes": 13
     }
    ]
   },
@@ -896,6 +991,42 @@
       "1.1.1"
      ],
      "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "225003985",
+   "leads": [
+    {
+     "composer": "Terradellas, Domingo",
+     "matched": [
+      "1.1.1 Aria.",
+      "1.1.2"
+     ],
+     "sources": [
+      "1001249998",
+      "212008604"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001249998",
+     "composer": "Terradellas, Domingo",
+     "movements": [
+      "1.1.1 Aria.",
+      "1.1.2"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "212008604",
+     "composer": "Terradellas, Domingo",
+     "movements": [
+      "1.1.1 Aria.",
+      "1.1.2"
+     ],
+     "notes": 12
     }
    ]
   },
@@ -1172,6 +1303,54 @@
    ]
   },
   {
+   "anon": "850739282",
+   "leads": [
+    {
+     "composer": "Pollarolo, Carlo Francesco",
+     "matched": [
+      "1.1.2"
+     ],
+     "sources": [
+      "850746701"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "850746701",
+     "composer": "Pollarolo, Carlo Francesco",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "1001238494",
+   "leads": [
+    {
+     "composer": "Martini, Johann Paul Aegidius",
+     "matched": [
+      "1.1.1"
+     ],
+     "sources": [
+      "270003084"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "270003084",
+     "composer": "Martini, Johann Paul Aegidius",
+     "movements": [
+      "1.1.1"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
    "anon": "850816623",
    "leads": [
     {
@@ -1216,6 +1395,30 @@
       "1.1.1 Maestoso"
      ],
      "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "850817530",
+   "leads": [
+    {
+     "composer": "Giordani, Giuseppe",
+     "matched": [
+      "1.1.1 Andante con moto"
+     ],
+     "sources": [
+      "850814061"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "850814061",
+     "composer": "Giordani, Giuseppe",
+     "movements": [
+      "1.1.1 Andante con moto"
+     ],
+     "notes": 12
     }
    ]
   }

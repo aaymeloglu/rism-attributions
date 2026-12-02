@@ -2,7 +2,8 @@
  "export": {
   "file": "source-latest.xml.gz",
   "sha1": "dee8ec5e5cd695375bf0227a5c4865d7c70bd40b",
-  "size": 563456802
+  "size": 563456802,
+  "parsed_sha1": "52bfdd03508796842bebe8df37ffb1263c6f2ebb"
  },
  "window": 7,
  "lead_notes": 12,
@@ -104,24 +105,83 @@
    ]
   },
   {
-   "anon": "455041958",
+   "anon": "453011454",
    "leads": [
     {
-     "composer": "Molinaro, Simone",
+     "composer": "Telemann, Georg Philipp",
      "matched": [
-      "1.1.1 Fuga. [without tempo]"
+      "1.2.1 Larghetto"
      ],
      "sources": [
-      "1001118651"
+      "225004592",
+      "450004680",
+      "452513325",
+      "467004703"
      ]
     }
    ],
    "candidates": [
     {
-     "id": "1001118651",
-     "composer": "Molinaro, Simone",
+     "id": "225004592",
+     "composer": "Telemann, Georg Philipp",
      "movements": [
-      "1.1.1 Fuga. [without tempo]"
+      "1.2.1 Larghetto"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "300033499",
+     "composer": "Żebrowski, Marcin Józef, OSPPE",
+     "movements": [
+      "1.1.2"
+     ],
+     "notes": 10
+    },
+    {
+     "id": "450004680",
+     "composer": "Telemann, Georg Philipp",
+     "movements": [
+      "1.2.1 Larghetto"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "452513325",
+     "composer": "Telemann, Georg Philipp",
+     "movements": [
+      "1.2.1 Larghetto"
+     ],
+     "notes": 14
+    },
+    {
+     "id": "467004703",
+     "composer": "Telemann, Georg Philipp",
+     "movements": [
+      "1.2.1 Larghetto"
+     ],
+     "notes": 14
+    }
+   ]
+  },
+  {
+   "anon": "453002969",
+   "leads": [
+    {
+     "composer": "Jommelli, Niccolò",
+     "matched": [
+      "1.1.1 Largo"
+     ],
+     "sources": [
+      "453002190"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "453002190",
+     "composer": "Jommelli, Niccolò",
+     "movements": [
+      "1.1.1 Largo"
      ],
      "notes": 12
     }
@@ -176,30 +236,6 @@
    ]
   },
   {
-   "anon": "240001508",
-   "leads": [
-    {
-     "composer": "Praetorius, Michael",
-     "matched": [
-      "1.2.1 Aria. Andante"
-     ],
-     "sources": [
-      "1001185105"
-     ]
-    }
-   ],
-   "candidates": [
-    {
-     "id": "1001185105",
-     "composer": "Praetorius, Michael",
-     "movements": [
-      "1.2.1 Aria. Andante"
-     ],
-     "notes": 12
-    }
-   ]
-  },
-  {
    "anon": "190001705",
    "leads": [
     {
@@ -224,6 +260,30 @@
    ]
   },
   {
+   "anon": "212003416",
+   "leads": [
+    {
+     "composer": "Graupner, Christoph",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "450006972"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "450006972",
+     "composer": "Graupner, Christoph",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
    "anon": "212003556",
    "leads": [
     {
@@ -238,22 +298,6 @@
     }
    ],
    "candidates": [
-    {
-     "id": "1001129615",
-     "composer": "Lasso, Orlando di",
-     "movements": [
-      "1.2.1 Adagio"
-     ],
-     "notes": 8
-    },
-    {
-     "id": "1001349018",
-     "composer": "Hammerschmidt, Andreas",
-     "movements": [
-      "1.1.1 Andante"
-     ],
-     "notes": 8
-    },
     {
      "id": "240004855",
      "composer": "Suhl, Johann Matthias",
@@ -330,14 +374,6 @@
      "notes": 16
     },
     {
-     "id": "1001065784",
-     "composer": "Demantius, Christoph",
-     "movements": [
-      "1.1.1 Vivace"
-     ],
-     "notes": 11
-    },
-    {
      "id": "1001087263",
      "composer": "Vignetti, P.",
      "movements": [
@@ -360,14 +396,6 @@
       "1.1.1 Vivace"
      ],
      "notes": 9
-    },
-    {
-     "id": "1001131680",
-     "composer": "Lasso, Orlando di",
-     "movements": [
-      "1.1.1 Vivace"
-     ],
-     "notes": 11
     },
     {
      "id": "1001134568",
@@ -634,6 +662,14 @@
      "notes": 10
     },
     {
+     "id": "301001933",
+     "composer": "Bach, Johann Ludwig",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 17
+    },
+    {
      "id": "301002448",
      "composer": "Boccherini, Luigi",
      "movements": [
@@ -672,6 +708,14 @@
       "1.1.1 Vivace"
      ],
      "notes": 8
+    },
+    {
+     "id": "450002069",
+     "composer": "Graupner, Christoph",
+     "movements": [
+      "1.1.1 Vivace"
+     ],
+     "notes": 10
     },
     {
      "id": "450005555",
@@ -1088,6 +1132,54 @@
       "1.1.1 Vivace"
      ],
      "notes": 10
+    }
+   ]
+  },
+  {
+   "anon": "212003585",
+   "leads": [
+    {
+     "composer": "Graupner, Christoph",
+     "matched": [
+      "1.1.1 Allegro non molte"
+     ],
+     "sources": [
+      "450006972"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "450006972",
+     "composer": "Graupner, Christoph",
+     "movements": [
+      "1.1.1 Allegro non molte"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "212003586",
+   "leads": [
+    {
+     "composer": "Graupner, Christoph",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "450006972"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "450006972",
+     "composer": "Graupner, Christoph",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 12
     }
    ]
   },

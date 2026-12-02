@@ -52,14 +52,16 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
      in another key or metre, starting a note or two later (a pickup, or a part entering after
      rests), past the first three bars, or behind the 40-hit cap. Candidates are retrieved by staff
      position (letter steps, so any key), then kept only if pitch intervals, key signatures applied,
-     agree for 10 notes from at or near both starts, and rhythm agrees too for 8 (durations compared
-     as ratios, so halved note values agree; `tools/notation.py` decodes them with Verovio). The
+     agree from at or near both starts for 10 notes (or 8 covering 80% of the shorter incipit), and
+     rhythm agrees too for 8 notes (or 6 covering 80%): durations are compared as ratios, so halved
+     note values agree, and a duration the decoder cannot read never agrees (`tools/notation.py`
+     decodes them with Verovio). The
      candidates are merged with RISM's own results and judged by the quick rule and the full
      comparison; a lead is kept only when that names one composer and the best local copy agrees
      for 12 notes or more. `runs/<slug>/local.json` records the export it ran on, the candidates and
      the leads (`"rule": "local search"`). On the sources with reviewed verdicts, this cut named the
-     confirmed composer in 92 of 96 leads, against 168 of 254 without it; on the sources it was
-     built for, review confirmed fewer
+     confirmed composer in 99 of 106 leads, against 173 of 231 without it; on the sources it was
+     built for, review found the same music in 49 of 65
      ([research/local-search-2026-12-01.md](research/local-search-2026-12-01.md)).
 
    In practice the full comparison pays off for single-copy matches. Shared openings almost never

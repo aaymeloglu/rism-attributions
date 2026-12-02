@@ -1,0 +1,178 @@
+{
+ "SPFSZ": {
+  "kind": "test",
+  "anon_id": "122421",
+  "composer": "Mondonville, Jean-Joseph Cassanéa de (1711-1772)",
+  "expected": "D",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 air.",
+  "match_source": "120162",
+  "match_incipit": "1.1.1 Ariette.",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "400109647",
+    "incipit": "1.1.1 Moderato",
+    "agree": 9
+   },
+   "B": {
+    "role": "pool-metre",
+    "source": "858000031",
+    "incipit": "1.23.1 [Aria]. Larghetto",
+    "agree": 1
+   },
+   "C": {
+    "role": "rival",
+    "source": "201008161",
+    "incipit": "1.8.1 Die Seligpreisungen. In ruhiger Bewegung",
+    "agree": 10
+   },
+   "D": {
+    "role": "true",
+    "source": "120162",
+    "incipit": "1.1.1 Ariette.",
+    "agree": 12
+   }
+  }
+ },
+ "VRXPZ": {
+  "kind": "movement",
+  "anon_id": "850739282",
+  "composer": "Pollarolo, Carlo Francesco (1653c-1723)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "850746701",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001006221",
+    "incipit": "1.1.1 Allegro non molto",
+    "agree": 4
+   },
+   "B": {
+    "role": "true",
+    "source": "850746701",
+    "incipit": "1.1.1",
+    "agree": 3
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001127396",
+    "incipit": "1.1.1",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "220039395",
+    "incipit": "1.2.1 Var: I",
+    "agree": 4
+   }
+  }
+ },
+ "CFFQG": {
+  "kind": "test",
+  "anon_id": "850739282",
+  "composer": "Pollarolo, Carlo Francesco (1653c-1723)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.2",
+  "match_source": "850746701",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "212002916",
+    "incipit": "1.9.1 Menuet 2.",
+    "agree": 10
+   },
+   "B": {
+    "role": "true",
+    "source": "850746701",
+    "incipit": "1.1.1",
+    "agree": 13
+   },
+   "C": {
+    "role": "rival",
+    "source": "806155092",
+    "incipit": "1.2.1 Aria.",
+    "agree": 10
+   },
+   "D": {
+    "role": "rival",
+    "source": "1001284727",
+    "incipit": "1.1.1 Deciso",
+    "agree": 10
+   }
+  }
+ },
+ "BJTGM": {
+  "kind": "control",
+  "anon_id": "469359400",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro.",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "136107",
+    "incipit": "1.1.1 Aria.",
+    "agree": 4
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "551001337",
+    "incipit": "1.3.1 Mater Christi.",
+    "agree": 14
+   },
+   "C": {
+    "role": "pool",
+    "source": "270001302",
+    "incipit": "1.2.1 Andantino",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001097477",
+    "incipit": "1.8.1 Coda",
+    "agree": 4
+   }
+  }
+ },
+ "SMWTW": {
+  "kind": "control",
+  "anon_id": "280000037",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "550280518",
+    "incipit": "1.47.1 Aria. Silvera. Largo",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "123153",
+    "incipit": "1.1.1 Andantino grazioso",
+    "agree": 9
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001302071",
+    "incipit": "1.1.1 Allo Con Brio",
+    "agree": 9
+   },
+   "D": {
+    "role": "pool",
+    "source": "131164",
+    "incipit": "1.1.1 Recitativo. Allegro",
+    "agree": 8
+   }
+  }
+ }
+}

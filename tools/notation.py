@@ -93,13 +93,24 @@ def readable(clef, keysig, timesig, data):
     return "| " + " | ".join(bars) + " |"
 
 
-BEATS = {"breve": 8.0, "1": 4.0, "2": 2.0, "4": 1.0, "8": 0.5, "16": 0.25, "32": 0.125, "64": 0.0625, "128": 0.03125}
+BEATS = {"breve": 8.0, "1": 4.0, "2": 2.0, "4": 1.0, "8": 0.5, "16": 0.25, "32": 0.125, "64": 0.0625, "128": 0.03125,
+         # mensural values, which Verovio emits for incipits in mensural notation
+         "maxima": 32.0, "longa": 16.0, "brevis": 8.0, "semibrevis": 4.0, "minima": 2.0, "semiminima": 1.0,
+         "fusa": 0.5, "semifusa": 0.25}
+
+
+def _bar_beats(timesig):
+    """Quarter-note beats in one bar, for whole-bar rests; 4 when the signature is not a fraction."""
+    m = re.match(r"\s*(\d+)/(\d+)", timesig or "")
+    return int(m.group(1)) * 4 / int(m.group(2)) if m else 3.0 if (timesig or "").strip() == "3" else 4.0
 
 
 def events(clef, keysig, timesig, data):
     """Sounding notes as [(MIDI pitch, beats until the next note)], for rhythm-aware comparison:
     grace notes dropped, a tied note merged with its continuation, a chord read by its first note,
-    a rest added to the note before it, leading rests dropped; tuplets scaled (3 in the time of 2)."""
+    a rest (whole bars included) added to the note before it, leading rests dropped; tuplets scaled
+    (3 in the time of 2). A duration Verovio gives that is not in BEATS comes out as 0, which
+    rhythm comparison treats as a mismatch."""
     tk = _toolkit()
     tk.loadData(json.dumps({"clef": clef, "keysig": keysig, "timesig": timesig, "data": expand_repeats(data)}))
     tk.renderToMIDI()
@@ -154,7 +165,13 @@ def events(clef, keysig, timesig, data):
         elif tag == "rest" and out:
             out[-1][1] += beats(el)
             tie_open = False
+        elif tag in ("mRest", "multiRest") and out:
+            out[-1][1] += _bar_beats(timesig) * int(el.get("num") or 1)
+            tie_open = False
     return [(p, b) for p, b in out if p]
+
+
+EVENTS_VERSION = 2  # part of the cache key: raise it whenever events() changes
 
 
 def _serve():
@@ -179,7 +196,7 @@ def events_many(items, cache_path):
     import os
     import subprocess
     import sys
-    key = lambda i: hashlib.sha1(json.dumps([i["clef"], i["keysig"], i["timesig"], i["data"]]).encode()).hexdigest()
+    key = lambda i: hashlib.sha1(json.dumps([EVENTS_VERSION, i["clef"], i["keysig"], i["timesig"], i["data"]]).encode()).hexdigest()
     cache = {}
     if os.path.exists(cache_path):
         with open(cache_path) as f:
