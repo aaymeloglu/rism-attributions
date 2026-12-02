@@ -180,13 +180,78 @@ def _agrees_in_rhythm(ours, theirs):
     return rn >= RHYTHM_NOTES or (rn >= 6 and rn >= 0.8 * min(len(ours), len(theirs)))
 
 
+def _export_windows(data):
+    """Opening windows of an attributed incipit, read with grace notes dropped and kept."""
+    return {w for graces in (False, True) for i, w in _windows(data, graces) if i < START}
+
+
+SCAN_CACHE = os.path.join(ROOT, ".cache", "rism-export", "scans")
+
+
+def _scan_key(target_ids):
+    """Everything stage 1's result depends on: the parsed export, the targets, the constants and the
+    code of the functions it runs (and all of pae.py). Any change gives a new key, so a stale scan is
+    never reused; changing only the rhythm check or the lead cut reuses it."""
+    import inspect
+    h = hashlib.sha1()
+    h.update(_sha1(rism_export.JSONL).encode())
+    h.update(json.dumps(sorted(target_ids)).encode())
+    h.update(json.dumps([WINDOW, START, MIN_NOTES, SHORT, NOT_COMPOSERS]).encode())
+    for f in (_windows, _export_windows, _pitch_seq, _agreement, _scan):
+        h.update(inspect.getsource(f).encode())
+    with open(pae.__file__, "rb") as f:
+        h.update(f.read())
+    return h.hexdigest()
+
+
+def _scan(targets, seqs, start):
+    """Stage 1, one pass over the export (about a minute), cached in SCAN_CACHE under _scan_key.
+    Returns [(anon, label, rism id, incipit no, composer, pitch notes, incipit)] and the matched
+    copies' incipits."""
+    target_ids = {r["id"] for r in targets}
+    path = os.path.join(SCAN_CACHE, _scan_key(target_ids) + ".json")
+    if os.path.exists(path):
+        with open(path) as f:
+            cached = json.load(f)
+        return [tuple(p) for p in cached["pairs"]], cached["incipits"]
+    pairs, incipits = {}, {}
+    for s in rism_export.sources():
+        if s["c"] in NOT_COMPOSERS or s["id"].split("/")[-1] in target_ids:
+            continue
+        sid = rism.rid(s["id"])
+        matched_any = False
+        for inc in s["i"]:
+            found = set()
+            for w in _export_windows(inc["p"]):
+                found |= start.get(w, set())
+            if not found:
+                continue
+            theirs = [_pitch_seq(inc["p"], inc["k"], g) for g in (False, True)]  # graces dropped and kept, as for ours
+            for anon, label, graces in found:
+                n = max(_agreement(seqs[(anon, label, graces)], t) for t in theirs)
+                if n:
+                    matched_any = True
+                    k = (anon, label, sid, inc["n"])
+                    if k not in pairs or n > pairs[k][1]:
+                        pairs[k] = (s["c"], n, {"clef": inc["g"], "keysig": inc["k"], "timesig": inc["t"], "data": inc["p"]})
+        if matched_any:
+            incipits[sid] = [{"inc": i["n"], "clef": i["g"], "keysig": i["k"], "timesig": i["t"], "data": i["p"],
+                              "voice": i.get("m", ""), "text": ""} for i in s["i"]]
+    out = [k + v for k, v in pairs.items()]
+    os.makedirs(SCAN_CACHE, exist_ok=True)
+    with open(path + ".part", "w") as f:
+        json.dump({"pairs": out, "incipits": incipits}, f)
+    os.replace(path + ".part", path)
+    return out, incipits
+
+
 def search(targets):
     """{anon id: {rism id: {"composer", "incipits", "notes"}}} for the target sources.
 
-    Stage 1, one pass over the export: windows of WINDOW + 1 staff positions retrieve pairs, kept if
-    the incipits agree in pitch intervals from at or near both starts. Stage 2: those pairs are
-    decoded with rhythm (notation.events_many, cached, crash-isolated) and kept if they agree in
-    rhythm too."""
+    Stage 1 (_scan, one cached pass over the export): windows of WINDOW + 1 staff positions retrieve
+    pairs, kept if the incipits agree in pitch intervals from at or near both starts. Stage 2: those
+    pairs are decoded with rhythm (notation.events_many, cached, crash-isolated) and kept if they
+    agree in rhythm too."""
     start = collections.defaultdict(set)
     seqs, anon_items = {}, {}
     for r in targets:
@@ -197,43 +262,15 @@ def search(targets):
                 for i, w in _windows(inc["data"], graces):
                     if i < START:
                         start[w].add((r["id"], inc["inc"], graces))
-    pairs = {}  # (anon, label, sid, incipit no) -> [composer, pitch notes, candidate item]
-    global EXPORT_INCIPITS
-    targets_ids = {r["id"] for r in targets}
-    for s in rism_export.sources():
-        if s["c"] in NOT_COMPOSERS or s["id"].split("/")[-1] in targets_ids:
-            continue
-        sid = rism.rid(s["id"])
-        matched_any = False
-        for inc in s["i"]:
-            found = set()
-            for graces in (False, True):  # retrieve with the comparator's grace notes dropped and kept
-                for i, w in _windows(inc["p"], graces):
-                    if i < START:
-                        found |= start.get(w, set())
-            if not found:
-                continue
-            theirs = [_pitch_seq(inc["p"], inc["k"], g) for g in (False, True)]  # graces dropped and kept, as for ours
-            for anon, label, graces in found:
-                n = max(_agreement(seqs[(anon, label, graces)], t) for t in theirs)
-                if n:
-                    matched_any = True
-                    k = (anon, label, sid, inc["n"])
-                    if k not in pairs or n > pairs[k][1]:
-                        pairs[k] = [s["c"], n, {"clef": inc["g"], "keysig": inc["k"], "timesig": inc["t"], "data": inc["p"]}]
-        if matched_any:
-            EXPORT_INCIPITS[sid] = [{"inc": i["n"], "clef": i["g"], "keysig": i["k"], "timesig": i["t"], "data": i["p"],
-                                     "voice": i.get("m", ""), "text": ""} for i in s["i"]]
-    keys = list(pairs)
+    pairs, incipits = _scan(targets, seqs, start)
+    EXPORT_INCIPITS.update(incipits)
     anon_keys = sorted(anon_items)
-    decoded = notation.events_many([anon_items[k] for k in anon_keys] + [pairs[k][2] for k in keys], EVENTS_CACHE)
+    decoded = notation.events_many([anon_items[k] for k in anon_keys] + [p[6] for p in pairs], EVENTS_CACHE)
     anon_ev = dict(zip(anon_keys, decoded[:len(anon_keys)]))
     hits = collections.defaultdict(dict)
-    for k, theirs in zip(keys, decoded[len(anon_keys):]):
-        anon, label, sid, _ = k
+    for (anon, label, sid, _, composer, n, _), theirs in zip(pairs, decoded[len(anon_keys):]):
         if not _agrees_in_rhythm(anon_ev[(anon, label)], theirs):
             continue
-        composer, n, _ = pairs[k]
         h = hits[anon].setdefault(sid, {"composer": composer, "incipits": set(), "notes": 0})
         h["incipits"].add(label)
         h["notes"] = max(h["notes"], n)
