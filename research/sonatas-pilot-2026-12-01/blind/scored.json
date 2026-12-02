@@ -1,0 +1,420 @@
+[
+ {
+  "item": "CNLGD",
+  "kind": "test",
+  "anon_id": "500000639",
+  "composer": "Schulthesius, Johann Paul (1748-1816)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "500001189",
+  "match_incipit": "1.1.1 Allegro moderato",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "500001189",
+    "incipit": "1.1.1 Allegro moderato",
+    "agree": 12
+   },
+   "B": {
+    "role": "rejected",
+    "source": "1001201735",
+    "incipit": "1.1.1",
+    "agree": 3
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001221855",
+    "incipit": "1.2.1",
+    "agree": 3
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001197476",
+    "incipit": "1.1.1 [without title]",
+    "agree": 3
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "E D C# D | A C | A# B G E | D C# E identical in pitch and rhythm; pae differs only in grace-note encoding (q8E vs gE) and a restated quarter duration",
+   "B": "Bb major piano line Bb C D Bb A Bb | F D C Bb ... in dotted-quarter/eighth motion; no grace-note turn E D C# D, no A-rest-C-A#-B shape",
+   "C": "mensural vocal line B B B C B C B A G A on 'Sede a dextris meis'; stepwise around B-C, unrelated to anonymous E D C# D | A ... C A# B",
+   "D": "Kyrie chant-like E G A G B B C B C ... in breves/semibreves; contour and rhythm unrelated to anonymous keyboard opening"
+  },
+  "notes_agreeing": {
+   "A": 13
+  }
+ },
+ {
+  "item": "GDCFC",
+  "kind": "test",
+  "anon_id": "850508958",
+  "composer": "Zipoli, Domenico (1688-1726)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "800226456",
+  "match_incipit": "1.1.1 Allegro assai",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001287072",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "B": {
+    "role": "true",
+    "source": "800226456",
+    "incipit": "1.1.1 Allegro assai",
+    "agree": 24
+   },
+   "C": {
+    "role": "pool",
+    "source": "469221900",
+    "incipit": "1.1.1 Allegro.",
+    "agree": 5
+   },
+   "D": {
+    "role": "rival",
+    "source": "1001064755",
+    "incipit": "1.1.1",
+    "agree": 24
+   }
+  },
+  "outcome": "same+decoy",
+  "same": [
+   "B",
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "starts F#5 q, A G F# E sixteenths, D q, A q: a stepwise run with quarter-note rhythm, against the anonymous line's broken-chord eighths B F# D B E G F# E",
+   "B": "identical PAE and notes: B F# D B E G F# E | D F# B D C# E D C# | B D F# B G B E G, all eighths",
+   "C": "same music as A (F#5 q, A G F# E, D q, A q | F# D E F# G A A), unrelated to the anonymous broken-chord eighths",
+   "D": "A E C A D F E D | C E A C B D C B | A C E A F A D F is the anonymous line a tone lower (B minor to A minor) with every interval and eighth-note rhythm matching across all three bars. The c versus c/ metre difference is treated as a cataloguing difference"
+  },
+  "notes_agreeing": {
+   "B": 24,
+   "D": 24
+  }
+ },
+ {
+  "item": "KGCST",
+  "kind": "movement",
+  "anon_id": "500000639",
+  "composer": "Schulthesius, Johann Paul (1748-1816)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.2.1 Rondo.",
+  "match_source": "500001189",
+  "match_incipit": "1.1.1 Allegro moderato",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "500001189",
+    "incipit": "1.1.1 Allegro moderato",
+    "agree": 3
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001151819",
+    "incipit": "1.14.1 [p. 106: Akt II, Vierter Auftritt, Arie] No. 2. Allegro maestoso.",
+    "agree": 6
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001201735",
+    "incipit": "1.1.1",
+    "agree": 12
+   },
+   "D": {
+    "role": "pool-metre",
+    "source": "469221900",
+    "incipit": "1.1.1 Allegro.",
+    "agree": 3
+   }
+  },
+  "outcome": "different",
+  "same": [],
+  "unsure": [
+   "C"
+  ],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon A5 F#5 E5 D5 | D5 C#5 B4 A4 B4 D5 C#5 E5 | D5 in even eighths; A is a grace-note turn E D C# D in triplets then A4 q, rests, C5 A#4 B4, G5 E5 D5 C#5 E6. Contour and rhythm differ from the start",
+   "B": "bass aria in Bb, 23 bars rest then Bb3 Bb3 Bb3 Ab3 G3 F3 Eb3 in quarters; no resemblance to the anonymous eighth-note run",
+   "C": "a major third lower, anon A F# E D | D C# B A B D C# E | D maps to C's F5 D5 C5 Bb4 | Bb4 A4 G4 F4 | G4 Bb4 A4 C5 Bb4: about 12 pitches agree, but the first group is dotted in C against even eighths in the anon, and the match falls 2 beats off metrically (C bar 2 beat 1 against anon bar 1 beat 3). C's own opening, Bb4 q. C5 D5 Bb4 A4 Bb4, is not in the anon. The shared material is a generic falling scale plus a rising-thirds sequence, which C repeats as passage work, so this may only be a stock figure",
+   "D": "D has F#5 q then sixteenths A5 G5 F#5 E5, D5 q A4 q | F#4 D4 E4 F#4 G4 A4 A3. That is a quarter-plus-sixteenth rhythm against the anon's even eighths A F# E D D C# B A, and the contour differs after the opening descent"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "KGGPV",
+  "kind": "test",
+  "anon_id": "806933997",
+  "composer": "Finger, Gottfried (1660c-1730)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "match_source": "130258",
+  "match_incipit": "1.1.1 Grave",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001088002",
+    "incipit": "1.1.1 Allegro Moderato",
+    "agree": 4
+   },
+   "B": {
+    "role": "true",
+    "source": "130258",
+    "incipit": "1.1.1 Grave",
+    "agree": 13
+   },
+   "C": {
+    "role": "pool",
+    "source": "211011239",
+    "incipit": "1.173.1 [Aria].",
+    "agree": 4
+   },
+   "D": {
+    "role": "rival",
+    "source": "190006376",
+    "incipit": "1.1.1",
+    "agree": 13
+   }
+  },
+  "outcome": "same+decoy",
+  "same": [
+   "B",
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "Eb5 q. D5 e F5 Eb5 G5 Eb5 | Bb4 q. A4 ... : dotted-quarter opening and a falling-sequence contour, against the anonymous B4 q D5 q C#5 q. F#5 E5 (rise a minor third, step down, leap up). No shared line.",
+   "B": "D5 q F5 q E5 q. A5 s G5 s | F5 e D5 e G5 e A5 s Bb5 s A5 q. C6 s Bb5 s is the anonymous B4 q D5 q C#5 q. F#5 s E5 s | D5 e B4 e E5 e F#5 s G5 s F#5 q. A5 s G5 s a minor third higher, every pitch and rhythm the same across both anonymous bars.",
+   "C": "Pickup B4 s, then B4 q. C#5 e D5 e C#5 s B4 s ... : a repeated B, then stepwise motion in a dotted rhythm. The anonymous line goes B4 q D5 q C#5 q. F#5 E5. The contour and rhythm differ from the second note, and this is a vocal line (Signor sia fregio).",
+   "D": "D5 q F5 q E5 q. A5 G5 | F5 e D5 e G5 e A5 s Bb5 s A5 q. C6 s Bb5 s is the anonymous line a minor third higher. The only difference is A5 e. G5 s against F#5 s E5 s in bar 1, an encoding slip that overfills the bar. Bar 2 matches exactly. This is the same reading as candidate B."
+  },
+  "notes_agreeing": {
+   "B": 14,
+   "D": 13
+  }
+ },
+ {
+  "item": "KGHLN",
+  "kind": "control",
+  "anon_id": "300234095",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.3.1 Presto",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "454600170",
+    "incipit": "1.1.1 Allegro Maestoso",
+    "agree": 16
+   },
+   "B": {
+    "role": "rival",
+    "source": "1001364687",
+    "incipit": "1.4.1 Presto",
+    "agree": 16
+   },
+   "C": {
+    "role": "rival",
+    "source": "300000470",
+    "incipit": "1.2.1 Presto",
+    "agree": 12
+   },
+   "D": {
+    "role": "rival",
+    "source": "1001012913",
+    "incipit": "1.4.1 Presto",
+    "agree": 16
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "B",
+   "C",
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "3/4 with rests: A5 q rest A4 B4 C#5 | B4 e. C#5 D5 C#5 q rest; dotted-rhythm stepwise figures with rests do not match the anonymous 6/8 q-e line Eb5 Eb4 F4 G4 | F4 G4 Ab4 G4; contour and rhythm differ from the start",
+   "B": "Eb5 Eb4 F4 G4 | F4 G4 Ab4 G4 | Eb5 G4 Ab4 Bb4 | Ab4 Bb4 C5 Bb4, identical in pitch and rhythm through all four bars",
+   "C": "Eb5 Eb4 F4 G4 | F4 G4 Ab4 G4 | Eb5 G4 Ab4 Bb4, identical for all three bars encoded (the shorter opening)",
+   "D": "Eb5 Eb4 F4 G4 | F4 G4 Ab4 G4 | Eb5 G4 Ab4 Bb4 | Ab4 Bb4 C5 Bb4, identical in pitch and rhythm through all four bars"
+  },
+  "notes_agreeing": {
+   "B": 16,
+   "C": 12,
+   "D": 16
+  }
+ },
+ {
+  "item": "LCHCP",
+  "kind": "test",
+  "anon_id": "400014453",
+  "composer": "Edelmann, Jean-Frédéric (1749-1794)",
+  "expected": "B",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro moderato",
+  "match_source": "150204649",
+  "match_incipit": "1.1.1 Allegro moderato",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001098811",
+    "incipit": "1.2.1 Allegro",
+    "agree": 6
+   },
+   "B": {
+    "role": "true",
+    "source": "150204649",
+    "incipit": "1.1.1 Allegro moderato",
+    "agree": 14
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001102886",
+    "incipit": "1.1.1 All[egr]o assai",
+    "agree": 6
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001225573",
+    "incipit": "1.1.1",
+    "agree": 7
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon: D q. F# E G F# E D | A q. B A G F# E D; A opens G e F Eb D C Bb A G A Bb... running sixteenth scale with no dotted-quarter opening; contour and rhythm differ from note 1",
+   "B": "D q. F# E G F# E D | (g)G# A q. B A G F# E D: identical pitches and rhythm for both bars incl. grace note; anon only adds the (g)D# E of bar 3",
+   "C": "C: D q D C# D E D D | D A D F# E G in octave 4, quarter + sixteenth neighbor-note figure and eighths; anon has dotted quarter D then descending sixteenths F# E G F# E D; rhythm and contour differ",
+   "D": "D: C q | F q. A G Bb | A G F A G Bb, dotted quarter then eighths in a repeated sequence; anon's dotted quarter is followed by six sixteenths F# E G F# E D and then rises to A; only shares the generic dotted-quarter start"
+  },
+  "notes_agreeing": {
+   "B": 16
+  }
+ },
+ {
+  "item": "VPSBC",
+  "kind": "test",
+  "anon_id": "859000310",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "expected": "A",
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1 Allegro maestoso",
+  "match_source": "1001301320",
+  "match_incipit": "1.1.1 Terzetto Allegro maestoso",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "1001301320",
+    "incipit": "1.1.1 Terzetto Allegro maestoso",
+    "agree": 10
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001369932",
+    "incipit": "1.1.1 Allegro",
+    "agree": 5
+   },
+   "C": {
+    "role": "pool",
+    "source": "400110500",
+    "incipit": "1.20.1 [p. 145: 2. Akt, 11. Szene, Nr. 19 Arie]",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001174801",
+    "incipit": "1.51.1 [Aria] Largo",
+    "agree": 5
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "A"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "Anon: (g)C E G | C6 h C B A G | G q. E A G F E | (g)G F. A: (g)E G | C6 h C B A G | G q. E A G F E | (g)G F E F E... Identical pitches and rhythm at the same pitch; only the anonymous adds one extra grace note (C) to the opening slide, and A simply continues further.",
+   "B": "Repeated Bb Bb Bb Bb then Bb q. A G | F F F F F...: repeated-note figure in Eb major, nothing like the anonymous C6 h C B A G | G E A G F E line.",
+   "C": "Vocal tenor line D q. A A q rest | rest w ... with long rests and different contour/rhythm; shares nothing with the anonymous opening.",
+   "D": "F# q rest F# E q rest D | C# C# D D E F# F# F# ...: repeated-eighth accompaniment figure in D major, unrelated contour and rhythm."
+  },
+  "notes_agreeing": {
+   "A": 12
+  }
+ },
+ {
+  "item": "XDMQQ",
+  "kind": "control",
+  "anon_id": "800260331",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-01",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001381475",
+    "incipit": "1.3.1 [at left of the 11th stave:] Rondo | a la Russe",
+    "agree": 6
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001016226",
+    "incipit": "1.3.1 Allegro",
+    "agree": 4
+   },
+   "C": {
+    "role": "rival",
+    "source": "115238",
+    "incipit": "1.1.1",
+    "agree": 9
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "450040446",
+    "incipit": "1.5.3 Larghetto",
+    "agree": 9
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "anon (after rests) A B C A | C C B C B A; A begins E C# | D E D C# E | B E B C# in long notes; contour and rhythm differ from the first notes",
+   "B": "continuous sixteenth arpeggio figuration A E C# E A C# B A ... against the anon's eighth/quarter vocal line A B C A | C C B C B A",
+   "C": "rest q A4 e B4 e C5 q A4 q | C5 q C5 q B4 s C5 s B4 s A4 s: identical pitches and rhythm for the whole anonymous opening (anon just has extra leading rest bars); text 'Perch'il fato vuol così' matches 'Poiché il fato vuol così'",
+   "D": "6/8 G A Bb G (q e q e) shares the step-up-a-third-and-back contour of anon A B C A only transposed, but the rhythm differs (anon e e q q in 4/4) and D then repeats G A Bb G where the anon goes C C B C B A"
+  },
+  "notes_agreeing": {
+   "C": 11
+  }
+ }
+]

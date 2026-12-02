@@ -10,18 +10,18 @@ The results, with each anonymous copy's movements rendered next to the attribute
 
 ## Results so far (1 December 2026)
 
-| | Symphonies | Concertos | Operas | Overtures |
-|---|---|---|---|---|
-| Anonymous sources with incipits searched | 878 | 899 | 1,771 | 329 |
-| Anonymous sources with a lead, reviewed | 155 | 121 | 245 | 54 |
-| Same music as an attributed copy | 83 | 46 | 138 | 29 |
-| of which new, composer identified | 62 | 29 | 41 | 23 |
-| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 11 | 4 | 18 | 2 |
-| of which the anonymous title already names the work (one known composer) | 0 | 0 | 45 | 1 |
-| of which already noted in RISM | 10 | 13 | 34 | 3 |
-| Probably the same music (transposed, arranged, partial, or part of a vocal work) | 20 | 18 | 29 | 7 |
-| Unresolved | 10 | 5 | 8 | 4 |
-| Rejected | 42 | 52 | 70 | 14 |
+| | Symphonies | Concertos | Sonatas | Overtures | Operas |
+|---|---|---|---|---|---|
+| Anonymous sources with incipits searched | 878 | 899 | 100 of 3,217 (sample) | 329 | 1,771 |
+| Anonymous sources with a lead, reviewed | 155 | 121 | 18 | 54 | 245 |
+| Same music as an attributed copy | 83 | 46 | 6 | 29 | 138 |
+| of which new, composer identified | 62 | 29 | 5 | 23 | 41 |
+| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 11 | 4 | 0 | 2 | 18 |
+| of which the anonymous title already names the work (one known composer) | 0 | 0 | 0 | 1 | 45 |
+| of which already noted in RISM | 10 | 13 | 1 | 3 | 34 |
+| Probably the same music (transposed, arranged, partial, or part of a vocal work) | 20 | 18 | 5 | 7 | 29 |
+| Unresolved | 10 | 5 | 0 | 4 | 8 |
+| Rejected | 42 | 52 | 7 | 14 | 70 |
 
 A source with leads in more than one genre is counted once, under the genre searched first. 16 symphony, 10 concerto, 15 opera and 3 overture
 matches agree in two or more movements or numbers; the others agree in one, sometimes

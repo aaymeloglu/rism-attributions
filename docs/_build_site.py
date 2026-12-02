@@ -369,8 +369,8 @@ def build():
     for g in genres:
         done = [r for r in data if r["genre"] == g["slug"]]
         found = sum(1 for r in done if r["verdict"] in ("confirmed", "probable"))
-        status = (f'<span class="badge confirmed">searched</span> <span class="where">{g["run"]}</span>' if g.get("run")
-                  else '<span class="badge open">open</span>')
+        status = (f'<span class="badge confirmed">{"sample of " + format(g["searched"], ",") if g.get("searched") else "searched"}</span> '
+                  f'<span class="where">{g["run"]}</span>' if g.get("run") else '<span class="badge open">open</span>')
         burn.append(f'<tr><td>{html.escape(g["subject"])}</td><td data-sort="{g["anonymous_with_incipits"]:07d}">{g["anonymous_with_incipits"]:,}</td>'
                     f'<td>{len(done) if g.get("run") else ""}</td><td>{found if g.get("run") else ""}</td><td>{status}</td></tr>')
     body = (

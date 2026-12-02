@@ -1,0 +1,48 @@
+[
+ {
+  "item": "VPSBC",
+  "anonymous": {
+   "clef": "G-2",
+   "key_signature": "n",
+   "time_signature": "c",
+   "voice": "org",
+   "pae": "6{qq''CEGr}'''2C{8C''BAG}/4.G8E{AGFE}/qGF",
+   "notes": "| C5 s(g)  E5 s(g)  G5 s(g)  C6 h  C6 e  B5 e  A5 e  G5 e | G5 q.  E5 e  A5 e  G5 e  F5 e  E5 e | G5 e(g)  F5 e |"
+  },
+  "candidates": {
+   "A": {
+    "clef": "G-2",
+    "key_signature": "n",
+    "time_signature": "c",
+    "voice": "vl 1",
+    "pae": "''6qq{EG}r'''2C{8C''BAG}/4.G8E{AGFE}/6qG{8F6EF}{8EE}4E-/",
+    "notes": "| E5 s(g)  G5 s(g)  C6 h  C6 e  B5 e  A5 e  G5 e | G5 q.  E5 e  A5 e  G5 e  F5 e  E5 e | G5 s(g)  F5 e  E5 s  F5 s  E5 e  E5 e  E5 q  rest q |"
+   },
+   "B": {
+    "clef": "G-2",
+    "key_signature": "bBE",
+    "time_signature": "c",
+    "voice": "arp (cemb, pf)",
+    "pae": "{''8BBBB}4.B{6AG}/{8FFFF}4F{6FEDC}/{'8BBBB}4.B{6AG}/{8FD}",
+    "notes": "| Bb5 e  Bb5 e  Bb5 e  Bb5 e  Bb5 q.  A5 s  G5 s | F5 e  F5 e  F5 e  F5 e  F5 q  F5 s  Eb5 s  D5 s  C5 s | Bb4 e  Bb4 e  Bb4 e  Bb4 e  Bb4 q.  A4 s  G4 s | F4 e  D4 e |"
+   },
+   "C": {
+    "clef": "C-4",
+    "key_signature": "xFCG",
+    "time_signature": "c",
+    "voice": "T",
+    "pae": "'4.D,8A4A-/1-/'4.D,8A4A-/1-/'4-DDD/1G/4FDC,B/2AF/1G/2F-/",
+    "notes": "| D4 q.  A3 e  A3 q  rest q | rest w | D4 q.  A3 e  A3 q  rest q | rest w | rest q  D4 q  D4 q  D4 q | G#4 w | F#4 q  D4 q  C#4 q  B3 q | A3 h  F#3 h | G#3 w | F#3 h  rest h |",
+    "text": "Perfidi! già che vita v'accompagnò la sorte"
+   },
+   "D": {
+    "clef": "G-2",
+    "key_signature": "xFC",
+    "time_signature": "c",
+    "voice": "vl 1",
+    "pae": "'4F8-F4E8-D/{CCDD}{EFFF}/{FFFF}{FEBB}/",
+    "notes": "| F#4 q  rest e  F#4 e  E4 q  rest e  D4 e | C#4 e  C#4 e  D4 e  D4 e  E4 e  F#4 e  F#4 e  F#4 e | F#4 e  F#4 e  F#4 e  F#4 e  F#4 e  E4 e  B4 e  B4 e |"
+   }
+  }
+ }
+]

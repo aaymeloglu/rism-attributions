@@ -1,0 +1,81 @@
+[
+ {
+  "anon_id": "859000310",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–C major; Manuscript copy; I-Vire 170",
+  "composer": "Cimarosa, Domenico (1749-1801)",
+  "attribution": "secure",
+  "note": "The organ Allegro maestoso (incipit 1.1.1) is the Terzetto from Cimarosa's Gli Orazi ed i Curiazi, a vocal number: it matches the first violin of a Dresden arrangement of it (RISM 1001301320) and other copies over 13 pitches, rhythm included.",
+  "comparators": [
+   {
+    "id": "1001301320",
+    "label": "Gli Orazi ed i Curiazi (Excerpts, Arrangement); Manuscript copy; D-Dl Mus.1-F-125,61",
+    "references": [
+     "Chronik der Dresdner Oper. [HochmuthC 1998, vol. 1, p. 89]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "400014453",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–D major; Manuscript copy; CH-E 1058,7",
+  "composer": "Edelmann, Jean-Frédéric (1749-1794)",
+  "attribution": "secure",
+  "note": "The keyboard Allegro moderato (incipit 1.1.1) matches the violin part of Edelmann's D major sonata (RISM 150204649, BenE 1.5) and three other copies over 15 pitches, ornaments and rhythm included.",
+  "comparators": [
+   {
+    "id": "150204649",
+    "label": "Sonatas–D major; Manuscript copy; DTB 16 D 3, BenE 1.5; DK-Kk (mu 7409.1338)",
+    "references": [
+     "Fontes artis musicae: journal of the International Association of Music Libraries, Archives and Documentation Centres (IAML) [BenE, 1.5]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "806933997",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–B minor; Manuscript copy; GB-Lbl Add. 31466",
+  "composer": "Finger, Gottfried (1660c-1730)",
+  "attribution": "secure",
+  "note": "The opening (incipit 1.1.1) matches the Grave of a D minor sonata under Finger (RISM 130258, the seventeenth sonata of a Rochester collection whose table of contents names him), a minor third lower, rhythm included.",
+  "comparators": [
+   {
+    "id": "130258",
+    "label": "Sonatas–D minor; Manuscript copy; US-R M1490.B113",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "500000639",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–D major; Manuscript copy; HR-OMf VI/316",
+  "composer": "Schulthesius, Johann Paul (1748-1816)",
+  "attribution": "secure",
+  "note": "The Allegro (incipit 1.1.1) matches the Allegro moderato of Schulthesius's D major sonata in Dubrovnik (RISM 500001189) and two other copies over 13 pitches, rhythm and grace note included.",
+  "comparators": [
+   {
+    "id": "500001189",
+    "label": "Sonatas–D major; Manuscript copy; HR-Dsmb 25/789",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "850508958",
+  "genre": "sonatas",
+  "anon_label": "Sonatas; Manuscript copy; I-Rsg ms. mus. C.32d",
+  "composer": "Zipoli, Domenico (1688-1726)",
+  "attribution": "secure",
+  "note": "The Allegro (incipit 1.1.1) matches a B minor corrente under Zipoli in London (RISM 800226456) note for note over 24 pitches, rhythm included.",
+  "comparators": [
+   {
+    "id": "800226456",
+    "label": "Correnti–B minor; Manuscript copy; GB-Lam MS 299",
+    "references": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "item": "KGHLN",
+  "anonymous": {
+   "clef": "G-2",
+   "key_signature": "bBEA",
+   "time_signature": "6/8",
+   "voice": "i",
+   "pae": "''4E'8E4F8G/4F8G4A8G/''4E'8G4A8B/4A8B''4C'8B/",
+   "notes": "| Eb5 q  Eb4 e  F4 q  G4 e | F4 q  G4 e  Ab4 q  G4 e | Eb5 q  G4 e  Ab4 q  Bb4 e | Ab4 q  Bb4 e  C5 q  Bb4 e |"
+  },
+  "candidates": {
+   "A": {
+    "clef": "G-2",
+    "key_signature": "xFCG",
+    "time_signature": "3/4",
+    "voice": "vl 1",
+    "pae": "488888.3344''A-{'AB''C}/{'B''CD}C-/A-{CDE}/{DEF}E-/",
+    "notes": "| A5 q  rest e  A4 e  B4 e  C#5 e | B4 e.  C#5 32nd  D5 32nd  C#5 q  rest q | A5 q  rest e  C#5 e  D5 e  E5 e | D5 e.  E5 32nd  F#5 32nd  E5 q  rest q |"
+   },
+   "B": {
+    "clef": "G-2",
+    "key_signature": "bBEA",
+    "time_signature": "6/8",
+    "voice": "vl 1",
+    "pae": "''4E'8E4F8G/4F8G4A8G/''4E'8G4A8B/4A8B''4C'8B/",
+    "notes": "| Eb5 q  Eb4 e  F4 q  G4 e | F4 q  G4 e  Ab4 q  G4 e | Eb5 q  G4 e  Ab4 q  Bb4 e | Ab4 q  Bb4 e  C5 q  Bb4 e |"
+   },
+   "C": {
+    "clef": "G-2",
+    "key_signature": "bBEA",
+    "time_signature": "6/8",
+    "voice": "vl 1",
+    "pae": "4''E8'E4F8G/4F8G4A8G/4''E8'G4A8B/",
+    "notes": "| Eb5 q  Eb4 e  F4 q  G4 e | F4 q  G4 e  Ab4 q  G4 e | Eb5 q  G4 e  Ab4 q  Bb4 e |"
+   },
+   "D": {
+    "clef": "G-2",
+    "key_signature": "bBEA",
+    "time_signature": "6/8",
+    "voice": "vl 1",
+    "pae": "''4E'8E4F8G/4F8G4A8G/''4E'8G4A8B/4A8B''4C'8B/",
+    "notes": "| Eb5 q  Eb4 e  F4 q  G4 e | F4 q  G4 e  Ab4 q  G4 e | Eb5 q  G4 e  Ab4 q  Bb4 e | Ab4 q  Bb4 e  C5 q  Bb4 e |"
+   }
+  }
+ }
+]

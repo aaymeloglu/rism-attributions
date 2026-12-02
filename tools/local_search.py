@@ -32,6 +32,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import genres  # noqa: E402
 import notation  # noqa: E402
 import pae  # noqa: E402
 import rism  # noqa: E402
@@ -293,7 +294,7 @@ def keep(found_leads, local):
     return found_leads
 
 
-GENRES = ("symphonies", "concertos", "operas", "overtures")
+GENRES = tuple(genres.searched_slugs())
 
 
 def main(everything=None):

@@ -47,10 +47,11 @@ from pathlib import Path
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import notation  # noqa: E402
 import pae  # noqa: E402
+import genres  # noqa: E402
 import rism  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-GENRES = ["symphonies", "concertos", "operas", "overtures"]
+GENRES = genres.searched_slugs()
 
 
 @functools.lru_cache(maxsize=None)
