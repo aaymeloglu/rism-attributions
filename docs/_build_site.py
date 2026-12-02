@@ -383,12 +383,14 @@ def build():
         f'<p class="summary-line"><strong>{count["confirmed"]} musical matches</strong> with no prior identification found in RISM. '
         f'Also reviewed: {count["probable"]} probable matches, {count["unresolved"]} unresolved copies, '
         f'and {count["rejected"]} copies with rejected leads.</p>'
+        f'<p class="summary-line">A further {documented} matched copies are catalogued under Anonymus although RISM already identifies '
+        'the music elsewhere: in the copy’s own title or notes, or in another source’s record. '
+        'They are not counted above and are listed in a <a href="documented.html">separate table</a>.</p>'
         '<p class="reading-note">A musical match does not settle disputed authorship or establish a new discovery.</p></div>'
         '<ul class="stats">'
         f'<li><strong>{new_secure}</strong><span>Composer identified</span><small>The attributed copies name one composer; no prior link found in RISM'
         + (f'; {in_print} already identified in print' if in_print else '') + '</small></li>'
-        f'<li><strong>{qualified}</strong><span>Identified, composer uncertain</span><small>The music matches, but who wrote it is disputed or unclear; each note says why</small></li>'
-        f'<li class="linked"><strong>{documented}</strong><span><a href="documented.html">Already documented</a></span><small>Identification already recorded in RISM; listed in a separate table</small></li></ul>'
+        f'<li><strong>{qualified}</strong><span>Identified, composer uncertain</span><small>The music matches, but who wrote it is disputed or unclear; each note says why</small></li></ul>'
         '<details class="method"><summary>How to read these results</summary>'
         '<ul><li><b>Incipits</b> are the opening bars encoded in RISM. Counts show matching openings out of all encoded openings; '
         'these may represent movements, sections, or instrumental parts.</li>'
@@ -419,13 +421,16 @@ def build():
         f'({sum(1 for c in conc if c["verdict"] in ("same", "probable") and not c.get("already_documented"))} with no prior concordance found in the checked RISM records) '
         'that agree with each other on two or more incipits, reviewed by eye. These group copies of one work without naming its composer.</p>')
     (DOCS / "index.html").write_text(page("RISM: naming the anonymous", body, results=True))
+    by_prior = {key: sum(1 for r in documented_data if r["leads"][0]["prior"] == key) for key in PRIOR}
     documented_body = (
         '<header><h1>Already documented</h1>'
-        f'<p class="lede">These {documented} copies match attributed music, but their identification was already recorded '
-        'in RISM: in the copy’s own description, its title, or another source’s record. They are listed separately '
-        'from the main results.</p>'
-        '<p class="reading-note">Some may still benefit from a catalogue update. Existing documentation does not '
-        'necessarily settle disputed authorship or identify an unknown arranger.</p></header>'
+        f'<p class="lede">RISM catalogued these {documented} copies under Anonymus, but already identifies the music somewhere '
+        'other than the composer field. Our matching reached the same answer, so they confirm the method without being new.</p>'
+        f'<ul class="where-recorded"><li><b>{by_prior["title-names-work"]}</b> have a title that already names the work.</li>'
+        f'<li><b>{by_prior["anonymous-record"]}</b> name the composer in the copy’s own notes or description.</li>'
+        f'<li><b>{by_prior["comparator-record"]}</b> are cited in the record of an attributed copy.</li></ul>'
+        '<p class="reading-note">Where the composer field still reads Anonymus, the record may merit an update; these have not been '
+        'checked one by one. Existing documentation does not necessarily settle disputed authorship or identify an unknown arranger.</p></header>'
         + results_section(documented_data, genre_labels))
     (DOCS / "documented.html").write_text(page(
         "Already documented · RISM attributions", documented_body,
