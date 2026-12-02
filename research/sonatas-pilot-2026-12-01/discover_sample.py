@@ -2,8 +2,7 @@
 
     uv run python research/sonatas-pilot-2026-12-01/discover_sample.py
 
-Writes runs/sonatas-pilot/results.json (not committed: the pilot stays off the site until it is
-reviewed and wanted)."""
+Writes runs/sonatas/results.json; data/genres.json records the genre as a sample of 100."""
 import json
 import os
 import random
@@ -21,8 +20,8 @@ print(len(ids), "anonymous sonatas with incipits", flush=True)
 sample = sorted(random.Random(2026).sample(sorted(ids), 100))
 with ThreadPoolExecutor(6) as ex:
     results = list(ex.map(discover.search_source, sample))
-os.makedirs("runs/sonatas-pilot", exist_ok=True)
-with open("runs/sonatas-pilot/results.json", "w") as f:
+os.makedirs("runs/sonatas", exist_ok=True)
+with open("runs/sonatas/results.json", "w") as f:
     json.dump(results, f, ensure_ascii=False, indent=1)
 print("sources", len(results), "with any candidate", sum(1 for r in results if r["candidates"]),
       "movements", sum(len(r["movements"]) for r in results))

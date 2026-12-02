@@ -1,0 +1,49 @@
+[
+ {
+  "item": "CNLGD",
+  "anonymous": {
+   "clef": "G-2",
+   "key_signature": "xFC",
+   "time_signature": "c/",
+   "voice": "cemb",
+   "pae": "''q8E({8DCD})/'4A--''nC/'xAB-{''8.G6E}/{8DC}'''4E",
+   "notes": "| E5 e(g)  D5 e(3:2)  C#5 e(3:2)  D5 e(3:2) | A4 q  rest q  rest q  C5 q | A#4 q  B4 q  rest q  G5 e.  E5 s | D5 e  C#5 e  E6 q |"
+  },
+  "candidates": {
+   "A": {
+    "clef": "G-2",
+    "key_signature": "xFC",
+    "time_signature": "c/",
+    "voice": "cemb",
+    "pae": "''gE({8DCD})/'4A--''nC/'4xAB-{''8.G6E}/{8DC}'''4E",
+    "notes": "| E5 e(g)  D5 e(3:2)  C#5 e(3:2)  D5 e(3:2) | A4 q  rest q  rest q  C5 q | A#4 q  B4 q  rest q  G5 e.  E5 s | D5 e  C#5 e  E6 q |"
+   },
+   "B": {
+    "clef": "G-2",
+    "key_signature": "bBE",
+    "time_signature": "c",
+    "voice": "pf",
+    "pae": "4.'B8''C{D'BAB}/{8.''F6D8C'B}{BAGF}/{GBA''C}{'B''DCE}/{8.E6D8C'B}{BAGF}",
+    "notes": "| Bb4 q.  C5 e  D5 e  Bb4 e  A4 e  Bb4 e | F5 e.  D5 s  C5 e  Bb4 e  Bb4 e  A4 e  G4 e  F4 e | G4 e  Bb4 e  A4 e  C5 e  Bb4 e  D5 e  C5 e  Eb5 e | Eb5 e.  D5 s  C5 e  Bb4 e  Bb4 e  A4 e  G4 e  F4 e |"
+   },
+   "C": {
+    "clef": "C+1",
+    "key_signature": "n",
+    "time_signature": "c/",
+    "voice": "S",
+    "pae": "1B2BB1''C2'B''2.C4'B1A2G0(A)",
+    "notes": "| B4 semibrevis  B4 minima  B4 minima  C5 semibrevis  B4 minima  C5 minima  B4 semiminima  A4 semibrevis  G4 minima  A4 longa |",
+    "text": "Sede a dextris meis"
+   },
+   "D": {
+    "clef": "C+1",
+    "key_signature": "n",
+    "time_signature": "c/",
+    "voice": "S",
+    "pae": "9E1GA9G-B1B''C2'B1''C4'BA2.G4A2B''C'B1A4GF2GE2.G4A1BA",
+    "notes": "| E4 brevis  G4 semibrevis  A4 semibrevis  G4 brevis  rest brevis  B4 brevis  B4 semibrevis  C5 semibrevis  B4 minima  C5 semibrevis  B4 semiminima  A4 semiminima  G4 minima  A4 semiminima  B4 minima  C5 minima  B4 minima  A4 semibrevis  G4 semiminima  F4 semiminima  G4 minima  E4 minima  G4 minima  A4 semiminima  B4 semibrevis  A4 semibrevis |",
+    "text": "Kyrie Kyrie eleison"
+   }
+  }
+ }
+]

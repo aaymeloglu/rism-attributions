@@ -1,0 +1,48 @@
+[
+ {
+  "item": "KGCST",
+  "anonymous": {
+   "clef": "G-2",
+   "key_signature": "xFC",
+   "time_signature": "c",
+   "voice": "cemb",
+   "pae": "2-{''8AFED}/{DC'BA}{B''DCE}/4D",
+   "notes": "| rest h  A5 e  F#5 e  E5 e  D5 e | D5 e  C#5 e  B4 e  A4 e  B4 e  D5 e  C#5 e  E5 e | D5 q |"
+  },
+  "candidates": {
+   "A": {
+    "clef": "G-2",
+    "key_signature": "xFC",
+    "time_signature": "c/",
+    "voice": "cemb",
+    "pae": "''gE({8DCD})/'4A--''nC/'4xAB-{''8.G6E}/{8DC}'''4E",
+    "notes": "| E5 e(g)  D5 e(3:2)  C#5 e(3:2)  D5 e(3:2) | A4 q  rest q  rest q  C5 q | A#4 q  B4 q  rest q  G5 e.  E5 s | D5 e  C#5 e  E6 q |"
+   },
+   "B": {
+    "clef": "F-4",
+    "key_signature": "bBEA",
+    "time_signature": "c",
+    "voice": "B solo",
+    "pae": "2-/=23/2(-)4,BB/4.8BA4GF/E-FG/AB{8.6'C,B}{AG}/4F-2-/",
+    "notes": "| rest h | rest x23 bars | rest h  Bb3 q  Bb3 q | Bb3 q.  Ab3 e  G3 q  F3 q | Eb3 q  rest q  F3 q  G3 q | Ab3 q  Bb3 q  C4 e.  Bb3 s  Ab3 e.  G3 s | F3 q  rest q  rest h |",
+    "text": "La più gran bestialità"
+   },
+   "C": {
+    "clef": "G-2",
+    "key_signature": "bBE",
+    "time_signature": "c",
+    "voice": "pf",
+    "pae": "4.'B8''C{D'BAB}/{8.''F6D8C'B}{BAGF}/{GBA''C}{'B''DCE}/{8.E6D8C'B}{BAGF}",
+    "notes": "| Bb4 q.  C5 e  D5 e  Bb4 e  A4 e  Bb4 e | F5 e.  D5 s  C5 e  Bb4 e  Bb4 e  A4 e  G4 e  F4 e | G4 e  Bb4 e  A4 e  C5 e  Bb4 e  D5 e  C5 e  Eb5 e | Eb5 e.  D5 s  C5 e  Bb4 e  Bb4 e  A4 e  G4 e  F4 e |"
+   },
+   "D": {
+    "clef": "G-2",
+    "key_signature": "xFC",
+    "time_signature": "c/",
+    "voice": "vl 1",
+    "pae": "''4F{6AGFE}4D'A/{'8F6DE}{8FG}{A,A}8-8A/",
+    "notes": "| F#5 q  A5 s  G5 s  F#5 s  E5 s  D5 q  A4 q | F#4 e  D4 s  E4 s  F#4 e  G4 e  A4 e  A3 e  rest e  A3 e |"
+   }
+  }
+ }
+]

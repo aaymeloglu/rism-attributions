@@ -1,0 +1,49 @@
+[
+ {
+  "item": "XDMQQ",
+  "anonymous": {
+   "clef": "C-3",
+   "key_signature": "n",
+   "time_signature": "c",
+   "voice": "A",
+   "pae": "=4/4-'8AB''4C'A/''CC{'6B''C'BA}",
+   "notes": "| rest x4 bars | rest q  A4 e  B4 e  C5 q  A4 q | C5 q  C5 q  B4 s  C5 s  B4 s  A4 s |",
+   "text": "Poiché il fato vuol così"
+  },
+  "candidates": {
+   "A": {
+    "clef": "G-2",
+    "key_signature": "xFCG",
+    "time_signature": "c",
+    "voice": "vl princ",
+    "pae": "4''EC/D{8ED}4CE/'B''E'B''C/2.'A{8B''C}/4D{8'B''D}4C'A/",
+    "notes": "| E5 q  C#5 q | D5 q  E5 e  D5 e  C#5 q  E5 q | B4 q  E5 q  B4 q  C#5 q | A4 h.  B4 e  C#5 e | D5 q  B4 e  D5 e  C#5 q  A4 q |"
+   },
+   "B": {
+    "clef": "G-2",
+    "key_signature": "xFC",
+    "time_signature": "c",
+    "voice": "vl",
+    "pae": "{6''AECE}{'A''C'BA}{BExGB}{''ExGFE}/{AxGFG}{AFBA}",
+    "notes": "| A5 s  E5 s  C#5 s  E5 s  A4 s  C#5 s  B4 s  A4 s  B4 s  E4 s  G#4 s  B4 s  E5 s  G#5 s  F#5 s  E5 s | A5 s  G#5 s  F#5 s  G#5 s  A5 s  F#5 s  B5 s  A5 s |"
+   },
+   "C": {
+    "clef": "C-3",
+    "key_signature": "n",
+    "time_signature": "c",
+    "voice": "V",
+    "pae": "4-'8AB''4C'A/''CC{'6B''C'BA}4G/8A6FG8AA2G/",
+    "notes": "| rest q  A4 e  B4 e  C5 q  A4 q | C5 q  C5 q  B4 s  C5 s  B4 s  A4 s  G4 q | A4 e  F4 s  G4 s  A4 e  A4 e  G4 h |",
+    "text": "Perch'il fato vuol così"
+   },
+   "D": {
+    "clef": "F-4",
+    "key_signature": "bBE",
+    "time_signature": "6/8",
+    "voice": "b",
+    "pae": "48,GABG/GABG/{8BBA}4.B/48AGFB/'2.C/",
+    "notes": "| G3 q  A3 e  Bb3 q  G3 e | G3 q  A3 e  Bb3 q  G3 e | Bb3 e  Bb3 e  A3 e  Bb3 q. | A3 q  G3 e  F3 q  Bb3 e | C4 h. |"
+   }
+  }
+ }
+]

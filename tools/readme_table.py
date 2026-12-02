@@ -24,12 +24,16 @@ def movements_matched(lead):
         if p.get("match"):
             per_copy.setdefault(p["match"]["source"], set()).add(_prefix(p["match"]["incipit"]))
     return max([len({_prefix(p["incipit"]) for p in hit})] + [len(v) for v in per_copy.values()])
-GENRES = ["symphonies", "concertos", "operas", "overtures"]
 
 
 def main():
     data = json.loads((ROOT / "data" / "attributions.json").read_text())
-    searched = {g["slug"]: g["anonymous_with_incipits"] for g in json.loads((ROOT / "data" / "genres.json").read_text())}
+    run = [g for g in json.loads((ROOT / "data" / "genres.json").read_text()) if g.get("run")]
+    GENRES = [g["slug"] for g in run]
+
+    def searched(g):
+        n = f'{g["anonymous_with_incipits"]:,}'
+        return f'{g["searched"]:,} of {n} (sample)' if g.get("searched") else n
     rows = collections.defaultdict(collections.Counter)
     for r in data:
         c, lead = rows[r["genre"]], r["leads"][0]
@@ -49,8 +53,8 @@ def main():
     def line(label, key):
         return f"| {label} | " + " | ".join(str(rows[g][key]) for g in GENRES) + " |"
 
-    table = ["| | Symphonies | Concertos | Operas | Overtures |", "|---|---|---|---|---|",
-             "| Anonymous sources with incipits searched | " + " | ".join(f"{searched[g]:,}" for g in GENRES) + " |",
+    table = ["| | " + " | ".join(g["subject"] for g in run) + " |", "|---" * (len(run) + 1) + "|",
+             "| Anonymous sources with incipits searched | " + " | ".join(searched(g) for g in run) + " |",
              line("Anonymous sources with a lead, reviewed", "reviewed"),
              line("Same music as an attributed copy", "confirmed"),
              line("of which new, composer identified", "new_secure"),
