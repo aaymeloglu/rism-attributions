@@ -57,11 +57,11 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
      note values agree, and a duration the decoder cannot read never agrees (`tools/notation.py`
      decodes them with Verovio). The
      candidates are merged with RISM's own results and judged by the quick rule and the full
-     comparison; a lead is kept only when that names one composer and the best local copy agrees
+     comparison; a lead is kept only when that names one composer (by RISM's person ids) and the best local copy agrees
      for 12 notes or more. `runs/<slug>/local.json` records the export it ran on, the candidates and
      the leads (`"rule": "local search"`). On the sources with reviewed verdicts, this cut named the
-     confirmed composer in 99 of 106 leads, against 173 of 231 without it; on the sources it was
-     built for, review found the same music in 49 of 65
+     confirmed composer in 102 of 109 leads, against 178 of 240 without it; on the sources it was
+     built for, review found the same music in 50 of 67
      ([research/local-search-2026-12-01.md](research/local-search-2026-12-01.md)).
 
    In practice the full comparison pays off for single-copy matches. Shared openings almost never

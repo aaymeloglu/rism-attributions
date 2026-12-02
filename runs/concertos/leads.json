@@ -12251,6 +12251,123 @@
   "class": "plausible"
  },
  {
+  "anon": "806549976",
+  "label": "Concertos–B♭ major; Manuscript copy; GB-Mp Ms. 580Ct51 vv.1-6",
+  "composer": "Faitelli, Vigilius Blasius (1710-1768)",
+  "matched": [
+   "1.2.1 Allegro"
+  ],
+  "sources": [
+   "1001094247"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 CONCERTO II. Grave",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 6,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 32,
+    "agree": 16,
+    "overlap": 16,
+    "source": "1001094247",
+    "source_inc": "1.1.2 Con spirito",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "bBE",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 27,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Adagio",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 13,
+    "agree": 1,
+    "overlap": 5,
+    "source": "1001094247",
+    "source_inc": "1.3.2 Spiritoso",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     3,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.4.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 11,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.2.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.2"
+  ],
+  "internal_matches": [
+   "1.2.1 Allegro -> 1001094247 1.1.2 Con spirito"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": true,
+  "life": [
+   1710,
+   1768
+  ],
+  "copy_years": [
+   1700,
+   1800
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "806549977",
   "label": "Concertos–F major; Manuscript copy; GB-Mp Ms. 580Ct51 vv.1-6",
   "composer": "Miseroca, Bastiano (16/17)",

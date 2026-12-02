@@ -491,3 +491,15 @@ def test_local_search_edge_cases():
     other = [61, 63] + [40 + k for k in range(20)]
     assert local_search._agreement(opening, later) == 10
     assert local_search._agreement(opening, other) == 0
+
+
+def test_local_search_rhythm_unknowns():
+    """From the second review: a long note followed by a rest is not a quarter note, and a metre change
+    sets the length of a following whole-bar rest. Invented examples."""
+    import notation
+    import local_search
+    long_rest = notation.events("G-2", "", "c/", "4CEGD/0F4-AEB/4GCAD")
+    plain = notation.events("G-2", "", "c/", "4CEGD/4FAEB/4GCAD")
+    assert local_search.rhythm_agreement(long_rest, plain) < 8
+    changed = notation.events("G-2", "", "c", "2E@3/4=/4A")
+    assert changed[0][1] == 5.0

@@ -65,6 +65,11 @@ def creator(src):
     return label(((src.get("creator") or {}).get("relatedTo")) or {})
 
 
+def creator_id(src):
+    """RISM's person id for the main creator: two people can share a dated heading."""
+    return (((src.get("creator") or {}).get("relatedTo")) or {}).get("id", "")
+
+
 def rid(url):
     return url.rstrip("/").split("/")[-1]
 

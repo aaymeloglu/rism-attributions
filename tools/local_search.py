@@ -18,7 +18,7 @@ export parsed by tools/rism_export.py, for the sources with no lead from the oth
   rule and full comparison;
 - a lead is kept only when that names a single composer and the best local copy agrees for
   LEAD_NOTES notes or more. Calibrated on the sources with reviewed verdicts, using the local
-  candidates alone: 92 of 96 such leads named the confirmed composer, against 168 of 254 with no cut
+  candidates alone: 102 of 109 such leads named the confirmed composer, against 178 of 240 with no cut
   (research/local-search-2026-12-01.md).
 
 runs/<slug>/local.json records the export it ran on and, for each source with a lead, the leads kept and
@@ -207,9 +207,10 @@ def search(targets):
         matched_any = False
         for inc in s["i"]:
             found = set()
-            for i, w in _windows(inc["p"]):
-                if i < START:
-                    found |= start.get(w, set())
+            for graces in (False, True):  # retrieve with the comparator's grace notes dropped and kept
+                for i, w in _windows(inc["p"], graces):
+                    if i < START:
+                        found |= start.get(w, set())
             if not found:
                 continue
             theirs = [_pitch_seq(inc["p"], inc["k"], g) for g in (False, True)]  # graces dropped and kept, as for ours
@@ -243,13 +244,14 @@ def search(targets):
 def keep(found_leads, local):
     """The leads kept: one composer only, with a local copy agreeing for LEAD_NOTES notes or more.
     decide() groups composers by name without dates, so the lead's copies are checked against RISM's
-    own headings: two people of one name (two Vinzenz Mascheks) are two composers, and no lead."""
+    person ids: two people of one name (two Vinzenz Mascheks, or two 'Wagner, Carl (19.sc)') are two
+    composers, and no lead."""
     if len(found_leads) != 1:
         return []
     notes = [local[sid]["notes"] for sid in found_leads[0]["sources"] if sid in local]
     if not notes or max(notes) < LEAD_NOTES:
         return []
-    if len({rism.creator(rism.source(sid)) for sid in found_leads[0]["sources"]}) > 1:
+    if len({rism.creator_id(rism.source(sid)) or rism.creator(rism.source(sid)) for sid in found_leads[0]["sources"]}) > 1:
         return []
     return found_leads
 
@@ -276,8 +278,8 @@ def main(everything=None):
             led = {e["anon"] for e in json.load(f) if e.get("rule") != "local search"}
         targets_by_genre[g] = [r for r in by_genre[g] if r["id"] not in led]
     targets = {r["id"]: r for g in GENRES for r in targets_by_genre[g]}
+    signature = export_signature()  # before the search, so a re-parse during it cannot relabel the results
     found = search(list(targets.values()))
-    signature = export_signature()
     import leads as L
     L.candidate_incipits = lambda cid: EXPORT_INCIPITS.get(cid) or rism.incipits(rism.source(cid))
     for g in GENRES:

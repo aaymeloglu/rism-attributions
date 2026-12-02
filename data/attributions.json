@@ -5644,6 +5644,114 @@
   "identified": "2026-10-03"
  },
  {
+  "id": "850814842",
+  "genre": "operas",
+  "label": "Nicomede–F major (Excerpts); Manuscript copy; I-Gl NN. 156A-B",
+  "shelfmark": "I-Gl NN. 156A-B",
+  "leads": [
+   {
+    "composer": "Borghi, Giovanni Battista (1738-1796)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "disputed",
+    "prior": "new",
+    "note": "The aria 'Deh quel pianto a me celate' (incipit 1.2.2) matches the aria 'Deh qual pianto a me celate' in Milan, 'cantata dal Sig.r Rubinelli, del Sig.r Giovanni Battista Borghi' (incipit 1.2.1 of RISM 851000310), over 12 pitches, rhythm included, the words differing in one letter. The anonymous copy is catalogued as excerpts from Giuseppe Giordani's Nicomede (Genoa 1790, with Rubinelli), and its record cross-references Giordani conjecturally; the aria may have travelled with the singer, so whose it is stays open. Its first incipit is encoded without a key signature, hence the mismatch with RISM's title key of F major.",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.2.2 Largo -> 851000310 1.2.1 Aria. Largo"
+    ],
+    "anonymous_record_authorship": [
+     "cross-reference to Giordani, Giuseppe (1751-1798) (Conjectural)"
+    ],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Largo non tanto",
+      "voice": "S",
+      "text": "Ah mio diletto figlio tu mi trafiggi il cor",
+      "anon": {
+       "clef": "C-1",
+       "keysig": "n",
+       "timesig": "c",
+       "data": "=7/2-'4bB-/8FFbEFDD4-/8F6FF8.bA6G4bE-/"
+      },
+      "notes": 9,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.1.2 Largo",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c/",
+       "data": "''4F{8EF}/4.C{'6BA}{''8DE}{6FEFD}/{8C+3CDC'B}8A"
+      },
+      "notes": 17,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.2.2 Largo",
+      "voice": "S",
+      "text": "Deh quel pianto a me celate",
+      "anon": {
+       "clef": "C-1",
+       "keysig": "bB",
+       "timesig": "c/",
+       "data": "2-/=5/2(-){'8.F6A}{8.A''6C}/{'8.B6G}8A6-A4Gg''C{'8B6AG}/8EE"
+      },
+      "notes": 12,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "851000310",
+       "incipit": "1.2.1 Aria. Largo",
+       "voice": "S",
+       "text": "Deh qual pianto a me celate",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "C-1",
+       "keysig": "bB",
+       "timesig": "c/",
+       "data": "=5/2-{'8.F6A}{8.A''6C}/{'8.B6G}8A6-A4G''gC{'8B6AG}/8EE"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.2.2 Largo"
+    ],
+    "agreeing_copies": [
+     "851000310"
+    ],
+    "agreeing_manuscripts": [
+     "I-Mc Mus. Tr. ms. 198"
+    ],
+    "sources": [
+     {
+      "id": "851000310",
+      "label": "Deh qual pianto a me celate–F major; Manuscript copy; I-Mc Mus. Tr. ms. 198"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-01"
+ },
+ {
   "id": "190001898",
   "genre": "symphonies",
   "label": "Quartets–E♭ major; Manuscript copy; S-L Saml.Kraus 329",
@@ -12915,9 +13023,9 @@
     "composer": "Giordani, Giuseppe (1751-1798)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "secure",
+    "attribution": "uncertain",
     "prior": "anonymous-record",
-    "note": "The aria 'D'un cor che teme vicino danno' (incipit 1.1.1) matches the copy of it in the same library under Giuseppe Giordani (incipit 1.1.2 of RISM 850814061), rhythm included; the anonymous record, identified from the libretto, already cross-references Giordani conjecturally.",
+    "note": "The aria 'D'un cor che teme vicino danno' (incipit 1.1.1) matches the copy of it in the same library under Giuseppe Giordani (incipit 1.1.2 of RISM 850814061), rhythm included. Both records are tentative: that copy is itself untitled and its record calls the attribution to Giordani's Nicomede uncertain, and the anonymous record, identified from the libretto, cross-references Giordani conjecturally.",
     "date": "2026-12-01",
     "class": "known",
     "prior_documentation": [],
@@ -21348,9 +21456,9 @@
     "composer": "Martini, Johann Paul Aegidius (1741-1816)",
     "identity": "",
     "verdict": "confirmed",
-    "attribution": "secure",
+    "attribution": "uncertain",
     "prior": "title-names-work",
-    "note": "The air (incipit 1.1.1) is the Rondo no. 3 'Singt und tanzt in bunten Reihen' from Martini's Le droit du seigneur (incipit 1.4.2 of RISM 270003084, in German), transposed, rhythm included; the title already names the opera.",
+    "note": "The air (incipit 1.1.1) is the Rondo no. 3 'Singt und tanzt in bunten Reihen' in the Dresden score of the German version of Le droit du seigneur (incipit 1.4.2 of RISM 270003084), transposed, rhythm included; the title already names the opera. The anonymous record says the melody is not in the score of Martini's opera, so the German version may have taken it from elsewhere, and whose tune it is stays open.",
     "date": "2026-12-01",
     "class": "known",
     "prior_documentation": [],
@@ -23119,7 +23227,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "The air 'De tous les coeurs' (incipit 1.1.1) from Le Trompeur trompé has, under different words, the music of the ariette 'Du dieu des coeurs on adore' from Mondonville's Titon et l'Aurore (RISM 120162 and other copies), in 2/4 against 2/2, rhythm included: a parody of Mondonville's ariette.",
+    "note": "The air 'De tous les coeurs' (incipit 1.1.1) from Le Trompeur trompé has, under different words, the music of the ariette 'Du dieu des coeurs on adore' from Mondonville's Titon et l'Aurore (RISM 120162 and other copies), in 2/4 against 2/2, rhythm included: a parody of Mondonville's ariette. Le Trompeur trompé is Vadé's opéra comique (Foire Saint-Germain, 1754), whose printed libretto appears to name 'Du Dieu des coeurs' as the air's tune.",
     "date": "2026-12-01",
     "class": "good",
     "prior_documentation": [],
@@ -23262,7 +23370,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "title-names-work",
-    "note": "The air (incipit 1.1.1) matches an arrangement from Monsigny's Le roi et le fermier (RISM 1001236392) and the entr'acte of Act 2 in scores (RISM 270002588, 840002266) over 14 pitches, a fourth higher, rhythm included; the title already names the opera.",
+    "note": "The air (incipit 1.1.1) matches an arrangement from Monsigny's Le roi et le fermier (RISM 1001236392) and the entr'acte of Act 2 in scores (RISM 270002588, 840002266) over 14 pitches, rhythm included: a fourth above the arrangement and a tone below the scores. The title already names the opera.",
     "date": "2026-12-01",
     "class": "good",
     "prior_documentation": [],
@@ -36793,7 +36901,7 @@
     "verdict": "confirmed",
     "attribution": "uncertain",
     "prior": "comparator-record",
-    "note": "The aria 'Per pietà bell'idol mio' (incipits 1.1.1 and 1.1.2) matches the first violin (incipit 1.1.1) of Dresden excerpts from Artaserse (RISM 1001249998) and of RISM 212008604, rhythm included, a semitone higher; the words are Arbace's from Metastasio's Artaserse, though the title here says Ezio. RISM gives 212008604 to Terradellas only conjecturally, and its record already cites this Leipzig copy.",
+    "note": "The aria 'Per pietà bell'idol mio' (incipits 1.1.1 and 1.1.2) matches the first violin (incipit 1.1.1) of Dresden excerpts under Terradellas (RISM 1001249998) and of RISM 212008604, rhythm included, a semitone higher. RISM gives 212008604 to Terradellas only conjecturally; its record says the aria is not in the libretto of his 1744 Artaserse and its opera is not identified, and it already cites this Leipzig copy, which is captioned only 'Aria' (Ezio is RISM's catalogue title).",
     "date": "2026-12-01",
     "class": "known",
     "prior_documentation": [
@@ -46863,7 +46971,7 @@
     "verdict": "probable",
     "attribution": "secure",
     "prior": "new",
-    "note": "The Largo (incipits 1.1.1 and 1.1.2) is, rhythm and rests included, the Larghetto in Karlsruhe excerpts from Jommelli's Sofonisba in the same library (RISM 453002190) over four bars; whether the concerto arranges the opera or the reverse is open.",
+    "note": "The first violin of the Largo (incipit 1.1.1) is, rhythm and rests included, that of the Larghetto in Karlsruhe excerpts from Jommelli's Sofonisba in the same library (RISM 453002190) over four bars; the flutes are encoded in different parts, so they are not compared. Whether the concerto arranges the opera or the reverse is open.",
     "date": "2026-12-01",
     "class": "plausible",
     "prior_documentation": [],
@@ -57254,6 +57362,34 @@
     "attribution_flags": [],
     "internal_matches": [
      "1.1.1 Introduzione. -> 300000305 1.6.2 Largo"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "806549976",
+  "genre": "concertos",
+  "label": "Concertos–B♭ major; Manuscript copy; GB-Mp Ms. 580Ct51 vv.1-6",
+  "shelfmark": "GB-Mp Ms. 580Ct51 vv.1-6",
+  "leads": [
+   {
+    "composer": "Faitelli, Vigilius Blasius (1710-1768)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Only a repeated neighbour-and-octave figure agrees, with a motet",
+    "date": "2026-12-01",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.2.1 Allegro -> 1001094247 1.1.2 Con spirito"
     ],
     "anonymous_record_authorship": [],
     "literature": ""

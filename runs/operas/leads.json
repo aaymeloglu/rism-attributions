@@ -37607,6 +37607,102 @@
   "class": "plausible"
  },
  {
+  "anon": "850814842",
+  "label": "Nicomede–F major (Excerpts); Manuscript copy; I-Gl NN. 156A-B",
+  "composer": "Borghi, Giovanni Battista (1738-1796)",
+  "matched": [
+   "1.2.2 Largo"
+  ],
+  "sources": [
+   "851000310"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Largo non tanto",
+    "voice": "S",
+    "keysig": "n",
+    "text": "Ah mio diletto figlio tu mi trafiggi il cor",
+    "notes": 9,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.1.2 Largo",
+    "voice": "vl 1",
+    "keysig": "bB",
+    "text": "",
+    "notes": 17,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.2 Largo",
+    "voice": "S",
+    "keysig": "bB",
+    "text": "Deh quel pianto a me celate",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "851000310",
+    "source_inc": "1.2.1 Aria. Largo",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "Deh qual pianto a me celate",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 12,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": "different"
+   }
+  ],
+  "incipits_matched": [
+   "1.2.2 Largo"
+  ],
+  "distinct_numbers_matched": [
+   "1.2"
+  ],
+  "internal_matches": [
+   "1.2.2 Largo -> 851000310 1.2.1 Aria. Largo"
+  ],
+  "vocal_matches": [
+   "851000310 1.2.1 Aria. Largo"
+  ],
+  "text_mismatch": [
+   "1.2.2 Largo / 851000310 1.2.1 Aria. Largo"
+  ],
+  "transposed": false,
+  "key_label_mismatch": true,
+  "life": [
+   1738,
+   1796
+  ],
+  "copy_years": [
+   1791,
+   1799
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [
+   "cross-reference to Giordani, Giuseppe (1751-1798) (Conjectural)"
+  ],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "850815501",
   "label": "Seleuco re di Siria (Excerpts); Manuscript copy; I-Gl NN. 157A-D",
   "composer": "Closner, Johann Michael (1786-1860)",

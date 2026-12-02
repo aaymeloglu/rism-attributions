@@ -1,4 +1,4 @@
-"""Hand verdicts on the 58 local-search leads, 1 December 2026 (applied with tools/verdict.py)."""
+"""Hand verdicts on the 67 local-search leads, 1 December 2026 (applied with tools/verdict.py)."""
 import os
 import sys
 
@@ -83,10 +83,12 @@ V = {
         ("212003585", "Graupner", "rejected", "", "", "Only a rising broken chord agrees, in another metre, with a cantata"),
         ("212003586", "Graupner", "rejected", "", "", "Only a rising broken chord agrees, in another metre, with a cantata"),
         ("453002969", "Jommelli", P, "secure", "new",
-         "The Largo (incipits 1.1.1 and 1.1.2) is, rhythm and rests included, the Larghetto in Karlsruhe excerpts from Jommelli's "
-         "Sofonisba in the same library (RISM 453002190) over four bars; whether the concerto arranges the opera or the reverse is open."),
+         "The first violin of the Largo (incipit 1.1.1) is, rhythm and rests included, that of the Larghetto in Karlsruhe excerpts "
+         "from Jommelli's Sofonisba in the same library (RISM 453002190) over four bars; the flutes are encoded in different parts, so "
+         "they are not compared. Whether the concerto arranges the opera or the reverse is open."),
         ("453011454", "Telemann", "rejected", "", "",
          "Only a one-bar minor-key motif and its repeat agree, with a cantata movement in another tempo, and the lines then diverge"),
+        ("806549976", "Faitelli", "rejected", "", "", "Only a repeated neighbour-and-octave figure agrees, with a motet"),
         ("806549979", "Valentine", C, "secure", "new",
          "The Adagio of 'Concerto V' (incipit 1.1.1) matches the Adagio of Valentine's concerto grosso in G, no. 5 of a set in "
          "Uppsala (RISM 190025921), over two bars and 21 pitches, rhythm included."),
@@ -101,9 +103,11 @@ V = {
          "270002421), a tone lower there, rhythm included; the voice (incipit 1.1.2) enters differently. 'Ha un gusto da stordire' is "
          "Lauretta's aria in Act I, scene 1 of Auletta's Orazio, which the Paris Il maestro di musica (1752) took over; older catalogues "
          "give it to Pergolesi with that pasticcio, but Walker (1952) assigns it to Auletta, followed by Zedler and others (2023)."),
-        ("1001238494", "Martini", C, "secure", "title-names-work",
-         "The air (incipit 1.1.1) is the Rondo no. 3 'Singt und tanzt in bunten Reihen' from Martini's Le droit du seigneur (incipit "
-         "1.4.2 of RISM 270003084, in German), transposed, rhythm included; the title already names the opera."),
+        ("1001238494", "Martini", C, "uncertain", "title-names-work",
+         "The air (incipit 1.1.1) is the Rondo no. 3 'Singt und tanzt in bunten Reihen' in the Dresden score of the German version of "
+         "Le droit du seigneur (incipit 1.4.2 of RISM 270003084), transposed, rhythm included; the title already names the opera. The "
+         "anonymous record says the melody is not in the score of Martini's opera, so the German version may have taken it from "
+         "elsewhere, and whose tune it is stays open."),
         ("106434", "Abos", C, "secure", "new",
          "'Vedrai con tuo periglio' (incipits 1.1.1 and 1.1.2) matches the aria in Dresden excerpts from Abos's Alessandro nell'Indie "
          "(RISM 212008310) in the violin and the voice, rhythm included; a Hamburg copy (RISM 451513308) dates it 1750, for Caffarelli. "
@@ -121,16 +125,17 @@ V = {
         ("122421", "Mondonville", C, "secure", "new",
          "The air 'De tous les coeurs' (incipit 1.1.1) from Le Trompeur trompé has, under different words, the music of the ariette "
          "'Du dieu des coeurs on adore' from Mondonville's Titon et l'Aurore (RISM 120162 and other copies), in 2/4 against 2/2, rhythm "
-         "included: a parody of Mondonville's ariette."),
+         "included: a parody of Mondonville's ariette. Le Trompeur trompé is Vadé's opéra comique (Foire Saint-Germain, 1754), "
+         "whose printed libretto appears to name 'Du Dieu des coeurs' as the air's tune."),
         ("150203660", "Grétry", C, "secure", "title-names-work",
          "This 'Entree til Zemire og Azor' (incipit 1.1.1) is the minuet Air des génies from Grétry's Zémire et Azor: it matches the "
          "flute's Menuetto (incipit 1.3.1 of RISM 551006877) and other arrangements, a third higher and in 3/8 against 3/4, rhythm "
          "otherwise included. The title already names the opera."),
         ("225003985", "Terradellas", C, "uncertain", "comparator-record",
          "The aria 'Per pietà bell'idol mio' (incipits 1.1.1 and 1.1.2) matches the first violin (incipit 1.1.1) of Dresden excerpts "
-         "from Artaserse (RISM 1001249998) and of RISM 212008604, rhythm included, a semitone higher; the words are Arbace's from "
-         "Metastasio's Artaserse, though the title here says Ezio. RISM gives 212008604 to Terradellas only conjecturally, and its record "
-         "already cites this Leipzig copy."),
+         "under Terradellas (RISM 1001249998) and of RISM 212008604, rhythm included, a semitone higher. RISM gives 212008604 to "
+         "Terradellas only conjecturally; its record says the aria is not in the libretto of his 1744 Artaserse and its opera is not "
+         "identified, and it already cites this Leipzig copy, which is captioned only 'Aria' (Ezio is RISM's catalogue title)."),
         ("301004761", "Wolf", C, "secure", "title-names-work",
          "Both incipits (1.1.1, and 1.1.2, 'Du kleines Haus wo stille Freude') match the aria in other arrangements from Wolf's Die "
          "treuen Köhler (RISM 301005983, 455036983 and others), rhythm included; the title already names the opera."),
@@ -140,7 +145,8 @@ V = {
          "names the opera, which Paisiello also set; this is Rossini's setting."),
         ("402002076", "Monsigny", C, "secure", "title-names-work",
          "The air (incipit 1.1.1) matches an arrangement from Monsigny's Le roi et le fermier (RISM 1001236392) and the entr'acte of "
-         "Act 2 in scores (RISM 270002588, 840002266) over 14 pitches, a fourth higher, rhythm included; the title already names the opera."),
+         "Act 2 in scores (RISM 270002588, 840002266) over 14 pitches, rhythm included: a fourth above the arrangement and a tone below "
+         "the scores. The title already names the opera."),
         ("452505019", "Winter", C, "secure", "new",
          "The aria (incipits 1.1.1 and 1.1.2) matches an aria in Winter's scores of Das unterbrochene Opferfest in Dresden (incipit "
          "1.11.1 of RISM 270001398) and Leipzig (incipit 1.12.1 of RISM 201004817), rhythm included, and a Salve regina contrafactum "
@@ -200,9 +206,10 @@ V = {
          "The tenor aria 'Stelle rigide' (incipit 1.1.2) matches the aria (incipit 1.1.1) in Naples excerpts from Pollarolo's Il "
          "Roderico (RISM 850746701) over 13 pitches, rhythm included, the words differing only in spelling; the title names the opera, "
          "and this is Pollarolo's setting."),
-        ("850817530", "Giordani", C, "secure", "anonymous-record",
+        ("850817530", "Giordani", C, "uncertain", "anonymous-record",
          "The aria 'D'un cor che teme vicino danno' (incipit 1.1.1) matches the copy of it in the same library under Giuseppe "
-         "Giordani (incipit 1.1.2 of RISM 850814061), rhythm included; the anonymous record, identified from the libretto, already "
+         "Giordani (incipit 1.1.2 of RISM 850814061), rhythm included. Both records are tentative: that copy is itself untitled and "
+         "its record calls the attribution to Giordani's Nicomede uncertain, and the anonymous record, identified from the libretto, "
          "cross-references Giordani conjecturally."),
         ("850013811", "Sartorio", C, "secure", "title-names-work",
          "The aria 'Se d'altri voi sarete' (incipit 1.1.1) matches the aria in the Venice excerpts from Sartorio's I duo tiranni al "
@@ -214,6 +221,12 @@ V = {
          "The aria 'Ho nel sen la gelosia' (incipit 1.1.1) matches the aria in the Modena excerpts from Il ratto delle Sabine (RISM "
          "850013682) over 16 pitches, rhythm included, barred in 6/4 against 3/4; RISM gives that copy to Agostini only conjecturally, "
          "and the title already names the opera."),
+        ("850814842", "Borghi", C, "disputed", "new",
+         "The aria 'Deh quel pianto a me celate' (incipit 1.2.2) matches the aria 'Deh qual pianto a me celate' in Milan, 'cantata dal "
+         "Sig.r Rubinelli, del Sig.r Giovanni Battista Borghi' (incipit 1.2.1 of RISM 851000310), over 12 pitches, rhythm included, the "
+         "words differing in one letter. The anonymous copy is catalogued as excerpts from Giuseppe Giordani's Nicomede (Genoa 1790, "
+         "with Rubinelli), and its record cross-references Giordani conjecturally; the aria may have travelled with the singer, so "
+         "whose it is stays open. Its first incipit is encoded without a key signature, hence the mismatch with RISM's title key of F major."),
         ("850815864", "Andreozzi", U, "secure", "new",
          "'Del mio sen la pena amara' (incipit 1.1.1) has, under different words, the dotted declamation and rising line of the aria "
          "'Se pietà l'affanno mio' in a print from Andreozzi's Sofronia ed Olindo (incipit 1.2.1 of RISM 991012767) over 13 pitches; "
