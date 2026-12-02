@@ -26,23 +26,23 @@ RISM = "https://rism.online/sources/"
 VEROVIO = "https://cdn.jsdelivr.net/npm/verovio@6.3.0/dist/verovio-toolkit-wasm.js"
 
 STYLE = """
-:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; --notation:none; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; --notation:invert(.88); } }
-:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; --notation:invert(.88); }
+:root { --ink:#1a2130; --muted:#5a6375; --accent:#3f3aa6; --tint:#ecebfa; --rule:#dde1e8; --bg:#f7f8fa; --surface:#fff; --serif:'Iowan Old Style','Palatino Linotype',Palatino,'Book Antiqua',Georgia,serif; --sans:'Avenir Next','Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif; --mono:ui-monospace,Menlo,Consolas,monospace; --notation:none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e4e8f0; --muted:#9aa3b5; --accent:#aeb0ff; --tint:#262a4d; --rule:#2c3342; --bg:#12151c; --surface:#191d27; --notation:invert(.88); } }
+:root[data-theme="dark"] { --ink:#e4e8f0; --muted:#9aa3b5; --accent:#aeb0ff; --tint:#262a4d; --rule:#2c3342; --bg:#12151c; --surface:#191d27; --notation:invert(.88); }
 * { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.5; }
 .wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
-h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
-h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
-h3 { font-size:19px; margin:24px 0 8px; }
+h1 { font-family:var(--serif); font-size:34px; font-weight:600; letter-spacing:-.01em; line-height:1.15; margin:8px 0 6px; }
+h2 { font-family:var(--serif); font-size:24px; font-weight:600; margin:32px 0 10px; }
+h3 { font-family:var(--serif); font-size:19px; margin:24px 0 8px; }
 p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
 a { color:var(--accent); }
 .scroll { overflow-x:auto; }
 table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
 table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
-table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx th { font-size:13px; font-weight:600; color:var(--muted); }
 .where { color:var(--muted); font-size:14px; }
-.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:nowrap; }
+.badge { display:inline-block; font-size:12.5px; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:nowrap; }
 .badge.probable { opacity:.8; } .badge.unresolved, .badge.rejected, .badge.open, .badge.flag { border-color:var(--muted); color:var(--muted); }
 .badges .badge { margin:0 4px 4px 0; }
 ul.flags { font-size:14px; color:var(--muted); }
@@ -50,7 +50,7 @@ ul.flags { font-size:14px; color:var(--muted); }
 .credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
 .mv { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:10px 0 22px; }
 .mv > div { background:var(--surface); border:1px solid var(--rule); padding:10px 12px; min-width:0; }
-.mv h4 { margin:0 0 4px; font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); font-weight:normal; }
+.mv h4 { margin:0 0 4px; font-size:13px; color:var(--muted); font-weight:600; }
 .score { min-height:40px; filter:var(--notation); }
 .score svg { max-width:100%; height:auto; }
 code.pae { display:block; font-family:var(--mono); font-size:12px; color:var(--muted); word-break:break-all; margin-top:6px; }
@@ -262,6 +262,8 @@ def filter_group(key, title, options, data, selected=None):
         else:
             get = evidence_level if key == "evidence" else (lambda lead: lead[key])
             count = sum(any(get(lead) == value for lead in primary_leads(r)) for r in data)
+        if not value or not count:
+            continue  # nothing to pick; a field with every bubble selected does not constrain rows
         active = selected is None or value in selected
         buttons.append(f'<button type="button" class="chip {value}" data-value="{value}" '
                        f'aria-pressed="{str(active).lower()}">{html.escape(label)} <span class="chip-count">{count}</span></button>')
@@ -313,16 +315,17 @@ def results_row(r, genre_labels):
             f'<td class="incipit-count">{"".join(counts)}</td>'
             f'<td data-sort="{list(LABELS).index(r["verdict"])}">{badge(r["verdict"])}{"".join(statuses)}</td>'
             + date_cell(r.get("identified", "")) +
-            f'<td class="explanation">{"".join(notes)}</td></tr>')
+            f'<td class="explanation"><div class="note">{"".join(notes)}</div></td></tr>')
 
 
 def results_section(data, genre_labels):
     available_genres = {slug: label for slug, label in genre_labels.items() if any(r["genre"] == slug for r in data)}
     filters = (filter_group("verdict", "Verdict", LABELS, data, {"confirmed"})
                + filter_group("genre", "Genre", available_genres, data)
+               + '<details class="more-filters"><summary>More filters</summary>'
                + filter_group("attribution", "Authorship", AUTHOR_FILTERS, data)
                + filter_group("prior", "RISM record", PRIOR_FILTERS, data)
-               + filter_group("evidence", "Evidence", EVIDENCE_FILTERS, data))
+               + filter_group("evidence", "Evidence", EVIDENCE_FILTERS, data) + '</details>')
     # Newest identifications first; Python's stable sort keeps the verdict/composer order within a day.
     rows = [results_row(r, genre_labels) for r in sorted(data, key=lambda r: r.get("identified", ""), reverse=True)]
     return (
@@ -374,18 +377,18 @@ def build():
         burn.append(f'<tr><td>{html.escape(g["subject"])}</td><td data-sort="{g["anonymous_with_incipits"]:07d}">{g["anonymous_with_incipits"]:,}</td>'
                     f'<td>{len(done) if g.get("run") else ""}</td><td>{found if g.get("run") else ""}</td><td>{status}</td></tr>')
     body = (
-        "<header><h1>RISM: naming the anonymous</h1>"
+        '<header class="intro"><div class="intro-text"><h1>RISM: naming the anonymous</h1>'
         '<p class="lede">Finding composers for anonymous music by comparing its opening bars '
         'with attributed copies in <a href="https://rism.online/">RISM</a>.</p>'
-        f'<p class="summary-line"><strong>{count["confirmed"]} musical matches</strong> with no prior identification found in RISM.</p>'
+        f'<p class="summary-line"><strong>{count["confirmed"]} musical matches</strong> with no prior identification found in RISM. '
+        f'Also reviewed: {count["probable"]} probable matches, {count["unresolved"]} unresolved copies, '
+        f'and {count["rejected"]} copies with rejected leads.</p>'
+        '<p class="reading-note">A musical match does not settle disputed authorship or establish a new discovery.</p></div>'
         '<ul class="stats">'
         f'<li><strong>{new_secure}</strong><span>Composer identified</span><small>The attributed copies name one composer; no prior link found in RISM'
         + (f'; {in_print} already identified in print' if in_print else '') + '</small></li>'
-        f'<li><strong>{qualified}</strong><span>Identified, composer uncertain</span><small>The music matches, but who wrote it is disputed or unclear; each note says why</small></li></ul>'
-        f'<a class="documented-link" href="documented.html"><strong>{documented}</strong><span>Already documented<small>View separate table &rarr;</small></span></a>'
-        f'<p class="summary-line secondary">Also reviewed: <b>{count["probable"]}</b> probable matches, '
-        f'<b>{count["unresolved"]}</b> unresolved copies, and <b>{count["rejected"]}</b> copies with rejected leads.</p>'
-        '<p class="reading-note">A musical match does not settle disputed authorship or establish a new discovery.</p>'
+        f'<li><strong>{qualified}</strong><span>Identified, composer uncertain</span><small>The music matches, but who wrote it is disputed or unclear; each note says why</small></li>'
+        f'<li class="linked"><strong>{documented}</strong><span><a href="documented.html">Already documented</a></span><small>Identification already recorded in RISM; listed in a separate table</small></li></ul>'
         '<details class="method"><summary>How to read these results</summary>'
         '<ul><li><b>Incipits</b> are the opening bars encoded in RISM. Counts show matching openings out of all encoded openings; '
         'these may represent movements, sections, or instrumental parts.</li>'
