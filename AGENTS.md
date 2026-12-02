@@ -75,6 +75,12 @@ Do not install anything beyond the above without asking.
   2. Give each group to a research session with `prompts/literature-check.md`.
   3. Before applying any finding, re-check it against the quoted source or the RISM record.
   4. A conflict the literature leaves open makes the attribution `disputed` or `uncertain`. One the standard catalogue considers and rejects is cited in the note. A copy already identified in print goes in `data/literature.csv`.
+- **Change a matcher or a lead rule** (`pae.py`, `notation.py`, `leads.py`, `local_search.py`, `larue.py`). Work in this order, so that no lead is read twice:
+  1. Write the cases the change must handle as unit tests in `tests/test_matcher.py`: invented Plaine & Easie strings, no cache, no network, the whole file well under a second. CI runs them on every pull request.
+  2. Calibrate on the sources that already have reviewed verdicts (`research/local-search-2026-12-01/calibrate.py` is the pattern): how many leads name the confirmed composer, against how many without the change. Tune thresholds here. `tools/local_search.py` caches its export scan in `.cache/rism-export/scans/`, keyed on the export, the targets, its constants and the code it runs, so re-running after changing only the rhythm check or the lead cut takes about 20 seconds instead of two minutes.
+  3. Have the code and the calibration reviewed independently (Codex, read-only) before reviewing any lead. For each finding that holds, add a unit test that fails without the fix, then fix it.
+  4. Only then produce the leads, once, and review them. Build the blind round and launch the literature groups as soon as the verdicts are drafted; they don't depend on each other, so run them in parallel. Keep literature groups small (`--size 7`) and run several at once.
+  5. A last independent review covers the verdicts and the report, not the code again.
 - **Report to RISM.** Corrections go to the RISM Editorial Network at contact@rism.info, citing record IDs, or through the "Report an issue" form on a RISM Online record. Draft only when asked, and send nothing without the person's explicit go-ahead.
 
 ## Rules that earlier mistakes taught
@@ -86,6 +92,7 @@ Do not install anything beyond the above without asking.
 - **Prior identification.** "Not noted in RISM" does not mean unknown to scholars. Check the composer's thematic catalogue, and say what could not be reached.
 - **Notes.** Cite RISM's own incipit labels and record numbers, and never computed movement numbers; the tests enforce this. Pages state current findings; history belongs in Git and `research/`.
 - **Review.** After each substantive change, have an independent reviewer (another model or a person) review it read-only, and apply only the findings that hold up against the records. Re-check any fact a reviewer or research agent supplies before it goes into a note.
+- **Long-running decoding.** Verovio segfaults on some malformed incipits. Decode many incipits only through `notation.events_many`, which runs Verovio in a worker process, so a crash costs one incipit instead of silently ending the run; and check a script's exit code before reading its output file.
 - **Running Codex as the reviewer.** `codex exec` reads stdin into its prompt, so run it as `codex exec -s read-only ... < /dev/null`. Otherwise a background run waits forever on stdin.
 
 ## Checks before committing
@@ -97,7 +104,8 @@ uv run python docs/_build_site.py
 uv run python tools/readme_table.py
 ```
 
-CI runs the tests and fails if `docs/` is stale. Include the rebuilt site and README when data
+`tests/test_data.py` checks the data and verdicts; `tests/test_matcher.py` unit-tests the matchers.
+CI runs both and fails if `docs/` is stale. Include the rebuilt site and README when data
 changes.
 
 ## Repository hygiene

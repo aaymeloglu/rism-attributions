@@ -193,40 +193,6 @@ def test_concordances_are_reviewed():
         assert all(m["pitches"] >= 8 for m in c["incipits"]), c
 
 
-def test_pae_parser():
-    from pae import anchored, pitches, sim
-    a = pitches("''8GGAGE/4C8CC4D8DD/4E8CGGAGE", "n")
-    b = pitches("8''G{GAGE}/4C8{CC}4D8{DD}/4E8{CG}{GAGE}/", "n")
-    assert a[:5] == [79, 79, 81, 79, 76]
-    assert sim(a, b) == 12, "grouping braces must not change pitches"
-    assert sim(pitches("''8GGAGE", "n"), pitches("''8AABAxF", "n")) == 4, "comparison is by interval"
-    assert pitches("'4B", "bBE") == [70] and pitches("'4nB", "bBE") == [71]
-    assert len(pitches("'4ABAG/i/i/", "n")) == len(pitches("'4ABAG/ABAG/ABAG/", "n")) == 12, "measure repeat"
-    assert pitches("!{6'B''B}!ff/", "bBE") == [70, 82] * 3, "repeated group: once plus one per f"
-    assert pitches("'4Dqq6{EDC}r8E", "xFC") == [62, 64] and pitches("'4Dqq6{EDC}r8E", "xFC", graces=True) == [62, 64, 62, 61, 64]
-    assert pitches("'4xFF/F", "n") == [66, 66, 65], "an accidental holds to the end of the measure"
-    assert pitches("'4xFF''F", "n") == [66, 66, 77], "only in the same octave"
-    assert pitches("'4nBB/B", "bBE") == [71, 71, 70] and pitches("'4xF$bBE F", "n") == [66, 65]
-    assert pitches("@3/4 %C-1'4CDE", "n") == [60, 62, 64] and pitches("$bBE'4B", "n") == [70]
-    late = pitches("=4/''GF/AG/{6FGFE}{DC'BnA}/4B-/", "bBEA")
-    full = pitches("{8.6'B''E8'BB}/B4G8A/B4E8F/{G-E}-/4''GF/AG/{6FGFE}{DC'BnA}/4", "bBEA")
-    assert sim(late, full) < 3 and anchored(late, full)[0] >= 12, "a part entering after rests still matches"
-
-
-def test_best_eligible_witness_wins():
-    """A longer agreement that fails the figuration test must not hide a shorter one that passes."""
-    from leads import compare, matches
-    anon = {"inc": "1.1.1", "voice": "vl 1", "keysig": "n", "timesig": "c", "text": "",
-            "data": "''8CECE/CECE/CECE/CECE/DGAB/''C'BAG/FEDC"}
-    tremolo = ("1", [{"inc": "1.1.1", "voice": "vl 1", "keysig": "n", "timesig": "c", "text": "",
-                      "data": "''8CECE/CECE/CECE/CECE/CECE/CECE/CECE"}])
-    melody = ("2", [{"inc": "1.1.1", "voice": "vl 1", "keysig": "n", "timesig": "c", "text": "",
-                     "data": "''8E/DGAB/''C'BAG/FEDC/"}])
-    best = compare(anon, [tremolo, melody])
-    assert best["source"] == "2" and matches(best), best
-    assert any(w["source"] == "1" for w in best.get("failed_witnesses", [])), "failing witness stays visible"
-
-
 def test_verdict_helper_instances_do_not_clobber(tmp_path):
     """Two Verdicts instances saving in turn must keep both sets of edits."""
     import shutil
@@ -416,30 +382,6 @@ def test_verdicts_are_dated():
         assert bool(rec["identified"]) == (rec["verdict"] in ("confirmed", "probable")), rec["id"]
 
 
-def test_pae_letters():
-    """LaRue-style letters: repeats kept, a tie merges only the same letter, chords keep their first
-    note, grace notes only on request. Invented examples."""
-    import pae
-    assert pae.letters("4C+C8DD") == "CDD"
-    assert pae.letters("4F+D") == "FD"
-    assert pae.letters("4C^E+/D^EF") == "CDF"
-    assert pae.letters("8-C{gDC}E") == "CCE"
-    assert pae.letters("8-C{gDC}E", graces=True) == "CDCE"
-    assert pae.letters("4CD/i/") == "CDCD"
-
-
-def test_larue_expand_and_keys():
-    import larue
-    assert larue.expand("3GBD2C") == "GGGBDCC"
-    assert larue.expand("2F#GN2A") == "FFGAA"
-    assert larue.keys_from_signature("xFC") == {"D", "B-"}
-    assert larue.keys_from_signature("bBEA") == {"E$", "C-"}
-    assert larue.keys_from_signature("B569") == set()
-    assert not larue.same_composer("STAMITZ, Anton (1754-c.1820)", "Stamitz, Johann (1717-1757)")
-    assert larue.same_composer("TOESCHI, Cari Joseph", "Toeschi, Carl Joseph (1731-1788)")
-    assert larue.same_composer("MARTIN Y SOLER, Vicente (1754-1806)", "Martín y Soler, Vicente (1754-1806)")
-
-
 def test_larue_pages_are_linked():
     """Every reference to a LaRue line gives its page, and the whole 'line N, p. P' links to that page
     on Manifold."""
@@ -454,52 +396,3 @@ def test_larue_pages_are_linked():
         out = _build_site.prose(t)
         for ref, page in re.findall(r"(\blines? \d+(?:-\d+)?, p\. (\d+))", after):
             assert f'#page_{page}">{ref}</a>' in out, (t[:80], ref)
-
-
-def test_staff_positions_and_rhythm():
-    """Local search: staff positions ignore accidentals; events merge ties, scale tuplets and drop
-    graces; rhythm agreement compares duration ratios, so halved note values still agree. Invented
-    examples."""
-    import pae
-    import notation
-    import local_search
-    assert pae.staff_positions("'4CDE8F") == pae.staff_positions("'4xCDxEF") == [28, 29, 30, 31]
-    ev = notation.events("G-2", "", "4/4", "4C+8CD(6EFG)4A")
-    assert [p for p, _ in ev] == [60, 62, 64, 65, 67, 69]
-    assert ev[0][1] == 1.5 and abs(ev[2][1] - 1 / 6) < 1e-9
-    a = notation.events("G-2", "", "4/4", "4CDEF/GABC")
-    halved = notation.events("G-2", "", "2/4", "8CDEF/GABC")
-    other = notation.events("G-2", "", "4/4", "8CDEF4G8A/2BC")
-    assert local_search.rhythm_agreement(a, halved) == 8
-    assert local_search.rhythm_agreement(a, other) == 4
-
-
-def test_local_search_edge_cases():
-    """Fixes from review: mensural durations are read, a duration the decoder cannot read never
-    agrees, whole-bar rests count, a clef change with '+' is not a note, and a longer agreement later
-    in an incipit does not hide one at the opening. Invented examples."""
-    import pae
-    import notation
-    import local_search
-    assert pae.staff_positions("4CDF/%C+3ACE") == pae.staff_positions("4CDF/ACE")
-    assert local_search.rhythm_agreement([(60, 1.0), (62, 0.0), (64, 0.0), (65, 1.0)], [(60, 1.0), (62, 1.0), (64, 2.0), (65, 1.0)]) < 4
-    rest = notation.events("G-2", "", "4/4", "4CDEF/=2/4GABC")
-    plain = notation.events("G-2", "", "4/4", "4CDEF/GABC")
-    assert rest[3][1] == 9.0 and plain[3][1] == 1.0
-    opening = [60, 62, 64, 65, 67, 69, 71, 72, 74, 76]
-    later = opening + [50, 53, 57] + [40 + k for k in range(20)]
-    other = [61, 63] + [40 + k for k in range(20)]
-    assert local_search._agreement(opening, later) == 10
-    assert local_search._agreement(opening, other) == 0
-
-
-def test_local_search_rhythm_unknowns():
-    """From the second review: a long note followed by a rest is not a quarter note, and a metre change
-    sets the length of a following whole-bar rest. Invented examples."""
-    import notation
-    import local_search
-    long_rest = notation.events("G-2", "", "c/", "4CEGD/0F4-AEB/4GCAD")
-    plain = notation.events("G-2", "", "c/", "4CEGD/4FAEB/4GCAD")
-    assert local_search.rhythm_agreement(long_rest, plain) < 8
-    changed = notation.events("G-2", "", "c", "2E@3/4=/4A")
-    assert changed[0][1] == 5.0
