@@ -8,6 +8,28 @@
   const leads = new Map(rows.map(row => [row, JSON.parse(row.dataset.leads)]));
   const count = document.getElementById('result-count');
   const empty = document.getElementById('no-results');
+  const moreSummary = document.querySelector('.more-filters > summary');
+  // Long explanations are cut to three lines until opened. Hidden rows have no height, so each note
+  // is measured the first time its row is shown.
+  function fitNotes() {
+    const fresh = rows.filter(row => !row.hidden && !row.dataset.fitted).map(row => row.querySelector('.note')).filter(Boolean);
+    const long = fresh.filter(note => note.scrollHeight > note.clientHeight + 2);
+    fresh.forEach(note => { note.closest('tr').dataset.fitted = '1'; });
+    long.forEach(note => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'note-toggle';
+      button.textContent = 'Show all';
+      button.setAttribute('aria-expanded', 'false');
+      button.addEventListener('click', () => {
+        const openNow = note.classList.toggle('open');
+        button.textContent = openNow ? 'Show less' : 'Show all';
+        button.setAttribute('aria-expanded', String(openNow));
+      });
+      note.after(button);
+    });
+  }
+  table.classList.add('clamped');
   function applyFilters() {
     const selected = Object.fromEntries(groups.map(group => [group.dataset.filter,
       new Set(Array.from(group.querySelectorAll('[data-value][aria-pressed="true"]')).map(button => button.dataset.value))]));
@@ -18,16 +40,24 @@
       button.textContent = action;
       button.setAttribute('aria-label', `${allSelected ? 'Clear' : 'Select'} all ${group.querySelector('legend').textContent} filters`);
     });
+    // A field with every bubble selected does not constrain rows, so copies the field was never
+    // assessed for (rejected leads) stay in until someone narrows it.
+    const open = Object.fromEntries(groups.map(group => [group.dataset.filter,
+      selected[group.dataset.filter].size === group.querySelectorAll('[data-value]').length]));
+    const allows = (field, value) => open[field] || selected[field].has(value);
+    const narrowed = groups.filter(group => group.closest('.more-filters') && !open[group.dataset.filter]).length;
+    if (moreSummary) moreSummary.textContent = narrowed ? `More filters (${narrowed} in use)` : 'More filters';
     let visible = 0;
     rows.forEach(row => {
       const matches = selected.verdict.has(row.dataset.verdict) && selected.genre.has(row.dataset.genre)
-        && leads.get(row).some(lead => selected.attribution.has(lead.attribution) && selected.prior.has(lead.prior)
-          && selected.evidence.has(lead.evidence));
+        && leads.get(row).some(lead => allows('attribution', lead.attribution) && allows('prior', lead.prior)
+          && allows('evidence', lead.evidence));
       row.hidden = !matches;
       if (matches) visible++;
     });
-    count.textContent = `${visible} of ${rows.length} copies · Select bubbles to combine filters. Bubble counts are totals for this table.`;
+    count.textContent = `Showing ${visible} of ${rows.length} copies. Bubble counts are totals for this table.`;
     empty.hidden = visible !== 0;
+    fitNotes();
   }
   groups.forEach(group => {
     group.addEventListener('click', event => {
