@@ -1,0 +1,12 @@
+You are reviewing commit HEAD (716fdd6) of this repository against origin/main (1358e7d): a third random sample of 200 anonymous sonatas from RISM, with leads, hand verdicts, a blind re-read, a literature check and site export. Read METHOD.md for the pipeline and verdict vocabulary, and research/sonatas-sample3-2026-12-03/README.md for what was done. The verdicts are in research/sonatas-sample3-2026-12-03/verdicts.py (applied to data/verdicts.csv). RISM records are cached as JSON-LD in .cache/rism/ (tools/rism.py reads them: rism.source(id), rism.incipits(src)); tools/notation.py decodes Plaine & Easie incipits (notation.readable(clef, keysig, timesig, data)). Run code with `uv run python`. Do not use the network except as needed to read already-cached records (the cache should suffice). Do not modify any file.
+
+Check every one of the 23 new leads (sources in runs/sonatas/results.json after index 300) against the cached RISM records, incipit by incipit:
+- Is each verdict (confirmed / probable / unresolved / rejected) right? Look especially for confirmed matches that rest on generic figures or on an opening only, and for rejections that missed a real continuation.
+- Is each attribution (secure / disputed / ...) and prior (new / anonymous-record / comparator-record) right, given the anonymous record's own notes and the comparators' qualifiers and notes?
+- Is every factual claim in each verdict note accurate: note counts (count sounding attacks, not collapsed pitches), incipit numbers, RISM ids, shelfmarks, catalogue numbers, keys, titles quoted from the records (distinguish the standardized title from the title on the source)?
+- Are the two new anonymous concordance verdicts in data/concordance_verdicts.csv right?
+- Is research/sonatas-sample3-2026-12-03/README.md accurate (counts, rule labels per lead, library names, what the literature found)? Check the literature claims against research/sonatas-sample3-2026-12-03/literature-check.json evidence; flag any claim the evidence does not support.
+- Did the rerun change anything for the first 300 sources (compare runs/sonatas/leads.json and data/verdicts.csv with origin/main)?
+- Review the tools/readme_table.py change and the tests/test_data.py change.
+
+Report findings ranked by severity (P1 = a wrong published verdict or false claim; P2 = an inaccuracy or missing qualification; P3 = minor), each with the evidence (record ids, incipit data) and a concrete fix. End with your recommended tally for this sample. Be concise and evidence-based; say so plainly when something checks out.
