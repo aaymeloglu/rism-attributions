@@ -1,0 +1,110 @@
+[
+ {
+  "item": "JXHTJ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "G G G G F# G then falls to C D; anonymous F F F F E F E D D G F steps down by step instead, and the metre (c with whole notes) differs"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "contour Bb Bb Bb Bb A Bb A G resembles F F F F E F E D, but the rhythm is in dotted halves, the q/h order is swapped, and it goes on to Gb where the anonymous line repeats D and leaps to G"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Bb Bb Bb Bb A Bb A G Eb in whole and half notes in cut time; it ends G-Eb where the anonymous line has D D G F; generic descending bass"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 11,
+    "reason": "F2 | F2 F3 | F3 E3 | F3 E3 | D3 D3 G3 F3, identical pitches and rhythm (tie instead of repeated F), and it continues"
+   }
+  }
+ },
+ {
+  "item": "BSPNL",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "vocal line D D G A G F# G B C B A, an unrelated melody in a different metre"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "eighth-note pickup figure G C, rest, C D C B; only a generic turn and different rhythm"
+   },
+   "C": {
+    "verdict": "unsure",
+    "reason": "only F5 G F E F encoded, identical to the anonymous bar 1-2 in key and metre, but it is just the opening turn figure; nothing beyond it to compare"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "6/4 with turn figure rest-C D C B C (pickup eighth before the turn); the arpeggio C E G C opening and the rhythm differ"
+   }
+  }
+ },
+ {
+  "item": "PXKXS",
+  "candidates": {
+   "A": {
+    "verdict": "unsure",
+    "reason": "pitches F E F C D C Bb A Bb C equal the anonymous F E F C D C Bb A Bb C, but in irregular sixteenth/eighth diminution (s s e s s e. s s s e) that is not proportional to the anonymous quarters and eighths; it may be a vocal version or a coincidence"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "F E | F C | D C Bb | A Bb C | C Bb, identical pitches and rhythm (ties instead of repeated notes), and it continues"
+   },
+   "C": {
+    "verdict": "unsure",
+    "reason": "C B C G | A G F E is the anonymous F E F C | D C Bb A a fourth lower in the same rhythm, but it stops on a held E (a cadence) where the anonymous line goes on A Bb C; too short and generic to decide"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "dotted Bb A Bb F | G F | Eb D Eb F in 3/4, a different melody"
+   }
+  }
+ },
+ {
+  "item": "WRHMZ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "bass line in broken octaves D D C# D A F# A; only the scale descent B A G F# E D is shared"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "bar 2-3: A G# F# E D C# B | A C# E F# G# is the anonymous D C# B A G F# E | D F# A B C# a fourth lower in the same rhythm; the anonymous line starts one bar later"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Bb major broken chords F D F D Bb F; a different melody and rhythm"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "rising scales F G A Bb C D E F; only generic scale material"
+   }
+  }
+ },
+ {
+  "item": "NDNPJ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A-major chord, then a 32nd-note run A B C# and a descent B A G# F#; unrelated to E E D C D C F E E"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "A A B C# D C# B in dotted rhythm, which does not match E E D C D C F E"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "D C# D E C# B A in dotted figures with rests; a different melody"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "c metre, G F Eb Eb F G | G F Eb F Eb; a different contour and rhythm"
+   }
+  }
+ }
+]

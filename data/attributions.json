@@ -5811,7 +5811,12 @@
        "timesig": "c",
        "data": "{8.6,BB}/4'E{8.6,BB}4'F{8.6,BB}/4'GE8-{''6C'B}{AGFE}/4D+{6DDEF}"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -7975,7 +7980,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "No. 1 of this anonymous London print of twelve keyboard sonatas (Welcker; incipit 1.1.1, 3/8) matches the opening of Sonata I of Ignazio Cirri's op. 1 organ sonatas (RISM 1001281527, the Dresden copy of the print) for all 12 notes of both incipits, rhythm and tie included. Only the first sonata of the London print is encoded.",
+    "note": "No. 1 of this anonymous London print of twelve keyboard sonatas (probably Welcker's: RISM gives '[London, Peter Welcker?]'; incipit 1.1.1, 3/8) matches the opening of Sonata I of Ignazio Cirri's op. 1 organ sonatas (RISM 1001281527, the Dresden copy of the print) for all 12 notes of both incipits, rhythm and tie included. Only the first sonata of the London print is encoded.",
     "date": "2026-12-04",
     "class": "plausible",
     "prior_documentation": [],
@@ -8013,7 +8018,12 @@
        "timesig": "3/8",
        "data": "{''8GFE}/{D'B''C}/{'6B''CD}'4G+/{8GFE}/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -8773,7 +8783,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "'A new Sonnata', the first violin part dated 10 May 1693 in this London manuscript, is Corelli's B minor trio sonata op. 3 no. 4 (printed 1689) a tone lower, in A minor: its Largo, 'Canzona', Adagio and Presto (incipits 1.1.1 to 1.4.1) match the Largo, Vivace, Adagio and Presto of the first violin in the Dresden copy of op. 3 (RISM 1001222610, incipits 1.1.1 to 1.4.1) for 19, 9, 9 and 20 notes, rhythm included; in the Largo one sixteenth differs. The London copy writes the Adagio in 3, Dresden in 3/8.",
+    "note": "'A new Sonnata', the first violin part dated 10 May 1693 in this London manuscript, is Corelli's B minor trio sonata op. 3 no. 4 (printed 1689) a tone lower, in A minor: all four encoded openings, its Largo, 'Canzona', Adagio and Presto (incipits 1.1.1 to 1.4.1), match the Largo, Vivace, Adagio and Presto of the first violin in the Dresden copy of op. 3 (RISM 1001222610, incipits 1.1.1 to 1.4.1). The London incipits have 19, 9, 9 and 19 notes. The Canzona and Adagio agree throughout; the Largo and Presto agree in 18 of 19, rhythm included. In the Largo the eighth note is A where Dresden has C sharp, and the rest after it is an eighth where Dresden has a quarter; in the Presto the fifteenth note is B in both copies, so not transposed. The London copy writes the Adagio in 3, Dresden in 3/8. Two Bach hits of the search are BWV 579, which RISM 200020988 describes as a fugue on Corelli's theme.",
     "date": "2026-12-04",
     "class": "strong",
     "prior_documentation": [],
@@ -8827,7 +8837,12 @@
         "same_voice": true,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 Canzona.",
@@ -8889,7 +8904,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      },
      {
       "incipit": "1.3.1 Adagio",
@@ -8936,7 +8956,12 @@
         "same_voice": true,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      },
      {
       "incipit": "1.4.1 Presto",
@@ -8983,7 +9008,12 @@
         "same_voice": true,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -20635,7 +20665,12 @@
        "timesig": "c",
        "data": "4''E-G-/6-{'ExFxG}{AB''CD}2E+/E4EE/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 ANDANTE con moto",
@@ -21928,7 +21963,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -25645,7 +25685,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "This Brussels violin sonata's Andante (incipit 1.1.1, 3/4) matches the Largo of Sonata 9 in Vienna's Mascitti manuscript of fifteen sonatas (RISM 600236340) for the first 12 notes, and then for two of the next three: Vienna opens with a sixteenth rather than an eighth, ties the C over the fourth bar where Brussels repeats it, and has C where Brussels has a second B flat.",
+    "note": "This Brussels violin sonata is Mascitti's op. 2 no. 9. Its Andante (incipit 1.1.1, 3/4) matches the Largo of Sonata 9 in Vienna's Mascitti manuscript of fifteen sonatas (RISM 600236340) for the first 12 notes, and then for two of the next three: Vienna opens with a sixteenth rather than an eighth, ties the C over the fourth bar where Brussels repeats it, and has C where Brussels has a second B flat. A Rostock copy, 'SONATA. IX.' in a manuscript of Mascitti's 'Opera Seconda' (RISM 1001152605, D-ROu Mus. Saec. XVII.18-29), agrees in more: its bass (1.1.2) is the Brussels bass (1.1.2) through its last note, and its Gavotta (1.4.1) is the Brussels Gavotte (1.2.1) through its last note, each differing only in a tie. The Brussels Air (1.3.1) shares the first and third bars of the Rostock Sarabanta (1.3.1) and differs between them. The search had not returned the Rostock copy.",
     "date": "2026-12-04",
     "class": "plausible",
     "prior_documentation": [],
@@ -25683,7 +25723,12 @@
        "timesig": "3/4",
        "data": "''6F/4.F{8'FGA}/4GC{8.''C6'B}/4AF''4C+/{8.C6D}4.'B''8C/4'B4.A"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      },
      {
       "incipit": "1.1.2",
@@ -25696,9 +25741,29 @@
        "data": "6,,F/4F2,F/4F2E/F4E/4.D{8D8.G6F}/"
       },
       "notes": 8,
-      "overlap": 0,
-      "from_start": 0,
-      "counts": false
+      "overlap": 8,
+      "from_start": 8,
+      "counts": true,
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04d",
+       "note": ""
+      },
+      "match": {
+       "source": "1001152605",
+       "incipit": "1.1.2",
+       "voice": "b",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "F-4",
+       "keysig": "bB",
+       "timesig": "3/4",
+       "data": ",,6F/4F,2F+/4F2E/F4E/4.D{8D8.G6F}/{8.E6C},4F,,F/"
+      }
      },
      {
       "incipit": "1.2.1 Gavotte. Allegro",
@@ -25711,9 +25776,29 @@
        "data": "4''FE/FC/D{8C'B}/{AB}4''C/C'B/"
       },
       "notes": 11,
-      "overlap": 0,
-      "from_start": 0,
-      "counts": false
+      "overlap": 11,
+      "from_start": 11,
+      "counts": true,
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04d",
+       "note": ""
+      },
+      "match": {
+       "source": "1001152605",
+       "incipit": "1.4.1 Gavotta Allegro",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "2/4",
+       "data": "''FE/FC/D{8C'B}/{AB}''4C+/C'B+/{8.B''6C'8.A6B}/4.G8F/2F/"
+      }
      },
      {
       "incipit": "1.3.1 Air.",
@@ -25732,12 +25817,16 @@
      }
     ],
     "incipits_matched": [
-     "1.1.1 Andante"
+     "1.1.1 Andante",
+     "1.1.2",
+     "1.2.1 Gavotte. Allegro"
     ],
     "agreeing_copies": [
+     "1001152605",
      "600236340"
     ],
     "agreeing_manuscripts": [
+     "Universitätsbibliothek Rostock, Sondersammlungen (D-ROu), Mus. Saec. XVII.18-29",
      "Österreichische Nationalbibliothek, Musiksammlung (A-Wn), E. M. 36"
     ],
     "sources": [
@@ -30829,7 +30918,12 @@
        "timesig": "2/4",
        "data": "4''F8{G6FE}/4F-/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "unsure",
+       "by": "blind-2026-12-04d",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -42139,7 +42233,12 @@
        "timesig": "6/8",
        "data": "8''C/48FC{8'A''C'F}/48EGBB/{8AB''C}{DE6GF}/48EDCC/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -44244,7 +44343,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "'Sonate II' in this Sarnen book for piano four hands is Vanhal's second sonata for four hands in Dresden (RISM 1001168982, WeiV 12a.20): the primo of the opening Adagio (incipit 1.1.1, 12 notes) and of the second Adagio and the finale (incipits 1.3.1 and 1.4.1, 10 and 13 notes) match the Dresden incipits 1.1.1, 1.2.1 and 1.3.1, rhythm included. Dresden encodes its first movement as 'Adagio Allegro' under one incipit, so the Sarnen Allegro (1.2.1) has no counterpart there. A second copy (RISM 900009668) agrees.",
+    "note": "'Sonate II' in this Sarnen book for piano four hands is Vanhal's second sonata for four hands in Dresden (RISM 1001168982, WeiV 12a.20): the primo of the opening Adagio (incipit 1.1.1, 12 notes) and of the second Adagio and the finale (incipits 1.3.1 and 1.4.1, 10 and 13 notes) match the Dresden incipits 1.1.1, 1.2.1 and 1.3.1, rhythm included. Dresden encodes its first movement as 'Adagio Allegro' under one incipit, so the Sarnen Allegro (1.2.1) has no counterpart there. A second copy, at New Haven (RISM 900009668, WeiV 12a.20), agrees in all three. Two anonymous items of one Oberbüren manuscript, CH-OB MS 4, are also this sonata: an Adagio in F (RISM 400227407) has all 16 notes of the Sarnen second Adagio and an Allegro in C (RISM 400227408) all 13 of its finale.",
     "date": "2026-12-04",
     "class": "strong",
     "prior_documentation": [],
@@ -44301,7 +44400,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 Allegro",
@@ -44363,7 +44467,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      },
      {
       "incipit": "1.4.1 Allegro",
@@ -44410,7 +44519,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04c",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -58632,7 +58746,7 @@
     "verdict": "probable",
     "attribution": "secure",
     "prior": "new",
-    "note": "The 'Andante maestoso' of this Eichstätt violin duet (incipit 1.1.1, G major) is Pleyel's Hymne à la liberté, BenP 705, a fifth higher: its first 10 notes match the voice of the Augsburg copy of the song (RISM 1001010484, incipit 1.1.1, Maestoso, C major), the duet writing out the hymn's appoggiatura, and five more copies of the hymn agree. An arrangement of a vocal work for two violins; who made it is not known.",
+    "note": "The 'Andante maestoso' of this Eichstätt violin duet (incipit 1.1.1, G major) is Pleyel's Hymne à la liberté, BenP 705, a fifth higher: its first 10 notes match the voice of the Ulm copy of the song (Stadtarchiv Ulm, D-Ua H Wagner 12, headed 'Chant'; RISM 1001010484, incipit 1.1.1, Maestoso, C major), the duet writing out the hymn's appoggiatura, and five more copies of the hymn agree. An arrangement of a vocal work for two violins; who made it is not known.",
     "date": "2026-12-04",
     "class": "good",
     "prior_documentation": [],
@@ -63472,6 +63586,80 @@
   "identified": ""
  },
  {
+  "id": "500500385",
+  "genre": "sonatas",
+  "label": "Sonatas–C major; Manuscript copy; HR-CRb I/20",
+  "shelfmark": "HR-CRb I/20",
+  "leads": [
+   {
+    "composer": "Just, Johann August (1750c-1791)",
+    "identity": "",
+    "verdict": "unresolved",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "Eleven notes in diminution: this Cres sonatina's C major Allegretto in 3/4 (incipit 1.1.1: G, C, E, then D, C sharp, D, E, D, then G, D, F) is notes 6 to 16 of the F major Allegro molto in 2/4 of a Dresden sonata under Just (RISM 211020210, 1.1.1), which has them a fourth higher and at a quarter of the values, chromatic turn and leap included, after an opening turn of 32nd notes the Cres copy does not have. The Dresden incipit then lengthens the phrase end, rests and ends on B flat. One part of each and a metre that differs; relationship open.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegretto",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "3/4",
+       "data": "'4G''CE/{8DxCDE}4D/'G''DF/{8ExDEF}4E/"
+      },
+      "notes": 16,
+      "overlap": 11,
+      "from_start": 1,
+      "counts": true,
+      "match": {
+       "source": "211020210",
+       "incipit": "1.1.1 Allegro molto",
+       "voice": "cemb",
+       "text": "",
+       "offset": [
+        0,
+        5
+       ],
+       "first": true,
+       "clef": "C-1",
+       "keysig": "bB",
+       "timesig": "2/4",
+       "data": "{3'FEFG8A}6-{CFA}/{3GxFGA8G}6-{CGB}/"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegretto"
+    ],
+    "agreeing_copies": [
+     "211020210"
+    ],
+    "agreeing_manuscripts": [
+     "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB) (D-Dl), Mus.3755-R-8"
+    ],
+    "sources": [
+     {
+      "id": "211020210",
+      "label": "Sonatas–F major; Manuscript copy; D-Dl Mus.3755-R-8"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "unresolved",
+  "identified": ""
+ },
+ {
   "id": "190004287",
   "genre": "symphonies",
   "label": "?Concertos?–D major (Excerpts); Manuscript copy; S-HÄ ohne Signatur",
@@ -64133,6 +64321,80 @@
      {
       "id": "1001179873",
       "label": "Angelus Domini descendit–G major; Autograph manuscript; BemN VII.16; D-Dl Mus.3480-E-42"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "unresolved",
+  "identified": ""
+ },
+ {
+  "id": "850694373",
+  "genre": "sonatas",
+  "label": "Sonatine–C major; Manuscript copy; I-SSVcap Ms 463@2",
+  "shelfmark": "I-SSVcap Ms 463@2",
+  "leads": [
+   {
+    "composer": "Opletal, Jan",
+    "identity": "",
+    "verdict": "unresolved",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "Fifteen notes a tone apart: this C major sonatina in 2/4 (incipit 1.1.1: C, D, E, E, D, C, D, E, F, F, E, D, D, C, B) is notes 7 to 21 of Opletal's D major écossaise in 2/4 (Prague, RISM 551002390, 1.1.1), a tone higher with the same spacing, after the écossaise has stated the figure once; the pickup, two bars and the next downbeat agree, then the cadences differ. A stepwise sequence and the opening of one part of each; relationship open.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1",
+      "voice": "cemb",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "2/4",
+       "data": "{6''CD}/{8E6ED}{8C6DE}/{8F6FE}{8D6DC}/{8'B6BA}{8G''G}/4F{8E6CD}/"
+      },
+      "notes": 19,
+      "overlap": 12,
+      "from_start": 7,
+      "counts": true,
+      "match": {
+       "source": "551002390",
+       "incipit": "1.1.1 [Eccosaise Nro] 4",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        4
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "2/4",
+       "data": "''{6DE}/{8F6FE}{8D6DE}/{8F6FE}{8D6EF}/{8G6GF}{866EED}6/{CDEC}8D://:6{DF}866{AAG}{8F6'''DC}/6{''B'''C''BA}8{B6BA}/"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1"
+    ],
+    "agreeing_copies": [
+     "551002390"
+    ],
+    "agreeing_manuscripts": [
+     "Národní knihovna České republiky (CZ-Pu), 59 R 1207"
+    ],
+    "sources": [
+     {
+      "id": "551002390",
+      "label": "Écossaises–D major; Manuscript copy; CZ-Pu 59 R 1207"
      }
     ]
    }
@@ -66379,7 +66641,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "One or two notes at an offset: the bassoon's Andantino and Menuetto (incipits 1.2.1, 1.3.1) against the keyboard of the song 'An den Mond' (RISM 1001010474, incipit 1.1.1), a vocal work in another key and metre.",
+    "note": "Shared steps in other rhythms: the bassoon's Andantino and Menuetto (incipits 1.2.1, 1.3.1) share eight and ten pitches, grace notes aside, with the keyboard of the song 'An den Mond' (RISM 1001010474, incipit 1.1.1), but the song's dotted quarters and 32nd-note turns are not the Andantino's sixteenths or the Menuetto's quarter-note steps and rests; a vocal work in another key.",
     "date": "2026-12-04",
     "class": "strong",
     "prior_documentation": [],
@@ -68147,7 +68409,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "The local search's lead: the Allegro assai of this Salem violin duet (incipit 1.3.1) and the first violin of the Tutti of Duntz's cantata 'Die Starken bedürfen des Arztes nicht' (RISM 450109916, incipit 1.1.1, Vivace), a vocal work, both break the D major triad upward twice and then step down from B, the cantata at half the values; a stock figure, and the cantata's next bar goes on in figures the duet does not have.",
+    "note": "The local search's lead: the Allegro assai of this Salem violin duet (incipit 1.3.1) and the first violin of the Tutti of Duntz's cantata 'Die Starken bedürfen des Arztes nicht' (RISM 450109916, incipit 1.1.1, Vivace), a vocal work, both break the D major triad upward twice and then step down from B, the cantata at half the values. All 13 notes of the duet's incipit occur in the cantata (and in a second copy, RISM 450111710), but within them the duet holds B across a tie where the cantata starts a 32nd-note turn on B. A stock figure.",
     "date": "2026-12-04",
     "class": "good",
     "prior_documentation": [],
@@ -68818,7 +69080,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "One note at an offset: this Berkeley violin sonata's bass (incipit 1.1.1, 12/8) against the first violin of an excerpt from Ipermestra (RISM 400110720, incipit 1.1.2, 3/4), a vocal work.",
+    "note": "Same pitches, other music: all 10 notes of this Berkeley violin sonata's bass (incipit 1.1.1, Adagio, 12/8), F sharp, G, A, three A's an octave down, then G, F sharp, E, D, are, two octaves lower, the first violin of an excerpt from Ipermestra (RISM 400110720, incipit 1.1.2, 3/4) from its second note; but the bass moves in eighths where the violin holds half notes, a falling D major line both, in a vocal work.",
     "date": "2026-12-04",
     "class": "plausible",
     "prior_documentation": [],
@@ -69714,7 +69976,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "One note at an offset: an organ Larghetto in C (incipit 1.1.1) against the soprano of the sacred piece 'Solches ist eine Weise in Israel' (RISM 303000577), a vocal work in F.",
+    "note": "Same pitches, other rhythm: an organ Larghetto in C (incipit 1.1.1) shares 11 successive pitches, transposed, with the soprano of the sacred piece 'Solches ist eine Weise in Israel' (RISM 303000577), a vocal work in F, but the organ runs in sixteenths where the voice holds quarters and halves between rests.",
     "date": "2026-12-04",
     "class": "plausible",
     "prior_documentation": [],
@@ -69777,32 +70039,6 @@
     "attribution_flags": [
      "1001058045: composer qualified as Doubtful"
     ],
-    "internal_matches": [],
-    "anonymous_record_authorship": [],
-    "literature": ""
-   }
-  ],
-  "rism_update": "",
-  "verdict": "rejected",
-  "identified": ""
- },
- {
-  "id": "500500385",
-  "genre": "sonatas",
-  "label": "Sonatas–C major; Manuscript copy; HR-CRb I/20",
-  "shelfmark": "HR-CRb I/20",
-  "leads": [
-   {
-    "composer": "Just, Johann August (1750c-1791)",
-    "identity": "",
-    "verdict": "rejected",
-    "attribution": "",
-    "prior": "",
-    "note": "One note at an offset: this Cres sonatina's Allegretto in 3/4 (incipit 1.1.1) against an F major Allegro molto in 2/4 (RISM 211020210).",
-    "date": "2026-12-04",
-    "class": "plausible",
-    "prior_documentation": [],
-    "attribution_flags": [],
     "internal_matches": [],
     "anonymous_record_authorship": [],
     "literature": ""
@@ -70098,7 +70334,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "A repeated note and its neighbours: this E minor Grave (incipit 1.1.1) against the soprano of a mass (RISM 850624057), a vocal work, in other values.",
+    "note": "A repeated note and its neighbours: this E minor Grave (incipit 1.1.1) shares a ten-note contour, transposed, with the soprano of a mass (RISM 850624057), a vocal work, in other values, and the two then diverge.",
     "date": "2026-12-04",
     "class": "date-early",
     "prior_documentation": [],
@@ -70862,32 +71098,6 @@
   "identified": ""
  },
  {
-  "id": "850694373",
-  "genre": "sonatas",
-  "label": "Sonatine–C major; Manuscript copy; I-SSVcap Ms 463@2",
-  "shelfmark": "I-SSVcap Ms 463@2",
-  "leads": [
-   {
-    "composer": "Opletal, Jan",
-    "identity": "",
-    "verdict": "rejected",
-    "attribution": "",
-    "prior": "",
-    "note": "A sequence at an offset: a stepwise figure repeated a step lower in this C major sonatina (incipit 1.1.1) against the same kind of sequence, from another point, in a D major écossaise (RISM 551002390).",
-    "date": "2026-12-04",
-    "class": "plausible",
-    "prior_documentation": [],
-    "attribution_flags": [],
-    "internal_matches": [],
-    "anonymous_record_authorship": [],
-    "literature": ""
-   }
-  ],
-  "rism_update": "",
-  "verdict": "rejected",
-  "identified": ""
- },
- {
   "id": "453001017",
   "genre": "concertos",
   "label": "Concertos–B♭ major; Manuscript copy; D-Gs 8|o Cod. Ms. philos. 84|e: Anon. 15a",
@@ -71155,7 +71365,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "One note at an offset: a viol Allemande (incipit 1.2.1) against the tenor of a sixteenth-century madrigal (RISM 1001064304), a vocal work.",
+    "note": "Same pitches, other rhythm: all nine notes of a viol Allemande (incipit 1.2.1) occur in the tenor of a sixteenth-century madrigal (RISM 1001064304), a vocal work, but in semibreves and minims against the Allemande's eighths and dotted quarter.",
     "date": "2026-12-04",
     "class": "date-early",
     "prior_documentation": [],
@@ -72819,7 +73029,7 @@
     "verdict": "rejected",
     "attribution": "",
     "prior": "",
-    "note": "A D major broken chord in quarters and eighths (incipit 1.1.1) has the same intervals as the A major triplet arpeggio of Zelter's song 'Wiedersehen' (RISM 452518041), a vocal work, in other values; and Zelter was born after Francis Withy, whose hand this Oxford copy is in, had died.",
+    "note": "A D major broken chord in quarters, eighths and sixteenths (incipit 1.1.1) has the same intervals as the A major triplet arpeggio of Zelter's song 'Wiedersehen' (RISM 452518041), a vocal work, in other values; and Zelter was born after Francis Withy, whose hand this Oxford copy is in, had died.",
     "date": "2026-12-04",
     "class": "date-impossible",
     "prior_documentation": [],
