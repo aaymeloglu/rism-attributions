@@ -1,0 +1,45 @@
+[
+ {
+  "item": "DMWWX",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "anonymous D5 (h tied q) B4 A4 | G4 rest G5 F#5 E5 D5 D4; A after 6 bars rest: E5 G5 | E5 D5 C5 D5 B4 — different pitches and rhythm, no held D opening"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "B is running eighths/sixteenths D5 C#5 B4 A4 G4 F#4 D4...; anonymous begins with a long held D5 then B4 A4 G4; rhythm and contour differ"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "continuo eighth-note bass pattern G2 G3 F#3 E3 D3 Bb2 C3 D3; anonymous is held D5 with descending figure; no correspondence"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "bass in 2/2 Bb3 F3 | D3 C3 Bb2 | Bb3 A3 G3 then repeated octave F pattern; anonymous held D5 B4 A4 G4; different"
+   }
+  }
+ },
+ {
+  "item": "CGLZG",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A: D5 h F5 q | Bb4 Bb4 Bb4 | C5 h Eb5 C5 | Bb A G F G A; anonymous: D D D | E h G E | D(g) C# B A B C# — repeated notes come in bar 2 not bar 1 and the half-note-plus-eighths figure is similar only generically; contour differs"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 17,
+    "reason": "D4 D4 D4 | E4 h G4 E4 | (D) C#4 B3 A3 B3 C#4 | D4 C#4 D4 E4 D4 — identical pitches and rhythm throughout"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C: E E E | G h E q | G F D | E h. — after the repeated notes and half note it has quarter E instead of eighths G E and then G F D, a different continuation from anonymous's C# B A B C# | D C# D E D; shares only the generic opening repeated-note/half-note figure"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "D: D4 q then sixteenth figure D C# D E D D | D A D F# E G; anonymous D D D | E h G E; diverges from note 2"
+   }
+  }
+ }
+]

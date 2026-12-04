@@ -1,0 +1,45 @@
+[
+ {
+  "item": "SHFFL",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "Both begin F# F# F# E D G, but the rhythm differs: the anonymous line has w | q q q q | w~ in cut time, the candidate q. e e e in 3/4. After G the anonymous line continues G E D C# and then broken chords, while the candidate rests and then has E A."
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "B B B B A G | C A F# does not match F# F# F# E D | G; the contour and rhythm differ."
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "E E E D C | F D | G in 6/8 against a whole-note F# and descending quarters; no match."
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "D | G G G A G | F# G A D in 6/8, a different melody and metre."
+   }
+  }
+ },
+ {
+  "item": "SCWTS",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "F | Bb C | D Bb A Bb | (C D) Eb C | D Bb A Bb is identical in pitch and rhythm, including the grace notes. The candidate's signature lacks Eb, but it writes the Eb explicitly."
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "D | G A B. G | F# G C B in 3/4. The upbeat rises through the scale and the dotted rhythm does not match Bb C | D Bb A Bb."
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "E | A B C#. A | G# A D C# in 3/4. This is the same tune as B and does not match the anonymous line."
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "A | D. E F# | D. C# D | G. F# E in 3/4 dotted rhythm. The contour and metre differ."
+   }
+  }
+ }
+]

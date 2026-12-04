@@ -1,0 +1,498 @@
+{
+ "BMBCQ": {
+  "kind": "test",
+  "anon_id": "850608597",
+  "composer": "Cardon, Jean-Baptiste (1760-1803)",
+  "expected": "D",
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.1.1",
+  "match_source": "124729",
+  "match_incipit": "1.3.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001381475",
+    "incipit": "1.2.1 [p. 6, at left of the 1st stave:] Amoroso | con espressione",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "250004897",
+    "incipit": "1.8.2",
+    "agree": 5
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001011305",
+    "incipit": "1.1.1 Allegro",
+    "agree": 5
+   },
+   "D": {
+    "role": "true",
+    "source": "124729",
+    "incipit": "1.3.1 Allegro",
+    "agree": 8
+   }
+  }
+ },
+ "QDXCQ": {
+  "kind": "test",
+  "anon_id": "850604535",
+  "composer": "Clementi, Muzio (1752-1832)",
+  "expected": "B",
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.1.1 Presto",
+  "match_source": "1001075314",
+  "match_incipit": "1.1.1 Presto.",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "451503238",
+    "incipit": "1.1.1 Allegro maestoso",
+    "agree": 5
+   },
+   "B": {
+    "role": "true",
+    "source": "1001075314",
+    "incipit": "1.1.1 Presto.",
+    "agree": 12
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001009061",
+    "incipit": "1.1.2",
+    "agree": 5
+   },
+   "D": {
+    "role": "rival",
+    "source": "300001074",
+    "incipit": "1.3.1 Chorus. Allegro",
+    "agree": 5
+   }
+  }
+ },
+ "RZLBN": {
+  "kind": "test",
+  "anon_id": "840026928",
+  "composer": "Edelmann, Jean-Frédéric (1749-1794)",
+  "expected": "A",
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.1.1",
+  "match_source": "840024474",
+  "match_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "840024474",
+    "incipit": "1.1.1",
+    "agree": 15
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001097477",
+    "incipit": "1.8.1 Coda",
+    "agree": 6
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001225573",
+    "incipit": "1.1.1",
+    "agree": 7
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001072507",
+    "incipit": "1.2.1 Moderato",
+    "agree": 6
+   }
+  }
+ },
+ "LXHZM": {
+  "kind": "test",
+  "anon_id": "705000920",
+  "composer": "Purcell, Daniel (1664c-1717)",
+  "expected": "D",
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.1.1",
+  "match_source": "806238739",
+  "match_incipit": "1.1.1 Sonata",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001044250",
+    "incipit": "1.17.1 Air All[egr]|o mod[erat]|o cantabile",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "140206",
+    "incipit": "1.1.1 Allegro",
+    "agree": 7
+   },
+   "C": {
+    "role": "pool",
+    "source": "300510949",
+    "incipit": "1.4.1",
+    "agree": 7
+   },
+   "D": {
+    "role": "true",
+    "source": "806238739",
+    "incipit": "1.1.1 Sonata",
+    "agree": 22
+   }
+  }
+ },
+ "QNCQS": {
+  "kind": "test",
+  "anon_id": "850777547",
+  "composer": "Rauzzini, Venanzio (1746-1810)",
+  "expected": "A",
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.1.1 Allegro",
+  "match_source": "450034610",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "450034610",
+    "incipit": "1.1.1 Allegro",
+    "agree": 12
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001166428",
+    "incipit": "1.1.1 Aria. Allegro",
+    "agree": 5
+   },
+   "C": {
+    "role": "pool",
+    "source": "570001277",
+    "incipit": "1.11.1 In convertendo Domino. Allegro",
+    "agree": 6
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001369263",
+    "incipit": "1.1.1 In exitu Israel. All[egr]o",
+    "agree": 7
+   }
+  }
+ },
+ "SHFFL": {
+  "kind": "movement",
+  "anon_id": "1001084737",
+  "composer": "Rust, Friedrich Wilhelm (1739-1796)",
+  "expected": "D",
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.1.1 [without tempo]",
+  "match_source": "452502891",
+  "match_incipit": "1.2.1 Andante pastorale",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "850011942",
+    "incipit": "1.1.1",
+    "agree": 5
+   },
+   "B": {
+    "role": "rival",
+    "source": "450106295",
+    "incipit": "1.1.2",
+    "agree": 5
+   },
+   "C": {
+    "role": "rival",
+    "source": "550270789",
+    "incipit": "1.1.1 Allegro moderato",
+    "agree": 5
+   },
+   "D": {
+    "role": "true",
+    "source": "452502891",
+    "incipit": "1.2.1 Andante pastorale",
+    "agree": 3
+   }
+  }
+ },
+ "XTKWZ": {
+  "kind": "test",
+  "anon_id": "1001084737",
+  "composer": "Rust, Friedrich Wilhelm (1739-1796)",
+  "expected": "B",
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.1.2",
+  "match_source": "452502891",
+  "match_incipit": "1.1.1 Allegro non molto",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001383642",
+    "incipit": "1.1.1 [p. 7, at left of the 6th stave:] QUARTETTO IV [at left underneath the 6th stave:] Allegro non Molto",
+    "agree": 5
+   },
+   "B": {
+    "role": "true",
+    "source": "452502891",
+    "incipit": "1.1.1 Allegro non molto",
+    "agree": 24
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001166428",
+    "incipit": "1.1.2 Aria. Allegro",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001004676",
+    "incipit": "1.3.1 Duo III All[egr]o con spirito",
+    "agree": 5
+   }
+  }
+ },
+ "FJGNB": {
+  "kind": "test",
+  "anon_id": "1001084737",
+  "composer": "Rust, Friedrich Wilhelm (1739-1796)",
+  "expected": "C",
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.2.1 Andante Pastorale",
+  "match_source": "452502891",
+  "match_incipit": "1.2.1 Andante pastorale",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "280000015",
+    "incipit": "1.3.1 Presto",
+    "agree": 14
+   },
+   "B": {
+    "role": "pool",
+    "source": "400066343",
+    "incipit": "1.1.1 Romance",
+    "agree": 6
+   },
+   "C": {
+    "role": "true",
+    "source": "452502891",
+    "incipit": "1.2.1 Andante pastorale",
+    "agree": 15
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001238475",
+    "incipit": "1.7.1 [Textteil, p. 28: 11. Szene] AIR: Mademoiselle, parez votre Chapelle N|o 7. [Notenteil, p. 50:] N|o 7.",
+    "agree": 5
+   }
+  }
+ },
+ "CGLZG": {
+  "kind": "test",
+  "anon_id": "1001084737",
+  "composer": "Rust, Friedrich Wilhelm (1739-1796)",
+  "expected": "B",
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.3.1 [without tempo]",
+  "match_source": "452502891",
+  "match_incipit": "1.3.1 Tempo di minuetto",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "240004593",
+    "incipit": "1.1.1 12.",
+    "agree": 4
+   },
+   "B": {
+    "role": "true",
+    "source": "452502891",
+    "incipit": "1.3.1 Tempo di minuetto",
+    "agree": 14
+   },
+   "C": {
+    "role": "rival",
+    "source": "452517444",
+    "incipit": "1.1.1 Andante",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001102886",
+    "incipit": "1.1.1 All[egr]o assai",
+    "agree": 5
+   }
+  }
+ },
+ "SCWTS": {
+  "kind": "test",
+  "anon_id": "119780",
+  "composer": "Schiassi, Gaetano Maria (1698-1754)",
+  "expected": "A",
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.1.1",
+  "match_source": "212002629",
+  "match_incipit": "1.1.1 Allegro",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "212002629",
+    "incipit": "1.1.1 Allegro",
+    "agree": 13
+   },
+   "B": {
+    "role": "rival",
+    "source": "1001366720",
+    "incipit": "1.1.1 Andante",
+    "agree": 8
+   },
+   "C": {
+    "role": "rival",
+    "source": "454016177",
+    "incipit": "1.1.1 Andante con espressione",
+    "agree": 8
+   },
+   "D": {
+    "role": "rival",
+    "source": "450107448",
+    "incipit": "1.1.1",
+    "agree": 8
+   }
+  }
+ },
+ "DMWWX": {
+  "kind": "control",
+  "anon_id": "456011367",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.1.1 Allegretto",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001011005",
+    "incipit": "1.2.1 T[ardo] Allabreve",
+    "agree": 4
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001108290",
+    "incipit": "1.6.1 Fuga | Quinta",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "455026783",
+    "incipit": "1.1.3",
+    "agree": 5
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "806156954",
+    "incipit": "1.2.1 [Aria].",
+    "agree": 9
+   }
+  }
+ },
+ "KRNKL": {
+  "kind": "control",
+  "anon_id": "850001909",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.1.1 Allegro spiritoso",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "200042768",
+    "incipit": "1.39.1 Nro: 8. [Duettino] Adagio è piano",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001094247",
+    "incipit": "1.1.2 Con spirito",
+    "agree": 6
+   },
+   "C": {
+    "role": "pool",
+    "source": "149032",
+    "incipit": "1.1.1 Allegro",
+    "agree": 7
+   },
+   "D": {
+    "role": "pool",
+    "source": "550280525",
+    "incipit": "1.10.2",
+    "agree": 7
+   }
+  }
+ },
+ "HSKCV": {
+  "kind": "control",
+  "anon_id": "850815501",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.2.1 Andantino",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001098811",
+    "incipit": "1.2.1 Allegro",
+    "agree": 4
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "1001125973",
+    "incipit": "1.1.1 Nro. I. Etwas langsam. Der Ehegatte beim Tode seiner Gattinn.",
+    "agree": 8
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001097477",
+    "incipit": "1.8.1 Coda",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001031724",
+    "incipit": "1.6.2",
+    "agree": 4
+   }
+  }
+ },
+ "FXXGD": {
+  "kind": "control",
+  "anon_id": "840021501",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-03b",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "806157070",
+    "incipit": "1.1.1",
+    "agree": 4
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "1001380070",
+    "incipit": "1.7.1 Cantabile",
+    "agree": 3
+   },
+   "C": {
+    "role": "pool",
+    "source": "858000031",
+    "incipit": "1.21.1 [Coro con Soli]. Allegretto",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "858000028",
+    "incipit": "1.24.1 [Terzetto]. Andante",
+    "agree": 5
+   }
+  }
+ }
+}

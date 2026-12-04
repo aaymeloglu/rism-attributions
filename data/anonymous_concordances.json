@@ -177,6 +177,48 @@
   "note": "The encoded incipits agree on 3 sections. Both copies are in the same library, perhaps catalogued together there. RISM already links the two records."
  },
  {
+  "a": "1001146462",
+  "a_label": "Parthia–D major; Manuscript copy; CZ-Pu 59 R 6058",
+  "b": "225003990",
+  "b_label": "Partitas–D major; Manuscript copy; D-LEm Becker III.8.28",
+  "incipits": [
+   {
+    "a": "1.2.1 Menuet",
+    "b": "1.2.1 Minuet [with trio].",
+    "pitches": 11
+   },
+   {
+    "a": "1.4.1 Finale. All[egr]o",
+    "b": "1.3.1 Allegro",
+    "pitches": 15
+   }
+  ],
+  "already_documented": false,
+  "verdict": "same",
+  "note": "All three encoded movements of the Leipzig partita agree with the Prague Parthia, rhythm and triplets included: the opening Allegro (1.1.1 in both, not counted automatically; the fourth note is D in Prague, F sharp in Leipzig), the Menuet (1.2.1 in both) and the Prague Finale (1.4.1) against the Leipzig Allegro (1.3.1); the Prague copy adds grace notes in the Finale. Neither record cites the other."
+ },
+ {
+  "a": "1001199860",
+  "a_label": "Sonatas–G major; Manuscript copy; D-ROu Mus. Saec. XVIII-63.7",
+  "b": "1001316403",
+  "b_label": "Sonatas–G major; Manuscript copy; D-ROu Mus. Saec. XVIII-65.13i",
+  "incipits": [
+   {
+    "a": "1.1.1 Pastorale",
+    "b": "1.1.1 Pastorale",
+    "pitches": 24
+   },
+   {
+    "a": "1.2.1 Andantino",
+    "b": "1.2.1 Andantino",
+    "pitches": 9
+   }
+  ],
+  "already_documented": true,
+  "verdict": "same",
+  "note": "The Pastorale, Andantino and Menuet (1.1.1-1.3.1) agree note for note. The record for Mus. Saec. XVIII-65.13i already cites the copy in Duchess Luise Friederike's keyboard book (RISM 1001199860), also without a composer."
+ },
+ {
   "a": "1001300793",
   "a_label": "Sonatas–D major; Manuscript copy; D-ROu Mus. Saec. XVIII-64.10",
   "b": "1001300797",

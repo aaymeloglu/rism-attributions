@@ -1,0 +1,49 @@
+[
+ {
+  "anon_id": "705000920",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–C major; Manuscript copy; B-Bc 50775",
+  "composer": "Purcell, Daniel (1664c-1717)",
+  "attribution": "secure",
+  "note": "The 'Trumpet Sonata, for Pallas' (incipit 1.1.1) is Daniel Purcell's sonata 'ffor a Trumpett or Hautboy, 2 Violins, Tenor and Basse ... Mr D Purcell' (RISM 806238739, London): the first violin enters after three bars' rest with the same 22 notes, rhythm included. The Adagio and the Allegro (incipits 1.2.1, 1.3.1) cannot be compared, because the London record encodes only the opening.",
+  "comparators": [
+   {
+    "id": "806238739",
+    "label": "Sonatas–C major; Manuscript copy; GB-Lbl Add. 49599",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "850777547",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–G major; Manuscript copy; I-PAc Borb.1932.c",
+  "composer": "Rauzzini, Venanzio (1746-1810)",
+  "attribution": "secure",
+  "note": "The Allegro (incipit 1.1.1) of this 'Sonata III ... per Cimbalo, e con accompagnam.to di Violino' matches the 'Sonata III. per il Cembalo obligato è Violino ... dal Signor Rauzini' in Langenburg (RISM 450034610, owned in 1781) and a print (RISM 1001378873), 12 pitches with the same rhythm; the attributed copies add grace notes.",
+  "comparators": [
+   {
+    "id": "450034610",
+    "label": "Sonatas–G major; Manuscript copy; D-LB La 170 Bü 396",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "1001084737",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–D major; Possible autograph manuscript; SchneiderS 1799 deest?; D-DEsa ATD-MUS 1673",
+  "composer": "Rust, Friedrich Wilhelm (1739-1796)",
+  "attribution": "secure",
+  "note": "The harpsichord part of this 'Sonata à Cembalo colla Viola d'Amore' is Rust's D major sonata CzaR 31 (RISM 452502891, Berlin): its first incipit (1.1.2) matches that copy's Allegro non molto (incipit 1.1.1) for all 24 notes, and the Andante pastorale (incipit 1.2.1) and the minuet (incipit 1.3.1) match its incipits 1.2.1 and 1.3.1, rhythm and grace notes included. The viola d'amore part (incipit 1.1.1) has no counterpart in the Berlin copy. The anonymous record calls the manuscript a possible autograph and cites Friedrich Schneider's own work list as 'SchneiderS 1799, deest?', so the cataloguer suspected an early work by Schneider; the music is Rust's, and the Dessau manuscript is at most a copy or arrangement of it in another hand.",
+  "comparators": [
+   {
+    "id": "452502891",
+    "label": "Sonatas–D major; Manuscript copy; CzaR 31; D-B Mus.ms. 19136/3",
+    "references": [
+     "Friedrich Wilhelm Rust [CzaR, 31]"
+    ]
+   }
+  ]
+ }
+]

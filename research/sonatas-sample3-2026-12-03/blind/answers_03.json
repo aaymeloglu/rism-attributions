@@ -1,0 +1,46 @@
+[
+ {
+  "item": "LXHZM",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "Eb F G F Eb D C | C B ... in C minor, dotted-quarter opening; no relation to C G F E D C D G G G F semiquaver figure"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "repeated C/F chords then descending run D C Bb A G; anonymous begins C G F E D C D G"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "vocal Gloria on repeated D5 whole notes then E F#; nothing like the anonymous semiquaver figure"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 23,
+    "reason": "after 3 bars rest: C G F E D C D G G G F | E D E C D E F E F D E F — identical pitches and rhythm to anonymous bars 1-2"
+   }
+  }
+ },
+ {
+  "item": "RZLBN",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 17,
+    "reason": "D q. F# E G F# E D | (g)G# A q. B A G# F# E D | (g)D# E q. — identical; only grace note D# vs D differs"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "grace A, A5 h G F | E F C A F in F major; anonymous D q. F# E G F# E D"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "upbeat C, F q. A G Bb | A G F A G Bb; different contour and rhythm"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "C Eb Db C Bb | Ab h Ab; descending eighth line in Ab, not the dotted-quarter plus semiquaver figure"
+   }
+  }
+ }
+]

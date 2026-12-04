@@ -1,0 +1,44 @@
+[
+ {
+  "item": "KRNKL",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A begins with a rising G# A | B B C# D# E line in dotted rhythms. The anonymous opening starts on Bb and runs down in a sextuplet Bb A G G F Eb, so contour and rhythm differ from the start."
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "B opens with a full bar of 32nd-note tremolo (Bb A Bb Bb...) that the anonymous lacks. Its bar 2 is an even-sixteenth scale Bb Bb A G F Eb D C D Bb F D, while the anonymous has a sextuplet with repeated G, then Eb e, D s and G G. Only a generic descending scale is shared."
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C is a slow hymn-like line, Bb | Eb Eb D C | Bb Bb Ab G, in quarters and halves. It has no fast descending figure like the anonymous Bb A G G F Eb."
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "D's line A A C#B A E E E is not in the anonymous. Its later sextuplet A G# F# E D C# then F# E D is a generic descending run, without the anonymous repeated G and its Eb D G G continuation."
+   }
+  }
+ },
+ {
+  "item": "FXXGD",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A runs A | D C# D ... | C# B A ... in dotted figures, against the anonymous E(h) D | C F E E in 3/4. Contour and rhythm differ."
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "B is in common time: G q. F e Eb Eb F G | G F Eb F Eb. The anonymous is E h D q | C q F e E e E q in 3/4, so metre and line differ."
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C has an octave A half note, then A B C#, then B A G# F# E F# E D. This does not match the anonymous E D | C F E E."
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "D rises A | A B C# D | C# B. The anonymous begins with E (half) and falls to D and C. They share no figure."
+   }
+  }
+ }
+]

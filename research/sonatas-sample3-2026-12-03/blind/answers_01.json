@@ -1,0 +1,46 @@
+[
+ {
+  "item": "QDXCQ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C5 C6 E5 G5 C5 agrees in pitch, but then goes C6 G5 A5 E5 in detached eighths where the anonymous line has A4 F5 B4 C5 E5 G5 in half and quarter notes; the rhythm also differs from bar 2"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "C5 | C6 E5 | G5 C5 | A4 F5 B4 | C5 E5 G5 | A4 is identical in pitch and rhythm; B simply continues further"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "a bass F2 with broken F-major chords and rests, no relation to the C-major melodic line"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "an A-major broken chord accompaniment in 3/8, unrelated to the anonymous line"
+   }
+  }
+ },
+ {
+  "item": "BMBCQ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A4 B4 | D5 C5 B4 C5 | A4 A5 G#5 A5 is a stepwise A-minor line, unlike the Eb-major arpeggio Eb G Bb Eb"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "a tenor line after rests, G3 A3 B3 C4 C4 B3 A3 G3 D4 E4 F4, with no Eb arpeggio"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C-major turn figure C5 B4 C5 D5 C5 and a descending scale, unrelated contour"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 13,
+    "reason": "Eb5 G5 Bb5 Eb6, rest, Eb4 F4 G4 | Ab4 Bb4 Ab4 G4 Ab4 Bb4 Ab4 Ab4 matches the anonymous line; only differences are a dotted G5 and Bb5 grace note written out, plus barring irregularities"
+   }
+  }
+ }
+]

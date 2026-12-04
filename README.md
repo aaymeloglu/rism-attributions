@@ -8,22 +8,22 @@ those incipits against the attributed ones and compares every candidate incipit 
 The results, with each anonymous copy's movements rendered next to the attributed copy's, are at
 **https://aaymeloglu.github.io/rism-attributions/**.
 
-## Results so far (3 December 2026)
+## Results so far (4 December 2026)
 
 | | Symphonies | Concertos | Sonatas | Overtures | Operas |
 |---|---|---|---|---|---|
-| Anonymous sources with incipits searched | 878 | 899 | 300 of 3,217 (sample) | 329 | 1,771 |
-| Anonymous sources with a lead, reviewed | 155 | 121 | 45 | 54 | 245 |
-| Same music as an attributed copy | 83 | 46 | 18 | 29 | 138 |
-| of which new, composer identified | 62 | 29 | 14 | 23 | 41 |
-| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 11 | 4 | 1 | 2 | 18 |
+| Anonymous sources with incipits searched | 878 | 899 | 500 of 3,217 (sample) | 329 | 1,771 |
+| Anonymous sources with a lead, reviewed | 155 | 121 | 67 | 54 | 245 |
+| Same music as an attributed copy | 83 | 46 | 26 | 29 | 138 |
+| of which new, composer identified | 62 | 29 | 19 | 23 | 41 |
+| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 11 | 4 | 2 | 2 | 18 |
 | of which the anonymous title already names the work (one known composer) | 0 | 0 | 0 | 1 | 44 |
-| of which already noted in RISM | 10 | 13 | 3 | 3 | 35 |
-| Probably the same music (transposed, arranged, partial, or part of a vocal work) | 20 | 18 | 11 | 7 | 29 |
-| Unresolved | 10 | 5 | 2 | 4 | 8 |
-| Rejected | 42 | 52 | 14 | 14 | 70 |
+| of which already noted in RISM | 10 | 13 | 5 | 3 | 35 |
+| Probably the same music (transposed, arranged, partial, or part of a vocal work) | 20 | 18 | 14 | 7 | 29 |
+| Unresolved | 10 | 5 | 4 | 4 | 8 |
+| Rejected | 42 | 52 | 23 | 14 | 70 |
 
-A source with leads in more than one genre is counted once, under the genre searched first. 16 symphony, 10 concerto, 15 opera, 4 sonata and 3 overture
+A source with leads in more than one genre is counted once, under the genre searched first. 16 symphony, 10 concerto, 15 opera, 5 sonata and 3 overture
 matches agree in two or more movements or numbers; the others agree in one, sometimes
 in more than one part of it. Many
 anonymous "symphonies" turn out to be opera overtures (Galuppi, Sacchini, Mysliveček, Cimarosa,
@@ -37,10 +37,10 @@ a Hasse aria with the Latin words "Veni mi Jesu care"), or arias a composer reus
 Cambridge set of arrangements (GB-Cmc F.4.35) are French overtures, one from Desmarest's *Circé* and two
 from suites attributed to Farinel; a sinfonia Dresden bound into Cimarosa's *L'infedeltà fedele* is the one
 from his *L'amor costante*; and others come from Conti's *Clotilde*, Rameau's *La naissance d'Osiris* and
-Handel's *Rodrigo* overture, in an anonymous arrangement for *The Alchemist*. Thirty-one pairs
+Handel's *Rodrigo* overture, in an anonymous arrangement for *The Alchemist*. Thirty-three pairs
 of anonymous copies agree with each other from the start of two or more differently numbered
-incipits; each was compared by eye (28 same music, 3 probable). RISM already documents 25 of
-the pairs; six have no explicit concordance found in the checked records. They are listed as
+incipits; each was compared by eye (30 same music, 3 probable). RISM already documents 26 of
+the pairs; seven have no explicit concordance found in the checked records. They are listed as
 [anonymous concordances](https://aaymeloglu.github.io/rism-attributions/concordances.html).
 
 A match means RISM holds an attributed copy of the same music. It does not settle a disputed
