@@ -50,7 +50,8 @@ ROWS = [
      "and Adagio agree throughout; the Largo and Presto agree in 18 of 19, rhythm included. In the Largo the eighth "
      "note is A where Dresden has C sharp, and the rest after it is an eighth where Dresden has a quarter; in the "
      "Presto the fifteenth note is B in both copies, so not transposed. The London copy writes the Adagio in 3, Dresden "
-     "in 3/8. Two Bach hits of the search are BWV 579, which RISM 200020988 describes as a fugue on Corelli's theme."),
+     "in 3/8. The local search's hits under J. S. Bach on the Canzona include BWV 579 (RISM 200020988), titled 'Fuge über "
+     "ein Thema von Corelli' (MarC 3.4/2), a fugue on this movement's subject."),
     ("852035224", "Brengeri", C, "secure", "new",
      "This Montecassino 'Sonata per Cembalo con Violino Obligato' in E flat (incipit 1.1.1, Allegro comodo) matches the "
      "Allegro comodo of 'V Sonata per Cembalo, e Violino Obligato del Sig.r Luigi Brengeri' in the same library (RISM "
@@ -59,7 +60,8 @@ ROWS = [
     # confirmed, already documented
     ("469435400", "Pfeiffer", C, "disputed", "anonymous-record",
      "The anonymous record already gives the concordance: the Hamburg copy D-Hs M B/1685:13 (RISM 450015035), whose four "
-     "movements match these four (incipits 1.1.1 to 1.4.1) for 11, 15, 8 and 5 notes. That copy's title page names "
+     "movements match these four (incipits 1.1.1 to 1.4.1) for 11, 15, 8 and 5 notes; the Hamburg finale's five notes "
+     "are only the opening turn, which a blind reader could not decide on, so the finale is not counted. That copy's title page names "
      "Handel, with Graun crossed out; RISM gives it to Johann Pfeiffer as a conjecture, and it is HWV Anh. B 439 and "
      "GraunWV D:XV:149."),
     # probable
@@ -86,7 +88,8 @@ ROWS = [
      "notes of the duet's incipit occur in the cantata (and in a second copy, RISM 450111710), but within them the duet "
      "holds B across a tie where the cantata starts a 32nd-note turn on B. A stock figure."),
     ("455025933", "Hübner", R, "", "",
-     "Same pitches, other rhythm: an organ Larghetto in C (incipit 1.1.1) shares 11 successive pitches, transposed, "
+     "Same pitches, other rhythm: an organ Larghetto in C (incipit 1.1.1) shares nine successive pitches (repeated notes "
+     "counted once), transposed, "
      "with the soprano of the sacred piece 'Solches ist eine Weise in Israel' (RISM 303000577), a vocal work in F, but "
      "the organ runs in sixteenths where the voice holds quarters and halves between rests."),
     ("500500385", "Just", U, "secure", "new",
@@ -100,11 +103,12 @@ ROWS = [
      "arpeggio of Zelter's song 'Wiedersehen' (RISM 452518041), a vocal work, in other values; and Zelter was born after "
      "Francis Withy, whose hand this Oxford copy is in, had died."),
     ("806928833", "Perissone", R, "", "",
-     "Same pitches, other rhythm: all nine notes of a viol Allemande (incipit 1.2.1) occur in the tenor of a "
-     "sixteenth-century madrigal (RISM 1001064304), a vocal work, but in semibreves and minims against the Allemande's "
-     "eighths and dotted quarter."),
+     "Same pitches, other rhythm: all nine notes of a viol Allemande (incipit 1.2.1) occur, a fourth higher, in the tenor "
+     "of the seconda parte of a sixteenth-century madrigal (RISM 1001064304, incipit 1.2.1), a vocal work, but in "
+     "semibreves, minims and semiminims against the Allemande's eighths and dotted quarter."),
     ("840028509", "Lazzarini", R, "", "",
-     "A repeated note and its neighbours: this E minor Grave (incipit 1.1.1) shares a ten-note contour, transposed, with "
+     "A repeated note and its neighbours: this E minor Grave (incipit 1.1.1) shares eight pitches (repeated notes counted "
+     "once), transposed, with "
      "the soprano of a mass (RISM 850624057), a vocal work, in other values, and the two then diverge."),
     ("850023613", "Zumsteeg", R, "", "",
      "An accompaniment figure: broken chords in eighths after eight bars' rest in this violin part (incipit 1.1.1, E flat) "

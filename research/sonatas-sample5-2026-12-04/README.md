@@ -30,7 +30,7 @@ The rerun leaves the results, leads and local-search entries of the first 700 so
 | 201001730 | Steibelt | quick | confirmed | a Leipzig 'Sonatina' is Sonatina IV of op. 86, 21 notes |
 | 400112674 | Vanhal | quick | confirmed | 'Sonate II' for piano four hands (Sarnen) is Vanhal's second four-hand sonata in Dresden (WeiV 12a.20), three movements |
 | 700008118 | Mascitti | quick | confirmed | a Brussels violin sonata is op. 2 no. 9: the Andante against Sonata 9 of Vienna's Mascitti manuscript, the bass and Gavotte against 'SONATA. IX.' of Rostock's 'Opera Seconda' |
-| 806251914 | Corelli | local | confirmed | 'A new Sonnata', a first violin part dated 1693 (London), is op. 3 no. 4 a tone lower, all four movements |
+| 806251914 | Corelli | local | confirmed | 'A new Sonnata', a first violin part dated 1693 (London), is op. 3 no. 4 a tone lower, all four encoded openings |
 | 852035224 | Brengeri | quick | confirmed | a Montecassino sonata for harpsichord and violin against Brengeri's 'V Sonata' in the same library, 17 notes |
 | 469435400 | Pfeiffer | quick | confirmed, disputed, already documented | the record already cites the Hamburg copy, headed Handel with Graun crossed out; RISM conjectures Pfeiffer |
 | 450202326 | Pleyel | quick | probable | the Andante maestoso of an Eichstätt violin duet is Pleyel's Hymne à la liberté (BenP 705), a fifth higher: an arrangement of a song |
@@ -84,7 +84,8 @@ them, and two controls, read the same way in one batch.
 - One control was "none". The other was a near miss called "same": the finale of a Schwerin flute concerto
   (240004852, 1.3.1), whose Vivaldi lead was rejected in the concertos run, against the finale of a keyboard
   arrangement of op. 4 no. 5 (806532833, 1.3.1), the scale and arpeggio of Vivaldi's second bar in the same rhythm a
-  fourth apart. The concerto's first two movements are not op. 4 no. 5, so the rejection stands: a shared figure.
+  fourth apart, the anonymous copy starting one bar later. The concerto's first two movements are not op. 4 no. 5,
+  so the rejection is kept for now; whether its finale borrows Vivaldi's theme is open.
 
 `blind.py csv` over the earlier rounds alone, in the order of BLIND_ROUNDS in `tests/test_data.py`, reproduces
 `data/reviewed_incipits.csv` byte for byte; the two rounds add 13 and 3 rows and change none.
@@ -126,7 +127,8 @@ reached, and no anonymous copy is identified in print under the composer.
 
 [`review/`](review): the prompt and Codex's report on commit 6a45496 (the first run was cut off by a crash and
 rerun). It found all nine confirmed work matches sound, with their attribution and prior labels, and Pleyel a
-probable arrangement. Every point was checked against the cached records and applied:
+probable arrangement. Each point was checked against the cached records and applied, with corrections where the report itself
+was off (the Perissone match is in the madrigal's seconda parte; collapsed-pitch counts replace two attack counts):
 
 - Just and Opletal moved from rejected to unresolved: their notes had called each match one note at an offset,
   but Just shares 11 successive notes in diminution and Opletal 15 notes a tone apart.
