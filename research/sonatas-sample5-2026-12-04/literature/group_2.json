@@ -1,0 +1,83 @@
+[
+ {
+  "anon_id": "1001305438",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–D major; Manuscript copy; E-Mn MP/3833/5",
+  "composer": "Koželuh, Leopold (1747-1818)",
+  "attribution": "secure",
+  "note": "This Madrid 'Sonata para clave o forte Piano' (incipit 1.1.1, Allegro con brio) is Koželuh's D major sonata PosK XII:10: it matches the Dresden copy (RISM 211010112) for 21 notes, rhythm included, and three more attributed copies agree. The Dresden copy adds a grace note.",
+  "comparators": [
+   {
+    "id": "211010112",
+    "label": "Sonatas–D major; Manuscript copy; PosK XII:10; D-Dl Mus.1-T-519",
+    "references": [
+     "Leopold Koželuh, Život a dílo (Leopold Koželuh, his life and works). [PosK, XII:10]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "852035218",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–E♭ major; Manuscript copy; I-MC 6-D-14/23",
+  "composer": "Koželuh, Leopold (1747-1818)",
+  "attribution": "secure",
+  "note": "This 'Rondò. Poco adagio' for harpsichord with violin (incipit 1.1.1, the bass) matches the violone part (incipit 1.1.2) of the 'Rondo. Poco Adagio' of Koželuh's E flat keyboard concerto PosK IV:11 (RISM 455020098, Munich) for four bars, 14 notes, the rests included. An anonymous Donaueschingen harpsichord part, 'Divertimento pour Clavi=cembalo. Rondo et Allegro' (RISM 450014418), has the same bass under 'Rondeaux. Poco adagio' and then, after 36 bars' rest, the concerto's solo entry (incipit 1.1.3 of the Munich copy), so the bass belongs to that rondo. The tune of the Montecassino copy is not encoded.",
+  "comparators": [
+   {
+    "id": "455020098",
+    "label": "Concertos–E♭ major; Manuscript copy; PosK IV:11; D-Mbs Mus.ms. 3983",
+    "references": [
+     "Leopold Koželuh, Život a dílo (Leopold Koželuh, his life and works). [PosK, IV:11]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "700008118",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–F major; Manuscript copy; B-Br Ms II 2780 Mus",
+  "composer": "Mascitti, Michele (1664c-1760)",
+  "attribution": "secure",
+  "note": "This Brussels violin sonata's Andante (incipit 1.1.1, 3/4) matches the Largo of Sonata 9 in Vienna's Mascitti manuscript of fifteen sonatas (RISM 600236340) for the first 12 notes, and then for two of the next three: Vienna opens with a sixteenth rather than an eighth, ties the C over the fourth bar where Brussels repeats it, and has C where Brussels has a second B flat.",
+  "comparators": [
+   {
+    "id": "600236340",
+    "label": "Sonatas; Manuscript copy; A-Wn E. M. 36",
+    "references": [
+     "Die Estensischen Musikalien. [HaasE 1927, p.96]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "112874",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–C major; Manuscript copy; US-AUS Finney 15",
+  "composer": "Pleyel, Ignace (1757-1831)",
+  "attribution": "secure",
+  "note": "The Sonatina (incipit 1.1.1) is the Rondo of Pleyel's C major quartet BenP 346, its finale: it has the tune of incipit 1.3.1 of the Lille quartet print (RISM 1001352385, 'Rondo Allegro non troppo') at the same pitch for four bars, the opening grace-note turn included, the Sonatina dotting the long notes where the quartet rests and dropping the second turn. The lead's comparator, no. 4 (incipit 1.4.1) of Bisch's 'Pieces d'Harmonie tirés des Oeuvres de M|r Pleyel' (André, RISM 551004920), has the same tune a tone apart as written; a Wrocław partita series under Pleyel (RISM 301000650) lists BenP 346/3 fourth among its pieces in the same order. RISM dates the Austin manuscript's parent 1700-1749, which its other contents make too early.",
+  "comparators": [
+   {
+    "id": "551004920",
+    "label": "Pièces d'harmonie; Print",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "201001730",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–F major; Manuscript copy; D-LEm PM 9644",
+  "composer": "Steibelt, Daniel (1765-1823)",
+  "attribution": "secure",
+  "note": "This Leipzig 'Sonatina' (incipit 1.1.1, Grazioso, 6/8) matches 'Sonatina IV' of Steibelt's op. 86 (RISM 1001092816, the Dresden copy of the print) for 21 notes, rhythm included. The Leipzig record describes the piece as two eight-bar halves, so it may be only the opening section of Steibelt's movement.",
+  "comparators": [
+   {
+    "id": "1001092816",
+    "label": "Sonatas–F major; Print",
+    "references": []
+   }
+  ]
+ }
+]

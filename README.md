@@ -12,18 +12,18 @@ The results, with each anonymous copy's movements rendered next to the attribute
 
 | | Symphonies | Concertos | Sonatas | Overtures | Operas |
 |---|---|---|---|---|---|
-| Anonymous sources with incipits searched | 878 | 899 | 700 of 3,217 (sample) | 329 | 1,771 |
-| Anonymous sources with a lead, reviewed | 155 | 121 | 101 | 54 | 245 |
-| Same music as an attributed copy | 83 | 46 | 45 | 29 | 138 |
-| of which new, composer identified | 62 | 29 | 29 | 23 | 41 |
+| Anonymous sources with incipits searched | 878 | 899 | 900 of 3,217 (sample) | 329 | 1,771 |
+| Anonymous sources with a lead, reviewed | 155 | 121 | 122 | 54 | 245 |
+| Same music as an attributed copy | 83 | 46 | 54 | 29 | 138 |
+| of which new, composer identified | 62 | 29 | 37 | 23 | 41 |
 | of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 11 | 4 | 6 | 2 | 18 |
 | of which the anonymous title already names the work (one known composer) | 0 | 0 | 0 | 1 | 44 |
-| of which already noted in RISM | 10 | 13 | 10 | 3 | 35 |
-| Probably the same music (transposed, arranged, partial, or part of a vocal work) | 20 | 18 | 16 | 7 | 29 |
-| Unresolved | 10 | 5 | 9 | 4 | 8 |
-| Rejected | 42 | 52 | 31 | 14 | 70 |
+| of which already noted in RISM | 10 | 13 | 11 | 3 | 35 |
+| Probably the same music (transposed, arranged, partial, or part of a vocal work) | 20 | 18 | 17 | 7 | 29 |
+| Unresolved | 10 | 5 | 11 | 4 | 8 |
+| Rejected | 42 | 52 | 40 | 14 | 70 |
 
-A source with leads in more than one genre is counted once, under the genre searched first. 16 symphony, 10 concerto, 15 opera, 7 sonata and 3 overture
+A source with leads in more than one genre is counted once, under the genre searched first. 16 symphony, 10 concerto, 15 opera, 11 sonata and 3 overture
 matches agree in two or more movements or numbers; the others agree in one, sometimes
 in more than one part of it. Many
 anonymous "symphonies" turn out to be opera overtures (Galuppi, Sacchini, Mysliveček, Cimarosa,
@@ -37,10 +37,10 @@ a Hasse aria with the Latin words "Veni mi Jesu care"), or arias a composer reus
 Cambridge set of arrangements (GB-Cmc F.4.35) are French overtures, one from Desmarest's *Circé* and two
 from suites attributed to Farinel; a sinfonia Dresden bound into Cimarosa's *L'infedeltà fedele* is the one
 from his *L'amor costante*; and others come from Conti's *Clotilde*, Rameau's *La naissance d'Osiris* and
-Handel's *Rodrigo* overture, in an anonymous arrangement for *The Alchemist*. Thirty-three pairs
+Handel's *Rodrigo* overture, in an anonymous arrangement for *The Alchemist*. Thirty-seven pairs
 of anonymous copies agree with each other from the start of two or more differently numbered
-incipits; each was compared by eye (30 same music, 3 probable). RISM already documents 26 of
-the pairs; seven have no explicit concordance found in the checked records. They are listed as
+incipits; each was compared by eye (34 same music, 3 probable). RISM already documents 27 of
+the pairs; ten have no explicit concordance found in the checked records. They are listed as
 [anonymous concordances](https://aaymeloglu.github.io/rism-attributions/concordances.html).
 
 A match means RISM holds an attributed copy of the same music. It does not settle a disputed

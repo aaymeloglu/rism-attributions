@@ -722,6 +722,27 @@
   "note": "The encoded incipits agree on 3 sections. Both copies are in the same library, perhaps catalogued together there. RISM already links the two records."
  },
  {
+  "a": "230006774",
+  "a_label": "Sonatas–F minor; Manuscript copy; D-LEm Poel.mus.Ms.353",
+  "b": "659003218",
+  "b_label": "Sonatas–F minor; Manuscript copy; HelB deest, Wq deest; A-Sd M.N. 97",
+  "incipits": [
+   {
+    "a": "1.1.1 Allegro",
+    "b": "1.1.1 Sonata N 6. Allegro",
+    "pitches": 21
+   },
+   {
+    "a": "1.2.1 Andante",
+    "b": "1.2.1 And[an]|t|e",
+    "pitches": 9
+   }
+  ],
+  "already_documented": false,
+  "verdict": "same",
+  "note": "All three encoded movements agree, rhythm and grace notes included: the Leipzig 'Sonata 2.' (a volume whose binding title is in the hand of its owner Karl Heinrich Ludwig Pölitz, 'Besizzer Pöliz') and the Salzburg 'Son. 6.' in a volume of eighteen keyboard sonatas copied by Mederitsch, whose record also links the sonata to C. P. E. Bach as an attributed name, though it is in neither Helm's nor Wotquenne's catalogue. Leipzig encloses both bars of its Andante in a repeat; Salzburg writes the repeat out, marks a trill and runs on for two more bars. Neither record cites the other, but both already identify the sonata as nos. 39 and 40 of the anonymous printed anthology 'Musikalisches Mancherley' (Berlin, 1762-1763)."
+ },
+ {
   "a": "300000470",
   "a_label": "Symphonies–E♭ minor; Manuscript copy; PL-CZ III-321",
   "b": "300234095",
@@ -877,6 +898,37 @@
   "note": "All three encoded movements (Allegro molto, Adagio, Allegro) agree note for note, rhythm included; both are organ copies in the same library (HR-CRb I/7 and I/2)."
  },
  {
+  "a": "550401012",
+  "a_label": "Variations–C major; Manuscript copy; CZ-Pn Kinsky Ms 358",
+  "b": "551005381",
+  "b_label": "Variations–C major; Manuscript copy; CZ-Pnm XLII A 335",
+  "incipits": [
+   {
+    "a": "1.1.1 [Thema]. Adagio",
+    "b": "1.1.1 Thema. Andante",
+    "pitches": 9
+   },
+   {
+    "a": "1.2.1 Var[iazione] 1.",
+    "b": "1.2.1 V: 1.",
+    "pitches": 13
+   },
+   {
+    "a": "1.3.1 Var[iazione] 2.",
+    "b": "1.3.1 V: II.",
+    "pitches": 24
+   },
+   {
+    "a": "1.4.1 Var[iazione] 3.",
+    "b": "1.4.1 V: III.",
+    "pitches": 16
+   }
+  ],
+  "already_documented": true,
+  "verdict": "same",
+  "note": "Already cross-referenced: the Prague guitar variations 'pour la Guittare anglaise' (XLII A 335) cite the Kinsky manuscript (Ms 358), headed 'Sonata 3za, Thema con Variazioni'. The theme and the first two variations agree; the copies differ in the fourth bar of the theme and in one sixteenth of the first variation. Variation III has the same 16 pitches with a dotted-rhythm variant, and variation IV the same 12 notes after an extra upbeat in the guitar copy (XLII A 335, RISM 551005381), the record that cites the other."
+ },
+ {
   "a": "600236799",
   "a_label": "Concertos; Manuscript copy; A-Wn E. M. 156h",
   "b": "702000332",
@@ -917,5 +969,26 @@
   "already_documented": true,
   "verdict": "same",
   "note": "The encoded incipits agree on 2 sections. Both copies are in the same library and each RISM record already cross-references the other."
+ },
+ {
+  "a": "806904054",
+  "a_label": "Suites–D major (Excerpts); Manuscript copy; GB-DRc MS A27",
+  "b": "806928833",
+  "b_label": "Sonatas–D major; Manuscript copy; GB-DRc MS D10",
+  "incipits": [
+   {
+    "a": "1.2.1 Courante",
+    "b": "1.3.1 Courant",
+    "pitches": 9
+   },
+   {
+    "a": "1.3.1 Sarabande",
+    "b": "1.4.1 Sarab",
+    "pitches": 8
+   }
+  ],
+  "already_documented": false,
+  "verdict": "same",
+  "note": "Two Durham viol manuscripts: the Allemande, Courante and Sarabande of the suite excerpt in MS A27 are the Allemant, Courant and Sarab of the 'Sonatino Violdigamba Solo' in MS D10, which adds an opening adagio. Courante and Sarabande agree note for note (the MS D10 incipits omit some bar lines); the Allemandes differ in two notes of the first bar and then agree. Neither record cites the other."
  }
 ]

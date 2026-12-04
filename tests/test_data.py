@@ -27,7 +27,7 @@ _ROUND2 = ROOT / "research" / "verification-2026-11-29" / "round2"
 BLIND_ROUNDS = [_ROUND2 / sub for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search")] + [
     ROOT / "research" / "rivals-2026-12-01" / "blind", ROOT / "research" / "full-comparison-2026-12-01" / "blind",
     ROOT / "research" / "full-comparison-2026-12-01" / "blind2", ROOT / "research" / "larue-2026-12-01" / "blind",
-    ROOT / "research" / "larue-2026-12-01" / "blind2", ROOT / "research" / "local-search-2026-12-01" / "blind", ROOT / "research" / "local-search-2026-12-01" / "blind2", ROOT / "research" / "local-search-2026-12-01" / "blind3", ROOT / "research" / "sonatas-pilot-2026-12-01" / "blind", ROOT / "research" / "sonatas-sample2-2026-12-03" / "blind", ROOT / "research" / "sonatas-sample3-2026-12-03" / "blind", ROOT / "research" / "sonatas-sample4-2026-12-04" / "blind", ROOT / "research" / "sonatas-sample4-2026-12-04" / "blind2"]
+    ROOT / "research" / "larue-2026-12-01" / "blind2", ROOT / "research" / "local-search-2026-12-01" / "blind", ROOT / "research" / "local-search-2026-12-01" / "blind2", ROOT / "research" / "local-search-2026-12-01" / "blind3", ROOT / "research" / "sonatas-pilot-2026-12-01" / "blind", ROOT / "research" / "sonatas-sample2-2026-12-03" / "blind", ROOT / "research" / "sonatas-sample3-2026-12-03" / "blind", ROOT / "research" / "sonatas-sample4-2026-12-04" / "blind", ROOT / "research" / "sonatas-sample4-2026-12-04" / "blind2", ROOT / "research" / "sonatas-sample5-2026-12-04" / "blind", ROOT / "research" / "sonatas-sample5-2026-12-04" / "blind2"]
 
 
 def verdict_rows():
@@ -183,6 +183,23 @@ def test_attributions_match_verdicts():
                 assert not any("qualified as" in f for f in lead["attribution_flags"]), key
         assert rec["verdict"] == min((x["verdict"] for x in rec["leads"]), key=order.index)
     assert seen == set(rows), "attributions.json is stale; re-run tools/export.py"
+
+
+def test_exported_incipits_carry_their_review():
+    """Every row of data/reviewed_incipits.csv must show in attributions.json as that incipit's review,
+    against the reviewed copy: an export run before the review CSV was rewritten would miss it."""
+    data = {(rec["id"], lead["composer"]): lead for rec in json.loads((ROOT / "data" / "attributions.json").read_text())
+            for lead in rec["leads"]}
+    with open(ROOT / "data" / "reviewed_incipits.csv") as f:
+        for r in csv.DictReader(f):
+            lead = data.get((r["anon_id"], r["composer"]))
+            if lead is None or "incipits" not in lead:  # rejected leads are exported without incipit detail
+                continue
+            p = next(p for p in lead["incipits"] if p["incipit"] == r["incipit"])
+            assert p.get("review") == {"outcome": r["outcome"], "by": r["review"], "note": r["note"]}, \
+                (r["anon_id"], r["incipit"], "re-run tools/export.py")
+            if r["source"]:
+                assert p["match"]["source"] == r["source"] and p["match"]["incipit"] == r["source_incipit"], (r["anon_id"], r["incipit"])
 
 
 def test_concordances_are_reviewed():

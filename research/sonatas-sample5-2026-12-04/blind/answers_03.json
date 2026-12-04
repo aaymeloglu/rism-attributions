@@ -1,0 +1,28 @@
+[{"item": "HBTBH",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "anonymous F5 F5 F5 F5 Bb4 | F F F F Eb Eb | D D D D C C; A has long held D5 w, D h, then E w, F# w; Gloria text, different rhythm and contour"},
+    "B": {"verdict": "different", "reason": "dotted figure A Bb | C C C D C Bb; no repeated-note declamation, different rhythm and line"},
+    "C": {"verdict": "different", "reason": "Eb q. F G F Eb D C | C B; stepwise descent unlike anonymous repeated F5s falling to Bb4"},
+    "D": {"verdict": "different", "reason": "D A A A A | A A rest D | A A A A | G G F# F#; generic repeated-note figure, different text, contour and rhythm"}
+  }},
+ {"item": "DVRQS",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "C D C Bb | A G | F D C; dotted ornamented figure, not G F E | D B C"},
+    "B": {"verdict": "same", "notes_agreeing": 13, "reason": "G F E | D B C | B C D G~ | G F E identical pitches and rhythm"},
+    "C": {"verdict": "different", "reason": "G q F e | Ab q G e | F q Eb e; quarter-eighth sequence unlike anonymous even eighths G F E | D B C"},
+    "D": {"verdict": "different", "reason": "E B C | B q A e | G q F# e; contour and rhythm diverge from G F E | D B C | B C D G"}
+  }},
+ {"item": "WDBPB",
+  "candidates": {
+    "A": {"verdict": "same", "notes_agreeing": 21, "reason": "D q. E F# G E F# | D E F# G A B C# D E F# G A F# E D identical; only an added grace note"},
+    "B": {"verdict": "different", "reason": "shares only a rising sixteenth scale; opens C D E F... with no D q. E dotted figure, then repeated C6s"},
+    "C": {"verdict": "different", "reason": "Ab q. tied with 64th-note run, Ab Ab | Ab G Gb G; different rhythm and line"},
+    "D": {"verdict": "different", "reason": "C q rest C D E F G q; rest-broken 32nd-note runs, unlike D q. E F# G E F#"}
+  }},
+ {"item": "BSDZM",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "D q. D E D C# | F# q. F# G F# E; dotted rhythm unlike even quarters F F G | F E"},
+    "B": {"verdict": "same", "notes_agreeing": 12, "reason": "A A B | A G# - | C# C# D | C# B - = F F G | F E - | A A Bb | A G - a major third higher; bar 5 diverges in rhythm (E tied then sixteenths vs C Bb A)"},
+    "C": {"verdict": "same", "notes_agreeing": 10, "reason": "F F G | F E | A A Bb | A G identical to anonymous first four bars"},
+    "D": {"verdict": "different", "reason": "D q. D E D C# | F# q. F# G F# E; dotted rhythm and ornamented line unlike anonymous quarters"}
+  }}]

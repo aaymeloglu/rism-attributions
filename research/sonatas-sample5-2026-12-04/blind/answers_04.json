@@ -1,0 +1,28 @@
+[{"item": "NLLRZ",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "vocal line in even quarters, B A B C B C A G A B; it has no rest-plus-sixteenth neighbour figure like the anonymous rest | E D E | F E F | D C D"},
+    "B": {"verdict": "same", "notes_agreeing": 9, "reason": "B's bars 3-5 (rest E D E | rest F# E F# | rest D C# D) match the anonymous bars rest E D E | rest F E F | rest D C D in pitch and rhythm; the sharps follow from B's key signature; B simply starts two bars earlier"},
+    "C": {"verdict": "different", "reason": "repeated A A A, then A C# B A E; no rest-neighbour figure, different contour"},
+    "D": {"verdict": "different", "reason": "vocal line in long values, C B A B C B C A G A; neither rhythm nor contour matches E D E | F E F | D C D"}
+  }},
+ {"item": "PFMGR",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "C# breve, C# B C# D E D C# in long notes; nothing like the off-beat E's, then D E F G F"},
+    "B": {"verdict": "different", "reason": "E5 h G5 q. G5 e C6, then repeated E's in dotted rhythm; no off-beat figure, no D E F G scale"},
+    "C": {"verdict": "different", "reason": "B B B A | B C D C | B in common time; contour and rhythm differ"},
+    "D": {"verdict": "different", "reason": "A A | A G A Bb | C Bb A; no off-beat repeated notes, and the line goes A G A Bb C rather than D E F G F"}
+  }},
+ {"item": "TRTKH",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "C Bb Db | E C Bb Ab G in a minor key, common time; differs from G F | E | F E | D from the start"},
+    "B": {"verdict": "different", "reason": "2/4 run E F# G# A B C# D, then F# E; nothing like the half-note descent G F E F E D"},
+    "C": {"verdict": "different", "reason": "same voice and metre, but C E C | A G | rest D B A G F | F E differs from G F | E | F E | D | rest E D | C B A"},
+    "D": {"verdict": "different", "reason": "2/4 running sixteenths in A major; same mismatch as B"}
+  }},
+ {"item": "XPXJR",
+  "candidates": {
+    "A": {"verdict": "same", "notes_agreeing": 21, "reason": "F# | rest F# E D C# D C# | B rest F# C# D B rest F# C# | D F# E F# rest is the anonymous E | rest E D C B C B A | A rest E B C A rest E B | C E D E rest a tone higher; the last note of bar 1 is C# where B is expected, and there is a small rest-length difference"},
+    "B": {"verdict": "different", "reason": "G q. A B C D B C, then sixteenth scales down; no repeated-note pattern"},
+    "C": {"verdict": "different", "reason": "harpsichord arpeggio C E G C, then octave-broken descent; unrelated"},
+    "D": {"verdict": "different", "reason": "long notes G h., D h., B h. with turn figures; unrelated contour"}
+  }}]
