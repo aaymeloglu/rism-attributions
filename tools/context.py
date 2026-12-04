@@ -245,6 +245,25 @@ def work_title(label):
 ARTICLES = {"le", "la", "les", "l", "il", "lo", "i", "gli", "der", "die", "das", "the", "a", "an", "un", "une"}
 GENERIC = {"operas", "arias", "symphonies", "concertos", "sonatas", "overtures", "variations", "songs", "duets",
            "potpourris", "fantasies", "marches", "waltzes", "dances", "pieces", "divertimentos", "quartets", ""}
+# A title made only of a genre word and a number ('Sonata III', 'Sinfonia no 2') names no work: the
+# number is the piece's place in some set, and another set's third sonata is not the same work.
+GENRE_WORDS = {"sonata", "sonate", "sonatina", "sonatine", "sinfonia", "symphonie", "symphony", "concerto", "concert",
+               "overture", "ouverture", "trio", "quartetto", "quartet", "quatuor", "duetto", "duo", "divertimento",
+               "partita", "suite", "aria", "air", "minuet", "menuet", "menuetto", "polonaise", "march", "marche",
+               "grosso", "grossi"}
+GENRE_WORDS |= {w + "s" for w in GENRE_WORDS} | {"sonaten", "sinfonie", "concerti", "quartetti", "terzetti", "duetti",
+                                                 "divertimenti", "partite", "arie", "menuetti"}
+NUMBER_WORDS = {"no", "nr", "n", "op", "opus", "num", "numero"}
+# What is left of an ordinal once digits are dropped: 'Sonata 5ta.', 'Sonata 3.a.', '2de', '1st'.
+ORDINAL_ENDINGS = {"a", "o", "ta", "to", "da", "do", "ma", "mo", "va", "vo", "st", "nd", "rd", "th", "er", "re", "e", "de", "te", "eme", "tia", "zo", "za"}
+
+
+def generic_title(core):
+    """True for a title that is only genre words and numbers (roman numerals; digits are already dropped)."""
+    words = core.split()
+    return any(w in GENRE_WORDS or w in GENERIC for w in words) and all(
+        w in GENERIC or w in GENRE_WORDS or w in NUMBER_WORDS or w in ORDINAL_ENDINGS or re.fullmatch(r"[ivxlc]+", w)
+        for w in words)
 
 
 def _core(title):
@@ -285,7 +304,7 @@ def same_work_title(anon_src, comp_src):
     the source, additional), and with the reviewed alternative titles in data/work_aliases.csv.
     This prompts a review; it does not by itself settle that the work has one composer."""
     a = _core(rism.label(anon_src).split(";")[0])
-    if not a or a in GENERIC:
+    if not a or a in GENERIC or generic_title(a):
         return False
     aliases = _aliases().get(a, {a})
     for t in source_titles(comp_src):
@@ -338,3 +357,51 @@ def authorship_notes(src, composer=""):
         if AUTHORSHIP.search(n) and n not in seen and len(n) > 25:
             seen.append(n[:300])
     return out + seen[:6]
+
+
+def _plain(text):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFKD", text or "") if not unicodedata.combining(c)).lower()
+
+
+def _values(o, lang=None):
+    """The catalogue content of a JSON record: strings RISM gives without a language ("none"), which
+    leaves out keys (a surname like Abel is inside the key 'label') and the translated field and section
+    names ('Plá' is inside 'Plaine and Easie code'). Names of linked people and works are "none" strings."""
+    if isinstance(o, dict):
+        for k, v in o.items():
+            yield from _values(v, k if isinstance(v, list) else lang)
+    elif isinstance(o, list):
+        for v in o:
+            yield from _values(v, lang)
+    elif isinstance(o, str) and lang == "none":
+        yield o
+
+
+def _linked_sources(o):
+    """RISM ids of the sources a record links to (relationships 'Correlated source' and the like)."""
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if k == "id" and isinstance(v, str) and "/sources/" in v:
+                yield v.rsplit("/", 1)[-1]
+            else:
+                yield from _linked_sources(v)
+    elif isinstance(o, list):
+        for v in o:
+            yield from _linked_sources(v)
+
+
+def names_composer(composer, anon_src, source_ids=()):
+    """Does the anonymous record mention the composer's surname as a word, or its genitive (accents ignored:
+    'Sénaille' for 'Senaillé', 'Beeckes' for 'Beecke'), or cite or link one of the attributed copies by RISM id
+    ('RISM ID no. 000104771' for 104771)?"""
+    own = str(anon_src.get("id", "")).rsplit("/", 1)[-1]
+    values = [v for v in _values(anon_src) if not v.endswith(f"sources/{own}")]
+    values += ((anon_src.get("label") or {}).get("en") or [])
+    plain = _plain("\n".join(values))
+    surname = _plain(composer.split(",")[0].split(" (")[0]).strip()
+    if surname and re.search(rf"(?<![a-z]){re.escape(surname)}(?:s|es|'s|ns|ens)?(?![a-z])", plain):
+        return True
+    ids = {sid.lstrip("0") for sid in source_ids if sid != own}
+    linked = {x.lstrip("0") for x in _linked_sources(anon_src)} - {own}
+    return bool(ids & linked) or any(re.search(rf"(?<!\d)0*{re.escape(sid)}(?!\d)", plain) for sid in ids)

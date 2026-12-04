@@ -11,6 +11,7 @@ Reads RISM through the local cache; needs the network only for records not yet c
 """
 import csv
 import json
+import re
 import os
 import sys
 
@@ -18,7 +19,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import context  # noqa: E402
 import rism  # noqa: E402
 from leads import matches  # noqa: E402
-from pae import anchored, pitches, sim  # noqa: E402
+from pae import anchored, dedup, pitches, sim  # noqa: E402
 
 VERDICTS = ["confirmed", "probable", "unresolved", "rejected"]
 SHOWN = {"confirmed", "probable", "unresolved"}
@@ -42,8 +43,48 @@ def reviewed_incipits():
 REVIEWED = None
 
 
+def rejected_witnesses():
+    """data/rejected_witnesses.csv: automatic witnesses found on review to be other music."""
+    with open("data/rejected_witnesses.csv") as f:
+        return {(r["anon_id"], r["source"]) for r in csv.DictReader(f)}
+
+
+REJECTED = None
+# An automatic witness counts as another agreeing copy with eight agreeing pitches, as many as the shown
+# match, or agreement through the last note of its own incipit (a short encoding). Pitch contour cannot see
+# rhythm, so a short witness can still be other music: those found on review are in
+# data/rejected_witnesses.csv (a six-note opening of the KV 204 symphony had been counted for KV 376).
+WITNESS_MIN = 8
+
+
+def witness_counts(w, shown_overlap):
+    if w["overlap"] >= min(WITNESS_MIN, shown_overlap):
+        return True
+    ci = next(x for x in rism.incipits(rism.source(w["source"])) if x["inc"] == w["source_inc"])
+    return any(w["overlap"] >= len(dedup(pitches(ci["data"], ci["keysig"], g))) for g in (False, True))
+
+
+def holdings(src):
+    """What a record counts as among agreeing copies: a manuscript by 'library (siglum), shelfmark', so
+    several records of one manuscript count once; a print once per edition (its RISM record), however
+    many libraries hold it. A record's label ends in a shelfmark for a manuscript, but in 'Print' or a
+    catalogue number for some records, so the label is used only when it starts with a library siglum."""
+    items = (src.get("exemplars") or {}).get("items", [])
+    if any(h.get("holdingType") == "rism:PrintHolding" for h in items) or rism.label(src).rstrip().endswith("Print"):
+        return {"print, RISM " + rism.rid(src["id"])}
+    out = {((h.get("label") or {}).get("none") or [""])[0] for h in items} - {""}
+    if out:
+        return out
+    tail = rism.label(src).split(";")[-1].strip()
+    if re.match(r"[A-Z]{1,3}-[A-Za-z]+\b", tail):
+        return {tail}
+    return {"RISM " + rism.rid(src["id"])}
+
+
 def lead_detail(anon_src, lead):
-    global REVIEWED
+    global REVIEWED, REJECTED
+    if REJECTED is None:
+        REJECTED = rejected_witnesses()
     if REVIEWED is None:
         REVIEWED = reviewed_incipits()
     anon = {i["inc"]: i for i in rism.incipits(anon_src)}
@@ -79,14 +120,17 @@ def lead_detail(anon_src, lead):
     # Attributed copies known to agree on a counted incipit: the shown match, the automatic
     # witnesses (leads.py keeps at most eight per incipit) and reviewed pairs. A lower bound.
     copies = sorted({p["match"]["source"] for p in pairs if p["counts"] and p.get("match")}
-                    | {w["source"] for p in pairs if p["counts"] for w in p.get("witnesses", []) if w.get("eligible")}
+                    | {w["source"] for p in pairs if p["counts"] for w in p.get("witnesses", [])
+                       if w.get("eligible") and witness_counts(w, p["overlap"])
+                       and (lead["anon"], w["source"]) not in REJECTED}
                     | {r["source"] for (a_, c_, _), r in REVIEWED.items()
                        if a_ == lead["anon"] and c_ == lead["composer"] and r["outcome"] == "same" and r["source"]})
     # Several RISM records can describe one manuscript (items of a collection, or a duplicate
     # record): count distinct shelfmarks.
-    manuscripts = sorted({rism.label(rism.source(c)).split(";")[-1].strip() for c in copies})
+    manuscripts = sorted({h for c in copies for h in holdings(rism.source(c))})
     return {"incipits": pairs, "incipits_matched": matched, "agreeing_copies": copies, "agreeing_manuscripts": manuscripts,
-            "sources": [{"id": cid, "label": rism.label(rism.source(cid))} for cid in lead["sources"][:12]]}
+            "sources": [{"id": cid, "label": rism.label(rism.source(cid))} for cid in lead["sources"][:12]
+                        if (lead["anon"], cid) not in REJECTED]}
 
 
 def concordance_candidates():
@@ -159,7 +203,8 @@ def main():
                 continue
             entry = {"composer": lead["composer"], "identity": v.get("identity", ""), "verdict": v["verdict"], "attribution": v["attribution"],
                      "prior": v["prior"], "note": v["note"], "date": v.get("date", ""), "class": lead["class"],
-                     "prior_documentation": lead["prior_documentation"], "attribution_flags": lead["attribution_flags"],
+                     "prior_documentation": lead["prior_documentation"], "attribution_flags": [f for f in lead["attribution_flags"]
+                                                           if (lead["anon"], f.split(":")[0]) not in REJECTED],
                      "internal_matches": lead["internal_matches"],
                      "anonymous_record_authorship": lead["anonymous_record_authorship"],
                      "literature": literature.get((lead["anon"], lead["composer"]), "")}

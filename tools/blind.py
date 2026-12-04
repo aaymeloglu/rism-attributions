@@ -329,6 +329,11 @@ def build(outdir, batches=12, seed=20261130, only=None, controls=30, review="bli
           "| tests where a decoy agrees on as many pitches as the match:", hard)
 
 
+def _round(d):
+    """A round's directory as recorded in a reissue's key: relative to the repository."""
+    return os.path.relpath(os.path.abspath(d), ROOT)
+
+
 def reread(srcdir, outdir, ids, batches=2, seed=20261202):
     rnd = random.Random(seed)
     key = json.load(open(os.path.join(srcdir, "key.json")))
@@ -346,7 +351,7 @@ def reread(srcdir, outdir, ids, batches=2, seed=20261202):
         iid = "".join(rnd.choice("BCDFGHJKLMNPQRSTVWXZ") for _ in range(5))
         out.append({"item": iid, "anonymous": again(it["anonymous"]),
                     "candidates": {c: again(v) for c, v in it["candidates"].items()}})
-        newkey[iid] = {**key[it["item"]], "reissue_of": it["item"]}
+        newkey[iid] = {**key[it["item"]], "reissue_of": it["item"], "reissue_round": _round(srcdir)}
     rnd.shuffle(out)
     os.makedirs(outdir, exist_ok=True)
     size = -(-len(out) // batches)
@@ -395,11 +400,19 @@ def score(outdir):
 
 def to_csv(dirs, path=ROOT / "data" / "reviewed_incipits.csv"):
     import csv
-    reports = [x for d in dirs for x in json.load(open(os.path.join(d, "scored.json")))]
-    superseded = {x["reissue_of"] for x in reports if x.get("reissue_of")}
+    reports = [{**x, "_round": _round(d)} for d in dirs for x in json.load(open(os.path.join(d, "scored.json")))]
+    # Item IDs recur across rounds built with the same seed, so a reissue supersedes only the reading it
+    # repeats. reread() records the round and item it re-issues; older reissues, which carry only the item,
+    # supersede the item with that ID, the same anonymous incipit and the same candidates.
+    def _pair(x):
+        cands = tuple(sorted((c, v["source"], v["incipit"]) for c, v in x["candidates"].items()))
+        return (x["anon_id"], x["composer"], x["anon_incipit"], cands)
+    by_round = {(x["reissue_round"], x["reissue_of"]) for x in reports if x.get("reissue_round")}
+    by_pair = {(x["reissue_of"],) + _pair(x) for x in reports if x.get("reissue_of") and not x.get("reissue_round")}
     pairs = defaultdict(list)  # (anon, composer, anon incipit) -> [(source, incipit, verdict, review)]
     for x in reports:
-        if x["item"] in superseded or x["kind"] == "control" or x["outcome"] == "missing":
+        if (x["_round"], x["item"]) in by_round or (x["item"],) + _pair(x) in by_pair \
+                or x["kind"] == "control" or x["outcome"] == "missing":
             continue
         verdicts = {c: ("same" if c in x["same"] else "unsure" if c in x["unsure"] else "different") for c in x["candidates"]}
         for c in x.get("unanswered", []):

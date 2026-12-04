@@ -1,0 +1,65 @@
+[
+ {
+  "item": "PNSKM",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "anon bar 4: C C D E F G G (even eighths), then G G G A Bb; A: C q. D E F F F F | E F G F A, dotted rhythm and repeated F where anon rises to G"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "chordal hits followed by 32nd-note runs F G A Bb C A F C; nothing like the anon A Bb C F ... C G E E F G"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "repeated C5 then sixteenth scales C D E F G A B; anon has A Bb C F, rest, C G E E F G"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "G A A Bb C D repeated in minims and crotchets with Latin text; no match to anon line or text"
+   }
+  }
+ },
+ {
+  "item": "TZLRV",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C (B C D triplet) repeated, C C, then descending scale C B A G F E D E C; anon opens with descending G F E D E D C B, then C G F"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "dotted C# C# D C# B C# / D D E D C# D figures; contour and rhythm unlike anon G F E D E D C B | C G F"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "D D C B A B A G F# G; generic descending run in 4/4, not followed by anon's C G F E C"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "C then rising sextuplet C D E F G, then F E E D; anon descends G F E D E D C B then C G F"
+   }
+  }
+ },
+ {
+  "item": "BRHXN",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A B C# A | B D B C# D B | C# A~ A G# A E F#; anon D Bb A | D~ | D C# D | D A"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "B G E | C B E~ E D# E B~ B A; contour differs from anon D Bb A D~ D C# D"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "same as B: B G E C B E D# E B A G F# E; does not match anon D Bb A D C# D A"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "pitch sequence after A F (D Bb A D~ D C# D A) resembles anon D Bb A D~ D C# D D A, but rhythm disagrees: anon q q q h.~ in 3/4, bass h w h h~ in cut time (Bb a whole note against a quarter)"
+   }
+  }
+ }
+]

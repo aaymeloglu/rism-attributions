@@ -1,0 +1,68 @@
+[
+ {
+  "item": "CPCWS",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "3/8 vocal line F G A Bb C Bb in dotted rhythm; no relation to the E D C# B A | F# E D C# B descent"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "common time, rising A Bb C then a stepwise descent; contour and metre differ"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "grace C# D, E q D C# B A | F# q E D C# B: identical pitches and rhythm in the same key; C continues further"
+   },
+   "D": {
+    "verdict": "unsure",
+    "reason": "pitch sequence E D C# B A | F# E D C# B matches in the same key and metre, but the voice sings bar 3 as quarters (F# E D | C# B) against the violin's quarter plus eighths. It may be the vocal entry of the same aria, but the rhythm disagrees"
+   }
+  }
+ },
+ {
+  "item": "VGFRK",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "F#5 h. G A F# B A, a different key and contour"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "Eb q. G Ab Bb | C G Ab q. Ab e | Bb G C F: identical pitches and rhythm"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "F# A G F# E D A, a sixteenth-note figure unrelated to the bass line"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "vocal line with repeated C and A, a different contour and rhythm"
+   }
+  }
+ },
+ {
+  "item": "SXNMT",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "D B | A G F# G A G F# G resembles the turn figure a fifth lower, but then G# q A e, where the transposed anonymous line would give B q A e and continue C A; diverges after the shared figure"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "A q F# e | (E) D C# D (E) D C# D | F# q E e: identical pitches and rhythm"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "flat key in common time, F G A Bb F D with rests; unrelated"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "E A A A | F# D# E in cut time; contour and rhythm differ"
+   }
+  }
+ }
+]

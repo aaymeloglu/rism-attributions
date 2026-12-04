@@ -87,7 +87,8 @@ Anonymus count; RISM's Anonymus list also contains records that merely cross-ref
      record itself says about authorship; whether the matched incipit is labelled as a vocal
      number; whether the text incipits differ (a contrafactum); whether the anonymous title already names the
      attributed copy's work, checked against every title the attributed record carries (standardized,
-     on the source, additional) and the sourced alternative titles in `data/work_aliases.csv`; whether any match is in a
+     on the source, additional) and the sourced alternative titles in `data/work_aliases.csv` (a title that is only a
+     genre word and a number, such as 'Sonata III', names no work); whether any match is in a
      different key; whether RISM's title key disagrees with the encoded key signature;
    - the composer's dates against the copy's, and which other composers a five-bar re-search
      returns.
@@ -218,7 +219,10 @@ concordance; abbreviated or ambiguous references still need review.
   copy. The literature check covers what is reachable online; many catalogues are visible only as
   snippets or not at all (see the [verification report](research/verification-2026-11-29.md)).
 - Unencoded movements and sections are neither matches nor mismatches; the site reports
-  matches as "k of n encoded incipits", after review, with the number of attributed copies that agree.
+  matches as "k of n encoded incipits", after review, with the number of attributed copies that agree. That number
+  is a lower bound: a manuscript counts once by library and shelfmark, a print once per RISM print record, and an
+  automatic witness only if it agrees for eight pitches, as many as the shown match, or through the last note of
+  its own incipit, and is not listed in `data/rejected_witnesses.csv`.
 - The research and incipit comparison were done by Claude (an LLM). Successive reviews by
   Codex (another LLM) led to the three-part verdict, the catalogue checks,
   the incipit-label descriptions and the parser fixes. A first, limited

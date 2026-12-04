@@ -1,0 +1,48 @@
+[
+ {
+  "item": "NJDVM",
+  "anonymous": {
+   "clef": "G-1",
+   "key_signature": "bB",
+   "time_signature": "c",
+   "voice": "fl",
+   "pae": "4''F8AE4F8AxC/{DF8.6ED}8{xC'A}",
+   "notes": "| F5 q  A5 e  E5 e  F5 q  A5 e  Db5 e | D5 e  F5 e  E5 e.  D5 s  Db5 e  A4 e |"
+  },
+  "candidates": {
+   "A": {
+    "clef": "G-1",
+    "key_signature": "bB",
+    "time_signature": "c",
+    "voice": "fl",
+    "pae": "''4F{8AE}4F{8AxC}/{DF}{8.E6D}{8xC'A}{''EA}/{F6GA}{8G6AB}{8AF}{'''C''G}/{AC}",
+    "notes": "| F5 q  A5 e  E5 e  F5 q  A5 e  Db5 e | D5 e  F5 e  E5 e.  D5 s  Db5 e  A4 e  E5 e  A5 e | F5 e  G5 s  A5 s  G5 e  A5 s  Bb5 s  A5 e  F5 e  C6 e  G5 e | A5 e  C5 e |"
+   },
+   "B": {
+    "clef": "G-2",
+    "key_signature": "xFC",
+    "time_signature": "c",
+    "voice": "vl 1",
+    "pae": "{6,A3B'C}/4D8.-6F8C-D-/2E4-8-3{,AB'CD}/4E8.-",
+    "notes": "| A3 s  B3 32nd  C#4 32nd | D4 q  rest e.  F#4 s  C#4 e  rest e  D4 e  rest e | E4 h  rest q  rest e  A3 32nd  B3 32nd  C#4 32nd  D4 32nd | E4 q  rest e. |"
+   },
+   "C": {
+    "clef": "G-2",
+    "key_signature": "bB",
+    "time_signature": "c",
+    "voice": "vl 1",
+    "pae": "(8'DFE)(8DFE)(8DFA)(8''DDD)/(8'DFE)(8DFE)",
+    "notes": "| D4 e(3:2)  F4 e(3:2)  E4 e(3:2)  D4 e(3:2)  F4 e(3:2)  E4 e(3:2)  D4 e(3:2)  F4 e(3:2)  A4 e(3:2)  D5 e(3:2)  D5 e(3:2)  D5 e(3:2) | D4 e(3:2)  F4 e(3:2)  E4 e(3:2)  D4 e(3:2)  F4 e(3:2)  E4 e(3:2) |"
+   },
+   "D": {
+    "clef": "G-2",
+    "key_signature": "xF",
+    "time_signature": "c",
+    "voice": "V",
+    "pae": "8-''E6{GF}{ED}/{C'B}{AG}8.A6B8Gq8F8E8G6FE/4B",
+    "notes": "| rest e  E5 e  G5 s  F#5 s  E5 s  D5 s | C5 s  B4 s  A4 s  G4 s  A4 e.  B4 s  G4 e  F#4 e(g)  E4 e  G4 e  F#4 s  E4 s | B4 q |",
+    "text": "Amour dans ce séjour aimable"
+   }
+  }
+ }
+]

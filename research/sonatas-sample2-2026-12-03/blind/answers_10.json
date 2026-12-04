@@ -1,0 +1,24 @@
+[
+ {
+  "item": "NJDVM",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "F q A E F q A C# | D F E. D C# A identical in pitch and rhythm, same key and metre; candidate simply continues further"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "starts with 32nd-note upbeat A B C# to D q then rests; no F A E F figure, contour and rhythm unrelated"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "triplet eighths D F E D F E D F A D D D; anonymous has F q A E F q A C# in straight rhythm"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "rest E G F# E D C B A G descending sixteenths, vocal text; anonymous F A E F A C# D F E D - contour and rhythm differ"
+   }
+  }
+ }
+]

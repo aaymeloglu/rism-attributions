@@ -1,0 +1,68 @@
+[
+ {
+  "item": "KGPKP",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "B C D D E E in quarter-eighth vocal rhythm against the anonymous running eighths C E F G A Bb; contour and rhythm differ"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "Bb D Eb F dotted-quarter, then repeated F G F figures; no match with C E F G A Bb | A E F C C Eb"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "C E F G A Bb | A E F C C Eb | D Bb F: identical pitches and rhythm; C continues one more group"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "G tied, then G B C | D long note | E tied: slow sustained line unlike the anonymous running eighths"
+   }
+  }
+ },
+ {
+  "item": "KWQNW",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "continuous sixteenths Bb A Bb A Bb C D Bb...; rhythm and line differ from the anonymous rest-then-eighths"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "rest A B C# A | B D B C# D B | C# A~ | A G# matches rest Bb C D Bb | C Eb C D Eb C | D Bb~ | Bb A a semitone lower, same rhythm"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C D E F with sixteenth figures and a different text setting; contour differs from Bb C D Bb | C Eb C"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "grace D, then C dotted-eighth B sixteenth, C half-note figures; unrelated to the anonymous line"
+   }
+  }
+ },
+ {
+  "item": "FKNQL",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "A G# A B | G# F# E A | F E F G equals E D# E F# | D# C# B E | C B C D a fourth higher; only the first figure is dotted (e. s against e e)"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "C Eb Db C Bb | Ab Ab: descending line in a different rhythm, no neighbour-note opening"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "pickup A, then D C# D with rests and sixteenths; partial resemblance only, and rhythm and continuation differ"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "B C D B A G | D E F# | G F# E: scalar line unrelated to E D# E F#"
+   }
+  }
+ }
+]
