@@ -14,14 +14,14 @@ The results, with each anonymous copy's movements rendered next to the attribute
 |---|---|---|---|---|---|
 | Anonymous sources with incipits searched | 878 | 899 | 700 of 3,217 (sample) | 329 | 1,771 |
 | Anonymous sources with a lead, reviewed | 155 | 121 | 101 | 54 | 245 |
-| Same music as an attributed copy | 83 | 46 | 42 | 29 | 138 |
-| of which new, composer identified | 62 | 29 | 28 | 23 | 41 |
-| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 11 | 4 | 4 | 2 | 18 |
+| Same music as an attributed copy | 83 | 46 | 45 | 29 | 138 |
+| of which new, composer identified | 62 | 29 | 29 | 23 | 41 |
+| of which new, composer uncertain (disputed, uncertain, several composers, surname only, modern copy or compilation) | 11 | 4 | 6 | 2 | 18 |
 | of which the anonymous title already names the work (one known composer) | 0 | 0 | 0 | 1 | 44 |
 | of which already noted in RISM | 10 | 13 | 10 | 3 | 35 |
-| Probably the same music (transposed, arranged, partial, or part of a vocal work) | 20 | 18 | 19 | 7 | 29 |
-| Unresolved | 10 | 5 | 7 | 4 | 8 |
-| Rejected | 42 | 52 | 33 | 14 | 70 |
+| Probably the same music (transposed, arranged, partial, or part of a vocal work) | 20 | 18 | 16 | 7 | 29 |
+| Unresolved | 10 | 5 | 9 | 4 | 8 |
+| Rejected | 42 | 52 | 31 | 14 | 70 |
 
 A source with leads in more than one genre is counted once, under the genre searched first. 16 symphony, 10 concerto, 15 opera, 7 sonata and 3 overture
 matches agree in two or more movements or numbers; the others agree in one, sometimes

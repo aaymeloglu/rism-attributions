@@ -1,0 +1,178 @@
+{
+ "RPNRK": {
+  "kind": "test",
+  "anon_id": "840028510",
+  "composer": "Kindermann, Johann Erasmus (1616-1655)",
+  "expected": "D",
+  "review": "blind-2026-12-04b",
+  "anon_incipit": "1.1.1 LV",
+  "match_source": "1001392496",
+  "match_incipit": "1.1.1 [without tempo]",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "551005417",
+    "incipit": "1.1.1 Marche.",
+    "agree": 5
+   },
+   "B": {
+    "role": "pool",
+    "source": "850013797",
+    "incipit": "1.1.1",
+    "agree": 6
+   },
+   "C": {
+    "role": "pool",
+    "source": "850008353",
+    "incipit": "1.1.1 Sinfonia. Allegro con molto brio",
+    "agree": 5
+   },
+   "D": {
+    "role": "true",
+    "source": "1001392496",
+    "incipit": "1.1.1 [without tempo]",
+    "agree": 15
+   }
+  }
+ },
+ "FTTZD": {
+  "kind": "test",
+  "anon_id": "852035218",
+  "composer": "Koželuh, Leopold (1747-1818)",
+  "expected": "A",
+  "review": "blind-2026-12-04b",
+  "anon_incipit": "1.1.1 Rondò. Poco adagio",
+  "match_source": "455020098",
+  "match_incipit": "1.1.2",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "455020098",
+    "incipit": "1.1.2",
+    "agree": 7
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001382064",
+    "incipit": "1.1.3",
+    "agree": 5
+   },
+   "C": {
+    "role": "rival",
+    "source": "450014418",
+    "incipit": "1.1.1 Rondeaux. Poco adagio",
+    "agree": 5
+   },
+   "D": {
+    "role": "pool",
+    "source": "211007144",
+    "incipit": "1.4.1 Vivace; Adagio; Vivace; Adagio; Vivace",
+    "agree": 5
+   }
+  }
+ },
+ "LLHVS": {
+  "kind": "test",
+  "anon_id": "112874",
+  "composer": "Pleyel, Ignace (1757-1831)",
+  "expected": "B",
+  "review": "blind-2026-12-04b",
+  "anon_incipit": "1.1.1 Sonatina. Allegro moderato",
+  "match_source": "551004920",
+  "match_incipit": "1.4.1 N|o 4. Allegro non troppo",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "141724",
+    "incipit": "1.1.1 Andantino espressivo",
+    "agree": 4
+   },
+   "B": {
+    "role": "true",
+    "source": "551004920",
+    "incipit": "1.4.1 N|o 4. Allegro non troppo",
+    "agree": 10
+   },
+   "C": {
+    "role": "rival",
+    "source": "301000650",
+    "incipit": "1.4.1 N|o: 22.. Allegro non troppo",
+    "agree": 10
+   },
+   "D": {
+    "role": "pool",
+    "source": "120749",
+    "incipit": "1.5.1 [f.8r-9v] Duetto.",
+    "agree": 4
+   }
+  }
+ },
+ "TNWQD": {
+  "kind": "control",
+  "anon_id": "280000037",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-04b",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001302071",
+    "incipit": "1.1.1 Allo Con Brio",
+    "agree": 9
+   },
+   "B": {
+    "role": "pool",
+    "source": "131164",
+    "incipit": "1.1.1 Recitativo. Allegro",
+    "agree": 8
+   },
+   "C": {
+    "role": "pool",
+    "source": "123153",
+    "incipit": "1.1.1 Andantino grazioso",
+    "agree": 9
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "550280518",
+    "incipit": "1.47.1 Aria. Silvera. Largo",
+    "agree": 7
+   }
+  }
+ },
+ "JHVWP": {
+  "kind": "control",
+  "anon_id": "806549975",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-04b",
+  "anon_incipit": "1.4.1 Vivace",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "300510949",
+    "incipit": "1.4.1",
+    "agree": 8
+   },
+   "B": {
+    "role": "near-miss",
+    "source": "1001349092",
+    "incipit": "1.2.1 Largo",
+    "agree": 14
+   },
+   "C": {
+    "role": "pool",
+    "source": "850008665",
+    "incipit": "1.4.1 Atto Primo Scena Prima.",
+    "agree": 8
+   },
+   "D": {
+    "role": "pool",
+    "source": "990008137",
+    "incipit": "1.1.1 [p. 2, at left of the 1st stave:] SINFONIA III [underneath the 1st stave:] Allegro",
+    "agree": 8
+   }
+  }
+ }
+}
