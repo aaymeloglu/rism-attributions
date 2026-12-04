@@ -216,3 +216,107 @@ def test_scan_cache_key_follows_the_code(monkeypatch):
     assert key != local_search._scan_key({"2"})
     monkeypatch.setattr(local_search, "MIN_NOTES", local_search.MIN_NOTES + 1)
     assert key != local_search._scan_key({"1"})
+
+
+def test_numbered_genre_titles_name_no_work():
+    import context
+    for t in ("sonata iii", "sinfonia no", "concerto", "trio ii", "sonate op", "aria", "sonata ta", "sonata a", "sonatinas", "concerti grossi", "sinfonia tia"):
+        assert context.generic_title(t), t
+    for t in ("didone abbandonata", "sonata la follia", "il crispo", "le coq de village", "a", "ii"):
+        assert not context.generic_title(t), t
+
+
+def test_reissue_supersedes_only_its_own_pair(tmp_path):
+    """Rounds built with the same seed reuse item IDs; a reissue in one round must not drop a later
+    round's item that shares the ID but tests another pair."""
+    import json
+    import blind
+    def item(iid, anon, verdict_same, **extra):
+        return {"item": iid, "kind": "test", "anon_id": anon, "composer": "X", "anon_incipit": "1.1.1", "expected": "A",
+                "candidates": {"A": {"source": "9" + anon, "incipit": "1.1.1"}}, "outcome": "same" if verdict_same else "different",
+                "same": ["A"] if verdict_same else [], "unsure": [], "review": "blind-test", **extra}
+    old, new = tmp_path / "old", tmp_path / "new"
+    old.mkdir(), new.mkdir()
+    (old / "scored.json").write_text(json.dumps([item("AAAAA", "1", False), item("BBBBB", "1", True, reissue_of="AAAAA")]))
+    (new / "scored.json").write_text(json.dumps([item("AAAAA", "2", True)]))
+    out = tmp_path / "rows.csv"
+    out.write_text("anon_id,composer,incipit,source,source_incipit,outcome,review,note\n")
+    blind.to_csv([str(old), str(new)], out)
+    rows = out.read_text()
+    assert "\n1,X,1.1.1,91,1.1.1,same" in rows and "\n2,X,1.1.1,92,1.1.1,same" in rows
+
+
+def test_reissue_supersedes_only_the_round_it_came_from(tmp_path):
+    """Two rounds can carry the identical packet; re-reading one round's item leaves the other round's
+    independent reading in place."""
+    import json
+    import blind
+    def item(iid, same, **extra):
+        return {"item": iid, "kind": "test", "anon_id": "1", "composer": "X", "anon_incipit": "1.1.1", "expected": "A",
+                "candidates": {"A": {"source": "91", "incipit": "1.1.1"}}, "outcome": "same" if same else "different",
+                "same": ["A"] if same else [], "unsure": [], "review": "blind-test", **extra}
+    a, b, c = tmp_path / "a", tmp_path / "b", tmp_path / "c"
+    for d in (a, b, c):
+        d.mkdir()
+    (a / "scored.json").write_text(json.dumps([item("AAAAA", False)]))
+    (b / "scored.json").write_text(json.dumps([item("AAAAA", False)]))
+    (c / "scored.json").write_text(json.dumps([item("CCCCC", True, reissue_of="AAAAA", reissue_round=blind._round(a))]))
+    out = tmp_path / "rows.csv"
+    out.write_text("anon_id,composer,incipit,source,source_incipit,outcome,review,note\n")
+    blind.to_csv([str(a), str(b), str(c)], out)
+    assert "\n1,X,1.1.1,91,1.1.1,same" not in out.read_text()
+
+
+def test_names_composer_ignores_accents_and_finds_cited_copies():
+    import context
+    rec = {"id": "https://rism.online/sources/1", "notes": {"none": ["identisch mit einer Sonate von Jean-Baptiste Sénaille, siehe RISM ID no. 340000011"]}}
+    assert context.names_composer("Senaillé, Jean-Baptiste (1687-1730)", rec)
+    assert context.names_composer("Someone, Else", rec, ["340000011"])
+    assert not context.names_composer("Someone, Else", rec, ["3400000"])
+    assert not context.names_composer("Someone, Else", {"id": "https://rism.online/sources/77", "x": {"none": ["sources/77"]}}, ["77"])
+
+
+def test_names_composer_needs_a_whole_word_in_a_value():
+    import context
+    rec = {"id": "https://rism.online/sources/5", "label": {"en": ["Sonatas"]}, "note": {"none": ["kritischer Bericht"]}}
+    assert not context.names_composer("Abel, Carl Friedrich (1723-1787)", rec)
+    assert not context.names_composer("Tischer, Johann Nikolaus (1707-1774)", rec)
+
+
+def test_names_composer_counts_genitives():
+    import context
+    rec = {"id": "https://rism.online/sources/6", "note": {"none": ["von Cimarosas Infedeltà fedele"]}}
+    assert context.names_composer("Cimarosa, Domenico (1749-1801)", rec)
+
+
+def test_holdings_count_prints_once_and_manuscripts_by_shelfmark():
+    import export
+    ms = {"id": "https://rism.online/sources/11", "label": {"en": ["Sonatas; Manuscript copy; KV 311"]},
+          "exemplars": {"items": [{"holdingType": "rism:ManuscriptHolding", "label": {"none": ["Lib (D-X), Ms 1"]}}]}}
+    pr = {"id": "https://rism.online/sources/12", "label": {"en": ["Sonatas; Print"]},
+          "exemplars": {"items": [{"holdingType": "rism:PrintHolding", "label": {"none": [f"Lib {i} (D-Y{i}), {i}"]}} for i in range(5)]}}
+    bare = {"id": "https://rism.online/sources/13", "label": {"en": ["Sonatas; Manuscript copy; KV 284c"]}}
+    assert export.holdings(ms) == {"Lib (D-X), Ms 1"}
+    assert export.holdings(pr) == {"print, RISM 12"}
+    assert export.holdings(bare) == {"RISM 13"}
+
+
+def test_names_composer_skips_field_names():
+    import context
+    rec = {"id": "https://rism.online/sources/7", "label": {"en": ["Sonatas"]},
+           "incipits": {"items": [{"summary": [{"label": {"en": ["Plaine and Easie code"]}, "value": {"none": ["4C"]}}]}]}}
+    assert not context.names_composer("Plá, Juan Bautista (1720-1773)", rec)
+    rec["creator"] = {"label": {"none": ["Plá, Juan Bautista"]}}
+    assert context.names_composer("Plá, Juan Bautista (1720-1773)", rec)
+
+
+def test_names_composer_wants_the_whole_surname_and_finds_links():
+    import context
+    rec = {"id": "https://rism.online/sources/7", "label": {"en": ["Sonatas"]},
+           "relationships": {"items": [{"relatedTo": {"label": {"none": ["Pichler, Placidus Maria"]}}}]}}
+    assert not context.names_composer("Plá, Juan Bautista (1720-1773)", rec)
+    assert context.names_composer("Pichler", rec)
+    rec["relationships"]["items"].append({"relatedTo": {"id": "https://rism.online/sources/240003458"}})
+    assert context.names_composer("Paisible, James", rec, ["240003458"])
+    rec2 = {"id": "https://rism.online/sources/8", "notes": {"none": ["siehe RISM ID no. 000104771"]}}
+    assert context.names_composer("Sacchini, Antonio", rec2, ["104771"])

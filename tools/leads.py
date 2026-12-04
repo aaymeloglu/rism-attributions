@@ -347,7 +347,7 @@ def evidence(lead):
             "key_label_mismatch": context.key_label_mismatch(lead["label"], ainc[0]["keysig"] if ainc else None),
             "life": [int(x) for x in re.findall(r"(\d{4})", lead["composer"])],
             "copy_years": [min(yrs), max(yrs)] if yrs else None,
-            "names_composer": lead["composer"].split(",")[0].split(" (")[0] in json.dumps(a, ensure_ascii=False),
+            "names_composer": context.names_composer(lead["composer"], a, lead["sources"]),
             "catalogue_number_in_title": bool(CATNO.search(lead["label"])),
             "title_names_work": sorted({m["source"] for m in counted
                                         if context.same_work_title(a, rism.source(m["source"]))}),

@@ -1,0 +1,68 @@
+[
+ {
+  "item": "QTZGL",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "repeated eighths C C C C | B B B B | A A A A in a bass line; nothing like the broken F-major sixteenths F A F C F A F | D C"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "D major: D rest D C# | D D F# D | A; contour and rhythm unrelated to F A F C F A F | D C | C A F C"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "vocal line with triplet sixteenths F Eb D D, D C Bb Bb after 15 bars rest; no broken-chord sixteenth pattern as in the anonymous"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 26,
+    "reason": "F A F C F A F | D C | C A F C Bb G E C | A F E D C Bb A G: identical pitches and rhythm; only Bb E G C vs Bb G E C order of two notes in bar 3 differs"
+   }
+  }
+ },
+ {
+  "item": "BPRFC",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "dotted quarters G F# A G B A C B; no sixteenth broken-chord figuration like B B D C# E | D F# B F# D B"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "A A C B D | C E A E C A | F E D C B C: same figure pattern but a tone lower in A minor; it is a different key with different interval relationships (C natural vs C#, F vs F#). Taken as a transposition it would match, but the third bar F E D C B C vs G F# E D C# D shifts the mode; the identical pattern suggests a related movement, still a transposition match"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "E E | E D D C# ... lyrical violin line, no relation to sixteenth arpeggio figuration"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 22,
+    "reason": "B B D C# E | D F# B F# D B | G F# E D C# D | B F# D F# B B: identical in every note and rhythm"
+   }
+  }
+ },
+ {
+  "item": "JPDLX",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A B C# | D F# | E D: quarter-note rhythm, bar 2 goes D F# instead of C# q. D C#; diverges after the first note"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "C major C, sextuplet scale, F E E D; unrelated contour and rhythm"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "A q. B A | C# q. D C# | E e. F# G# A E: identical; only A e. E s vs A e E e rhythm detail differs"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "vocal Bb Bb | C Bb | D Eb Bb: repeated quarter notes, no dotted-quarter turn figure; different rhythm and contour"
+   }
+  }
+ }
+]

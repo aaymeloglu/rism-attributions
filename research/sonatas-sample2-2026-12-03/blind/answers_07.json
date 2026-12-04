@@ -1,0 +1,68 @@
+[
+ {
+  "item": "TPTQD",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 20,
+    "reason": "F5 Bb5 A4 (g)A4 Bb4 rest F4 G4 A4 | Bb4 C5 D5 Eb5 F5 G5 G5 F5 rest F4 G4 A4: identical pitches and rhythm for the whole of A's two bars"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "D major, opens with sixteenth scale D A B C# D E F# G then A D C#; no match with the anonymous F Bb A A Bb opening"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "continuous sixteenth scale figures Eb Bb C D Eb F G Ab Bb Ab G F...; anonymous opens F Bb A Bb with eighths and quarters"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "repeated D5 eighths then sixteenth scale D A B C# D E F# G; only a generic rising scale is shared"
+   }
+  }
+ },
+ {
+  "item": "CDGBJ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C3 E4 D4 C4 B3 A3 G3 F3 descending line, not repeated-note groups G G G G F# F# F# F#; only the cadence D B G G is shared"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "repeated-note groups C C C C | B B B B | A A A A | G G. F E C in 2/4, one bar per group, while the anonymous has two groups per 4/4 bar descending G F# E D; generic stepwise repeated-note bass, and the cadence differs"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "32nd-note figure Bb A Bb Bb then a descending sixteenth scale; unrelated"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "A A C# repeated motive in A major; unrelated"
+   }
+  }
+ },
+ {
+  "item": "JNDVS",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A | D D(h) F# D eighths | G G(h) E C#: the first figure is similar after transposition, but the sixteenths G# E A F# become eighths, and bar 3 rises to G G(h) where the anonymous has B. E5 B rest"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 9,
+    "reason": "B3 | E4 E4(h) G#4 E4 A4 F#4 | B4 q. E5 e B4 q rest: identical pitches and rhythm"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "tenor aria in C major with G C C E C | B B D E F F F G; unrelated"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 9,
+    "reason": "B3 | E4 E4(h) G#4 E4 A4 F#4 | B4 q. E5 e B4 q rest: identical pitches and rhythm, and the continuation E G# G# matches B"
+   }
+  }
+ }
+]

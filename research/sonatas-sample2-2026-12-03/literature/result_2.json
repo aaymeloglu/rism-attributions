@@ -1,0 +1,100 @@
+[
+ {"anon_id": "852034768", "composer": "Hasse, Johann Adolf (1699-1783)",
+  "catalogue": "Hochstein, Thematisch-systematisches Verzeichnis der unter dem Namen von Johann Adolf Hasse verbreiteten Instrumentalwerke (Carus, Hasse-Studien Sonderreihe 5, 2024)",
+  "work_in_catalogue": "HocH A.47 (from the RISM comparator record D-Hhg Hg 300; catalogue text itself not seen)",
+  "conflict": "none-found",
+  "conflict_detail": "",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "Montecassino music holdings are catalogued in Insom/Artico/Avagliano, Il fondo musicale dell'Archivio di Montecassino (2003, GB 3O87AQAAIAAJ), but no snippet showing 6-E-1/34d was retrievable. RISM lists the item as Anonymus inside '4 Keyboard pieces - pf; I-MC 6-E-1/34 a-d'.",
+  "evidence": [
+   {"source": "Hochstein, Thematisch-systematisches Verzeichnis ... Hasse ... Instrumentalwerke, 2024, GB aVC80AEACAAJ", "snippet": "catalogue exists; no text snippet available (only 'Um die Mitte des 18.')"},
+   {"source": "RISM 1001391045 (D-Hhg Hg 300, dated 1739, former owner Harro Schmidt)", "snippet": "Sonatas–B♭ major; Manuscript copy; HocH A.47; D-Hhg Hg 300; composer Hasse, 'Verified'"},
+   {"source": "Insom et al., Il fondo musicale dell'Archivio di Montecassino, 2003, GB 3O87AQAAIAAJ", "snippet": "... 6 - E - 1 / 32a -E - 1 / 32a 5412 [ Sonate , pf ; Sol ] 6 - E - 1 / 19a 3.a MEROLA Domenico ... (neighbouring shelfmarks only; 34d not seen)"}
+  ],
+  "confidence": "medium",
+  "summary": "Hasse attribution rests on HocH A.47 (Hochstein 2024, a catalogue of works circulated under Hasse's name, so its authenticity grading of A.47 could not be checked); no conflicting attribution and no prior identification of the Montecassino copy found."},
+
+ {"anon_id": "1001082261", "composer": "Mozart, Wolfgang Amadeus (1756-1791)",
+  "catalogue": "Köchel-Verzeichnis (KV 2024)",
+  "work_in_catalogue": "KV 311 (284c), keyboard sonata in D major; this is a violin (accompaniment) part of an arrangement",
+  "conflict": "none-found",
+  "conflict_detail": "",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "Print, PL-KOZmzk mzk/m/3 (Muzeum Zamoyskich, Kozłówka), violin part pp. 139-140 inside a 17-item composite volume; no catalogue of the Kozłówka music holdings found.",
+  "evidence": [
+   {"source": "Irving, Understanding Mozart's Piano Sonatas, 2016, GB nAGgCwAAQBAJ", "snippet": "... violin and cello: \"Sonata, with Violin & Violoncello Accts. (ad lib.)\"), K.333, K.280, K.284, K.310, K.332 and K.282 ... (shows early editions added accompaniment parts to Mozart's solo sonatas; KV 311 not named in snippet)"}
+  ],
+  "confidence": "high",
+  "summary": "KV 311 is securely Mozart's; the anonymous print is an accompanying violin part from an arrangement, with no conflicting attribution and no literature found on the Kozłówka copy."},
+
+ {"anon_id": "405000390", "composer": "Mozart, Wolfgang Amadeus (1756-1791)",
+  "catalogue": "Köchel-Verzeichnis (KV 2024)",
+  "work_in_catalogue": "KV 376 (374d), violin sonata in F major (here flute part of an arrangement); note RISM 1001387638 prints the KV 2024 number as '376 (347d)', a typo for 374d",
+  "conflict": "none-found",
+  "conflict_detail": "",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "CH-Lbhlm R.Ms.109 (Hochschule Luzern - Musik), flute part only, pf missing; no Google Books or web hit for the shelfmark.",
+  "evidence": [
+   {"source": "RISM 1001387638 (print)", "snippet": "Sonatas–F major; Print; KV 2024 376 (347d); reference Köchel-Verzeichnis (KV) ... Neuausgabe 2024 [KV 2024, 376 (347d)]"}
+  ],
+  "confidence": "high",
+  "summary": "KV 376 is securely Mozart's; the Lucerne manuscript is an anonymous flute arrangement of it, not identified in any literature found."},
+
+ {"anon_id": "500000641", "composer": "Schulthesius, Johann Paul (1748-1816)",
+  "catalogue": null,
+  "work_in_catalogue": "no thematic catalogue found; prints listed in RISM A/I S 2309-S 2323; the matched E major sonata is a manuscript (D-Mbs Mus.ms. 1599, 'Sonata pour le Clavecin d'un Violon ... di Sig. Schulthesius'), not determinable as a printed opus from snippets",
+  "conflict": "none-found",
+  "conflict_detail": "",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "HR-OMf VI/316 (Franciscan monastery, Omiš), part of '3 Sonatas - cemb, vl'; no catalogue or study found.",
+  "evidence": [
+   {"source": "RISM A/I Einzeldrucke vor 1800 (Schlager), 1980, GB qhsKAQAAMAAJ", "snippet": "Sonata a solo per il cimbalo o piano- forte , opera II . - Livorno , Carboncini ... Schulthesius , Johann Paul S 2309 - S 2323."},
+   {"source": "Edler, Gattungen der Musik für Tasteninstrumente, 1997, GB 4lMIAQAAMAAJ", "snippet": "... Livorno berichtet : >> Er hat viele Sonaten componirt ... Schulthesius ( 1748–1816 ) , der als Prediger der niederländischen und deutschen Gemeinde amtierte ..."},
+   {"source": "RISM 450058244 (D-Mbs Mus.ms. 1599)", "snippet": "[title page cemb:] Sonata | pour | le Clavecin | d'un Violon | Composee | par | di Sig. Schulthesius. (dated 1770-1790, Wolfegg watermark)"}
+  ],
+  "confidence": "medium",
+  "summary": "No Schulthesius work catalogue exists beyond the RISM A/I list of prints; no conflicting attribution and no literature on the Omiš copy were found."},
+
+ {"anon_id": "450065102", "composer": "Senaillé, Jean-Baptiste (1687-1730)",
+  "catalogue": null,
+  "work_in_catalogue": "no thematic catalogue found (five printed books of violin sonatas, 1710-c.1727; IMSLP uses its own numbers); whether the Tokyo A major 'Sonata X' is in a printed book is not determinable from snippets",
+  "conflict": "none-found",
+  "conflict_detail": "",
+  "anon_copy_in_literature": "listed-anonymous",
+  "anon_copy_detail": "RISM's own record for D-BNu S 2981 (Anonymus) already notes the concordance but treats it as a partial match, not an attribution: 'Der 2. Satz der Sonate ist in den ersten fünf Takten identisch zum Anfang des 1. Satzes aus einer Sonate von Jean-Baptiste Sénaille, siehe RISM ID no. 340000011'. Since only this movement matches and the other incipits do not, the Bonn sonata may be a compilation that borrows a Senaillé movement rather than a whole Senaillé sonata.",
+  "evidence": [
+   {"source": "RISM 450065102, general note", "snippet": "Der 2. Satz der Sonate ist in den ersten fünf Takten identisch zum Anfang des 1. Satzes aus einer Sonate von Jean-Baptiste Sénaille, siehe RISM ID no. 340000011"},
+   {"source": "RISM 340000011 (J-Tk S10-001-10)", "snippet": "Senaillé ... '20 Sonatas; J-Tk S10-001' ... [head of score:] Sonata. X. ... Presto 3/4, Aria, Sarabanda. Grave, Giga. Allegro"}
+  ],
+  "confidence": "medium",
+  "summary": "No Senaillé catalogue or conflicting attribution found; RISM already notes that the Bonn sonata's second movement shares its first five bars with the Senaillé sonata, while keeping the source anonymous, so the identification covers one movement, not the whole sonata."},
+
+ {"anon_id": "850023718", "composer": "Vento, Mattia (1735-1776)",
+  "catalogue": null,
+  "work_in_catalogue": "no thematic catalogue of Vento found; comparator is 'Sonata 22.a' (cemb, vl) in I-MC 6-B-11 a-y (25 sonatas), with a second copy at I-MC 6-B-12/7i; whether it is in a printed London opus is not determinable from snippets",
+  "conflict": "none-found",
+  "conflict_detail": "",
+  "anon_copy_in_literature": "listed-anonymous",
+  "anon_copy_detail": "RISM's Anonymus record for I-Rc Mss. 6198 ('Sonata IV' of '6 Sonatas - pf') cites Rostirolla & Szpadrowska, Una biblioteca musicale del Settecento: Il Fondo Compagnoni Marefoschi della Biblioteca Casanatense (1995), no. 828/4. The catalogue text was not reachable (GB wrxGAAAAMAAJ, no snippets), so it is unverified whether it names a composer; RISM, which draws on it, has the copy as anonymous.",
+  "evidence": [
+   {"source": "RISM 850023718, bibliographic reference", "snippet": "Rostirolla, Giancarlo; Szpadrowska, Maria. 1995. Una biblioteca musicale del settecento: Il Fondo Compagnoni Marefoschi della Biblioteca Casanatense di Roma. Storia e catalogo ... [RostirollaR 1995, no.828/4]."},
+   {"source": "Rostirolla, Una biblioteca musicale del Settecento, 1995, GB wrxGAAAAMAAJ", "snippet": "(no snippet view)"}
+  ],
+  "confidence": "medium",
+  "summary": "No Vento catalogue or conflicting attribution found; the Casanatense copy is in the printed Rostirolla/Szpadrowska 1995 catalogue (no. 828/4), apparently as anonymous, which could not be confirmed directly."},
+
+ {"anon_id": "850508956", "composer": "Zipoli, Domenico (1688-1726)",
+  "catalogue": "Zipoli, Sonate d'intavolatura per organo e cimbalo (Rome, 1716) as work list; IMSLP 'IDZ' numbering; no thematic catalogue reached",
+  "work_in_catalogue": "not determinable from snippets; a possible but unconfirmed match is the Corrente of the B minor Suite, Op. 1 No. 17 (Sonate d'intavolatura Parte II, 1716; movements Preludio, Corrente, Aria, Gavotta), since the Rome copy is headed 'Corrente'",
+  "conflict": "none-found",
+  "conflict_detail": "",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "The volume I-Rsg C.32 a-d is listed in Rostirolla, L'Archivio musicale della Basilica di San Giovanni in Laterano (2002), but the snippet does not show the attribution of C.32b. The same catalogue names Zipoli for another source ('... Zipoli sec. XVIII ; parte : 7 cc. cemb or org ...', near C.16), and it is not clear whether that entry is C.32.",
+  "evidence": [
+   {"source": "Rostirolla, L'Archivio musicale della Basilica di San Giovanni in Laterano, 2002, GB y-ynk21aIigC", "snippet": "... Organo / Die 11 Ap.lis 1716. In Monte Oliveto Maiori hora 14. d . Gir . Ch . f ... C.32 a - d Contiene : 5344 , 5345 , 5346 , 5347 , 5348 , 5349 , 5350 , 5351 ..."},
+   {"source": "same, GB y-ynk21aIigC", "snippet": "... Zipoli sec . XVIII ; parte : 7 cc . cemb or org ; 22,5 x 29,5 cm Musica per cembalo o organo 8868 Contiene : 6509 , 6510 ... 8869 [ 8 Sonate , vl , b ] 8872 8873 C.16 a - h Opera Quinta / Bassetti ..."},
+   {"source": "IMSLP, Keyboard Sonata in B minor, Op.1 No.17 (Zipoli), https://imslp.org/wiki/Suite_in_B_minor_(Zipoli,_Domenico)", "snippet": "IDZ 5; first published 1716 in Sonate d'Intavolatura per Organo e Cimbalo, Op.1 (No.17); Preludio, Corrente, Aria, Gavotta"}
+  ],
+  "confidence": "low",
+  "summary": "No conflicting attribution found for the Zipoli B minor Allegro/Corrente; the Lateran volume C.32 is in Rostirolla's 2002 catalogue, but the snippets do not show whether C.32b is attributed there."}
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "item": "MHHJV",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C B C D triplet turns and an octave drop to C4, then a scale descent; no grace-note figure leaping to F and G"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 10,
+    "reason": "F (G) F Eb F | Bb, then F (G) F Eb F | C6 is the anonymous C (D) C Bb C | F, C (D) C Bb C | G a fourth higher; rhythm agrees apart from a rest for the first pickup sixteenth"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "vocal entry C C C F C C, then C Bb A G F C: plain repeated notes and a scale, none of the ornamented turn figure"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "running sixteenths C Bb A Bb, then C C C C D E F D; no turn figure and no leap to F or G"
+   }
+  }
+ },
+ {
+  "item": "ZXDJJ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C6 Bb A A G F G C F...: a different contour and rhythm from C | F rest F (A) G G E | F A C"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "D F# A, then F# D C# B D F#: a descending arpeggio pattern in D major, unrelated"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 13,
+    "reason": "C | F rest F (A)G G. E | F. A C rest C. A | F rest: identical pitches and rhythm, without the leading rests"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "B B E G G F# F# E E D#: a different minor-key line"
+   }
+  }
+ },
+ {
+  "item": "BLKTR",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "F# A G F# E D A F# D: a descending figure with none of the A B C# D E E E run"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "vocal C Eb Eb C D D G G A B C: a different key and contour"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "D E F# G A A E, then E E E: the rhythm and figure differ"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 17,
+    "reason": "A B C# D E E E B C# D C# D E E E E B C# D: the same pitches; the rhythm differs only slightly, with some eighths written as sixteenths"
+   }
+  }
+ }
+]

@@ -27,7 +27,7 @@ _ROUND2 = ROOT / "research" / "verification-2026-11-29" / "round2"
 BLIND_ROUNDS = [_ROUND2 / sub for sub in ("blind", "movement-search", "reissue-blind", "reissue-movement-search")] + [
     ROOT / "research" / "rivals-2026-12-01" / "blind", ROOT / "research" / "full-comparison-2026-12-01" / "blind",
     ROOT / "research" / "full-comparison-2026-12-01" / "blind2", ROOT / "research" / "larue-2026-12-01" / "blind",
-    ROOT / "research" / "larue-2026-12-01" / "blind2", ROOT / "research" / "local-search-2026-12-01" / "blind", ROOT / "research" / "local-search-2026-12-01" / "blind2", ROOT / "research" / "local-search-2026-12-01" / "blind3", ROOT / "research" / "sonatas-pilot-2026-12-01" / "blind"]
+    ROOT / "research" / "larue-2026-12-01" / "blind2", ROOT / "research" / "local-search-2026-12-01" / "blind", ROOT / "research" / "local-search-2026-12-01" / "blind2", ROOT / "research" / "local-search-2026-12-01" / "blind3", ROOT / "research" / "sonatas-pilot-2026-12-01" / "blind", ROOT / "research" / "sonatas-sample2-2026-12-03" / "blind"]
 
 
 def verdict_rows():
@@ -370,6 +370,15 @@ def test_literature_rows_point_at_kept_leads():
         for r in csv.DictReader(f):
             assert (r["anon_id"], r["composer"]) in kept_keys, r
             assert len(r["citation"]) >= 40, r
+
+
+def test_rejected_witnesses_are_explained_and_not_counted():
+    data = {r["id"]: r for r in json.loads((ROOT / "data" / "attributions.json").read_text())}
+    with open(ROOT / "data" / "rejected_witnesses.csv") as f:
+        for r in csv.DictReader(f):
+            assert len(r["reason"]) >= 40, r
+            assert r["anon_id"] in data, r
+            assert all(r["source"] not in l["agreeing_copies"] for l in data[r["anon_id"]]["leads"]), r
 
 
 def test_verdicts_are_dated():

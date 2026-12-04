@@ -1,0 +1,66 @@
+[
+ {
+  "item": "TWMVD",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "anonymous D3 D4 Db4 | D4 D3 E3 | Gb3 G3 G2 in quarters/halves; A is C5 then rests and eighth scale figures C D E, F E D — no agreement in pitch or rhythm"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "B is a sixteenth pickup G A B to repeated C4 C4 C4 and octave C5; anonymous has octave leap D3 D4 then chromatic Db4 D4 — contour and rhythm differ"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C is a Bb major violin line with scale run Bb C D Eb F and arpeggios; anonymous bass D D Db D D E Gb G G — nothing shared"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "D starts C3 e C4 q B3 e C4 q (octave leap then neighbour in syncopated rhythm) then sixteenth runs; anonymous D3 q D4 q Db4 h D4 q — only an octave leap shared, rhythm and continuation differ"
+   }
+  }
+ },
+ {
+  "item": "PVGPJ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A is 3/8 vocal rests then E4 A4 G#4 A4 E5 C#5; anonymous F5 E5 F5 C6 held, C6 A5 C6 Bb5 A5 G5 F5 in common time — no correspondence"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "B: G5 E5 G5 F5 E5 D5 | C5 ... in cut time; anonymous F5 rest E5 rest F5, long C6 — different pitches and rhythm"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 10,
+    "reason": "F5 rest E5 rest | F5 | C6 tied over two bars | C6 q. A5 C6 Bb5 A5 G5 | F5 — identical pitches and rhythm"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "same as A: 3/8 E4 A4 G#4 A4 E5 C#5 vocal line unrelated to anonymous F5 E5 F5 C6 ..."
+   }
+  }
+ },
+ {
+  "item": "NPMDH",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A: G5 F5 Eb5 D5 C5 Bb4 A4 G4 descending scale then rising in 3/4; anonymous B4 | G4 F#4 E4 E5 F#5. G5 D#5 then paired-sixteenth descent F#5 E5 E5 D5 D5 C5 — only generic descending scale shared, rhythm differs"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "B: A4 | D5 e. C#5 s D5 q. E5 | C#5 B4 A4 dotted figures in 3/4; anonymous sixteenth runs B4 G4 F#4 E4 E5 F#5 G5 D#5 — no match"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C: alto vocal A4 G4 F#4 h | F#4 E4 D4 h in 3/4 after 37 bars rest; anonymous running sixteenths in common time — different"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "D: repeated Bb5 eighths Bb5 q. A5 G5 | repeated F5s — repeated-note figure; anonymous B4 G4 F#4 E4 E5 F#5 G5 D#5 — no match"
+   }
+  }
+ }
+]

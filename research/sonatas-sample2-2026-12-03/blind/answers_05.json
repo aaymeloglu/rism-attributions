@@ -1,0 +1,66 @@
+[
+ {
+  "item": "LTRKW",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "after a rest A B C# A | B D B C# D B (degrees 1 2 3 1 | 2 4 2 3 4 2) against anonymous Bb A Bb C D Bb | Eb C D C D Bb (1 7 1 2 3 1 | 4 2 3 2 3 1); contour differs from note 2, then a held C# A sustained figure"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "descending sixteenth run D G F# E then D B A G in G; no correspondence with the anonymous Bb A Bb C D Bb line"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Bb A Bb A Bb C D Bb C D Eb C in sixteenths, against eighths Bb A Bb C D Bb Eb C D C D Bb; only the neighbour-note start is shared, then it climbs chromatically (Db D Eb D...) where the anonymous returns to C D Bb"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "E q then descending eighths D C# B A, with a chord on beat 1 of bar 2; nothing in common with the anonymous line"
+   }
+  }
+ },
+ {
+  "item": "RRWQN",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "2/4 in G: B D C B A B | C D C B A G; unrelated to the anonymous D A C# A | D A B C# D E F# G"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "repeated D D D D then a sixteenth scale D A B C# D E F# G; shares only the generic scale with the anonymous bar 2, and the anonymous opens D rest D A C# A, not repeated Ds"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Eb major sixteenth scale figure Eb Bb C D Eb F G Ab Bb Ab G F; generic scale only, with a different rhythm and shape"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "2/4 dotted figures E E | E C# F# E D C# | C# A D C# B A; unrelated contour and rhythm"
+   }
+  }
+ },
+ {
+  "item": "DZLSW",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "triplet figure D F E D F E D F A D D D in D minor; no match with the anonymous A | A A E D C# B A"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "rest A | A q A E (g)D C# B A F# A D A, the same pitches and rhythm as the anonymous; the closing F# A A G# F# is an octave higher, and B adds a tie and grace notes"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Bb q. C D Bb A Bb | F D C Bb...; unrelated to the anonymous line"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "vocal line E G F# E D C B A G A B G in G; does not match the anonymous A A E D C# B A"
+   }
+  }
+ }
+]
