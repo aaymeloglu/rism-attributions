@@ -1,0 +1,21 @@
+[{"item": "KJRLW",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "11 bars rest, then Eb Eb Eb Eb Eb | Bb A Bb: repeated-note vocal line in 4/4 with no sixteenth figures; nothing like G A - G F# E D - G | G B A G A"},
+    "B": {"verdict": "different", "reason": "dotted upbeat C# D, then F# E D C# B A G#: a descending line, unlike the anonymous G A - G F# E D - G~ | G B A G A~"},
+    "C": {"verdict": "same", "notes_agreeing": 17, "reason": "C D - C B A G - C~ | C E D C D~ D F E D E against G A - G F# E D - G~ | G B A G A~ A C B A B: identical rhythm, rests and ties, a fifth lower"},
+    "D": {"verdict": "different", "reason": "C# D | E. D E D C# B A A3: dotted rhythm and contour unlike the anonymous G A - G F# E D"}
+  }},
+ {"item": "WHRCR",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "D6/D5 octave tremolo in 32nds, then D D. E | F#: a different figure and continuation from Bb A Bb Bb' | Bb q"},
+    "B": {"verdict": "different", "reason": "dotted A5/A4 octave leaps, then chromatic A Ab A E Db: no Bb A Bb Bb' figure"},
+    "C": {"verdict": "different", "reason": "Bb/Bb' octave alternation in sixteenths, then Bb q rest, F F F | Gb G. Lacks the anonymous Bb A Bb Bb' bars, and its later octave pattern rises C, D, which C does not"},
+    "D": {"verdict": "different", "reason": "same Bb A Bb Bb' cell, but in 32nds filling one bar, then a descending scale Bb A G F Eb D C D Bb F D Bb where the anonymous has Bb q rest and repeats the cell"}
+  }},
+ {"item": "WNBPD",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "Bb h G q | Eb h Bb G Eb triplet | Ab F D: half-note arpeggios, rhythm and contour unlike G q D. C B. A"},
+    "B": {"verdict": "same", "notes_agreeing": 15, "reason": "G q D e. C s B e. A s | G q B G D B G D B G | E q: identical pitches and rhythm; continues with a C arpeggio"},
+    "C": {"verdict": "different", "reason": "C h Bb A G F | D C E: half-note opening and different contour from G q D. C B. A"},
+    "D": {"verdict": "different", "reason": "rest A Bb | C Bb A G F | D E F: rising scale motion, no dotted descent or broken-chord sixteenths"}
+  }}]

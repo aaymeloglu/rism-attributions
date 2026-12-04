@@ -1,0 +1,14 @@
+[{"item": "GLGHV",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "anonymous F# E | F# (h.) G# | A E F# G G F#; A is vocal Bb Bb Bb | A F F G F G A, repeated-note syllabic rhythm in 3/2-like layout, no match in contour or rhythm"},
+    "B": {"verdict": "different", "reason": "B begins with 32nd anacrusis A B C# to D q, rest, repeated; anonymous begins with half notes F# E | F# G#; rhythm and contour differ"},
+    "C": {"verdict": "different", "reason": "C is whole notes A A Bb A Bb A G F G; anonymous F# E F# G# A E F# G — rhythm of halves/eighths vs wholes, contour differs"},
+    "D": {"verdict": "different", "reason": "D is sixteenth-note trills E F E F, E D E D, F G...; anonymous is half-note line F# E F# G#; rhythm totally different"}
+  }},
+ {"item": "DBLXX",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "A: F# h. G q | A F# B A; anonymous: D e. Eb s F D G e. G s F e. Eb s; rhythm and contour differ"},
+    "B": {"verdict": "different", "reason": "B: G s | G q. ... G F Eb D q C Bb A | Bb G G G A Bb F#; anonymous starts D Eb F D G G F Eb | D C D Eb D Eb; only fragments of descent shared, rhythm differs"},
+    "C": {"verdict": "different", "reason": "C: C q Bb Ab G F s Db C, rest; anonymous D e. Eb s F D G...; contour and rhythm differ"},
+    "D": {"verdict": "same", "notes_agreeing": 14, "reason": "D Eb F D G G F Eb | D C D Eb D Eb identical pitches at same pitch level; only C D written e. s instead of two eighths; key signature differs but notes identical"}
+  }}]

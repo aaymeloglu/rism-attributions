@@ -1,0 +1,21 @@
+[{"item": "NMMSZ",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "A opens with D5 dotted quarter and a rising 32nd scale D E F G to A, then long A5. The anonymous opens with a grace D, C Bb C A, rest, F C Db. These do not match from the start."},
+    "B": {"verdict": "different", "reason": "B is vocal minims and semiminims G A A Bb C D G. That shares nothing with the anonymous ornamented figure D C Bb C A F C Db."},
+    "C": {"verdict": "different", "reason": "C is a cello eighth-note bass pattern: rest Ab A B Db D E Db, repeated sequentially. It is unrelated to the anonymous melody."},
+    "D": {"verdict": "same", "notes_agreeing": 19, "reason": "Identical line: (D) C Bb C A, rest, F C Db, (E) D Db D Bb, rest, D | E F G A Bb. Pitch and rhythm agree throughout. D then continues beyond the anonymous opening."}
+  }},
+ {"item": "KKTLZ",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "A is motet-style long notes F F C A Bb C D C in common time. The anonymous is Bb (held), Bb F D Eb F, G F Eb, D in 3/4."},
+    "B": {"verdict": "same", "notes_agreeing": 9, "reason": "Same key and 3/4 metre. Vocal entry Bb Bb | F D Eb F G | F Eb D follows the anonymous Bb~ | Bb F D Eb F | G F Eb | D note for note in pitch. The rhythm is compressed for the voice, which fits a sung version of the same ritornello theme."},
+    "C": {"verdict": "different", "reason": "C has the same long-note line as A: F F C A Bb C D C, in common time. It does not match the anonymous."},
+    "D": {"verdict": "different", "reason": "D is dotted D Eb F D G G F Eb | D C D Eb in common time. The contour and rhythm differ from the anonymous Bb F D Eb F G F Eb D."}
+  }},
+ {"item": "ZWKGB",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "A has no flats and reads G A B C D E C | D G. This does not match the anonymous Bb, rest, F D Eb F D G."},
+    "B": {"verdict": "different", "reason": "B's D Eb F D G partly echoes the anonymous F D Eb F D G, but in dotted rhythm. B then continues G F Eb | D C D Eb. The anonymous instead goes F D and rises in the 16th scale G A Bb C D Eb F G."},
+    "C": {"verdict": "different", "reason": "C is in C major with quarter notes and rising 32nd runs: C, C D E F, G, G A B. It is unrelated."},
+    "D": {"verdict": "different", "reason": "D is vocal G A A Bb C D in minims and semiminims. It is unrelated to the anonymous figure."}
+  }}]

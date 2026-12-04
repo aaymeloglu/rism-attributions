@@ -1,0 +1,21 @@
+[{"item": "XMLHT",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "starts G | C B C C B C repeated figure, then D F Ab; no relation to anon D C Bb A G G A G | F# E D G F# G C D Eb"},
+    "B": {"verdict": "different", "reason": "tenor line G Ab | C A C Bb ... Bb G F Eb D F Ab; does not follow anon descending D C Bb A G then G A G F# E D"},
+    "C": {"verdict": "same", "notes_agreeing": 17, "reason": "D C Bb A G G A G | F# E D G F# G C D Eb identical pitches and rhythm, then continues D Eb D"},
+    "D": {"verdict": "different", "reason": "vocal C A G F D D | D C ... dotted rhythm; contour unlike anon D C Bb A G G A G"}
+  }},
+ {"item": "KPHVN",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "F(grace) E D E F | G F G A A | G C G F G A; anon is E F | G E C C E F A repeated"},
+    "B": {"verdict": "different", "reason": "C C | C E D C | E E ... quarter-note opening, unlike anon E F | G E C C E F A"},
+    "C": {"verdict": "same", "notes_agreeing": 20, "reason": "E F | G E C C E F A | G E C C E F A | G E G E identical, then F D F D"},
+    "D": {"verdict": "different", "reason": "A Bb C C | A Bb C C | Bb A Bb C | A; dotted vocal Kyrie, unrelated contour"}
+  }},
+ {"item": "KHHCR",
+  "candidates": {
+    "A": {"verdict": "same", "notes_agreeing": 22, "reason": "F# F# D# B G# G# | G# F# - F# B E E E | E D# - D# G# C# C# C# | C# B matches anon E E C# A F# F# | F# E - E A D D D | D C# - C# F# B B B | B A a tone higher; anon's repeated notes in triplets vs plain eighths is an encoding difference"},
+    "B": {"verdict": "different", "reason": "Bb Bb Bb Bb F D Bb arpeggios in Bb major; unlike anon E E C# A F# F#"},
+    "C": {"verdict": "different", "reason": "C | E C E | G E C | A F D G; half/quarter triadic line, unlike anon"},
+    "D": {"verdict": "different", "reason": "chorale C | A A F G | A Bb C F; unrelated to anon E E C# A F# F# with suspension figures"}
+  }}]
