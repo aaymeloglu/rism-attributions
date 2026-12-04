@@ -58,8 +58,7 @@ Bertali, Fiorè, Zipoli), and two more are new with a qualified attribution: Som
 a 1922 score of the print, and Hummel, whose Brno copy says only 'Monsieur Hummel'. Three are already documented in
 RISM, and the matches confirm them: Kalkbrenner (the anonymous record's doubtful name; the music identifies Christian,
 not the Friedrich RISM links), Besozzi (Delius's reading), and Pichler (the Dresden record cites the Berlin copy).
-Three are probable (two arrangements and a bass line; the Adam teaching piece is the third) and two are unresolved
-(Chelleri, Müller).
+Three are probable (an arrangement, a bass line and a teaching piece) and two are unresolved (Chelleri, Müller).
 
 No new anonymous concordance candidates came up under the automatic rule, which needs two shared incipits. Two
 one-incipit concordances are noted in rejection notes: the Rostock sonata of the Fasch lead and a Berlin copy whose
@@ -88,16 +87,25 @@ saw only `prompts/blind-reader.md` and its batch.
 
 A second round, [`blind2/`](blind2) (`blind2_build.py`, review blind-2026-12-04f, one test and two controls), set
 the Basel Pleyel Rondo against the Prague copy whose Adagio it matches, as the Codex review asked: read "same", with
-both controls "none". It now counts, and the Basel copy matches in two of its three incipits.
+both controls "none". It now counts, and the Basel copy matches in two of its three incipits. Its row in
+`data/reviewed_incipits.csv` carries the first round's label, blind-2026-12-04e, because `blind.py csv` labels each
+anonymous incipit with its earliest reading (there, "unsure" against another Pleyel copy).
+
+A third round, [`blind3/`](blind3) (`blind3_build.py`, review blind-2026-12-04g, three tests and two controls), read
+the three Kalkbrenner movement pairs, which `--new` leaves out as already documented: all three "same". One control
+was "unsure"; the other (850013314, an anonymous aria of the 1690s whose Mozart lead was rejected in the operas run)
+was read "same" with a Mozart decoy whose pitches are the same sequence a minor third lower, in other values; that
+lead stays rejected.
 
 `blind.py csv` over the earlier rounds alone, in the order of BLIND_ROUNDS in `tests/test_data.py`, reproduces
-`data/reviewed_incipits.csv` byte for byte; the first round adds 17 rows and the second one, and neither changes an
-existing row.
+`data/reviewed_incipits.csv` byte for byte; the first round adds 17 rows, the second one and the third three, and
+none changes an existing row.
 
 ## Literature check
 
 [`literature/`](literature), merged in `literature-check.json`: the 12 entries confirmed or first written as
-confirmed without an earlier note in RISM, in three groups. No entry has a conflicting attribution in the sources
+confirmed that were labelled new when the check was run, in three groups (Pichler has since become
+comparator-record). No entry has a conflicting attribution in the sources
 reached. Three anonymous copies are already in print, one of them identified:
 
 - Pichler: Ágústsson ('Joseph Johann Adam of Liechtenstein, Patron of Vivaldi', *Studi Vivaldiani* 17, 2017, p. 21,
@@ -137,8 +145,9 @@ it was applied:
 
 - Pichler's prior is comparator-record: the Dresden record names the Berlin copy ('D-Bsa, SA 3888, als Nr.7').
 - Kalkbrenner: the print is Cassel, not Berlin; RISM's person link is Friedrich (born 1785), and the matched print
-  of 1784 is Christian's op. 2 no. 3. The prior stays anonymous-record: the record's own doubtful 'Kalkbrenner' is
-  the right surname. Note counts corrected (21 of 21; 10 of 11).
+  of 1784 is Christian's op. 2 no. 3. Codex would make the prior new; it stays anonymous-record, because the
+  record's own doubtful 'Kalkbrenner' is the right surname, but all three movements were read blind in the third
+  round. Note counts corrected (21 of 21; 10 of 11).
 - The Eichstätt Pleyel duet is the finale of the F minor symphony, BenP 138 in two prints and an arrangement
   (138/iv); only the Krzeszów parts are labelled BenP 321. Still probable.
 - Somis: the comparator is a 1922 score set from the print, so the attribution is modern-copy. Hummel: the only

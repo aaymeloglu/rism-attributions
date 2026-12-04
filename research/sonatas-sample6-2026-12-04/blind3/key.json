@@ -1,0 +1,178 @@
+{
+ "VVMDN": {
+  "kind": "test",
+  "anon_id": "450102537",
+  "composer": "Kalkbrenner, Christian (1755-1806)",
+  "expected": "B",
+  "review": "blind-2026-12-04g",
+  "anon_incipit": "1.1.1 Allegro moderato",
+  "match_source": "1001155065",
+  "match_incipit": "1.1.1 Allegro | moderato.",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "135789",
+    "incipit": "1.1.1 Andante",
+    "agree": 9
+   },
+   "B": {
+    "role": "true",
+    "source": "1001155065",
+    "incipit": "1.1.1 Allegro | moderato.",
+    "agree": 17
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001280681",
+    "incipit": "1.16.1 Aria. Andantino gratioso",
+    "agree": 7
+   },
+   "D": {
+    "role": "pool",
+    "source": "123153",
+    "incipit": "1.1.1 Andantino grazioso",
+    "agree": 8
+   }
+  }
+ },
+ "HLNHS": {
+  "kind": "test",
+  "anon_id": "450102537",
+  "composer": "Kalkbrenner, Christian (1755-1806)",
+  "expected": "D",
+  "review": "blind-2026-12-04g",
+  "anon_incipit": "1.2.1 Minuetto.",
+  "match_source": "1001155065",
+  "match_incipit": "1.2.1 Minuetto.",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "452006991",
+    "incipit": "1.1.1",
+    "agree": 8
+   },
+   "B": {
+    "role": "rival",
+    "source": "452006978",
+    "incipit": "1.1.1",
+    "agree": 8
+   },
+   "C": {
+    "role": "rival",
+    "source": "452007030",
+    "incipit": "1.1.1",
+    "agree": 8
+   },
+   "D": {
+    "role": "true",
+    "source": "1001155065",
+    "incipit": "1.2.1 Minuetto.",
+    "agree": 8
+   }
+  }
+ },
+ "BMCQF": {
+  "kind": "test",
+  "anon_id": "450102537",
+  "composer": "Kalkbrenner, Christian (1755-1806)",
+  "expected": "B",
+  "review": "blind-2026-12-04g",
+  "anon_incipit": "1.3.1 Rondo. Scherzando",
+  "match_source": "1001155065",
+  "match_incipit": "1.3.1 Rondo | scherzando.",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001075381",
+    "incipit": "1.1.1 Andante",
+    "agree": 4
+   },
+   "B": {
+    "role": "true",
+    "source": "1001155065",
+    "incipit": "1.3.1 Rondo | scherzando.",
+    "agree": 15
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001239303",
+    "incipit": "1.17.1 [Textteil, p. 36: 7. Szene] RONDE POUR LES FEMMES. | L'Air est à la fin. [Notenteil, p. 56:] RONDE, page 36.",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001352164",
+    "incipit": "1.3.1 Rondeau",
+    "agree": 4
+   }
+  }
+ },
+ "KLTJC": {
+  "kind": "control",
+  "anon_id": "850013314",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-04g",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "1001053487",
+    "incipit": "1.4.1 Andante",
+    "agree": 5
+   },
+   "B": {
+    "role": "rival",
+    "source": "1001368234",
+    "incipit": "1.1.1",
+    "agree": 15
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001304107",
+    "incipit": "1.1.1",
+    "agree": 15
+   },
+   "D": {
+    "role": "rival",
+    "source": "455033293",
+    "incipit": "1.4.1",
+    "agree": 15
+   }
+  }
+ },
+ "KHQMK": {
+  "kind": "control",
+  "anon_id": "706001411",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-04g",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "700006666",
+    "incipit": "1.1.1 [Aria].",
+    "agree": 6
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001110376",
+    "incipit": "1.3.1 Allegro ma non troppo",
+    "agree": 5
+   },
+   "C": {
+    "role": "near-miss",
+    "source": "453002609",
+    "incipit": "1.1.1 Adagio; Allegro fresco; Adagio",
+    "agree": 6
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001112380",
+    "incipit": "1.1.1 Allegro moderato.",
+    "agree": 5
+   }
+  }
+ }
+}

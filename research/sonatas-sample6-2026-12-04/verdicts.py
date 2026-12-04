@@ -129,13 +129,13 @@ ROWS = [
      "print is dated 1713, when Martini was seven."),
     ("1001356722", "Bergt", R, "", "",
      "The local search's lead: the Presto (incipit 1.2.1, 2/4) and a Bergt minuet (RISM 220001079, 3/4) both rise a "
-     "third, fall by step to the dominant, repeat it and then repeat the whole figure, a fifth apart; but the repeated "
+     "third, fall by step to the dominant, repeat it and then repeat the whole figure, a tone apart; but the repeated "
      "notes are two to the bar against three, in other numbers and values. The same figure opens a number in Salieri's "
      "'Il talismano' (RISM 211007206, 1.11.1, 2/4), so it is a common opening rather than evidence for Bergt; the Adagio "
      "(1.1.1) has no counterpart."),
     ("190100290", "Brescianello", R, "", "",
      "A neighbour-note figure: the flutes' Allegro (incipit 1.1.1, E minor, 2/4, eighths) against a Brescianello Adagio "
-     "(RISM 212001387, incipit 1.3.1 in C minor in an E flat work, sixteenths) with the same repeated turn."),
+     "(RISM 212001387, incipit 1.3.1, in C minor in an E flat work, sixteenths) with the same repeated turn."),
     ("230008083", "Mikuli", R, "", "",
      "Broken chords: the flute Gigue (incipit 1.3.1) against the piano arpeggios of Mikuli's Grand Duo for violin and piano op. 26 (RISM "
      "1001155555)."),
