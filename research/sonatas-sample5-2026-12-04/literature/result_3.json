@@ -1,0 +1,19 @@
+[
+ {"anon_id": "400112674",
+  "composer": "Vanhal, Johann Baptist (1739-1813)",
+  "catalogue": "Weinmann, Themen-Verzeichnis der Kompositionen von Johann Baptiste Wanhal (Wiener Archivstudien 11/1-2, Wien 1987/88) [WeiV]",
+  "work_in_catalogue": "WeiV 12a.20 (per RISM comparator 1001168982 and US-NH copy 900009668); catalogue itself not viewable, Google Books has it without preview",
+  "conflict": "none-found",
+  "conflict_detail": "",
+  "anon_copy_in_literature": "none-found",
+  "anon_copy_detail": "",
+  "evidence": [
+   {"source": "RISM 1001168982 (D-Dl Mus.3417-T-20), rism.online JSON", "snippet": "[p.8:] Sonate | à quatre mains | pour le | Piano=Forte | pour | J. Wanhal. | 2. ; creator Vanhal (qualifier 'Ascertained'); reference Weinmann 1987 [WeiV, 12a.20]; part of '3 Sonatas - pf 4hands; D-Dl Mus.3417-T-20'"},
+   {"source": "RISM 900009668 (US-NH LM 4675), rism.online JSON", "snippet": "[caption title, pf 2, f.5v:] Sonatino 2 ; 1814 ; creator Vanhal (qualifier 'Verified'); [WeiV, 12a.20]. Note: RISM gives this copy's key as F major, while Dresden and Sarnen are C major."},
+   {"source": "RISM 400112674 / parent 400112669 (CH-SAf MusSAf.Ms.227), rism.online JSON", "snippet": "[caption title:] Sonate II ; pf 4hands: f.7v-10r ; creator Anonymus ; only reference: RISM Digital Center, Repertorium des Musikalienbestandes der Musikbibliothek des Klosters St. Andreas Sarnen [RepertoriumSarnen]"},
+   {"source": "Klöster als Konsumenten am Wiener Musikalienmarkt (Hornbachner), 2023, GB PM_JEAAAQBAJ", "snippet": "... Themen - Verzeichnis der Kompositionen von Johann Baptiste Wanhal , 2 Bde . , Wien : Krenn , 1988 ."},
+   {"source": "IMSLP, Sonatina for Piano 4-Hands in C major, Op.19 (Vanhal), https://imslp.org/wiki/Sonatina_for_Piano_4-Hands_in_C_major,_Op.19_(Vanhal,_Johann_Baptist)", "snippet": "Movements: I. Adagio-Allegro, II. Adagio, III. Allegro; IJV 24; Berlin: J. J. Hummel, plate 1346, n.d. [1805]; no other composer mentioned. Same key and movement plan as the Dresden copy, but incipits not compared, so identity with WeiV 12a.20 is unconfirmed."}
+  ],
+  "confidence": "medium",
+  "summary": "The Dresden comparator is titled for 'J. Wanhal' and catalogued as WeiV 12a.20, and no rival attribution or doubt turned up in Google Books, Internet Archive or web searches; the Sarnen copy (MusSAf.Ms.227, Sonate II) appears in no literature beyond the RISM Sarnen repertory, where it is anonymous."}
+]

@@ -69,7 +69,31 @@ concordance totals now count all 37 pairs; the fourth sample's Poreč pair had n
 
 ## Literature check
 
-LITERATURE
+[`literature/`](literature), merged in `literature-check.json`: 11 entries in three groups, the eight new
+identifications of this sample and three from the fourth sample that became confirmed after its literature check
+(Pleyel 112874, Koželuh 852035218, Kindermann). No entry has a conflicting or doubtful attribution in the sources
+reached, and no anonymous copy is identified in print under the composer.
+
+- Cirri: op. 1 is his *Dodici Sonate per l'Organo*, printed in London by Welcker (RISM A/I C 2531). RISM A/I's
+  anonymous series already lists the Cesena print as AN 2637, '12 Sonate per organo', 27 pages with a Welcker
+  catalogue, so it was in print as anonymous; that it is a copy of Cirri's op. 1 without a title page is a likely
+  reading, not a published one, and only its first sonata is encoded.
+- Corelli: the British Library's own catalogue of Add MS 63627 lists Corelli sonatas on other folios and 'an
+  anonymous new Sonnata ... 1693' separately, so this identification appears to be new. Herissone (2013) and Shay
+  and Thompson (2006) discuss the manuscript; what they say of this sonata was not visible.
+- Mascitti: a snippet of Haas (1927) lists 'Mascitti, op. 2, 1706 ... 15 Sonate da camera' for the Vienna (Este)
+  manuscript, which would make Sonata 9 op. 2 no. 9; not confirmed, and the Brussels manuscript is cited elsewhere
+  only as a violin and bass book dated 1759.
+- Vanhal: RISM's second copy, at New Haven ('Sonatino 2', RISM 900009668), is headed F major, but its incipits are
+  in C, as in Dresden and Sarnen; F is the key of the middle Adagio. Weinmann's catalogue was identified but not
+  readable.
+- Pleyel 112874: Graue (1979) says Imbault's 1788 notice repudiates earlier versions of nos. 348, 350 and 351, not
+  346; and RISM A/I lists the fourth of Bisch's André *Pièces d'harmonie* in C, as the Austin copy is.
+- Kindermann: Schreiber (1913) lists the 'Canzon seconda sopra Aria Francesa' as his. The Paris copy is no. 61 of
+  the Rost codex, whose anonymous pieces RISM identified from Eddy (1984); this one stays anonymous there.
+- Brengeri, Himmel, Steibelt and the two Koželuh copies: no thematic catalogue was readable (Poštolka's for
+  Koželuh, the Montecassino catalogue of Insom, Artico and Avagliano for Brengeri and the second Koželuh), and none
+  of the copies is cited.
 
 ## Codex review
 
