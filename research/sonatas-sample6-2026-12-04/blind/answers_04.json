@@ -1,0 +1,110 @@
+[
+ {
+  "item": "GQMDS",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C5 then rests and an eighth-note scale C D E | F; no sixteenth turn figure E A G# A E as in the anonymous line"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "rests, then half-note Eb Eb Eb Bb C D; slow note values in Eb against sixteenth figuration in A"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C6 B5 C6 G5 A5 E5, a descending sequence in C; does not match E A G# | A E E F# G# A"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 13,
+    "reason": "E A G# | A E E F# G# A G# A A A A ... identical pitches and rhythm; only the last sixteenth differs (E5 against F#5)"
+   }
+  }
+ },
+ {
+  "item": "BHZDB",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "D5 D6 D5 quarters, then D E F# G A; no rising sixteenth scale G A B C D E F# G"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "A B C# | D, F# G | A G F# E D, in D major with rests; the anonymous line runs sixteenth scales in G"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C5 then a sextuplet run C D E F G, F E E D in C; contour and rhythm differ"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "Eb Bb C D Eb F G Ab Bb Ab G F; a generic scale figure in Eb, rising then turning back down within the bar"
+   }
+  }
+ },
+ {
+  "item": "DTWDP",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "triplet eighths A B C# B C# D then long E; rhythm and contour differ from the D C# D E D E sixteenth figure"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "C B A G A dotted figures in C major; no match to D C# D E D E F#"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 25,
+    "reason": "A | D C# D E D E F# E F# G F# G | A G A B A G A G A B A G ... identical pitches and rhythm through all of the anonymous opening, then continues"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "shares the figure D C# D E D E, then holds F# q where the anonymous continues F# E F# G F# G; the next bar D C# D C# D F# D E D diverges"
+   }
+  }
+ },
+ {
+  "item": "FZQZR",
+  "candidates": {
+   "A": {
+    "verdict": "unsure",
+    "reason": "pitches agree a fourth higher: anon G Eb C | C B | G F D | D C against C Ab F | F E | C Bb G | G Ab. The rhythm differs throughout (q e e | e e r q against q. s s | q e r), so this could be a rhythmic variant or a different piece"
+   },
+   "B": {
+    "verdict": "unsure",
+    "reason": "C Ab F | F E | C Bb G matches anon G Eb C | C B | G F D transposed, but the rhythm is consistently dotted against even eighths; three bars only"
+   },
+   "C": {
+    "verdict": "unsure",
+    "reason": "pitch skeleton C Ab F | F E | C Bb G | G Ab matches anon transposed (the last note Ab against C diverges); dotted-quarter and sixteenth rhythm against quarter and eighths"
+   },
+   "D": {
+    "verdict": "unsure",
+    "reason": "same as B: pitches match transposed for three bars (including the leap of a seventh up to Bb), but the rhythm disagrees throughout"
+   }
+  }
+ },
+ {
+  "item": "MDPXZ",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 13,
+    "reason": "E C D E F | (E) D C D C | A | F E ... identical pitches and rhythm; the grace note is notated as an eighth rather than a sixteenth"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "vocal Kyrie in long notes F D C F E C; unrelated"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Bb A Bb A Bb C D Bb sixteenth figuration; unrelated"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "G D B detached eighths, G, then A B C B A B C B; no match to E C D E F | D C D C"
+   }
+  }
+ }
+]

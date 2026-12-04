@@ -1,0 +1,66 @@
+[
+ {
+  "anon_id": "400196013",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–G major; Manuscript copy; CH-Bu kr II 182:17",
+  "composer": "Pleyel, Ignace (1757-1831)",
+  "attribution": "secure",
+  "note": "This Basel 'Sonata I' for strings, whose parts are incomplete, is the G major quartet BenP 320 in a Prague arrangement (RISM 550506662, CZ-Pu 59 R 2231): the Adagio (incipit 1.2.1) matches the Adagio cantabile (1.2.1) for all 12 notes, grace note and rests included, and the Rondo (1.3.1) the Rondo (1.3.1) for all 9 of its notes and its rests. The opening Allegro assai (1.1.1) is an accompaniment part, mostly rests, and has no counterpart.",
+  "comparators": [
+   {
+    "id": "550506662",
+    "label": "Quartets–G major (Arrangement); Manuscript copy; BenP 320; CZ-Pu 59 R 2231",
+    "references": [
+     "Ignace Pleyel. A Thematic Catalogue of his Compositions. [BenP, 320]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "704002014",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–D major; Manuscript copy; B-Br Ms III 1511 (12) Mus",
+  "composer": "Somis, Giovanni Battista (1686-1763)",
+  "attribution": "secure",
+  "note": "This Brussels violin sonata's Andante (incipit 1.1.1) matches the Andante of G. B. Somis's D major sonata in Berlin (RISM 452510160, D-B Mus.ms. 20895, incipit 1.1.1) for all 25 notes, rhythm included. The Allegro (1.2.1) has no counterpart there.",
+  "comparators": [
+   {
+    "id": "452510160",
+    "label": "Sonatas–D major; Manuscript copy; D-B Mus.ms. 20895",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "230007415",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–B♭ major; Manuscript copy; D-LEm PM 175",
+  "composer": "Telemann, Georg Philipp (1681-1767)",
+  "attribution": "secure",
+  "note": "The 'Sonatina. dolce.' in this Leipzig keyboard book (incipit 1.1.1, 3/8) is the opening Dolce of Telemann's violin sonata TWV 41:B2 (RISM 225003139, D-LEm Becker III.12.17, incipit 1.1.1): all 18 notes of the keyboard incipit agree, rhythm and the 32nd-note turn included.",
+  "comparators": [
+   {
+    "id": "225003139",
+    "label": "Sonatas–B♭ major; Manuscript copy; TWV 41: B 2; D-LEm Becker III.12.17",
+    "references": [
+     "Georg Philipp Telemann. Thematisch-systematisches Verzeichnis seiner Werke (TWV). Instrumentalwerke Vol. 1-3. [TWV, 41: B 2]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "850508957",
+  "genre": "sonatas",
+  "anon_label": "Sonatas; Manuscript copy; I-Rsg ms. mus. C.32c",
+  "composer": "Zipoli, Domenico (1688-1726)",
+  "attribution": "secure",
+  "note": "The Largo of this Rome organ sonata (incipit 1.1.1, B minor) matches the Largo of a London keyboard piece under Zipoli (RISM 800226455, GB-Lam MS 299, incipit 1.1.1) for all 15 notes of the Rome incipit, 32nd notes and dotted rhythms included.",
+  "comparators": [
+   {
+    "id": "800226455",
+    "label": "Airs–B minor; Manuscript copy; GB-Lam MS 299",
+    "references": []
+   }
+  ]
+ }
+]

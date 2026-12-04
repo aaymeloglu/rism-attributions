@@ -1,0 +1,114 @@
+[
+ {
+  "item": "VKNKT",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 22,
+    "reason": "C5 E4 D F E | E D D C C | E G F A G | G F F E E: identical pitches and rhythm throughout"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "G5 B A G F# | G B3 C D: different contour and rhythm from the first note"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "bass with repeated eighths C C C C | B B B B | A A A A: no resemblance to the C5 E4 D F E figure"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "F4 F F F A A C | Bb A F D: repeated-note vocal line in F major, unrelated contour"
+   }
+  }
+ },
+ {
+  "item": "DBTTW",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "triplet A-major arpeggio A C# E A C# E: different key and rhythm from the D F# A D quarters"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "triplet arpeggios in A major, A C# E A ... | B D E G# B: unrelated to the D F# A D quarter-note line"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "sixteenth-note figuration A5 E5 C#5 E5 A4 C#5 B4 A4: different contour and rhythm"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "shares the rising D F# A D quarter triad, then holds F#5 h and D5 q where the anonymous line has F#5 e A5 s F#5 s D5 q A4 e D5 s A4 s"
+   }
+  }
+ },
+ {
+  "item": "ZFLDG",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 17,
+    "reason": "Bb D F F | Eb F G F | Bb A G F Eb | D Eb D C Bb: identical pitches and rhythm"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "descending scale D C# B A G | F# E D C# B in D major: unrelated contour"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "D G B | A B C B | G B D in G major: different rhythm and contour"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "Bb D F F | Eb F G F | Bb A G F Eb: identical for all three encoded bars"
+   }
+  }
+ },
+ {
+  "item": "BSPNL",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "Eb5 q. G4 e | Ab Ab | F5 q. Ab4 e in 2/4: different contour, rhythm and metre from rest A | A q. A e D | F E q. G"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "Eb5 q. G4 e | Ab Ab | F5 Ab: unrelated contour and rhythm"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 9,
+    "reason": "A | A q. A e D | F E q. G e | F h D: identical pitches and rhythm; the candidate adds a following D6"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "repeated sixteenths A A A A Bb Bb A G in common time: different rhythm and metre from the dotted 3/4 line"
+   }
+  }
+ },
+ {
+  "item": "NKVZN",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A5 q rest A4 B C# | B C# D C# in 3/4: different contour and rhythm from the Eb5 q Eb4 e F q G e pattern"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 16,
+    "reason": "Eb5 Eb4 F G | F G Ab G | Eb5 G Ab Bb | Ab Bb C Bb: identical pitches and rhythm"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 16,
+    "reason": "Eb5 Eb4 F G | F G Ab G | Eb5 G Ab Bb | Ab Bb C Bb: identical pitches and rhythm"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "Eb5 Eb4 F G | F G Ab G | Eb5 G Ab Bb: identical pitches and rhythm for all three encoded bars"
+   }
+  }
+ }
+]
