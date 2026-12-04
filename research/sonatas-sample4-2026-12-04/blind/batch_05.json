@@ -1,0 +1,138 @@
+[
+ {
+  "item": "QNWCM",
+  "anonymous": {
+   "clef": "C-3",
+   "key_signature": "xF",
+   "time_signature": "c",
+   "voice": "a-vla",
+   "pae": "{'8GGGG}{GGGG}/{GGGG}{F6GF}{8G,G}/",
+   "notes": "| G4 e  G4 e  G4 e  G4 e  G4 e  G4 e  G4 e  G4 e | G4 e  G4 e  G4 e  G4 e  F#4 e  G4 s  F#4 s  G4 e  G3 e |"
+  },
+  "candidates": {
+   "A": {
+    "clef": "G-2",
+    "key_signature": "xFC",
+    "time_signature": "c",
+    "voice": "vl 1",
+    "pae": "{8''DDDD}{8''DDDD}/{8''DDDD}4CD/2.C4-//@3/4 {6D'DFA}{''D'DFA}4''D/",
+    "notes": "| D5 e  D5 e  D5 e  D5 e  D5 e  D5 e  D5 e  D5 e | D5 e  D5 e  D5 e  D5 e  C#5 q  D5 q | C#5 h.  rest q | D5 s  D4 s  F#4 s  A4 s  D5 s  D4 s  F#4 s  A4 s  D5 q |"
+   },
+   "B": {
+    "clef": "G-2",
+    "key_signature": "xFC",
+    "time_signature": "c",
+    "voice": "i 1",
+    "pae": "{6''D'FGA}{8D''A}!{3'''DC8.D}!f/!{3DC8.D}!f!{3''D3C8.D}!f/",
+    "notes": "| D5 s  F#4 s  G4 s  A4 s  D4 e  A5 e  D6 32nd  C#6 32nd  D6 e.  D6 32nd  C#6 32nd  D6 e. | D6 32nd  C#6 32nd  D6 e.  D6 32nd  C#6 32nd  D6 e.  D5 32nd  C#5 32nd  D5 e.  D5 32nd  C#5 32nd  D5 e. |"
+   },
+   "C": {
+    "clef": "G-2",
+    "key_signature": "n",
+    "time_signature": "c",
+    "voice": "vl 1",
+    "pae": "'GG/''2C{'8B''C'B''C}/2G{8GFDF}/{FEDC}{'BA''FD}/",
+    "notes": "| G4 q  G4 q | C5 h  B4 e  C5 e  B4 e  C5 e | G5 h  G5 e  F5 e  D5 e  F5 e | F5 e  E5 e  D5 e  C5 e  B4 e  A4 e  F5 e  D5 e |"
+   },
+   "D": {
+    "clef": "G-2",
+    "key_signature": "n",
+    "time_signature": "c",
+    "voice": "pf",
+    "pae": "6{''EFEF}{EFEF}{EDED}{EDED}/{FGFG}{FGFG}{FEFE}{FEFE}/{GAGA}{GAGA}{GAGA}{GAGA}/",
+    "notes": "| E5 s  F5 s  E5 s  F5 s  E5 s  F5 s  E5 s  F5 s  E5 s  D5 s  E5 s  D5 s  E5 s  D5 s  E5 s  D5 s | F5 s  G5 s  F5 s  G5 s  F5 s  G5 s  F5 s  G5 s  F5 s  E5 s  F5 s  E5 s  F5 s  E5 s  F5 s  E5 s | G5 s  A5 s  G5 s  A5 s  G5 s  A5 s  G5 s  A5 s  G5 s  A5 s  G5 s  A5 s  G5 s  A5 s  G5 s  A5 s |"
+   }
+  }
+ },
+ {
+  "item": "XBSVW",
+  "anonymous": {
+   "clef": "F-4",
+   "key_signature": "n",
+   "time_signature": "c/",
+   "voice": "org",
+   "pae": ",6-D/4D,,bBA,F/{8G6FG}{8A,,A}4,D'D+/8DC4,B{'866CC,bB}4A/{8B6BA}4G",
+   "notes": "| rest s  D3 s | D3 q  A#2 q  A2 q  F3 q | G3 e  F3 s  G3 s  A3 e  A2 e  D3 q  D4 q~ | D4 e  C4 e  B3 q  C4 e  C4 s  A#3 s  A3 q | B3 e  B3 s  A3 s  G3 q |"
+  },
+  "candidates": {
+   "A": {
+    "clef": "G-2",
+    "key_signature": "xFC",
+    "time_signature": "c",
+    "voice": "vl",
+    "pae": "'6{DDDD}{DDDD}8D{DDD}/EDEF4D4-/6{FFFF}{FFFF}8F{FFF}/GFGA4F4-/",
+    "notes": "| D4 s  D4 s  D4 s  D4 s  D4 s  D4 s  D4 s  D4 s  D4 e  D4 e  D4 e  D4 e | E4 e  D4 e  E4 e  F#4 e  D4 q  rest q | F#4 s  F#4 s  F#4 s  F#4 s  F#4 s  F#4 s  F#4 s  F#4 s  F#4 e  F#4 e  F#4 e  F#4 e | G4 e  F#4 e  G4 e  A4 e  F#4 q  rest q |"
+   },
+   "B": {
+    "clef": "G-2",
+    "key_signature": "n",
+    "time_signature": "c",
+    "voice": "vl 1",
+    "pae": "'4C2C4C+/C2C4C+/C{8.Dt3CD}4E{,6G'CEG}/8qG4.F{6GF}",
+    "notes": "| C4 q  C4 h  C4 q~ | C4 q  C4 h  C4 q~ | C4 q  D4 e.  C4 32nd  D4 32nd  E4 q  G3 s  C4 s  E4 s  G4 s | G4 e(g)  F4 q.  G4 s  F4 s |"
+   },
+   "C": {
+    "clef": "F-4",
+    "key_signature": "n",
+    "time_signature": "c",
+    "voice": "b",
+    "pae": "6-,D/4D,,bBA,F/{8G6FG}{8A,,A}4,D'D",
+    "notes": "| rest s  D3 s | D3 q  A#2 q  A2 q  F3 q | G3 e  F3 s  G3 s  A3 e  A2 e  D3 q  D4 q |"
+   },
+   "D": {
+    "clef": "G-2",
+    "key_signature": "n",
+    "time_signature": "c",
+    "voice": "vl 1",
+    "pae": "{6'FGFG}{AbBAB}{''CDCD}{CDCD}/{CDCD}",
+    "notes": "| F4 s  G4 s  F4 s  G4 s  A4 s  A#4 s  A4 s  A#4 s  C5 s  D5 s  C5 s  D5 s  C5 s  D5 s  C5 s  D5 s | C5 s  D5 s  C5 s  D5 s |"
+   }
+  }
+ },
+ {
+  "item": "DJHFV",
+  "anonymous": {
+   "clef": "G-2",
+   "key_signature": "bB",
+   "time_signature": "4/2",
+   "voice": "org",
+   "pae": "1-2'FB/4AFGC4.F6{ED}4C,B/",
+   "notes": "| rest w  F4 h  Bb4 h | A4 q  F4 q  G4 q  C4 q  F4 q.  E4 s  D4 s  C4 q  Bb3 q |"
+  },
+  "candidates": {
+   "A": {
+    "clef": "G-2",
+    "key_signature": "xFCGD",
+    "time_signature": "c/",
+    "voice": "vl solo",
+    "pae": "{8''EGB'B}{''E'E}-B/{''EEEE}{ED}-'B/{''C'AE''C}{'BGEB}/{''C'AE''C}{'BGEB}/",
+    "notes": "| E5 e  G#5 e  B5 e  B4 e  E5 e  E4 e  rest e  B4 e | E5 e  E5 e  E5 e  E5 e  E5 e  D#5 e  rest e  B4 e | C#5 e  A4 e  E4 e  C#5 e  B4 e  G#4 e  E4 e  B4 e | C#5 e  A4 e  E4 e  C#5 e  B4 e  G#4 e  E4 e  B4 e |"
+   },
+   "B": {
+    "clef": "G-2",
+    "key_signature": "xFCG",
+    "time_signature": "c/",
+    "voice": "V",
+    "pae": "=34/!{(8'A''DC)}{('BAG)}!f/{(ABA)}{(EFE)}{(ABA)}{(B''C'B)}/",
+    "notes": "| rest x34 bars | A4 e(3:2)  D5 e(3:2)  C#5 e(3:2)  B4 e(3:2)  A4 e(3:2)  G#4 e(3:2)  A4 e(3:2)  D5 e(3:2)  C#5 e(3:2)  B4 e(3:2)  A4 e(3:2)  G#4 e(3:2) | A4 e(3:2)  B4 e(3:2)  A4 e(3:2)  E4 e(3:2)  F#4 e(3:2)  E4 e(3:2)  A4 e(3:2)  B4 e(3:2)  A4 e(3:2)  B4 e(3:2)  C#5 e(3:2)  B4 e(3:2) |",
+    "text": "Pour un coeur volage"
+   },
+   "C": {
+    "clef": "G-2",
+    "key_signature": "bB",
+    "time_signature": "c/",
+    "voice": "org",
+    "pae": "1-2'FB/4AFGC4.F6{ED}4C,B/",
+    "notes": "| rest w  F4 h  Bb4 h | A4 q  F4 q  G4 q  C4 q  F4 q.  E4 s  D4 s  C4 q  Bb3 q |"
+   },
+   "D": {
+    "clef": "G-2",
+    "key_signature": "xFC",
+    "time_signature": "c/",
+    "voice": "vl 1",
+    "pae": "2-8.-6A{8.6''DF}/8A-'''D-D-G-/F-D-''A-F-/D-'A-F-D-/1D/Et{6qD6qE}/8F-",
+    "notes": "| rest h  rest e.  A4 s  D5 e.  F#5 s | A5 e  rest e  D6 e  rest e  D6 e  rest e  G6 e  rest e | F#6 e  rest e  D6 e  rest e  A5 e  rest e  F#5 e  rest e | D5 e  rest e  A4 e  rest e  F#4 e  rest e  D4 e  rest e | D4 w | E4 w  D4 s(g)  E4 s(g) | F#4 e  rest e |"
+   }
+  }
+ }
+]

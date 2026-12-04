@@ -1,0 +1,52 @@
+[
+ {
+  "anon_id": "850624601",
+  "genre": "sonatas",
+  "anon_label": "Sonatas; Manuscript copy; I-Bc MS.MART.2.5(35.13)",
+  "composer": "Marcello, Benedetto (1686-1739)",
+  "attribution": "secure",
+  "note": "This incomplete organ piece (incipit 1.1.1) is the Presto in 12/8 of Benedetto Marcello's G minor harpsichord sonata SelM C736a: it matches incipit 1.3.1, the Presto, of the Salzburg copy (RISM 659003667, Sonata 7 of 18) for 17 notes, rhythm included. The anonymous copy writes one flat for the key, the Salzburg copy two.",
+  "comparators": [
+   {
+    "id": "659003667",
+    "label": "Sonatas–G minor (Excerpts); Manuscript copy; SelM C736a/1, SelM C736a/2, SelM C736a/4; A-Sd M.N. 118",
+    "references": [
+     "The music of Benedetto and Alessandro Marcello: A thematic catalogue with commentary on the composers, repertory, and sources. [SelM, C736a/1; C736a/2; C736a/4]",
+     "The music of Benedetto and Alessandro Marcello: A thematic catalogue with commentary on the composers, repertory, and sources. [SelM, p.332-333]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "704002071",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–B♭ major; Manuscript copy; B-Br Ms III 1511 (4) Mus",
+  "composer": "Mascitti, Michele (1664c-1760)",
+  "attribution": "secure",
+  "note": "The Adagio of 'Sonata sexta' (incipit 1.1.1) matches the Adagio of the sonata 'Decima Terza Di Michele' in Harvard's Mascitti manuscript (RISM 101353) for 13 notes; the Harvard copy dots one pair of eighths. The Harvard record encodes only that movement, so the other four (incipits 1.2.1 to 1.5.1) cannot be compared.",
+  "comparators": [
+   {
+    "id": "101353",
+    "label": "Sonatas–B♭ major; Manuscript copy; US-CA MS Mus 73",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "450030110",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–C major; Manuscript copy; D-SÜN Ms 50",
+  "composer": "Pleyel, Ignace (1757-1831)",
+  "attribution": "secure",
+  "note": "'Sonata II' of these three sonatas for piano four hands (incipit 1.1.1, Allegro moderato) is the first movement of Pleyel's C major quintet BenP 273: it matches the first violin of the Warsaw parts (RISM 1001097081) for 18 notes, rhythm included, and seven more attributed copies agree. A keyboard arrangement of the quintet; who made it is not known.",
+  "comparators": [
+   {
+    "id": "1001097081",
+    "label": "Quintets–C major; Manuscript copy; BenP 273; PL-Wb M.R.0426",
+    "references": [
+     "Ignace Pleyel. A Thematic Catalogue of his Compositions. [BenP, 273]"
+    ]
+   }
+  ]
+ }
+]

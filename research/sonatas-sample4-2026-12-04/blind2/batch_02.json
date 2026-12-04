@@ -1,0 +1,93 @@
+[
+ {
+  "item": "TNWQD",
+  "anonymous": {
+   "clef": "G-2",
+   "key_signature": "xFC",
+   "time_signature": "c",
+   "voice": "vl 1",
+   "pae": "8''{EDCD}{DFED}/{CDED}{C'BAxG}/{AB''CD}{EFxGA}/{xGABA}{GFExD}/E",
+   "notes": "| E5 e  D5 e  C#5 e  D5 e  D5 e  F#5 e  E5 e  D5 e | C#5 e  D5 e  E5 e  D5 e  C#5 e  B4 e  A4 e  G#4 e | A4 e  B4 e  C#5 e  D5 e  E5 e  F#5 e  G#5 e  A5 e | G#5 e  A5 e  B5 e  A5 e  G#5 e  F#5 e  E5 e  D#5 e | E5 e |"
+  },
+  "candidates": {
+   "A": {
+    "clef": "G-2",
+    "key_signature": "n",
+    "time_signature": "c",
+    "voice": "vl 1",
+    "pae": "'4C8-{3'CDEF}4G8.-3{GAB}/{''8CC'BA}4G4-/,4A8-{3AB'CD}'4E8.-3{EFG}/",
+    "notes": "| C4 q  rest e  C4 32nd  D4 32nd  E4 32nd  F4 32nd  G4 q  rest e.  G4 32nd  A4 32nd  B4 32nd | C5 e  C5 e  B4 e  A4 e  G4 q  rest q | A3 q  rest e  A3 32nd  B3 32nd  C4 32nd  D4 32nd  E4 q  rest e.  E4 32nd  F4 32nd  G4 32nd |"
+   },
+   "B": {
+    "clef": "G-2",
+    "key_signature": "n",
+    "time_signature": "c",
+    "voice": "vl 1",
+    "pae": "'2D+{8D6ExF}{GAB''xC}/8D4A'''D''A8xF/4G^'B^D''4.G{6xFG}{8AG}/xF4A'''D''A8F/4G^'B^D",
+    "notes": "| D4 h~  D4 e  E4 s  F#4 s  G4 s  A4 s  B4 s  C#5 s | D5 e  A5 q  D6 q  A5 q  F#5 e | [G5 B4 D4] q  G5 q.  F#5 s  G5 s  A5 e  G5 e | F#5 e  A5 q  D6 q  A5 q  F#5 e | [G5 B4 D4] q |"
+   },
+   "C": {
+    "clef": "G-2",
+    "key_signature": "xFCG",
+    "time_signature": "c",
+    "voice": "vl 1",
+    "pae": "{''6.C3D}/q6F{8E6DC}qC{'8B6AG}{6.G3A}8A-{''6FA}/{GE}{DF}{EC}{'B''D}q8D4C8-",
+    "notes": "| C#5 s.  D5 32nd | F#5 s(g)  E5 e  D5 s  C#5 s  C#5 s(g)  B4 e  A4 s  G#4 s  G#4 s.  A4 32nd  A4 e  rest e  F#5 s  A5 s | G#5 s  E5 s  D5 s  F#5 s  E5 s  C#5 s  B4 s  D5 s  D5 e(g)  C#5 q  rest e |"
+   },
+   "D": {
+    "clef": "G-2",
+    "key_signature": "bB",
+    "time_signature": "3/4",
+    "voice": "vl 1",
+    "pae": "4-'AB/qq6ABr4''C{8'BAGF}/4''DEF/qq6'ABr4''C{8'BAGF}/4GAB//",
+    "notes": "| rest q  A4 q  Bb4 q | A4 s(g)  Bb4 s(g)  C5 q  Bb4 e  A4 e  G4 e  F4 e | D5 q  E5 q  F5 q | A4 s(g)  Bb4 s(g)  C5 q  Bb4 e  A4 e  G4 e  F4 e | G4 q  A4 q  Bb4 q |"
+   }
+  }
+ },
+ {
+  "item": "FTTZD",
+  "anonymous": {
+   "clef": "F-4",
+   "key_signature": "bBEA",
+   "time_signature": "2/4",
+   "voice": "cemb",
+   "pae": ",8{EEEE}/{EE,,BB}/{,EGA}-/8.-6A{8B,,B}/",
+   "notes": "| Eb3 e  Eb3 e  Eb3 e  Eb3 e | Eb3 e  Eb3 e  Bb2 e  Bb2 e | Eb3 e  G3 e  Ab3 e  rest e | rest e.  Ab3 s  Bb3 e  Bb2 e |"
+  },
+  "candidates": {
+   "A": {
+    "clef": "F-4",
+    "key_signature": "bBEA",
+    "time_signature": "2/4",
+    "voice": "vlne",
+    "pae": "{8,EEEE}/{EE,,BB}/{,EGA}-/8.-6A{8B,,B}/{8,EEEE}/",
+    "notes": "| Eb3 e  Eb3 e  Eb3 e  Eb3 e | Eb3 e  Eb3 e  Bb2 e  Bb2 e | Eb3 e  G3 e  Ab3 e  rest e | rest e.  Ab3 s  Bb3 e  Bb2 e | Eb3 e  Eb3 e  Eb3 e  Eb3 e |"
+   },
+   "B": {
+    "clef": "F-4",
+    "key_signature": "bBE",
+    "time_signature": "2/4",
+    "voice": "B",
+    "pae": "=11/4,B8'DE/4.F6,F4F/,B8'DE/4.F6,F4F/",
+    "notes": "| rest x11 bars | Bb3 q  D4 e  Eb4 e | F4 q.  F3 s  F3 q | Bb3 q  D4 e  Eb4 e | F4 q.  F3 s  F3 q |",
+    "text": "Oh che sproposito"
+   },
+   "C": {
+    "clef": "F-4",
+    "key_signature": "bBEA",
+    "time_signature": "2/4",
+    "voice": "cemb",
+    "pae": ",8{EEEE}/{EE,,BB}/{,EGA}-/",
+    "notes": "| Eb3 e  Eb3 e  Eb3 e  Eb3 e | Eb3 e  Eb3 e  Bb2 e  Bb2 e | Eb3 e  G3 e  Ab3 e  rest e |"
+   },
+   "D": {
+    "clef": "G-2",
+    "key_signature": "bBEA",
+    "time_signature": "2/4",
+    "voice": "vl 1",
+    "pae": "'{8E,B'E,B}/4.'E8B/{B''C'BA}/4AG/{8E,B'E,B}/4.8'EG/{8GAGF}/4FE",
+    "notes": "| Eb4 e  Bb3 e  Eb4 e  Bb3 e | Eb4 q.  Bb4 e | Bb4 e  C5 e  Bb4 e  Ab4 e | Ab4 q  G4 q | Eb4 e  Bb3 e  Eb4 e  Bb3 e | Eb4 q.  G4 e | G4 e  Ab4 e  G4 e  F4 e | F4 q  Eb4 q |"
+   }
+  }
+ }
+]

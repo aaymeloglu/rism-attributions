@@ -1,0 +1,49 @@
+[
+ {
+  "anon_id": "851002425",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–F major; Manuscript copy; I-Mdemicheli MSS.Mus 93",
+  "composer": "Cattenacci, Gian Domenico, OFMObs (1800c+)",
+  "attribution": "uncertain",
+  "note": "The organ piece (incipit 1.1.1) matches the 'Offertorio', the fourth of six organ preludes under Cattenacci at Montecassino (RISM 852035157), for 11 notes, rest and rhythm included, written in 4/2 here and cut time there. RISM dates the anonymous copy 1750-1799 and places Cattenacci after about 1800, so either the date or the attribution needs checking.",
+  "comparators": [
+   {
+    "id": "852035157",
+    "label": "Preludes–F major; Manuscript copy; I-MC 6-F-16/5d",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "702000451",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–G major; Manuscript copy; B-Bc 73130",
+  "composer": "Chiabrano, Carlo Giuseppe Valentino (1723*)",
+  "attribution": "secure",
+  "note": "The Allegro (incipit 1.1.1) of this violin sonata matches the Allegro of the sonata 'Del Signore Chabran' in another Brussels manuscript (RISM 704004012, B-Bc 5661/5, 'Sonata 5.') for all 15 notes, rhythm included, and the anonymous record's third movement is a Rondeau, as in that copy ('Rondau. Allegro'). The anonymous bass part is marked 'Ch.' in its corner, which the record notes but does not resolve.",
+  "comparators": [
+   {
+    "id": "704004012",
+    "label": "Sonatas–G major; Manuscript copy; B-Bc 5661/5",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "702000704",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–D minor; Manuscript copy; B-LVu P206 (46/2)",
+  "composer": "Corelli, Arcangelo (1653-1713)",
+  "attribution": "secure",
+  "note": "The organ part of 'Sonata Secunda' in a Leuven set of twelve (incipit 1.1.1, Adagio) matches the bass of Corelli's op. 2 no. 2 in D minor, MarC 2.2 ('Sonata 2 In Opera 2.da Corelli', RISM 900001905, New Haven, headed Allemanda. Allegro) for all 12 notes of that incipit, rhythm included; the Leuven part continues. Only the bass can be compared: the violin parts are missing and New Haven has only the bass. Op. 2 is also a set of twelve. RISM's title says D minor; both parts are written without a key signature, an older notation.",
+  "comparators": [
+   {
+    "id": "900001905",
+    "label": "Sonatas–D minor; Manuscript copy; MarC 2.2; US-NH Misc. Ms. 170, Filmer 36",
+    "references": [
+     "Die Überlieferung der Werke Arcangelo Corellis. Catalogue raisonné (Arcangelo Corelli. Historisch-kritische Gesamtausgabe der musikalischen Werke, Suppl.). [MarC, 2.2]"
+    ]
+   }
+  ]
+ }
+]

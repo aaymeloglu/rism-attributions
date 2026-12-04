@@ -1,0 +1,21 @@
+[{"item": "QNWCM",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "both open with twelve repeated eighths (G vs D), a generic figure; then the anonymous has F# e, G s F# s, G e, G3 e, while A has C#5 q D5 q followed by C#5 h. so the rhythm diverges"},
+    "B": {"verdict": "different", "reason": "D F# G A sixteenths, then D6 C# D figures; no repeated-eighth opening and the contour is unrelated"},
+    "C": {"verdict": "different", "reason": "G G | C h B C B C | G h... is a melodic line, not repeated eighths"},
+    "D": {"verdict": "different", "reason": "trilled sixteenth alternations E F, E D, F G, against repeated G eighths"}
+  }},
+ {"item": "XBSVW",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "repeated D sixteenths, then E D E F# D; does not match D Bb A F | G F G A A D D"},
+    "B": {"verdict": "different", "reason": "C q C h C q tied, repeated; the anonymous moves D Bb A F"},
+    "C": {"verdict": "same", "notes_agreeing": 12, "reason": "rest D | D Bb A F | G F G A A D D: pitch and rhythm are identical for the whole of C's shorter incipit"},
+    "D": {"verdict": "different", "reason": "rising sixteenth alternations F G A Bb C D; unrelated"}
+  }},
+ {"item": "DJHFV",
+  "candidates": {
+    "A": {"verdict": "different", "reason": "E G# B B E E arpeggiated eighths in E major; unrelated to F Bb | A F G C"},
+    "B": {"verdict": "different", "reason": "34 bars of rest, then triplets A D C# B A G#; unrelated"},
+    "C": {"verdict": "same", "notes_agreeing": 11, "reason": "rest | F Bb | A F G C F. E D C Bb: identical pitches and rhythm; only the time signature label differs"},
+    "D": {"verdict": "different", "reason": "a D-major arpeggio with rests between notes, A D F# A D G; unrelated"}
+  }}]
