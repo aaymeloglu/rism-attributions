@@ -1,0 +1,79 @@
+[
+ {
+  "anon_id": "852035224",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–E♭ major; Manuscript copy; I-MC 6-D-14/27",
+  "composer": "Brengeri, Luigi (18.sc)",
+  "attribution": "secure",
+  "note": "This Montecassino 'Sonata per Cembalo con Violino Obligato' in E flat (incipit 1.1.1, Allegro comodo) matches the Allegro comodo of 'V Sonata per Cembalo, e Violino Obligato del Sig.r Luigi Brengeri' in the same library (RISM 852016058, I-MC 1-C-17/18) for all 17 notes of the anonymous incipit, rhythm included. Both copies are on paper of the same size, 22.5 x 29.5 cm.",
+  "comparators": [
+   {
+    "id": "852016058",
+    "label": "Sonatas–E♭ major; Manuscript copy; I-MC 1-C-17/18",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "1001035825",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–C major; Print",
+  "composer": "Cirri, Ignazio (1711-1787)",
+  "attribution": "secure",
+  "note": "No. 1 of this anonymous London print of twelve keyboard sonatas (Welcker; incipit 1.1.1, 3/8) matches the opening of Sonata I of Ignazio Cirri's op. 1 organ sonatas (RISM 1001281527, the Dresden copy of the print) for all 12 notes of both incipits, rhythm and tie included. Only the first sonata of the London print is encoded.",
+  "comparators": [
+   {
+    "id": "1001281527",
+    "label": "Sonatas–C major; Print",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "806251914",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–A minor; Manuscript copy; GB-Lbl Add. 63627",
+  "composer": "Corelli, Arcangelo (1653-1713)",
+  "attribution": "secure",
+  "note": "'A new Sonnata', the first violin part dated 10 May 1693 in this London manuscript, is Corelli's B minor trio sonata op. 3 no. 4 (printed 1689) a tone lower, in A minor: its Largo, 'Canzona', Adagio and Presto (incipits 1.1.1 to 1.4.1) match the Largo, Vivace, Adagio and Presto of the first violin in the Dresden copy of op. 3 (RISM 1001222610, incipits 1.1.1 to 1.4.1) for 19, 9, 9 and 20 notes, rhythm included; in the Largo one sixteenth differs. The London copy writes the Adagio in 3, Dresden in 3/8.",
+  "comparators": [
+   {
+    "id": "1001222610",
+    "label": "Sonatas–B minor; Print",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "1001081498",
+  "genre": "sonatas",
+  "anon_label": "Sonatas; Print",
+  "composer": "Himmel, Friedrich Heinrich (1765-1814)",
+  "attribution": "secure",
+  "note": "This violin part, headed 'I. SONATE' in a Kozłówka print (incipit 1.1.1, 'All[egr]o con foco'), matches the violin part of Himmel's 'Grand Sonate avec Violon et Violoncelle' in Munich (RISM 450056936, Allegro con foco) for all 12 notes of the Munich incipit, the rests and the scale from E included; the Kozłówka incipit runs on for another bar.",
+  "comparators": [
+   {
+    "id": "450056936",
+    "label": "Trios–C major; Manuscript copy; D-Mbs Mus.ms. 1736",
+    "references": [
+     "Mus. Div. Buch: [Akzessionsjournal der Musikabteilung 1832-1889 (Ms., Signatur: Mus.ms. 23223)]. [MünchenA 1832-1889, p.88, no.6]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "840028510",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–D major; Manuscript copy; F-Pn RES VM7-673 (1)",
+  "composer": "Kindermann, Johann Erasmus (1616-1655)",
+  "attribution": "work-only",
+  "note": "This sonata 'à 2 violin' (incipit 1.1.1), which the record says is on the contredanse 'La moutarde', has the same four bars, rhythm included (cut time here, common time there), as the Canzon seconda 'Sopra: Aria Francesa' under Kindermann in Munich (RISM 1001392496): both set the same French tune. This identifies the tune of the Munich canzona as 'La moutarde', not the composer of the Paris setting, which the encoded incipit cannot tell apart from Kindermann's canzona.",
+  "comparators": [
+   {
+    "id": "1001392496",
+    "label": "Canzonas–D major (Excerpts); Manuscript copy; D-Mbs Mus.ms. 6202-2",
+    "references": []
+   }
+  ]
+ }
+]

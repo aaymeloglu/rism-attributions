@@ -1,0 +1,30 @@
+[
+ {"item": "MFKRW",
+  "candidates": {
+   "A": {"verdict": "different", "reason": "Both start F G A Bb. The anonymous line then repeats A-Bb in dotted 16th/32nd pairs and goes A8, D E F E F G A G A Bb, C. A instead repeats F G F G and A Bb A Bb in even 16ths, then rises to C D C D C D. The rhythm and the continuation differ."},
+   "B": {"verdict": "different", "reason": "B is an E F E F / E D E D oscillation on other pitches. The anonymous line oscillates on A Bb and then runs up from D. The pitches do not match."},
+   "C": {"verdict": "different", "reason": "C is a bass tremolo E D# in 32nds followed by E8 and rests. It shares nothing with the anonymous A-Bb trill figure and its run."},
+   "D": {"verdict": "different", "reason": "D has repeated quarter and eighth notes D D D D, then F# F# F#, with a turn figure. Its contour and rhythm are unrelated to the anonymous line."}
+  }},
+ {"item": "JQMMK",
+  "candidates": {
+   "A": {"verdict": "same", "notes_agreeing": 18, "reason": "Bb Bb | Eb Bb Bb F Bb Bb | G Eb rest C Bb Ab G F Eb | D: identical in pitch and rhythm. A continues further."},
+   "B": {"verdict": "different", "reason": "B is A A A A F#(half) | F# E E D C#: repeated eighths with long notes. It is unrelated to the anonymous dotted upbeat figure Bb Bb Eb."},
+   "C": {"verdict": "different", "reason": "C is G | G(dotted quarter) G F Eb D C Bb A | Bb G G G... The anonymous line is Bb Bb Eb Bb Bb F Bb Bb G Eb. Only a descending scale fragment is shared."},
+   "D": {"verdict": "different", "reason": "D is G(tied) G G F Eb D C Bb A | G... It shares only a generic descending scale and has a different rhythm and opening."}
+  }},
+ {"item": "DXRGV",
+  "candidates": {
+   "A": {"verdict": "different", "reason": "A is A h D q. D e | C Bb A. B: the dotted rhythm and the contour (a falling fifth, then an octave leap) differ from the anonymous E h A q A q | G F E F."},
+   "B": {"verdict": "different", "reason": "B is a vocal entry after rests: F Ab G C C Bb Ab G Ab G F. Its contour and rhythm are unrelated to the anonymous line."},
+   "C": {"verdict": "different", "reason": "C is the same vocal line as B, F Ab G C C Bb Ab G Ab G F. It is unrelated to the anonymous line."},
+   "D": {"verdict": "same", "notes_agreeing": 10, "reason": "F# h B q B q | A q G e F# e G h | F# h E h. This matches E h A q A q | G F E F h | E h D h a tone higher, in the same rhythm, across the whole anonymous opening."}
+  }},
+ {"item": "WWZHX",
+  "candidates": {
+   "A": {"verdict": "different", "reason": "A is B C | D D E E | D B C | D D E F# G, a stepwise song tune. It is unrelated to the anonymous C | F C A C F | E G Bb Bb."},
+   "B": {"verdict": "same", "notes_agreeing": 21, "reason": "C | F C A C F | E G Bb Bb | A Bb C D E G F | E D C C: identical in pitch and rhythm."},
+   "C": {"verdict": "different", "reason": "C is repeated octave Ds, then C# B A, then octave Bs. These are accompaniment figures that do not match the anonymous melody."},
+   "D": {"verdict": "different", "reason": "D is A G F# G | A A G F# E D | G G A A. Its contour and pitches differ from the anonymous C F C A C F."}
+  }}
+]

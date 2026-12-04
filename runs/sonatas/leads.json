@@ -1,5 +1,69 @@
 [
  {
+  "anon": "1001035825",
+  "label": "Sonatas–C major; Print",
+  "composer": "Cirri, Ignazio (1711-1787)",
+  "matched": [
+   "1.1.1 Nr. 1"
+  ],
+  "sources": [
+   "1001281527"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Nr. 1",
+    "voice": "pf",
+    "keysig": "n",
+    "text": "",
+    "notes": 12,
+    "agree": 12,
+    "overlap": 12,
+    "source": "1001281527",
+    "source_inc": "1.1.1 Andantino",
+    "source_voice": "org",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 12,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Nr. 1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1711,
+   1787
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "1001059086",
   "label": "Sonatine–C major; Manuscript copy; D-FLa XII Hs 1571 Bd. 137",
   "composer": "Zoppis, Francesco (1715c-1781p)",
@@ -229,6 +293,90 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "known"
+ },
+ {
+  "anon": "1001081498",
+  "label": "Sonatas; Print",
+  "composer": "Himmel, Friedrich Heinrich (1765-1814)",
+  "matched": [
+   "1.1.1 All[egr]|o con foco[!]."
+  ],
+  "sources": [
+   "450056936"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 All[egr]|o con foco[!].",
+    "voice": "vl",
+    "keysig": "n",
+    "text": "",
+    "notes": 18,
+    "agree": 10,
+    "overlap": 10,
+    "source": "450056936",
+    "source_inc": "1.1.1 Allegro con foco",
+    "source_voice": "vl",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 10,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 ANDANTE con moto",
+    "voice": "vl",
+    "keysig": "bB",
+    "text": "",
+    "notes": 13,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 RONDO, Moderato",
+    "voice": "vl",
+    "keysig": "n",
+    "text": "",
+    "notes": 13,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 All[egr]|o con foco[!]."
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1765,
+   1814
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
  },
  {
   "anon": "1001082261",
@@ -784,6 +932,122 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "plausible"
+ },
+ {
+  "anon": "1001305438",
+  "label": "Sonatas–D major; Manuscript copy; E-Mn MP/3833/5",
+  "composer": "Koželuh, Leopold (1747-1818)",
+  "matched": [
+   "1.1.1 Allegro con brio"
+  ],
+  "sources": [
+   "211010112",
+   "230005993",
+   "250003076",
+   "600026901"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro con brio",
+    "voice": "pf",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 21,
+    "agree": 21,
+    "overlap": 21,
+    "source": "211010112",
+    "source_inc": "1.1.1 Allegro con brio",
+    "source_voice": "cemb",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 21,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "230005993",
+      "source_inc": "1.1.1 Allegro con brio",
+      "source_voice": "cemb",
+      "overlap": 21,
+      "agree": 21,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "250003076",
+      "source_inc": "1.1.1 Allegro con brio",
+      "source_voice": "cemb",
+      "overlap": 21,
+      "agree": 21,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "600026901",
+      "source_inc": "1.1.1 Allegro con brio",
+      "source_voice": "cemb",
+      "overlap": 21,
+      "agree": 21,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro con brio"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1747,
+   1818
+  ],
+  "copy_years": [
+   1840,
+   1840
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
  },
  {
   "anon": "1001359346",
@@ -1623,6 +1887,75 @@
   "class": "good"
  },
  {
+  "anon": "137659",
+  "label": "Sonatas–D major; Manuscript copy; US-BEm Italian MS 1025",
+  "composer": "Gluck, Christoph Willibald (1714-1787)",
+  "matched": [
+   "1.1.1 Adagio"
+  ],
+  "sources": [
+   "400110720"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Adagio",
+    "voice": "bc",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 8,
+    "agree": 1,
+    "overlap": 8,
+    "source": "400110720",
+    "source_inc": "1.1.2",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     1
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 9,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Adagio"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Adagio -> 400110720 1.1.2"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1714,
+   1787
+  ],
+  "copy_years": [
+   1700,
+   1799
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "137661",
   "label": "Sonatas–E♭ major; Manuscript copy; US-BEm Italian MS 1027",
   "composer": "Schmidt",
@@ -1828,6 +2161,70 @@
   "life": [
    1772,
    1838
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "201001730",
+  "label": "Sonatas–F major; Manuscript copy; D-LEm PM 9644",
+  "composer": "Steibelt, Daniel (1765-1823)",
+  "matched": [
+   "1.1.1 Grazioso"
+  ],
+  "sources": [
+   "1001092816"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Grazioso",
+    "voice": "pf",
+    "keysig": "bB",
+    "text": "",
+    "notes": 19,
+    "agree": 19,
+    "overlap": 19,
+    "source": "1001092816",
+    "source_inc": "1.1.1 Grazioso",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Grazioso"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1765,
+   1823
   ],
   "copy_years": null,
   "names_composer": false,
@@ -2476,6 +2873,125 @@
   "class": "plausible"
  },
  {
+  "anon": "220039357",
+  "label": "Sonatas–D major; Manuscript copy; D-LEb Go. S. 686",
+  "composer": "Auberlen, Samuel Gottlob (1758-1829)",
+  "matched": [
+   "1.3.1 Menuetto"
+  ],
+  "sources": [
+   "1001010474"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "fag",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 8,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andantino",
+    "voice": "fag",
+    "keysig": "xF",
+    "text": "",
+    "notes": 14,
+    "agree": 1,
+    "overlap": 8,
+    "source": "1001010474",
+    "source_inc": "1.1.1 zärtlich",
+    "source_voice": "cemb with text",
+    "source_first": true,
+    "source_keysig": "bBE",
+    "source_text": "Sieh' da träum' ich wieder lächle lieber Mond",
+    "offset": [
+     0,
+     9
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 19,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Menuetto",
+    "voice": "fag",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 14,
+    "agree": 2,
+    "overlap": 10,
+    "source": "1001010474",
+    "source_inc": "1.1.1 zärtlich",
+    "source_voice": "cemb with text",
+    "source_first": true,
+    "source_keysig": "bBE",
+    "source_text": "Sieh' da träum' ich wieder lächle lieber Mond",
+    "offset": [
+     0,
+     9
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 30,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.4.1 Trio",
+    "voice": "fag",
+    "keysig": "xF",
+    "text": "",
+    "notes": 18,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.2.1 Andantino",
+   "1.3.1 Menuetto"
+  ],
+  "distinct_numbers_matched": [
+   "1.2",
+   "1.3"
+  ],
+  "internal_matches": [
+   "1.2.1 Andantino -> 1001010474 1.1.1 zärtlich",
+   "1.3.1 Menuetto -> 1001010474 1.1.1 zärtlich"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1758,
+   1829
+  ],
+  "copy_years": [
+   1770,
+   1775
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "strong"
+ },
+ {
   "anon": "240007615",
   "label": "Sonatas–D major; Manuscript copy; D-SWl Mus.509",
   "composer": "Guida, Antonio (1776-1816)",
@@ -2563,6 +3079,113 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "date-impossible"
+ },
+ {
+  "anon": "240411",
+  "label": "Sonatas, no. 7–D major; Manuscript copy; US-WS SCM [427].7 Salem ms",
+  "composer": "Duntz, Georg Eberhard (1705-1775)",
+  "matched": [
+   "1.3.1 Allegro assai"
+  ],
+  "sources": [
+   "450109916",
+   "450111710"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 7,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Andante",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 18,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Allegro assai",
+    "voice": "vl 1",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 12,
+    "agree": 1,
+    "overlap": 12,
+    "source": "450109916",
+    "source_inc": "1.1.1 Tutti. Vivace",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     1
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 26,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "450111710",
+      "source_inc": "1.1.1 Tutti. Vivace",
+      "source_voice": "vl 1",
+      "overlap": 12,
+      "agree": 1,
+      "offset": [
+       0,
+       1
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.3.1 Allegro assai"
+  ],
+  "distinct_numbers_matched": [
+   "1.3"
+  ],
+  "internal_matches": [
+   "1.3.1 Allegro assai -> 450109916 1.1.1 Tutti. Vivace"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1705,
+   1775
+  ],
+  "copy_years": [
+   1730,
+   1775
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
  },
  {
   "anon": "250000622",
@@ -2972,6 +3595,194 @@
    "Astorga, Emanuele d' (1680-1757c)"
   ],
   "class": "known"
+ },
+ {
+  "anon": "400112674",
+  "label": "Sonatas–C major; Manuscript copy; CH-SAf MusSAf.Ms.227",
+  "composer": "Vanhal, Johann Baptist (1739-1813)",
+  "matched": [
+   "1.1.1 Adagio",
+   "1.3.1 Adagio",
+   "1.4.1 Allegro"
+  ],
+  "sources": [
+   "1001168982",
+   "900009668"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Adagio",
+    "voice": "pf primo",
+    "keysig": "n",
+    "text": "",
+    "notes": 26,
+    "agree": 11,
+    "overlap": 11,
+    "source": "1001168982",
+    "source_inc": "1.1.1 Adagio Allegro",
+    "source_voice": "pf primo",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "900009668",
+      "source_inc": "1.1.1 Adagio",
+      "source_voice": "pf 1",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Allegro",
+    "voice": "pf primo",
+    "keysig": "n",
+    "text": "",
+    "notes": 16,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Adagio",
+    "voice": "pf primo",
+    "keysig": "bB",
+    "text": "",
+    "notes": 17,
+    "agree": 8,
+    "overlap": 8,
+    "source": "1001168982",
+    "source_inc": "1.2.1 Adagio",
+    "source_voice": "pf primo",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 8,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "900009668",
+      "source_inc": "1.2.1 Adagio",
+      "source_voice": "pf 1",
+      "overlap": 8,
+      "agree": 8,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": true,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.4.1 Allegro",
+    "voice": "pf primo",
+    "keysig": "n",
+    "text": "",
+    "notes": 8,
+    "agree": 8,
+    "overlap": 8,
+    "source": "1001168982",
+    "source_inc": "1.3.1 Allegro",
+    "source_voice": "pf primo",
+    "source_first": false,
+    "source_keysig": "n",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 8,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "900009668",
+      "source_inc": "1.3.1 Allegro",
+      "source_voice": "pf 1",
+      "overlap": 8,
+      "agree": 8,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Adagio",
+   "1.3.1 Adagio",
+   "1.4.1 Allegro"
+  ],
+  "distinct_numbers_matched": [
+   "1.1",
+   "1.3",
+   "1.4"
+  ],
+  "internal_matches": [
+   "1.3.1 Adagio -> 1001168982 1.2.1 Adagio",
+   "1.4.1 Allegro -> 1001168982 1.3.1 Allegro"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1739,
+   1813
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [
+   "Wranitzky, Anton (1761-1820)"
+  ],
+  "class": "strong"
  },
  {
   "anon": "400227414",
@@ -4125,6 +4936,154 @@
   "class": "plausible"
  },
  {
+  "anon": "450202326",
+  "label": "Sonatas–G major; Manuscript copy; D-Eu Esl VIII 403b",
+  "composer": "Pleyel, Ignace (1757-1831)",
+  "matched": [
+   "1.1.1 Andante maestoso"
+  ],
+  "sources": [
+   "1001010484",
+   "1001010609",
+   "1001097118",
+   "410000668",
+   "455037661",
+   "840001572"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Andante maestoso",
+    "voice": "vl 1",
+    "keysig": "xF",
+    "text": "",
+    "notes": 10,
+    "agree": 10,
+    "overlap": 10,
+    "source": "1001010484",
+    "source_inc": "1.1.1 Maestoso",
+    "source_voice": "V",
+    "source_first": true,
+    "source_keysig": "n",
+    "source_text": "Loin de nous le vain délire d'une profane gaieté",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 15,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "1001010609",
+      "source_inc": "1.1.1 Maestoso",
+      "source_voice": "V",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "1001097118",
+      "source_inc": "1.1.1 Feierlich",
+      "source_voice": "V",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "410000668",
+      "source_inc": "1.1.1 Feÿerlich",
+      "source_voice": "V solo",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "455037661",
+      "source_inc": "1.1.1 Feierlich",
+      "source_voice": "V",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     },
+     {
+      "source": "840001572",
+      "source_inc": "1.1.1",
+      "source_voice": "V",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Andante maestoso"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1757,
+   1831
+  ],
+  "copy_years": [
+   1758,
+   1829
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
   "anon": "451509361",
   "label": "Sonatas–F major; Manuscript copy; D-W Cod. Guelf. 298 Mus. Hdschr. (Nr. 59)",
   "composer": "Schuster, Joseph (1748-1812)",
@@ -4469,6 +5428,71 @@
    "1001058045: composer qualified as Doubtful"
   ],
   "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "455025933",
+  "label": "Sonatas–C major; Manuscript copy; D-B Mus.ms. 30071",
+  "composer": "Hübner",
+  "matched": [
+   "1.1.1 No. 15. Larghetto"
+  ],
+  "sources": [
+   "303000577"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 No. 15. Larghetto",
+    "voice": "org",
+    "keysig": "n",
+    "text": "",
+    "notes": 17,
+    "agree": 1,
+    "overlap": 9,
+    "source": "303000577",
+    "source_inc": "1.1.1",
+    "source_voice": "S 1",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "Solches ist eine Weise in Israel",
+    "offset": [
+     0,
+     5
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 No. 15. Larghetto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "heading 'Hübner' names no identifiable person"
+  ],
+  "anonymous_record_authorship": [
+   "Die Sonaten auf den p.81-100 dürften aus einer Sammlung und höchstwahrscheinlich vom ein und demselben Komponisten stammen. Sie sind von der selben Schreiberhand und links von 3 bis 15 durchgezählt."
+  ],
   "competitors": [],
   "class": "plausible"
  },
@@ -4922,6 +5946,164 @@
   "class": "plausible"
  },
  {
+  "anon": "469435400",
+  "label": "Sonatas–F major; Manuscript copy; HWV deest; D-Bsa SA 4354",
+  "composer": "Pfeiffer, Johann (1697-1761)",
+  "matched": [
+   "1.2.1 Allegro"
+  ],
+  "sources": [
+   "450015035"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Adagio.",
+    "voice": "ob",
+    "keysig": "bB",
+    "text": "",
+    "notes": 16,
+    "agree": 11,
+    "overlap": 11,
+    "source": "450015035",
+    "source_inc": "1.1.1 Adagio",
+    "source_voice": "ob",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 11,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Allegro",
+    "voice": "",
+    "keysig": "bB",
+    "text": "",
+    "notes": 15,
+    "agree": 15,
+    "overlap": 15,
+    "source": "450015035",
+    "source_inc": "1.2.1 Allegro",
+    "source_voice": "cemb",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 15,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Andante.",
+    "voice": "",
+    "keysig": "bB",
+    "text": "",
+    "notes": 8,
+    "agree": 8,
+    "overlap": 8,
+    "source": "450015035",
+    "source_inc": "1.3.1 Andante",
+    "source_voice": "cemb",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 8,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.4.1 Allegro.",
+    "voice": "",
+    "keysig": "bB",
+    "text": "",
+    "notes": 11,
+    "agree": 5,
+    "overlap": 5,
+    "source": "450015035",
+    "source_inc": "1.4.1 Allegro",
+    "source_voice": "ob",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 5,
+    "same_key": true,
+    "same_voice": false,
+    "eligible": false,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Adagio.",
+   "1.2.1 Allegro",
+   "1.3.1 Andante."
+  ],
+  "distinct_numbers_matched": [
+   "1.1",
+   "1.2",
+   "1.3"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1697,
+   1761
+  ],
+  "copy_years": [
+   1750,
+   1800
+  ],
+  "names_composer": true,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [
+   "450015035: composer qualified as Conjectural",
+   "450015035: cross-reference to Graun",
+   "450015035: cross-reference to Händel, Georg Friedrich (1685-1759) (Conjectural)"
+  ],
+  "anonymous_record_authorship": [
+   "cross-reference to Händel, Georg Friedrich (1685-1759) (Conjectural)"
+  ],
+  "competitors": [],
+  "class": "known"
+ },
+ {
   "anon": "500000639",
   "label": "Sonatas–D major; Manuscript copy; HR-OMf VI/316",
   "composer": "Sancho, Ignatius (1729-1780)",
@@ -5229,6 +6411,70 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "strong"
+ },
+ {
+  "anon": "500500385",
+  "label": "Sonatas–C major; Manuscript copy; HR-CRb I/20",
+  "composer": "Just, Johann August (1750c-1791)",
+  "matched": [
+   "1.1.1 Allegretto"
+  ],
+  "sources": [
+   "211020210"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegretto",
+    "voice": "pf",
+    "keysig": "n",
+    "text": "",
+    "notes": 16,
+    "agree": 1,
+    "overlap": 11,
+    "source": "211020210",
+    "source_inc": "1.1.1 Allegro molto",
+    "source_voice": "cemb",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     5
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegretto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1750,
+   1791
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
  },
  {
   "anon": "540001753",
@@ -6135,6 +7381,100 @@
   "class": "plausible"
  },
  {
+  "anon": "700008118",
+  "label": "Sonatas–F major; Manuscript copy; B-Br Ms II 2780 Mus",
+  "composer": "Mascitti, Michele (1664c-1760)",
+  "matched": [
+   "1.1.1 Andante"
+  ],
+  "sources": [
+   "600236340"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Andante",
+    "voice": "vl",
+    "keysig": "bB",
+    "text": "",
+    "notes": 13,
+    "agree": 13,
+    "overlap": 13,
+    "source": "600236340",
+    "source_inc": "1.1.1 Sonata 9:|a. Largo",
+    "source_voice": "vl",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.1.2",
+    "voice": "b",
+    "keysig": "bB",
+    "text": "",
+    "notes": 8,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Gavotte. Allegro",
+    "voice": "vl",
+    "keysig": "bB",
+    "text": "",
+    "notes": 11,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.3.1 Air.",
+    "voice": "vl",
+    "keysig": "bB",
+    "text": "",
+    "notes": 17,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Andante"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [
+   1664,
+   1760
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
   "anon": "700008505",
   "label": "Sonatas; Manuscript copy; B-Br Ms II 3361 Mus",
   "composer": "Lapis, Santo (1699-1765c)",
@@ -6973,6 +8313,90 @@
   "class": "plausible"
  },
  {
+  "anon": "800262849",
+  "label": "Sonatas–D major; Manuscript copy; GB-Ob MS. Mus. Sch. C.61",
+  "composer": "Zelter, Carl Friedrich (1758-1832)",
+  "matched": [
+   "1.1.1 Ada[gio]"
+  ],
+  "sources": [
+   "452518041",
+   "464141932"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Ada[gio]",
+    "voice": "vl",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 11,
+    "agree": 11,
+    "overlap": 11,
+    "source": "452518041",
+    "source_inc": "1.1.1 commodetto",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "xFCG",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 23,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "464141932",
+      "source_inc": "1.1.1 Commodetto.",
+      "source_voice": "pf",
+      "overlap": 11,
+      "agree": 11,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Ada[gio]"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1758,
+   1832
+  ],
+  "copy_years": [
+   1678,
+   1727
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "date-impossible"
+ },
+ {
   "anon": "806250937",
   "label": "Sonatas–E minor; Manuscript copy; GB-Lbl Add. 54194",
   "composer": "Bononcini, Giovanni (1670-1747)",
@@ -7119,6 +8543,427 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
+ },
+ {
+  "anon": "806251914",
+  "label": "Sonatas–A minor; Manuscript copy; GB-Lbl Add. 63627",
+  "composer": "Corelli, Arcangelo (1653-1713)",
+  "matched": [
+   "1.2.1 Canzona.",
+   "1.3.1 Adagio",
+   "1.4.1 Presto"
+  ],
+  "sources": [
+   "1001111721",
+   "1001222610",
+   "240006658"
+  ],
+  "rule": "local search",
+  "incipits": [
+   {
+    "inc": "1.1.1 Largo",
+    "voice": "vl 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 17,
+    "agree": 17,
+    "overlap": 17,
+    "source": "1001222610",
+    "source_inc": "1.1.1 Largo",
+    "source_voice": "vl 1",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 17,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "240006658",
+      "source_inc": "1.1.1 Largo",
+      "source_voice": "vl 1",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.2.1 Canzona.",
+    "voice": "vl 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 9,
+    "agree": 9,
+    "overlap": 9,
+    "source": "1001222610",
+    "source_inc": "1.2.1 Vivace",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 20,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "240006658",
+      "source_inc": "1.2.1 Vivace",
+      "source_voice": "vl 1",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     },
+     {
+      "source": "1001111721",
+      "source_inc": "1.2.1 Allegro",
+      "source_voice": "b",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Adagio",
+    "voice": "vl 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 9,
+    "agree": 9,
+    "overlap": 9,
+    "source": "1001222610",
+    "source_inc": "1.3.1 Adagio",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 15,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "240006658",
+      "source_inc": "1.3.1 Allegro",
+      "source_voice": "vl 1",
+      "overlap": 9,
+      "agree": 9,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.4.1 Presto",
+    "voice": "vl 1",
+    "keysig": "n",
+    "text": "",
+    "notes": 19,
+    "agree": 14,
+    "overlap": 14,
+    "source": "1001222610",
+    "source_inc": "1.4.1 Presto",
+    "source_voice": "vl 1",
+    "source_first": false,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 30,
+    "same_key": false,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "240006658",
+      "source_inc": "1.4.1 Presto",
+      "source_voice": "vl 1",
+      "overlap": 13,
+      "agree": 13,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": true,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Largo",
+   "1.2.1 Canzona.",
+   "1.3.1 Adagio",
+   "1.4.1 Presto"
+  ],
+  "distinct_numbers_matched": [
+   "1.1",
+   "1.2",
+   "1.3",
+   "1.4"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1653,
+   1713
+  ],
+  "copy_years": [
+   1680,
+   1715
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [
+   "Agullón y Pantoja, Manuel (1754c+)",
+   "Albinoni, Tomaso (1671-1751)",
+   "Avison, Charles (1709-1770)",
+   "Bach, Johann Bernhard (1676-1749)",
+   "Bach, Johann Sebastian (1685-1750)",
+   "Caldara, Antonio (1670c-1736)",
+   "Caresana, Cristoforo (1640c-1709)",
+   "Carissimi, Giacomo (1605-1674)",
+   "Clement, Johann Georg (1710-1794)",
+   "Compilations",
+   "Dering, Richard (1580c-1630)",
+   "Eberlin, Johann Ernst (1702-1762)",
+   "Farinelli, Enrico Giovanni Natale, OFM (1844-1902)",
+   "Franchi, Giovan Pietro (1731+)",
+   "Freislich, Johann Balthasar Christian (1687-1764)",
+   "Gasparini, Francesco (1661-1727)",
+   "Giordani, Carmine (1685c-1758)",
+   "Goës, Carl Gustaf (1763-1793)",
+   "Graupner, Christoph (1683-1760)",
+   "Hammerschmidt, Andreas (1611c-1675)",
+   "Haydn, Joseph (1732-1809)",
+   "Hiebler, Gelasius, CRSA (1716-1780)",
+   "Hilbrandt, Jacob Heinrich (1711-1776)",
+   "Huber, Hans (1852-1921)",
+   "Händel, Georg Friedrich (1685-1759)",
+   "Jommelli, Niccolò (1714-1774)",
+   "Keinz, Joseph, OAD (1738-1810)",
+   "Keiser, Reinhard (1674-1739)",
+   "Kerckhoven, Abraham van den (1627-1702)",
+   "King, Charles (1687-1748)",
+   "Kirchhoff, Gottfried (1685-1746)",
+   "Kirnberger, Johann Philipp (1721-1783)",
+   "Knecht, Justin Heinrich (1752-1817)",
+   "Krebs, Johann Ludwig (1713-1780)",
+   "Käfer, Johann Philipp (1672-1728)",
+   "Lawes, William (1602-1645)",
+   "Liebhold (1729+)",
+   "Lully, Jean-Baptiste (1632-1687)",
+   "Matteis, Nicola (1713p+)",
+   "Meyer, Christian Ludwig (1736-1790)",
+   "Molter, Johann Melchior (1696-1765)",
+   "Nägeli, Hans Georg (1773-1836)",
+   "Pagliardi, Giovanni Maria (1637-1702)",
+   "Pepusch, Johann Christoph (1667-1752)",
+   "Pollarolo, Carlo Francesco (1653c-1723)",
+   "Quantz, Johann Joachim (1697-1773)",
+   "Ritter, Peter (1763-1846)",
+   "Salieri, Antonio (1750-1825)",
+   "Scarlatti, Alessandro (1660-1725)",
+   "Schröter, Leonhart (1532c-1600c)",
+   "Schulz, Johann Abraham Peter (1747-1800)",
+   "Schumann, Robert (1810-1856)",
+   "Steffani, Agostino (1654-1728)",
+   "Sterkel, Johann Franz Xaver (1750-1817)",
+   "Stradella, Alessandro (1639-1682)",
+   "Stöckli, Konrad, OSB (1813-1889)",
+   "Tartini, Giuseppe (1692-1770)",
+   "Telemann, Georg Philipp (1681-1767)",
+   "Torri, Pietro (1650c-1737)",
+   "Valentine, Robert (1674-1747)",
+   "Vannini, Elia (1660c-1699p)",
+   "Vinaccesi, Benedetto (1670c-1719)",
+   "Vogt, Martin (1781-1854)",
+   "Vulpius, Melchior (1570c-1615)",
+   "Witt, Christian Friedrich (1665-1717)",
+   "Wolf, Ernst Wilhelm (1735-1792)",
+   "Černý, Josef (1785-1842)",
+   "Št'astný, Josef"
+  ],
+  "class": "strong"
+ },
+ {
+  "anon": "806928833",
+  "label": "Sonatas–D major; Manuscript copy; GB-DRc MS D10",
+  "composer": "Perissone, Cambio (1520c-1565c)",
+  "matched": [
+   "1.2.1 Allemant"
+  ],
+  "sources": [
+   "1001064304",
+   "993103124"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 adagio",
+    "voice": "vla da gamba",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 7,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.2.1 Allemant",
+    "voice": "vla da gamba",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 8,
+    "agree": 1,
+    "overlap": 8,
+    "source": "1001064304",
+    "source_inc": "1.2.1 Seconda parte.",
+    "source_voice": "T 2",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "Fu del fator mirabil magistero",
+    "offset": [
+     0,
+     4
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 14,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "993103124",
+      "source_inc": "1.2.1 Secunda pars.",
+      "source_voice": "T 2",
+      "overlap": 8,
+      "agree": 1,
+      "offset": [
+       0,
+       4
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   },
+   {
+    "inc": "1.3.1 Courant",
+    "voice": "vla da gamba",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 9,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   },
+   {
+    "inc": "1.4.1 Sarab",
+    "voice": "vla da gamba",
+    "keysig": "xFC",
+    "text": "",
+    "notes": 8,
+    "agree": 0,
+    "overlap": 0,
+    "source": null
+   }
+  ],
+  "incipits_matched": [
+   "1.2.1 Allemant"
+  ],
+  "distinct_numbers_matched": [
+   "1.2"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1520,
+   1565
+  ],
+  "copy_years": [
+   1670,
+   1700
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "date-early"
  },
  {
   "anon": "806933997",
@@ -7304,6 +9149,73 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
+ },
+ {
+  "anon": "840028509",
+  "label": "Sonatas–E minor; Manuscript copy; F-Pn RES VM7-673 (1)",
+  "composer": "Lazzarini, Scipione, CRSA (1641-1675p)",
+  "matched": [
+   "1.1.1 Grave LIV"
+  ],
+  "sources": [
+   "850624057"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Grave LIV",
+    "voice": "vl 1",
+    "keysig": "xF",
+    "text": "",
+    "notes": 14,
+    "agree": 8,
+    "overlap": 8,
+    "source": "850624057",
+    "source_inc": "1.1.1",
+    "source_voice": "S",
+    "source_first": true,
+    "source_keysig": "bB",
+    "source_text": "Kyrie eleison Christe eleison",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 15,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Grave LIV"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1641,
+   1675
+  ],
+  "copy_years": [
+   1680,
+   1688
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "date-early"
  },
  {
   "anon": "840028510",
@@ -8031,6 +9943,72 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
+ },
+ {
+  "anon": "850023613",
+  "label": "Sonatas–E♭ major; Manuscript copy; I-Tf 11 II 1-8",
+  "composer": "Zumsteeg, Johann Rudolf (1760-1802)",
+  "matched": [
+   "1.1.1 Maestoso"
+  ],
+  "sources": [
+   "1001023016"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Maestoso",
+    "voice": "vl 1",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 16,
+    "agree": 5,
+    "overlap": 16,
+    "source": "1001023016",
+    "source_inc": "1.1.2 mäßig geschwind",
+    "source_voice": "vlc",
+    "source_first": false,
+    "source_keysig": "bB",
+    "source_text": "",
+    "offset": [
+     0,
+     8
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 24,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Maestoso"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [
+   "1.1.1 Maestoso -> 1001023016 1.1.2 mäßig geschwind"
+  ],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1760,
+   1802
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
  },
  {
   "anon": "850023629",
@@ -9559,6 +11537,87 @@
   "class": "good"
  },
  {
+  "anon": "850671330",
+  "label": "Sonatas–C major; Manuscript copy; I-LE Ms.328.18@1",
+  "composer": "Zwing, Johann Michael (1783-1829)",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "1001222267",
+   "450063329"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "cemb",
+    "keysig": "n",
+    "text": "",
+    "notes": 16,
+    "agree": 10,
+    "overlap": 10,
+    "source": "1001222267",
+    "source_inc": "1.1.1 Andante",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "xF",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 13,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [
+     {
+      "source": "450063329",
+      "source_inc": "1.1.1 Andante",
+      "source_voice": "pf",
+      "overlap": 10,
+      "agree": 10,
+      "offset": [
+       0,
+       0
+      ],
+      "figuration": 0.0,
+      "same_key": false,
+      "same_voice": false,
+      "eligible": true
+     }
+    ],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [
+   1783,
+   1829
+  ],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "good"
+ },
+ {
   "anon": "850684964",
   "label": "Sonatine–G major; Manuscript copy; I-SSVcap Ms 461@2",
   "composer": "Pleyel, Ignace (1757-1831)",
@@ -9777,6 +11836,67 @@
   "anonymous_record_authorship": [],
   "competitors": [],
   "class": "good"
+ },
+ {
+  "anon": "850694373",
+  "label": "Sonatine–C major; Manuscript copy; I-SSVcap Ms 463@2",
+  "composer": "Opletal, Jan",
+  "matched": [
+   "1.1.1"
+  ],
+  "sources": [
+   "551002390"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1",
+    "voice": "cemb",
+    "keysig": "n",
+    "text": "",
+    "notes": 19,
+    "agree": 7,
+    "overlap": 12,
+    "source": "551002390",
+    "source_inc": "1.1.1 [Eccosaise Nro] 4",
+    "source_voice": "pf",
+    "source_first": true,
+    "source_keysig": "xFC",
+    "source_text": "",
+    "offset": [
+     0,
+     4
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 32,
+    "same_key": false,
+    "same_voice": false,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": true,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": null,
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
  },
  {
   "anon": "850711545",
@@ -10732,6 +12852,70 @@
   "copy_years": [
    1840,
    1860
+  ],
+  "names_composer": false,
+  "catalogue_number_in_title": false,
+  "title_names_work": [],
+  "prior_documentation": [],
+  "attribution_flags": [],
+  "anonymous_record_authorship": [],
+  "competitors": [],
+  "class": "plausible"
+ },
+ {
+  "anon": "852035224",
+  "label": "Sonatas–E♭ major; Manuscript copy; I-MC 6-D-14/27",
+  "composer": "Brengeri, Luigi (18.sc)",
+  "matched": [
+   "1.1.1 Allegro comodo"
+  ],
+  "sources": [
+   "852016058"
+  ],
+  "incipits": [
+   {
+    "inc": "1.1.1 Allegro comodo",
+    "voice": "cemb",
+    "keysig": "bBEA",
+    "text": "",
+    "notes": 14,
+    "agree": 14,
+    "overlap": 14,
+    "source": "852016058",
+    "source_inc": "1.1.1 Allegro comodo",
+    "source_voice": "cemb",
+    "source_first": true,
+    "source_keysig": "bBEA",
+    "source_text": "",
+    "offset": [
+     0,
+     0
+    ],
+    "figuration": 0.0,
+    "comparator_notes": 16,
+    "same_key": true,
+    "same_voice": true,
+    "eligible": true,
+    "witnesses": [],
+    "failed_witnesses": [],
+    "text_agreement": ""
+   }
+  ],
+  "incipits_matched": [
+   "1.1.1 Allegro comodo"
+  ],
+  "distinct_numbers_matched": [
+   "1.1"
+  ],
+  "internal_matches": [],
+  "vocal_matches": [],
+  "text_mismatch": [],
+  "transposed": false,
+  "key_label_mismatch": false,
+  "life": [],
+  "copy_years": [
+   1800,
+   1849
   ],
   "names_composer": false,
   "catalogue_number_in_title": false,
