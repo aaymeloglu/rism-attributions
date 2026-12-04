@@ -70,8 +70,10 @@ def main():
     today = datetime.date.today()
     s = s[:start] + f"## Results so far ({today.day} {today:%B %Y})\n\n" + "\n".join(table) + s[end:]
     m = {g: rows[g]["multi"] for g in GENRES}
-    s = re.sub(r"\d+ symphony, \d+ concerto, \d+ opera and \d+ overture\nmatches",
-               f"{m['symphonies']} symphony, {m['concertos']} concerto, {m['operas']} opera and {m['overtures']} overture\nmatches", s)
+    s, n = re.subn(r"\d+ symphony, \d+ concerto, \d+ opera, \d+ sonata and \d+ overture\nmatches",
+                   f"{m['symphonies']} symphony, {m['concertos']} concerto, {m['operas']} opera, {m['sonatas']} sonata and "
+                   f"{m['overtures']} overture\nmatches", s)
+    assert n == 1, "README multi-incipit sentence not found"
     path.write_text(s)
 
 

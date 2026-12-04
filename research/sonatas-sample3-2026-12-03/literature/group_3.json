@@ -1,0 +1,39 @@
+[
+ {
+  "anon_id": "119780",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–B♭ major; Manuscript copy; US-BEm MS 884",
+  "composer": "Schiassi, Gaetano Maria (1698-1754)",
+  "attribution": "disputed",
+  "note": "The violin part, headed 'Sonata 10', has the opening of the solo violin concerto op. 1 no. 6 printed under Schiassi's name (RISM 212002629, Dresden, VeiI Sch6): 15 notes with the same rhythm and grace notes, and two more Dresden copies (RISM 212002630, 212002631) agree. RISM's title says B flat major and the part has two flats, while the Dresden parts have one flat and write the E flat in; the pitches are the same. The Dresden covers name 'Graun', which RISM marks as misattributed and as alleged, and Henzel lists the concerto as GraunWV Cv:XIII:158, so the composer is disputed between Schiassi and Johann Gottlieb Graun.",
+  "comparators": [
+   {
+    "id": "212002629",
+    "label": "Concertos–B♭ major; Manuscript copy; VeiI Sch6, GraunWV Cv:XIII:158; D-Dl Mus.2474-O-37",
+    "references": [
+     "The Italian solo concerto, 1700-1760. Rhetorical strategies and style history. [VeiI, Sch6]",
+     "Graun-Werkverzeichnis (GraunWV): Verzeichnis der Werke der Brüder Johann Gottlieb und Carl Heinrich Graun (2 vol.). [GraunWV, Cv:XIII:158]",
+     "Studien zur Dresdner Überlieferung von Instrumentalkonzerten deutscher Komponisten des 18. Jahrhunderts. [FechnerI 1999, p. 383]",
+     "Die Konzertform der Brüder Carl Heinrich und Johann Gottlieb Graun. [WilG, p. 371]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "850666937",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–C major; Manuscript copy; I-Ns A.M.5(56)",
+  "composer": "Boccherini, Luigi (1743-1805)",
+  "attribution": "secure",
+  "note": "The one-bar incipit (1.1.1) of this 'Sonata per Pianoforte con accompagnamento di Violino' matches the opening of Boccherini's C major sonata for keyboard and violin GerB 26 (RISM 400007249, Einsiedeln, and three more copies, RISM 451021291, 452004155, 452004634) through its end, rhythm included. That bar is a rising triad and a scale in broken octaves, too common to confirm the work on its own. (Verdict probable; check especially whether GerB 26 is authentic Boccherini.)",
+  "comparators": [
+   {
+    "id": "400007249",
+    "label": "Sonatas–C major; Manuscript copy; GerB 26; CH-E 22,9",
+    "references": [
+     "Thematic, bibliographical and critical catalogue of the works of Luigi Boccherini. [GerB, 26]"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "item": "XTKWZ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C5 A4 G4 F4 F4 dotted/ornamented melodic line against the anonymous broken-chord figuration D F# A F# D5 F# A F#; no common pitches or rhythm"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 24,
+    "reason": "D F# A F# D5 F# A F# | D A F# A G A F# A | E A C#5 A E5 A C#5 A identical in pitch and rhythm for all three anonymous bars; B continues with a fourth bar"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "vocal Salve Regina in Eb, long notes Eb5 Bb4 Eb5 G5 after rests; nothing like the eighth-note arpeggiation D F# A F#"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "C5 | E5 C5 E5 | G5 E5 C6 quarter/half arpeggio in C major; different key, rhythm and figure from the anonymous D F# A F# eighths"
+   }
+  }
+ },
+ {
+  "item": "FJGNB",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A3 | D4 D4 D4 E D C# D | E E E E A3: repeated-note upbeat figure like the anonymous (D | G G G A G), but bar 2 is E E E E where the anonymous has F#(grace G) F# G A, and bar 3 E E E F# E D E differs from A A A B A"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "C5 | F5 C5 C5 Bb A | G4 q. G4 Bb: leaps down from F5 to C5 where the anonymous repeats G G G A G; contour diverges from note 2"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 21,
+    "reason": "D | G G G A G | (G)F# G A D | A A A B A | G A B D identical in pitch and rhythm to the anonymous's first four bars"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "G4 | D5 E5 D5 C5 | B A B G A B dotted rhythm; leaps up a fifth to D5 where the anonymous repeats G4, and the dotted rhythm differs"
+   }
+  }
+ }
+]

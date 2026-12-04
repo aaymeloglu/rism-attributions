@@ -1,0 +1,45 @@
+[
+ {
+  "item": "HSKCV",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "anon: C5 q C5 D5 C5 | E5 h F5 C5 ...; A: G5 e F5 Eb5 D5 C5 Bb4 A4 G4 descending sixteenth runs; no shared contour or rhythm"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "B: Bb Bb | C Bb | D Eb Bb | Bb Ab G in 2/4 vocal; anon in 3/4 C C D C | E F C; rhythm and contour differ"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C: A5 h G5 F5 | E5 F5 C5 A4 F4 | D6 C6 Bb5 G5 E5; anon: C5 D5 C5 | E5 F5 C5 | Bb4 A4 | D5 Bb5 A5 G5 F5 E5; differs from first note, only a loose descending figure in common"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "D: G4 B4 | B4 h A4 G4 A4 | A4 G4 B4 D5 chorale-like; anon C5 C5 D5 C5 | E5 h F5 C5; contour and rhythm disagree"
+   }
+  }
+ },
+ {
+  "item": "QNCQS",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "G5 q. B5 A5 G5 F#5 G5 | E5 q D5 q rest D5 E5 B4 | D5 q C5 q identical in pitch and rhythm; A adds only grace notes"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "B: Eb5 h then sixteenth descending scales, Eb G F Eb D C Bb Ab; anon G5 q. B5 A5 G5 F#5 G5; rhythm and contour differ"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C: rest A4 A4 A4 D5 E5 | F#5 E5 D5 F#5 E5 D5; anon G5 q. B5 A5 G5 F#5 G5 | E5 D5; different opening and rhythm"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "D: rest Bb4 D5 C5 Bb4 A4 A4 Bb4 | G4 A4 F#4 G4, psalm-tone recitation; anon G5 q. B5 A5 G5 F#5 G5; differs"
+   }
+  }
+ }
+]
