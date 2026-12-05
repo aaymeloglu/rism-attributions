@@ -31,17 +31,19 @@ ROWS = [
      "sonatas 'du Comte de Brühl de Martinskirch' in Dresden (RISM 211020220, D-Dl Mus.3719-T-1, incipit 1.1.1): all 18 "
      "notes and both grace notes agree, rhythm included."),
     ("400219252", "Giordani", C, "secure", "new",
-     "The keyboard part of this incomplete Einsiedeln quartet for flute, violin and keyboard, 'Son. III:' (incipit "
+     "The keyboard part of this incomplete Engelberg quartet for flute, violin and keyboard, 'Son. III:' (incipit "
      "1.1.1, C major), is the opening of Tommaso Giordani's C major quartet, 'Sonata III.' in Weimar (RISM 250001099, "
      "D-WRgs 32/465, violin, 'Brillante', incipit 1.1.1): all 19 notes agree, rhythm included. Two more attributed "
      "copies agree: a print in which it is 'SONATA V.' (RISM 1001329604) and an Austin manuscript (RISM 112267)."),
     ("450202298", "Weigl", C, "secure", "new",
-     "'No: 3' of a collection of violin duets in Erlangen (incipit 1.1.1, Agitato) is the Agitato that is "
+     "'No: 3' of 'Variettes Amusantes', a volume of 40 violin duets in Eichstätt (incipit 1.1.1, Agitato) is the Agitato that is "
      "no. 4 of a piano potpourri on Joseph Weigl's opera Die Schweizer Familie (Vienna, Thadé Weigl, 1810; RISM "
      "551004895, incipit 1.4.1): all 12 notes and the grace note agree, rhythm included. Two neighbouring anonymous "
      "duets in the same volume open like the potpourri's nos. 1 and 3 (RISM 450202296, 450202297), so the set arranges "
      "numbers from the opera. The match identifies the music as Weigl's, not who arranged the duets. RISM's title "
-     "key, E major, does not fit the incipit, which has one sharp and is in E minor, as is the potpourri's number."),
+     "key, E major, does not fit the incipit, which has one sharp and is in E minor, as is the potpourri's number. RISM "
+     "dates the volume 1785-1795, before the opera (1809); it names the copyist Zink and other hands, and three "
+     "consecutive duets following the potpourri's numbers point to a later entry, so that date is in question."),
     ("702000330", "Montanari", C, "secure", "new",
      "'Sonata 2:da' of a Leuven collection of trio sonatas (incipit 1.1.1, Allegro, D major) is the sonata a 3 'del "
      "Sig:r Ant.o Montanari' in Manchester (RISM 806549996, GB-Mp Ms. 580Ct51, incipit 1.1.1): all 13 notes agree, "
@@ -86,7 +88,9 @@ ROWS = [
      "An unfinished organ sonata in a Milan keyboard collection (incipit 1.1.1, Allegro, B flat) is a harpsichord sonata "
      "of a book in the same private library titled 'Suonate p. il Cembalo 1781 Colla 1798' (RISM 851003185, "
      "I-Mdemicheli MSS.Mus 50, incipit 1.1.1): all 14 notes of the anonymous incipit agree, rhythm included. RISM "
-     "heads the book only 'Colla', an unidentified composer."),
+     "heads the book's other sonatas only 'Colla', an unidentified composer. The same book holds three Galuppi sonatas "
+     "(RISM 851003183, 851003186, 851003187; two with Torrefranca numbers), so 'Colla' on its title page may name the "
+     "owner or copyist rather than the composer."),
     ("852031788", "Ozi", C, "uncertain", "new",
      "This 'Air de Telemaque' for harpsichord (incipit 1.1.1, Grazioso, G major) is no. 6 of Ozi's 'Nouvelle suite de "
      "pièces d'harmonie' no. 22 (RISM 1001381972, part of 1001381960), headed 'Air de danse de la Toison d'or', in its "
