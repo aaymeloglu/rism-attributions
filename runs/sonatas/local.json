@@ -1416,6 +1416,773 @@
      "notes": 12
     }
    ]
+  },
+  {
+   "anon": "250011013",
+   "leads": [
+    {
+     "composer": "Manfredini",
+     "matched": [
+      "1.2.1 Andante"
+     ],
+     "sources": [
+      "300514150"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "300514150",
+     "composer": "Manfredini",
+     "movements": [
+      "1.2.1 Andante"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "400061334",
+   "leads": [
+    {
+     "composer": "Ruge, Filippo",
+     "matched": [
+      "1.1.1 Posato assai"
+     ],
+     "sources": [
+      "150206460",
+      "453002343",
+      "850001811"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "150206460",
+     "composer": "Ruge, Filippo",
+     "movements": [
+      "1.1.1 Posato assai"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "453002343",
+     "composer": "Ruge, Filippo",
+     "movements": [
+      "1.1.1 Posato assai"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "850001811",
+     "composer": "Ruge, Filippo",
+     "movements": [
+      "1.1.1 Posato assai"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "400187605",
+   "leads": [
+    {
+     "composer": "Pleyel, Ignace",
+     "matched": [
+      "1.1.1 Adagio ma non troppo",
+      "1.2.1 Rondo Allegro"
+     ],
+     "sources": [
+      "1001006837",
+      "1001011840",
+      "1001011845",
+      "1001015293",
+      "1001034890",
+      "1001050496",
+      "1001099776",
+      "1001107276",
+      "1001123604",
+      "1001124541",
+      "1001138171",
+      "1001218556",
+      "1001283860",
+      "1001352163",
+      "1001352166",
+      "1001352169",
+      "1001353579",
+      "1001353588",
+      "1001357096",
+      "1001361342",
+      "1001362962",
+      "190022644",
+      "190022650",
+      "190022661",
+      "201009406",
+      "230006396",
+      "280002050",
+      "410006310",
+      "450102762",
+      "450113899",
+      "455018801",
+      "455024707",
+      "456007938",
+      "500185502",
+      "550504024",
+      "551004246",
+      "850014849",
+      "850023861",
+      "850654657",
+      "852016014",
+      "852016027",
+      "853001656",
+      "990050356",
+      "990050359",
+      "990050360"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001006837",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001011840",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001011845",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001015293",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001034890",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001050496",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001099776",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001107276",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001123604",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001124541",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo",
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001138171",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001218556",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001244245",
+     "composer": "Beyer, Ferdinand",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 11
+    },
+    {
+     "id": "1001283860",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo",
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001352163",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001352166",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001352169",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001353579",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo",
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001353588",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo",
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001357096",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001361342",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "1001362962",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "150201890",
+     "composer": "Mankell, Johann Hermann",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "190022644",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo",
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "190022650",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo",
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "190022661",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "201009406",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "230006396",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "280002050",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "400185542",
+     "composer": "Bossart, Johannes Baptista",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "410006310",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "450102762",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "450113899",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "455018801",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo",
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "455024707",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo",
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "456007938",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "500185502",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "550504024",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "551004246",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "553004182",
+     "composer": "Jadin, Louis Emmanuel",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "850014849",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "850023861",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "850654657",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "852016014",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Adagio ma non troppo"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "852016027",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "853001656",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "990050356",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "990050359",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "990050360",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.2.1 Rondo Allegro"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "453003023",
+   "leads": [
+    {
+     "composer": "Bach, Carl Philipp Emanuel",
+     "matched": [
+      "1.1.1 Presto"
+     ],
+     "sources": [
+      "652000300"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "652000300",
+     "composer": "Bach, Carl Philipp Emanuel",
+     "movements": [
+      "1.1.1 Presto"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "500000640",
+   "leads": [
+    {
+     "composer": "Schulthesius, Johann Paul",
+     "matched": [
+      "1.1.1 Andantino"
+     ],
+     "sources": [
+      "852034706"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "852034706",
+     "composer": "Schulthesius, Johann Paul",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "500230735",
+   "leads": [
+    {
+     "composer": "Pleyel, Ignace",
+     "matched": [
+      "1.1.1 Andantino"
+     ],
+     "sources": [
+      "1001095883",
+      "1001126779",
+      "1001353276",
+      "1001353282",
+      "1001353574",
+      "1001353582",
+      "1001353649",
+      "1001353690",
+      "220032615",
+      "240004502",
+      "240004850",
+      "400237000",
+      "450034857",
+      "455024695",
+      "456010359",
+      "500185506",
+      "850023866"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001095883",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001126779",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001353276",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001353282",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001353574",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001353582",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001353649",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "1001353690",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "220032615",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "240004502",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "240004850",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 9
+    },
+    {
+     "id": "400237000",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 11
+    },
+    {
+     "id": "450034857",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "455024695",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "456010359",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "500185506",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    },
+    {
+     "id": "850023866",
+     "composer": "Pleyel, Ignace",
+     "movements": [
+      "1.1.1 Andantino"
+     ],
+     "notes": 13
+    }
+   ]
+  },
+  {
+   "anon": "700009638",
+   "leads": [
+    {
+     "composer": "Honauer, Leontzi",
+     "matched": [
+      "1.1.1 Allegro moderato"
+     ],
+     "sources": [
+      "705000469"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "705000469",
+     "composer": "Honauer, Leontzi",
+     "movements": [
+      "1.1.1 Allegro moderato"
+     ],
+     "notes": 14
+    }
+   ]
   }
  ]
 }
