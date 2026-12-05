@@ -1,0 +1,90 @@
+[
+ {
+  "item": "PQQZL",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "D major scale run then repeated D5 eighths/sixteenths and D-A-F#-D arpeggio; anonymous is F D C Bb C Bb A Bb in Bb major with sixteenth scale to A5"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "D4 scale up to C#5 then repeated D5 quarters and D-A-F#-D; no match with F D C Bb C Bb A Bb ... Bb F Bb G F"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C4 rest C D E F G rest G A B | C C B A G; anonymous F D C Bb C Bb A Bb; rhythm and contour differ"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 21,
+    "reason": "F | D C Bb C Bb A Bb C D Eb F G A | Bb F Bb G F rest Bb identical pitches and rhythm"
+   }
+  }
+ },
+ {
+  "item": "NQSLT",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "F# B G F# | E dotted-q F# G | F# E D C#; anonymous D D D C D Eb D C | D F# G; contour and rhythm differ"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "D | B D C B A | D B G G F# E; anonymous begins repeated D5 eighths with triplet sixteenths; no agreement"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 19,
+    "reason": "D D D C D Eb D C | D F# G | A Bb C C D Eb D C identical pitches and rhythm"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "rest | F# E F# G | F# E G repeated; anonymous D D triplet figures D F# G; different"
+   }
+  }
+ },
+ {
+  "item": "TMHKG",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "descending sixteenth scale G F# E D C B A G then A half; anonymous B A B C | B G D B quarters"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "D C# B A G F# D D D | A B C# D E F#; anonymous B A B C | B G D B | C A"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "repeated Bb eighths then dotted quarter; anonymous turn figure B A B C then arpeggio quarters"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 21,
+    "reason": "B A B C | B G D B | C A rest | A G F# E D C B A | B D G rest identical; anon rests vs half rest only notation"
+   }
+  }
+ },
+ {
+  "item": "XCRLV",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "bass repeated eighths C C C C | B B B B | A A A A; anonymous A# B G F# E E | G E"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 11,
+    "reason": "A# B G F# E E | (B) G E rest | A# B G F# identical pitches and rhythm, continues further"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "G | G dotted F# E D D | D E D C B; anonymous starts A# B G F# sixteenths; differs"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "Bb Bb | Eb grace F Eb D Eb in Eb/C minor; anonymous A# B G F# E E | G E; different contour"
+   }
+  }
+ }
+]

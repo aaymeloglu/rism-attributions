@@ -1,0 +1,79 @@
+[
+ {
+  "anon_id": "704002075",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–F major; Manuscript copy; B-Br Ms III 1511 (4) Mus",
+  "composer": "Corelli, Arcangelo (1653-1713)",
+  "attribution": "uncertain",
+  "note": "'Sonata dexima' of a Brussels book of fourteen sonatas (incipit 1.1.1, Allegro, F major) is the second of '6 Sonate' in Uppsala (RISM 190006333, S-Uu Instr. mus. i hs. 2:1, incipit 1.2.1), which RISM gives to Corelli as conjectural, not in Marx's catalogue (MarC deest): all 12 notes agree, rhythm included. 'Sonatte nonna' of the same Brussels book (RISM 704002074) opens like the Uppsala set's first sonata (incipit 1.1.1), one pitch apart, so the Brussels book has the first two Uppsala sonatas in order. The attribution is only conjectural.",
+  "comparators": [
+   {
+    "id": "190006333",
+    "label": "6 Sonatas–G minor; Manuscript copy; MarC deest, MarC deest, MarC deest, MarC deest, MarC deest, MarC deest; S-Uu Instr. mus. i hs. 2:1",
+    "references": [
+     "Die Überlieferung der Werke Arcangelo Corellis. Catalogue raisonné (Arcangelo Corelli. Historisch-kritische Gesamtausgabe der musikalischen Werke, Suppl.). [MarC, deest; deest; deest; deest; deest; deest]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "400219252",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–C major; Manuscript copy; CH-EN Ms A 137",
+  "composer": "Giordani, Tommaso (1733c-1806)",
+  "attribution": "secure",
+  "note": "The keyboard part of this incomplete Einsiedeln quartet for flute, violin and keyboard, 'Son. III:' (incipit 1.1.1, C major), is the opening of Tommaso Giordani's C major quartet, 'Sonata III.' in Weimar (RISM 250001099, D-WRgs 32/465, violin, 'Brillante', incipit 1.1.1): all 19 notes agree, rhythm included. Two more attributed copies agree: a print in which it is 'SONATA V.' (RISM 1001329604) and an Austin manuscript (RISM 112267).",
+  "comparators": [
+   {
+    "id": "250001099",
+    "label": "Quartets–C major; Manuscript copy; D-WRgs 32/465",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "1001355327",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–G major; Print",
+  "composer": "Jommelli, Niccolò (1714-1774)",
+  "attribution": "secure",
+  "note": "'SONATA IV' of a London print of eight sonatas for two violins or flutes 'from the Selected Manuscripts of Several Eminent Italian Composers' (Longman, [1767-1776]; RISM 1001355283) is the G major trio of a Stuttgart manuscript headed 'Trio à due Violini col Basso | Del Sig:r Nicola Jomella' (RISM 1001358821, D-Sl Cod. mus. II 2° 320, Ascertained). The print's Allegro (incipit 1.1.1) has the 14 notes of the manuscript's Allegro (1.2.1), the second half of bar 2 written as a trilled dotted eighth and two 32nds where Stuttgart has an appoggiatura, an eighth and two sixteenths; the Rondeau. Allegro (1.3.1) matches the Allegro (1.3.1) for all 16 notes, rhythm included. The Larghetto (1.2.1), which comes first in Stuttgart (1.1.1), opens with the same figure, differently ornamented and with C natural for C sharp; it is not counted.",
+  "comparators": [
+   {
+    "id": "1001358821",
+    "label": "Trio sonatas–G major; Manuscript copy; D-Sl Cod. mus. II 2° 320",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "702000330",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–D major; Manuscript copy; B-LVu P206 (54)",
+  "composer": "Montanari, Antonio (1676-1737)",
+  "attribution": "secure",
+  "note": "'Sonata 2:da' of a Leuven collection of trio sonatas (incipit 1.1.1, Allegro, D major) is the sonata a 3 'del Sig:r Ant.o Montanari' in Manchester (RISM 806549996, GB-Mp Ms. 580Ct51, incipit 1.1.1): all 13 notes agree, rhythm included, the opening quarter notes and rests and the turn figures after the change of metre (Leuven bars the opening in alla breve, Manchester in shorter bars).",
+  "comparators": [
+   {
+    "id": "806549996",
+    "label": "Sonatas–D major; Manuscript copy; GB-Mp Ms. 580Ct51 vv.7-9, 11-13",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "852031788",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–G major; Manuscript copy; I-MC 5-B-3/10j",
+  "composer": "Ozi, Etienne (1754-1813)",
+  "attribution": "uncertain",
+  "note": "This 'Air de Telemaque' for harpsichord (incipit 1.1.1, Grazioso, G major) is no. 6 of Ozi's 'Nouvelle suite de pièces d'harmonie' no. 22 (RISM 1001381972, part of 1001381960), headed 'Air de danse de la Toison d'or', in its first clarinet a minor third higher (incipit 1.1.1): all 12 notes agree, rhythm and the grace note included. RISM's heading on that copy is Ozi, who arranged the suite ('Airs et Ariettes d'Opera ... Arrangées ... par M. Ozi'); the air is from Vogel's La Toison d'or (1786), which RISM cross-references there, and a Lille catalogue of 1839 lists music from Vogel's Toison d'or 'intercalée dans le ballet de Télémaque' (Gardel, 1790), which accounts for this copy's title. The composer of the air rests on the suite's heading and that catalogue, not on a Vogel copy.",
+  "comparators": [
+   {
+    "id": "1001381972",
+    "label": "Sextets–B♭ major; Print",
+    "references": []
+   }
+  ]
+ }
+]

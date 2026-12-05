@@ -1,0 +1,89 @@
+[
+ {
+  "item": "LDRRT",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "anonymous B A | A E E E B A G | F# G E F# D in dotted common time; A is 6/8, B B B E D | D A A A E D C, so contour and rhythm differ from the start"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "F# E D | C# C# D D E F# F# F# repeated-note line has no relation to B A A E E E B A G"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "A A E D C B | A C B A G# E rises to E then descends stepwise; anonymous A E E E B A G F# G E F# D has different contour and dotted rhythm"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "F# F# E D C# D C# C# B ... F# C# D B; no transposition aligns it with B A A E E E B A G F# G E F# D"
+   }
+  }
+ },
+ {
+  "item": "FWXRS",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "D G E A | G F# E F# (grace F#) G D | G F# E D D identical pitches and rhythm; A continues further"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "alto line G G G | G F# F# E F# G A G | F# D G F# is a different melody and text setting, not the D G E A opening"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "triplet figures A D C# B A G# ... in 3 sharps, unrelated to D G E A"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "D G E A | G F# E F# (grace F#) G D | G F# E D D identical; C vs C/ metre only"
+   }
+  }
+ },
+ {
+  "item": "HPTRL",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "sixteenth-note F C F C figures in F major; nothing like Bb F Bb | Bb A"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "G C E | F G A | D A D | E A G with rests and dotted quarters; contour and rhythm differ from Bb F Bb Bb A C D Eb D C"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Eb Ab C | Db Eb F | Bb F Bb | C F Eb with dotted rhythm; same pattern as B, not the anonymous Bb F Bb | Bb A | triplet C D Eb D C"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 10,
+    "reason": "Bb F Bb | Bb A | C D Eb (triplet) D C identical; only a tie instead of a repeated Bb"
+   }
+  }
+ },
+ {
+  "item": "XSMSP",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "G C B C D | Eb D | F Eb stepwise in C minor; no arpeggiation like D D A D F# A"
+   },
+   "B": {
+    "verdict": "unsure",
+    "reason": "G2 G3 D3 G3 B2 D3 | G2 B3 G3 B3 D3 B3 follows the same broken-chord pattern as D4 D5 A4 D5 F#4 A4 | D4 F#5 D5 F#5 A4 F#5, transposed and in eighths rather than sixteenths, but the anonymous incipit is only a generic tonic arpeggio of two bars"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "A C F | E F | G A Bb melodic eighths; not an arpeggio pattern matching the anonymous"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "Bb D C | Bb F D | D F Eb in eighths then repeated F sixteenths; pattern differs from D D A D F# A"
+   }
+  }
+ }
+]
