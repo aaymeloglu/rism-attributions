@@ -1,0 +1,114 @@
+[
+ {
+  "item": "HLKQR",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 28,
+    "reason": "F5 F5 | F5 Eb5 D5 D5 C5 Bb4 | Bb4 A4 A4 rest Eb5 Eb5 | Eb5 D5 C5 C5 Bb4 A4 | C5 Bb4 Bb4: identical pitches and rhythm throughout, same key and metre"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "B3 B3 G4 F#4 D#4 E4 B3 in a syncopated leaping figure in E minor; anonymous is a stepwise descent F5 F5 F5 Eb5 D5 D5 C5 Bb4 with dotted upbeat; contour and rhythm unrelated"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Bb4 Eb5 Bb4 Bb4 | Bb4 G4 Ab4 | Bb4 Eb4 F4, dotted eighth opening with leaps; anonymous descends by step F5 Eb5 D5 C5 Bb4 in sixteenths; no agreement"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "C5 quarter then sextuplet run C5 D5 E5 F5 G5 | F5 E5 E5 D5; anonymous has dotted upbeat F5 F5 and stepwise descent; only the paired descending steps resemble each other, rhythm and contour differ"
+   }
+  }
+ },
+ {
+  "item": "GFVFX",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A4 E5 (half) F#5 E5 D5 C#5 | B4 C#5 D5 B4 with rests; anonymous is B5 A5 | G5 F#5 E5 ... descending in quarters; different contour and rhythm"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "D5 Eb5 F5 D5 G5 G5 F5 Eb5 in dotted eighths rising; anonymous falls B5 A5 G5 F#5 E5 in quarters; no agreement"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 11,
+    "reason": "B5 A5 | G5 q. F#5 e E5 q, grace notes F#5 E5 (D5 vs C5), F#5 e. G5 s | G5 q D5 e rest: identical pitches and rhythm in the same key; only one grace note differs (D5 vs C5), candidate continues with A5 A5"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "vocal Gloria: rest, D5 whole, D5 repeated, E5 whole, F#5 whole; long held notes rising against the anonymous descending B5 A5 G5 F#5 E5; unrelated"
+   }
+  }
+ },
+ {
+  "item": "BCZFH",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 10,
+    "reason": "D3 F3 A3 Bb3 | Db3 whole | D3 F3 A3 Bb3 | Db3 whole: identical in every pitch and duration, same clef, key and metre"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "F4 q, rest, F4 F4 A4 Bb4 G4 in eighths, repeated; anonymous is D3 F3 A3 Bb3 in quarters then a whole note C#/Db; different rhythm and contour"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "D5 F#5 A5 dotted figure then F#5 D5 C#5 | B4 D5 F#5; shares only a rising triad shape, with dotted rhythm against even quarters and no whole-note leading tone following"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "cello broken-chord eighths F3 C3 A2 C3 F3 D3 Bb2 D3 after a rest; anonymous is quarters D3 F3 A3 Bb3 then a whole note; unrelated"
+   }
+  }
+ },
+ {
+  "item": "LGWBQ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C5 q Eb5 Db5 C5 Bb4 | Ab4 h Ab4 | Bb4 Db5 C5 Bb4 Ab4 | G4 Ab4 Bb4; anonymous is C#5 D5 E5 A4 | B4 E4 B4 | ...; different contour and rhythm from the first bar"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 17,
+    "reason": "C#5 D5 E5 A4 | B4 E4 B4 | C#5 E5 D5 C#5 B4 A4 | G#4 F#4 G#4 E4: identical pitches and rhythm in the same key; candidate only adds a trill on G#4"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 17,
+    "reason": "B4 C5 D5 G4 | A4 D4 A4 | B4 D5 C5 B4 A4 G4 | F#4 E4 F#4 D4: the anonymous line C#5 D5 E5 A4 | B4 E4 B4 | C#5 E5 D5 C#5 B4 A4 | G#4 F#4 G#4 E4 transposed down a whole tone (A major to G major), all intervals and rhythms agree"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 17,
+    "reason": "C#5 D5 E5 A4 | B4 E4 B4 | C#5 E5 D5 C#5 B4 A4 | G#4 F#4 G#4 E4: identical to all four anonymous bars at pitch; candidate then continues A4 B4 C#5 A4 | F#5 E5 D#5 ... beyond the anonymous encoding"
+   }
+  }
+ },
+ {
+  "item": "FCCWF",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "C5 C5 D5 G4 rest D5 | E5 E5 F5 G5 F5 E5 D5 G4: same pitches throughout; only the first two notes differ in rhythm (q q versus q. e), bar 2 identical including 32nds and dotted figure; candidate adds rest and G5 at the end"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "upbeat C#5 D5 | E5 D5 (grace E5) D5 C#5 B4 A4 A3 A4 B4 C#5 C#5; anonymous transposed to A would be A A B E rest B | C# C# D E D C# B E; contour and rhythm do not agree"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "upbeat C#5 D5 | E5 D5 C#5 B4 A4 G#4 G#4 A4 A4 then F#5 A5 | G#5 E5 D5 F#5 ...; descending sixteenth figures unlike the anonymous C5 q. C5 D5 G4 opening; no agreement"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "C5 D5 rest C5 B4 A4 G4 rest C5 tied | C5 E5 D5 C5 D5 ...; shares C-D start and a G but rhythm (eighths, no dotted quarter) and continuation differ from C5 q. C5 D5 G4 rest D5 | E5 E5 F5 G5 F5 E5"
+   }
+  }
+ }
+]

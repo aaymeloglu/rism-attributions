@@ -1,0 +1,214 @@
+[
+ {
+  "item": "BPWVZ",
+  "kind": "control",
+  "anon_id": "100766",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-05b",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "451011081",
+    "incipit": "1.1.1 Allegro",
+    "agree": 10
+   },
+   "B": {
+    "role": "rival",
+    "source": "400187743",
+    "incipit": "1.1.1",
+    "agree": 10
+   },
+   "C": {
+    "role": "rival",
+    "source": "700009899",
+    "incipit": "1.1.2",
+    "agree": 10
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "250004897",
+    "incipit": "1.8.2",
+    "agree": 10
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "A",
+   "B",
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "After rests: G4 A4 B4 | C5 C5 B4 A4 | G4 D5 E5 F5, all 11 pitches as in the anonymous line at the same pitch. Only B4 (quarter against eighth) and G4 (dotted quarter against quarter) differ in length, where the anonymous bars are under-length as catalogued. Text also begins 'Vous enflammez'.",
+   "B": "G4 A4 B4 | C5 C5 B4 A4 | G4 D5 E5 F5 matches all 11 anonymous pitches; B4 and G4 are longer, which fills the 6/8 bar correctly. The candidate then continues G5 A5 F5 E5 D5 C5 past the end of the anonymous opening. Same opening words.",
+   "C": "After rests: G4 A4 B4 | C5 C5 B4 A4 | G4 D5 E5 F5, the same 11 pitches at the same pitch, with only the B4 and G4 durations differing. Same voice (S) and same opening words.",
+   "D": "Pitch order G3 A3 B3 C4 | C4 B3 A3 G3 D4 E4 F4 coincides with the anonymous G A B C C B A G D E F an octave lower, but it is stepwise scale material. The rhythm and metric placement disagree entirely: 2/4 with 32nd-note slides and C arriving before the barline, against 6/8 even eighths. The text is a different German one."
+  },
+  "notes_agreeing": {
+   "A": 9,
+   "B": 9,
+   "C": 9
+  }
+ },
+ {
+  "item": "KFCLN",
+  "kind": "test",
+  "anon_id": "1001311590",
+  "composer": "Chelleri, Fortunato (1690-1757)",
+  "expected": "A",
+  "review": "blind-2026-12-05b",
+  "anon_incipit": "1.2.1 Allegro",
+  "match_source": "212001827",
+  "match_incipit": "1.2.1 Giga.",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "212001827",
+    "incipit": "1.2.1 Giga.",
+    "agree": 2
+   },
+   "B": {
+    "role": "pool",
+    "source": "270003084",
+    "incipit": "1.4.2",
+    "agree": 4
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001323260",
+    "incipit": "1.2.1 Giga",
+    "agree": 2
+   },
+   "D": {
+    "role": "pool",
+    "source": "126696",
+    "incipit": "1.1.1 Contradanza.",
+    "agree": 6
+   }
+  },
+  "outcome": "same+decoy",
+  "same": [
+   "A",
+   "C"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "Top voice of the anonymous chords is E5 F#5 | B4 C#5 | D5 C#5 B4 C#5 B4 A4 | C#5 B4. Candidate has E5 F#5 | B4 C#5 | D5 C#5 B4 C#5 B4 A4, identical in pitch and rhythm for all of its 10 notes, same key.",
+   "B": "Bass vocal line A3 G#3 | F#3 G#3 A3 B3 | E3 in quarter-eighth rhythm; no relation to E F# | B C# | D C# B C# B A in dotted quarters.",
+   "C": "E5 F#5 | B4 C#5 | D5 C#5 B4 C#5 B4 A4 | C#5 B4 matches the anonymous top voice exactly through all four of its bars, then the candidate repeats the phrase.",
+   "D": "G5 F#5 E5 | D5 A4 D5 E5 | F#5 E5 G5 F#5 E5 in D major, quarter-eighth rhythm after rests; contour and rhythm differ from E F# | B C# | D C# B C# B A."
+  },
+  "notes_agreeing": {
+   "A": 10,
+   "C": 12
+  }
+ },
+ {
+  "item": "SLKMQ",
+  "kind": "control",
+  "anon_id": "400007387",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-05b",
+  "anon_incipit": "1.2.1 Andante",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "850011438",
+    "incipit": "1.1.1 Aria.",
+    "agree": 10
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001022421",
+    "incipit": "1.5.1 [No:] 3. Allegretto spiritoso",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001123576",
+    "incipit": "1.1.1 Andante",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001097081",
+    "incipit": "1.1.1 Allegro Mod",
+    "agree": 4
+   }
+  },
+  "outcome": "unsure",
+  "same": [],
+  "unsure": [
+   "A"
+  ],
+  "unanswered": [],
+  "reasons": {
+   "A": "Pitch sequence A4 (A4) Bb4 C#5 | D5 E5 F5 | G5 E5 D5 | C#5 agrees with the anonymous A4 | Bb4 | C#5 D5 E5 F5 G5 E5 D5 C#5 for 10 pitches at the same pitch, including the augmented second and the skip G to E. But the rhythm and metre are wholly different (3/2 vocal half and quarter notes against 2/4 half notes and a sixteenth run), and it then goes to A4 where the anonymous line goes to D5. It could be an instrumental variant of the same theme or a coincidence of a D-minor scale figure.",
+   "B": "C5 Bb4 A4 Bb4 | C5 C5 C5 C5 D5 E5 F5 D5 in repeated sixteenths; no long opening notes and no C#, so the contour differs from A | Bb | C# D E F G E D C#.",
+   "C": "A4 Bb4 C5 C5 | A4 Bb4 C5 C5 in dotted rhythm with C natural (F major Kyrie); it shares only the rising A Bb C, and rhythm and continuation differ.",
+   "D": "E5 F5 | G5 E5 C5 C5 E5 F5 A5 in C major, a broken-triad figure; no relation to A | Bb | C# D E F G E D C#."
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "VNWJB",
+  "kind": "test",
+  "anon_id": "1001311590",
+  "composer": "Keller, Heinrich Michael (1638-1710)",
+  "expected": "C",
+  "review": "blind-2026-12-05b",
+  "anon_incipit": "1.2.1 Allegro",
+  "match_source": "1001323260",
+  "match_incipit": "1.2.1 Giga",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "212001827",
+    "incipit": "1.2.1 Giga.",
+    "agree": 2
+   },
+   "B": {
+    "role": "pool",
+    "source": "126696",
+    "incipit": "1.1.1 Contradanza.",
+    "agree": 6
+   },
+   "C": {
+    "role": "true",
+    "source": "1001323260",
+    "incipit": "1.2.1 Giga",
+    "agree": 2
+   },
+   "D": {
+    "role": "rival",
+    "source": "806930430",
+    "incipit": "1.2.1 Giga.",
+    "agree": 2
+   }
+  },
+  "outcome": "same+decoy",
+  "same": [
+   "A",
+   "C",
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "Top voice of the anonymous chords is E5 F#5 | B4 C#5 | D5 C#5 B4 C#5 B4 A4 | C#5 B4. Candidate has E5 F#5 | B4 C#5 | D5 C#5 B4 C#5 B4 A4, identical in pitch and rhythm for all of its 10 notes.",
+   "B": "G5 F#5 E5 | D5 A4 D5 E5 | F#5 E5 G5 F#5 E5 in D major with quarter-eighth rhythm; unrelated to E F# | B C# | D C# B C# B A in dotted quarters.",
+   "C": "E5 F#5 | B4 C#5 | D5 C#5 B4 C#5 B4 A4 | C#5 B4 matches the anonymous top voice exactly through all four bars, then the candidate repeats the phrase.",
+   "D": "D5 E5 | A4 B4 | C5 B4 A4 B4 A4 G4 | B4 A4 is the anonymous top voice E F# | B C# | D C# B C# B A | C# B exactly a whole tone lower (G major instead of A major), with identical rhythm for all 12 notes."
+  },
+  "notes_agreeing": {
+   "A": 10,
+   "C": 12,
+   "D": 12
+  }
+ }
+]

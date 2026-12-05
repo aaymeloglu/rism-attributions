@@ -1,0 +1,116 @@
+[
+ {
+  "item": "NDWRV",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "running sixteenths A5 E5 C#5 E5 A4 C#5 B4 A4 in A major; anonymous has grace-note arpeggio D F# A to D6 half, then A5 q. F#5 e; no agreement in pitch or rhythm"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 13,
+    "reason": "D F# A (graces) D6 h A5 q. F#5 e | A5 G5 E5 C#5 D5 q rest | D5 q. D5 e: identical in pitch and rhythm for the whole anonymous opening; B simply continues further"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "cello Alberti-style eighths F3 C3 A2 C3 F3 D3 Bb2 D3; nothing in common with D6 h A5 q. F#5 e | A5 G5 E5 C#5 D5"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "F5 q. A5 F5 s then repeated C5 eighths, descending triad sequence; anonymous is D6 h A5 q. F#5 e | A5 G5 E5 C#5 D5; contour and rhythm differ"
+   }
+  }
+ },
+ {
+  "item": "HWMTV",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "mensural long notes A3 B3 B3 C4 A3 D4 D4 C4 G3; anonymous is dotted figure C#4 D4 B3 C#4 | A3 A3 ... E4 F#4 D4 E4 | C#4 C#4; different text and music"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "continuous sixteenth runs F5 G5 F5 Eb5 | D5 F5 Bb5 F5 D6 ...; anonymous is dotted eighth-sixteenth pairs C#4 D4 B3 C#4 | A3 A3; no agreement"
+   },
+   "C": {
+    "verdict": "unsure",
+    "reason": "Scale degrees agree throughout: anonymous C# D B C# | A A ... E F# D E | C# C# (3 4 2 3 | 1 1 | 5 6 4 5 | 3 3 in A) against Bb Bb Bb, D Eb C D | Bb Bb Bb, F G Eb F | D D D (same degrees in Bb). But the rhythm disagrees: even sixteenths in a quarter against dotted eighth-sixteenth pairs in a half bar, and a held half note where the voice has two eighths and rests. Possibly the violin's version of the same motive, but not decidable from this."
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "F#5 q then arpeggios D4 F#4 A4 D5, F#5 q D5 F#5 A5 D6; anonymous is stepwise dotted figure C#4 D4 B3 C#4 | A3 A3; no agreement"
+   }
+  }
+ },
+ {
+  "item": "RRGMW",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "3/4 with upbeat A4 B4 | C#5 h B4 C#5 | D5 C#5 F#5 | E5 D5 C#5; anonymous C5 q. | D5 q E5 e | D5 E5 F5 E5 | A5 q. | G5 q.; contour and rhythm differ after the first notes"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "common time, B4 | G4 E4 G4 A4 B4 A4 B4 C5 in E minor; anonymous is 3/8 C5 | D5 E5 | D5 E5 F5 E5 | A5; no agreement"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C5 q | triplets F4 G4 A4 G4 A4 Bb4 A4 D5 | C5 Bb4 A4; anonymous C5 q. | D5 q E5 e | D5 e. E5 F5 E5 | A5 q.; different contour and rhythm"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 13,
+    "reason": "C5 q. | D5 q E5 e | D5 e. E5 F5 32nds E5 e | A5 q. | G5 q. | F5 E5 D5 | E5 e.: identical in pitch and rhythm at the same pitch for all of D's encoding"
+   }
+  }
+ },
+ {
+  "item": "JCGGZ",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "G4 | C5 q C5 C5 | D5 e. E5 s F5 E5 | (g) C5 C5 C5 D5 | (g) B4 e. A4 s G4: identical in pitch and rhythm; A continues with A4 B4 | C5 beyond the anonymous opening; grace note length differs only"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 13,
+    "reason": "G4 | C5 q C5 C5 | D5 E5 F5 E5 | (g) C5 C5 C5 D5 | (g) B4 e. A4 s G4: same pitches throughout; the only difference is even eighths D5 E5 in bar 2 where the anonymous has dotted D5 e. E5 s"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "6/8 vocal: G4 | C5 q C5 q C5 D5 E5 | F5 q. E5 q C5; shares the upbeat G to repeated C, then rises C D E F in a different metre where the anonymous has D5 e. E5 s F5 E5 | C5 C5 C5 D5 | B4 A4 G4"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "G4 | C5 q C5 C5 | D5 e. E5 s F5 E5 | (g) C5 C5 C5 D5 | (g) B4 e. A4 s G4: identical in pitch and rhythm; D continues A4 B4 | C5 beyond the anonymous opening"
+   }
+  }
+ },
+ {
+  "item": "KDWZF",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "Bb3 | Bb3 C4 Bb3 A3 Bb3 Eb4 | Bb3 C4 Bb3 A3 Bb3 G3 | Eb3 Eb3 is the anonymous F5 | F5 G5 F5 E5 F5 Bb5 | F5 G5 F5 E5 F5 D5 | Bb4 Bb4 transposed from Bb to Eb and down to bassoon register; same rhythm, including the drop of a sixth and the repeated tonic"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "F5 | F5 G5 F5 E5 F5 Bb5 | F5 G5 F5 E5 F5 D5 | Bb4 Bb4: identical in pitch and rhythm for the whole anonymous opening; B continues beyond it"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "F5 | F5 G5 F5 E5 F5 Bb5 | F5 G5 F5 E5 F5 D5 | Bb4 Bb4: identical in pitch and rhythm for the whole anonymous opening; C continues beyond it"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "G5 | G5 A5 G5 F#5 G5 C6 | G5 A5 G5 F#5 G5 E5 | C5 C5 is the anonymous line a tone higher (C major) with the same rhythm for all 15 notes; D's continuation (E grace, F5 C5 D5) lies beyond the anonymous opening and differs slightly from B and C"
+   }
+  }
+ }
+]

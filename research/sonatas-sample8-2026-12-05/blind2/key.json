@@ -1,0 +1,142 @@
+{
+ "KFCLN": {
+  "kind": "test",
+  "anon_id": "1001311590",
+  "composer": "Chelleri, Fortunato (1690-1757)",
+  "expected": "A",
+  "review": "blind-2026-12-05b",
+  "anon_incipit": "1.2.1 Allegro",
+  "match_source": "212001827",
+  "match_incipit": "1.2.1 Giga.",
+  "candidates": {
+   "A": {
+    "role": "true",
+    "source": "212001827",
+    "incipit": "1.2.1 Giga.",
+    "agree": 2
+   },
+   "B": {
+    "role": "pool",
+    "source": "270003084",
+    "incipit": "1.4.2",
+    "agree": 4
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001323260",
+    "incipit": "1.2.1 Giga",
+    "agree": 2
+   },
+   "D": {
+    "role": "pool",
+    "source": "126696",
+    "incipit": "1.1.1 Contradanza.",
+    "agree": 6
+   }
+  }
+ },
+ "VNWJB": {
+  "kind": "test",
+  "anon_id": "1001311590",
+  "composer": "Keller, Heinrich Michael (1638-1710)",
+  "expected": "C",
+  "review": "blind-2026-12-05b",
+  "anon_incipit": "1.2.1 Allegro",
+  "match_source": "1001323260",
+  "match_incipit": "1.2.1 Giga",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "212001827",
+    "incipit": "1.2.1 Giga.",
+    "agree": 2
+   },
+   "B": {
+    "role": "pool",
+    "source": "126696",
+    "incipit": "1.1.1 Contradanza.",
+    "agree": 6
+   },
+   "C": {
+    "role": "true",
+    "source": "1001323260",
+    "incipit": "1.2.1 Giga",
+    "agree": 2
+   },
+   "D": {
+    "role": "rival",
+    "source": "806930430",
+    "incipit": "1.2.1 Giga.",
+    "agree": 2
+   }
+  }
+ },
+ "SLKMQ": {
+  "kind": "control",
+  "anon_id": "400007387",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-05b",
+  "anon_incipit": "1.2.1 Andante",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "850011438",
+    "incipit": "1.1.1 Aria.",
+    "agree": 10
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001022421",
+    "incipit": "1.5.1 [No:] 3. Allegretto spiritoso",
+    "agree": 4
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001123576",
+    "incipit": "1.1.1 Andante",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001097081",
+    "incipit": "1.1.1 Allegro Mod",
+    "agree": 4
+   }
+  }
+ },
+ "BPWVZ": {
+  "kind": "control",
+  "anon_id": "100766",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-05b",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "451011081",
+    "incipit": "1.1.1 Allegro",
+    "agree": 10
+   },
+   "B": {
+    "role": "rival",
+    "source": "400187743",
+    "incipit": "1.1.1",
+    "agree": 10
+   },
+   "C": {
+    "role": "rival",
+    "source": "700009899",
+    "incipit": "1.1.2",
+    "agree": 10
+   },
+   "D": {
+    "role": "near-miss",
+    "source": "250004897",
+    "incipit": "1.8.2",
+    "agree": 10
+   }
+  }
+ }
+}
