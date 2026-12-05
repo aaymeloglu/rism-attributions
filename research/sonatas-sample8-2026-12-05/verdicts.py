@@ -17,7 +17,9 @@ ROWS = [
      "has the print's Giga (1.2.1) in its upper voice, 10 notes; the Menuet (1.3.1) has all 12 notes of the print's "
      "Menuet (1.3.1). A Longleat copy headed 'Sonata [...] Del Sig|re. Kelleri' (RISM 806930430, GB-WMl Music "
      "Manuscript 13, G major) has the same three movements a tone lower: 17 notes of the Menuet agree. RISM already "
-     "links this copy to an anonymous New York Allmand (RISM 107116) with the same opening; neither names a composer."),
+     "links this copy to an anonymous New York Allmand (RISM 107116) with the same opening; neither names a composer. "
+     "An anonymous set of variations in Lübeck (RISM 452012760, D-LÜh Mus. N 2403) has the Menuet as its theme, "
+     "17 notes with a trill added; this Matlock copy's Menuet also has variations."),
     ("1001311590", "Keller", C, "uncertain", "new",
      "The same sonata as the Chelleri verdict: a Beuron organ book's 'Sonata. 1.' (RISM 1001323260, D-BEU Mus-Ms 150, "
      "A major) agrees with this copy in all three movements, the Menuet (incipit 1.3.1) for all 17 notes, and the Giga "
@@ -35,7 +37,11 @@ ROWS = [
      "the Rondo of the symphony BenP 135. The Adagio ma non troppo (incipit 1.1.1) has the 9 notes of Saarbrücken's "
      "(1.1.1) and of the quartet's first violin (RISM 1001050496, incipit 1.2.1); the Rondo Allegro (1.2.1) has the 15 "
      "notes of Saarbrücken's Rondo (1.2.1) and of an Ulm 'Sonatina' (RISM 1001006837, incipit 1.1.1), rhythm included. "
-     "The same Basel book has the Saarbrücken set's 'Sonata I.' (RISM 400187603)."),
+     "The same Basel book has the Saarbrücken set's 'Sonata I.' (RISM 400187603). Other copies of both movements "
+     "came up as decoys in the blind round: the Adagio in an Oberbüren book of 'Leichte Stücke | für Anfänger' marked "
+     "'Ma: Jos: Bossart:' (RISM 400185542), and the Rondo in two Wrocław 'Sonatina V' arrangements (RISM 301000585, "
+     "301000883) and as a 'Gavotte aus dem Ballet: Die Tanzsucht, von Jadin' (RISM 553004182, with Pleyel "
+     "cross-referenced as Ascertained); none names another composer of the music."),
     ("410006822", "Gyrowetz", C, "secure", "new",
      "The three incipits of this Fribourg '3. | Sonata.' (pp. 14-18) are movements of two of Gyrowetz's sonatas in a "
      "Prague manuscript (CZ-Pu 59 R 348). The Allegro moderato in E flat (incipit 1.1.1) is the opening of 'Sonata "
@@ -70,12 +76,15 @@ ROWS = [
     ("500230730", "Pleyel", C, "secure", "new",
      "This Allegretto in the same Zagreb collection (incipit 1.1.1, D major) is the keyboard arrangement of the "
      "Allegretto of the Pleyel quartet BenP 312, printed as 'No. 3' (RISM 1001353670, BenP 312/ii) and copied in "
-     "Sagan (RISM 1001069902, BenP 312/2): all 11 notes and the three grace notes agree, rhythm included."),
+     "Sagan (RISM 1001069902, BenP 312/2): all 11 notes and the three grace notes agree, rhythm included. An "
+     "anonymous Sagan 'Anda[n]tino | Cum | Variazion pour le | Clavecin | M|r Pleyel' (RISM 1001065742) has the same "
+     "notes, and the tune is the opening of an Edinburgh song, 'Liebesbund' (RISM 450302868), a fifth lower."),
     ("500230735", "Pleyel", C, "secure", "new",
      "This Andantino in the same Zagreb collection (incipit 1.1.1, C major) is a Pleyel keyboard arrangement in a "
      "Saarbrücken manuscript (RISM 1001126779, BenP 501/2 and BenP 128/3, incipit 1.1.1), also printed as 'No. 8' "
      "(RISM 1001353649) and copied in Halle as 'Sonatino V.' (RISM 220032615): all 15 notes and the grace notes agree, "
-     "rhythm included."),
+     "rhythm included. A Gotha 'Sonata. V.' (RISM 240009457) and a suite of Pleyel pieces in Brussels (RISM 700007234, "
+     "'No.8. Andantino') have it too."),
     ("551002892", "Haslinger", C, "secure", "new",
      "'Sonatina I' of a Prague keyboard book (c. 1830) is the first of Tobias Haslinger's 'sehr leichter angenehmer "
      "SONATINEN' in his *Musikalischer Jugendfreund* (RISM 1001192142, [1812-1814]) in both movements: the Allegro "

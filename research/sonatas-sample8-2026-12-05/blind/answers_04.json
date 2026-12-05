@@ -1,0 +1,116 @@
+[
+ {
+  "item": "NSDLC",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 6,
+    "reason": "A fifth lower: A A C# | E E | B + chromatic turn (C# B A# B) C# against D D F# | A A | E + turn (F# E D# E) F#. Same triad figure, repeated fifth and identical chromatic turn on the second degree; only the rhythm in bar 3 differs slightly (B q. C# e against E q, E e. F# s). Candidate ends at bar 3."
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 11,
+    "reason": "D D F# | A A | E (turn F# E D#) E F# | G E | D: identical in pitch and rhythm at the same pitch, then the candidate continues."
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 11,
+    "reason": "D D F# | A A | E (turn F# E D#) E F# | G E | D: identical in pitch and rhythm at the same pitch, then the candidate continues."
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 9,
+    "reason": "Transposed to F: F F A | C C | G (A G F#) G A | Bb q. G e against D D F# | A A | E (F# E D#) E F# | G q. E e. The turn is written out as a triplet and bar 3 rhythm is slightly altered; bar 4 agrees."
+   }
+  }
+ },
+ {
+  "item": "ZBBQS",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "Vocal bass line F F | F F D C Bb in long notes; no relation to E | C# B A E G# A B."
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "E | C# B A E A q. B | C# E D E E D C# C# B rest: same pitches and rhythm; only the grace D and the E e G# e (here E q) differ."
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "In F the anonymous line would run C | A G F C E F G | A C Bb C; the candidate has C | A G F C F E C | D E F D C. Shares the opening figure, then diverges in the second half of bar 1 and all of bar 2."
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "E | C# B A E A q. B | C# E D E E D C# C# B rest: same pitches and rhythm; only the grace D and the E e G# e (here E q) differ."
+   }
+  }
+ },
+ {
+  "item": "QXKSZ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C# D | E C# D C# B | A A: turns around the third and descends, where the anonymous line has E F | G E F D G B | D C C. Contour and rhythm differ."
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "G q. A B C D B C followed by sixteenth-note scales; not E F | G E F D G B."
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Repeated D D D D with a turn, then repeated F#; no dotted figure and no agreement with E F | G E F D G B."
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 11,
+    "reason": "E e. F s | G q. E e F e. D s G e. B s | D e. C s C q rest: identical in pitch and rhythm; the candidate only adds a three-note grace slide before the first note."
+   }
+  }
+ },
+ {
+  "item": "DMKRQ",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 11,
+    "reason": "D h Eb q | D h C q | Bb C A | C Bb rest: identical in pitch and rhythm for the whole anonymous opening, then the candidate continues."
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 11,
+    "reason": "D h Eb q | D h C q | Bb C A | C Bb rest: identical in pitch and rhythm throughout."
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "12/8 vocal line E F | E D C D B | A; not D Eb D C Bb C A C Bb."
+   },
+   "D": {
+    "verdict": "unsure",
+    "reason": "Same pitch sequence at the same pitch, D Eb D C Bb C A, but in common time with a different rhythm (D q~ q. Eb e D q C q | Bb q. C e A q against h q | h q | q q q). Only seven notes; could be a re-metred version or a coincidental neighbour-note descent."
+   }
+  }
+ },
+ {
+  "item": "HRQMK",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "D C# B A G F# D D D | A B C# D E F#: a descending scale in common time; not A Bb A + A5 E F C# D A in 6/8."
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "A | D C# D~ D A F# C# D C# D: a lower-neighbour figure with a tie in common time, against A e. Bb s A e (upper neighbour, dotted) then A5 E F C# D A. Pitches and rhythm differ."
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Octave D's repeated, then D C# B A; no relation to the anonymous line."
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "Bass line in eighths G G F# E D Bb C D; no relation to the anonymous line."
+   }
+  }
+ }
+]

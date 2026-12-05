@@ -1,0 +1,111 @@
+[
+ {
+  "item": "GWTJF",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "bass line G3 C4 | B A G F E F G A ... in running sixteenths; the anonymous line is E5 C5 | G4 G4 G4 F5 D5 in dotted figures with repeated quarters; no agreement"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "Bb | Eb Eb(h) D C | Bb Bb(h) Ab G: quarter-half-two-eighths pattern descending by step; the anonymous line has dotted upbeat E C then three repeated G quarters; contour and rhythm differ"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 16,
+    "reason": "E5 C5 | G4 G4 G4 F5 D5 | G4 G4 G4 C5 B4 | A4 D5 C5 B4: identical pitches and rhythm at the same pitch for the whole anonymous opening; the candidate simply continues A B | C D E"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "C5 | F5 F5 then sixteenth scale F E D C Bb A G F; the anonymous line has E C | G G G F D in dotted rhythm; nothing agrees"
+   }
+  }
+ },
+ {
+  "item": "FXSZC",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "Bb4(q.) C5 D5 Bb4 A4 Bb4 | F5 D5 C5 Bb4 ...; the anonymous line is rising thirds in sequence E G F# A G B D# F#; contour differs from the start"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "rest F#5 C#5 F#5 D5 F#5 C#5 F#5: even eighths oscillating against a repeated F#; the anonymous line is dotted E G F# A G B D# F#; no agreement"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Eb5(q.) D5 F5 Eb5 G5 Eb5 | Bb4(q.) A4 C5 Bb4 ...; the anonymous line is dotted pairs E G F# A G B; rhythm and contour differ"
+   },
+   "D": {
+    "verdict": "unsure",
+    "reason": "after a four-note lead-in E B C# D#, the candidate gives E G F# A G B D# F# E G F# E | D#, the same 13 pitches at the same pitch level and in the same key as the anonymous E G F# A G B D# F# | E G F# E D#. But it is in even sixteenths at about double speed against the anonymous dotted eighth-sixteenth pairs, and it continues where the anonymous stops. Pitch identity is striking, rhythm disagrees; could be a variant or a related movement"
+   }
+  }
+ },
+ {
+  "item": "VSCZW",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "F5 E5 F5 G5 | A5 A5 G5 | F5 E5 F5 C5 in dotted 2/4; the anonymous line is C D E E D C B | C G | A G; the neighbour-note figure does not match the rising third and descent"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "Bb4 | Eb5(h) Eb5 F5 G5 | G F Eb D Eb: upbeat fourth and long notes; the anonymous line is a quick C D E E D C B | C G; no agreement"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "identical to B: Bb4 | Eb5(h) Eb5 F5 G5 | G F Eb D Eb; does not match the anonymous C D E E D C B | C G | A G"
+   },
+   "D": {
+    "verdict": "unsure",
+    "reason": "transposed to F, the anonymous line is F G A A G F E | F C | D C, and the candidate is F G A A | G F E F | C D C Bb: 11 successive pitches agree. But the rhythm and barring are quite different: 32nds and sixteenths in 3/8 against eighths and quarters in 3, with no constant proportion. Mostly stepwise material, so cannot decide"
+   }
+  }
+ },
+ {
+  "item": "NKNFC",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "E5 | C#5 B4 A4 E5 A4(q.) B4 | C#5 E4 D5 E4 E5 D5 C#5 C#5 B4 rest: same pitches and rhythm at the same pitch; it only lacks the grace D and has E5 as a quarter where the anonymous has E5 G#4 eighths"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "a tone lower: D5 | (C5 grace) B4 A4 G4 D5 G4(q.) A4 | B4 D4 C5 D4 D5 C5 B4 B4 A4 rest; matches the anonymous E | (D) C# B A E [G#] A(q.) B | C# E D E E D C# C# B, with only E5 G#4 eighths replaced by one quarter"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "shares the opening C | (Bb) A G F C, a fifth-degree upbeat and descent, but then leaps up to F5 E5(q.) C5 | D5 E5(q) F5 D5 C5; the anonymous line (in F) would go C E | F(q.) G | A C Bb C C Bb A; bar 2 is entirely different"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "vocal bass F3(h.) F3 | F3 F3 D3 C3 Bb2 in long notes; nothing in common with the anonymous ornamented treble line"
+   }
+  }
+ },
+ {
+  "item": "SPFXK",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "G5 F5 Eb5 D5 C5 Bb4 A4 G4 A4 Bb4 ...: running sixteenth scales; the anonymous line is B4(h) C5 B4 C5 | E5 D5 D5(q.) C5 B4; no agreement"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "Eb5 G5 F5 Eb5 D5 C5 | Bb4 Bb4 Bb4 | Bb4(h) Bb4; the anonymous line opens with a half note B4 and turn figure; it shares only a descending eighth run and repeated quarters, in a different order and at different scale degrees"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 21,
+    "reason": "B4(h) (D5 grace) C5 B4 C5 | E5 D5 D5(q.) C5 B4 | A4 A5 G5 F#5 E5 D5 | (C5) B4(h) A4 | (A4) G4 G4 G4: identical in pitch and rhythm at the same pitch for the whole anonymous opening (only the grace-note value differs); the candidate continues F# G A B C# D"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "C5(h) Bb4 A4 G4 F4 | D5 C5 E5 | F5 G5 A5 C5 | (C5) Bb4(h) A4; the anonymous line in the same key would be A(h) Bb A Bb | D C C(q.) Bb A | G G' F E D C | (Bb) A(h) G; it shares only the half-note opening and the appoggiatura cadence shape, at different degrees"
+   }
+  }
+ }
+]

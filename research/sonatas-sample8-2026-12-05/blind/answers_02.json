@@ -1,0 +1,115 @@
+[
+ {
+  "item": "KDCPT",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "Eb D Eb D | C B C rest | F F F | Bb Bb: identical pitches and rhythm in the same key; the only difference is a tie on the final Bb instead of a repeated note"
+   },
+   "B": {
+    "verdict": "unsure",
+    "reason": "A semitone lower, D C# D C# | B A# B rest | E E E matches the anonymous Eb D Eb D | C B C rest | F F F in pitch for 10 notes. But it is in 2/2 with a different rhythm (q. e q q against q e q e), and it then continues D C# B C# D where the anonymous line drops a fifth to Bb Bb. Could be a re-metred vocal adaptation or just a shared sequenced neighbour-note figure."
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "After rests, G G | C B C C B A | G E G G: running eighths with a different contour from Eb D Eb D | C B C; no sequence a step lower, no repeated-note bar"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "G G G | C B C C B A | G E G G G | A G A B A B: same tune as candidate C, not the anonymous Eb D Eb D | C B C | F F F | Bb Bb"
+   }
+  }
+ },
+ {
+  "item": "BRKRZ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "E | A C# E C# | D ... in dotted quarter and eighth rhythm, against the anonymous even eighths D F# A F# G A B C#; contour and rhythm differ from the start"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "B | G# A B C# D# E F# G# | A F# B A: shares only a rising scale segment; no opening triad figure D F# A F#, and no long D followed by the C natural descent"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 16,
+    "reason": "D F# A F# G A B C# | D(q.) C natural B C# D E: identical in pitch and rhythm for the whole anonymous incipit, same key; the candidate simply continues further"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "G# A | B B C# D# E C# C# B E E: dotted sixteenth vocal rhythm and a different contour from D F# A F# G A B C#"
+   }
+  }
+ },
+ {
+  "item": "VXJVQ",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 18,
+    "reason": "C# D E A | B E B | C# E D C# B A | G# F# G# E: identical pitch and rhythm for all four anonymous bars; the candidate continues beyond"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "C# D E A | B E B | C# E D C# B A: all three encoded bars are identical in pitch and rhythm, which goes well beyond the opening figure"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 18,
+    "reason": "C# D E A | B E B | C# E D C# B A | G# F# G# E: identical in pitch and rhythm; only an added trill in bar 4"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 18,
+    "reason": "B C D G | A D A | B D C B A G | F# E F# D: exactly the anonymous line a whole tone lower (G major instead of A major), with the same rhythm throughout"
+   }
+  }
+ },
+ {
+  "item": "DZXBV",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "F G F Eb | D F D Bb F | F Bb F D Bb: sixteenth upbeat and broken-chord eighths, against the anonymous quarters G B B-C-D | B G A | B A G"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "Half-note A chord, then A B C# | B A G# F# E F# E D: a held chord followed by a sixteenth descent, unlike G B B C D | B G A | B A G"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "After 32 bars of rest, Bb(h.) | C(h.) | D C Bb | A G F: dotted halves and a stepwise descent, unrelated to G B B C D | B G A"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 11,
+    "reason": "G B B(s) C(s) D(e) | B G A | B A G: identical in pitch and rhythm for the whole anonymous incipit, same key and instrument; the candidate adds F# D"
+   }
+  }
+ },
+ {
+  "item": "WXSJH",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "F | F Eb D D D C Bb Bb | ...: descending triplet sixteenths, against the anonymous C | F A C C C Bb | A C F F F; contour and rhythm differ"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "C Bb A Bb | C C C C D E F D: repeated sixteenths and a turn figure, with no leap F A followed by the drop to C C C Bb"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C(q) then a sextuplet scale C D E F G | F E E D: scale run and paired eighths, unrelated to C | F A C C C Bb | A C F F F"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "C | F A C C C Bb | A C F F F rest | bar of rest: identical in pitch and rhythm, including the rests, for the whole anonymous incipit; the candidate continues with a triplet variation"
+   }
+  }
+ }
+]

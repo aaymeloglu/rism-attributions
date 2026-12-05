@@ -7227,7 +7227,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "This Matlock harpsichord 'Sonata | p[er] il | Cembalo.' (A major) is the 'Sonata. | I | per il Cembalo' of a Chelleri print of keyboard pieces, [1725-1750] (RISM 212001827; D-Dl Mus.2414.T.1, S-L Engelhart 28), in all three encoded movements. The opening (incipit 1.1.1) has the print's 16 notes, with an added grace note and the fifth note, a quarter in the print, split into two eighths (E, G sharp); the Allegro in 6/8 (1.2.1), encoded in chords, has the print's Giga (1.2.1) in its upper voice, 10 notes; the Menuet (1.3.1) has all 12 notes of the print's Menuet (1.3.1). A Longleat copy headed 'Sonata [...] Del Sig|re. Kelleri' (RISM 806930430, GB-WMl Music Manuscript 13, G major) has the same three movements a tone lower: 17 notes of the Menuet agree. RISM already links this copy to an anonymous New York Allmand (RISM 107116) with the same opening; neither names a composer.",
+    "note": "This Matlock harpsichord 'Sonata | p[er] il | Cembalo.' (A major) is the 'Sonata. | I | per il Cembalo' of a Chelleri print of keyboard pieces, [1725-1750] (RISM 212001827; D-Dl Mus.2414.T.1, S-L Engelhart 28), in all three encoded movements. The opening (incipit 1.1.1) has the print's 16 notes, with an added grace note and the fifth note, a quarter in the print, split into two eighths (E, G sharp); the Allegro in 6/8 (1.2.1), encoded in chords, has the print's Giga (1.2.1) in its upper voice, 10 notes; the Menuet (1.3.1) has all 12 notes of the print's Menuet (1.3.1). A Longleat copy headed 'Sonata [...] Del Sig|re. Kelleri' (RISM 806930430, GB-WMl Music Manuscript 13, G major) has the same three movements a tone lower: 17 notes of the Menuet agree. RISM already links this copy to an anonymous New York Allmand (RISM 107116) with the same opening; neither names a composer. An anonymous set of variations in Lübeck (RISM 452012760, D-LÜh Mus. N 2403) has the Menuet as its theme, 17 notes with a trill added; this Matlock copy's Menuet also has variations.",
     "date": "2026-12-05",
     "class": "good",
     "prior_documentation": [],
@@ -7247,12 +7247,12 @@
        "data": "''8E/8qD{8C'6B6A}''{8E'8G}4.A8B/{''6C'6E''6D'6E}{''8E6D6C}{8C'8B}8-"
       },
       "notes": 17,
-      "overlap": 6,
-      "from_start": 6,
-      "counts": false,
+      "overlap": 5,
+      "from_start": 5,
+      "counts": true,
       "match": {
-       "source": "806930430",
-       "incipit": "1.1.1 Allegro",
+       "source": "212001827",
+       "incipit": "1.1.1",
        "voice": "cemb",
        "text": "",
        "offset": [
@@ -7260,12 +7260,16 @@
         0
        ],
        "first": true,
-       "clef": "G-2",
-       "keysig": "xF",
+       "clef": "C-1",
+       "keysig": "xFCG",
        "timesig": "c",
-       "data": "''8D/q8C{'8B6AG}''4D'4.G8A/{6BD''C'D}{''8D6C'B}{8BA}-"
+       "data": "8''E/{C6'BA}4''E4.'A8B/6{''C'E''D'E}8{''E6DC}8{C'B}-''E/"
       },
-      "witnesses": []
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 Allegro",
@@ -7327,10 +7331,16 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
+     "1.1.1",
      "1.3.1 Menuet"
     ],
     "agreeing_copies": [
@@ -7382,7 +7392,7 @@
       "notes": 16,
       "overlap": 5,
       "from_start": 5,
-      "counts": false,
+      "counts": true,
       "match": {
        "source": "1001323260",
        "incipit": "1.1.1",
@@ -7398,7 +7408,12 @@
        "timesig": "c",
        "data": "8''E/{C6'BA}4''E4.'A8B/6{''C'E''D'E}8{''E6DC}8{C'B}-''E/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 Allegro",
@@ -7444,10 +7459,16 @@
        "timesig": "3/4",
        "data": "8{''CD}4E'A/BEB/8{''CEDC'BA}/4G8{FG}4E/8{AB}4''C'A/8{''FExDC'BA}/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
+     "1.1.1",
      "1.3.1 Menuet"
     ],
     "agreeing_copies": [
@@ -13964,7 +13985,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -19759,7 +19785,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 [p.15:] Allegro mod:|to",
@@ -19790,7 +19821,12 @@
        "timesig": "c/",
        "data": "''BA/4.8GF4E6qqFEDr{8.6FG}4/G8D-4AA/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      },
      {
       "incipit": "1.3.1 [p.18:] Largetto.",
@@ -19821,7 +19857,12 @@
        "timesig": "6/8",
        "data": "{8FG}/6qqFGr{8.6AF8D}6qqB''Cr{8.68DC'B}/4.A{8FFA}/8qA{8GFE}{8.68DCD}4/E8-"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -19945,7 +19986,12 @@
         "same_voice": true,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 Rondo. Allegretto",
@@ -19992,7 +20038,12 @@
         "same_voice": true,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -23062,7 +23113,12 @@
        "timesig": "c",
        "data": "8'A/{''6DC8D+}{6DAFC}{DC8D+}{6DAFD}/8'B"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 Siciliana.",
@@ -33243,7 +33299,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      },
      {
       "incipit": "1.1.2",
@@ -37897,7 +37958,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -38478,7 +38544,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "This two-movement Basel 'Sonatina' is the Pleyel 'Sonata III.' of a Saarbrücken manuscript (RISM 1001124541, D-SAAsm B III-23a, BenP 331/2 and BenP 135/4), a keyboard arrangement of the Adagio of the quartet BenP 331 and the Rondo of the symphony BenP 135. The Adagio ma non troppo (incipit 1.1.1) has the 9 notes of Saarbrücken's (1.1.1) and of the quartet's first violin (RISM 1001050496, incipit 1.2.1); the Rondo Allegro (1.2.1) has the 15 notes of Saarbrücken's Rondo (1.2.1) and of an Ulm 'Sonatina' (RISM 1001006837, incipit 1.1.1), rhythm included. The same Basel book has the Saarbrücken set's 'Sonata I.' (RISM 400187603).",
+    "note": "This two-movement Basel 'Sonatina' is the Pleyel 'Sonata III.' of a Saarbrücken manuscript (RISM 1001124541, D-SAAsm B III-23a, BenP 331/2 and BenP 135/4), a keyboard arrangement of the Adagio of the quartet BenP 331 and the Rondo of the symphony BenP 135. The Adagio ma non troppo (incipit 1.1.1) has the 9 notes of Saarbrücken's (1.1.1) and of the quartet's first violin (RISM 1001050496, incipit 1.2.1); the Rondo Allegro (1.2.1) has the 15 notes of Saarbrücken's Rondo (1.2.1) and of an Ulm 'Sonatina' (RISM 1001006837, incipit 1.1.1), rhythm included. The same Basel book has the Saarbrücken set's 'Sonata I.' (RISM 400187603). Other copies of both movements came up as decoys in the blind round: the Adagio in an Oberbüren book of 'Leichte Stücke | für Anfänger' marked 'Ma: Jos: Bossart:' (RISM 400185542), and the Rondo in two Wrocław 'Sonatina V' arrangements (RISM 301000585, 301000883) and as a 'Gavotte aus dem Ballet: Die Tanzsucht, von Jadin' (RISM 553004182, with Pleyel cross-referenced as Ascertained); none names another composer of the music.",
     "date": "2026-12-05",
     "class": "strong",
     "prior_documentation": [],
@@ -38597,7 +38663,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 Rondo Allegro",
@@ -38719,7 +38790,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -39343,7 +39419,12 @@
         "same_voice": true,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -39439,7 +39520,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "This Allegretto in the same Zagreb collection (incipit 1.1.1, D major) is the keyboard arrangement of the Allegretto of the Pleyel quartet BenP 312, printed as 'No. 3' (RISM 1001353670, BenP 312/ii) and copied in Sagan (RISM 1001069902, BenP 312/2): all 11 notes and the three grace notes agree, rhythm included.",
+    "note": "This Allegretto in the same Zagreb collection (incipit 1.1.1, D major) is the keyboard arrangement of the Allegretto of the Pleyel quartet BenP 312, printed as 'No. 3' (RISM 1001353670, BenP 312/ii) and copied in Sagan (RISM 1001069902, BenP 312/2): all 11 notes and the three grace notes agree, rhythm included. An anonymous Sagan 'Anda[n]tino | Cum | Variazion pour le | Clavecin | M|r Pleyel' (RISM 1001065742) has the same notes, and the tune is the opening of an Edinburgh song, 'Liebesbund' (RISM 450302868), a fifth lower.",
     "date": "2026-12-05",
     "class": "good",
     "prior_documentation": [],
@@ -39598,7 +39679,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -39694,7 +39780,7 @@
     "verdict": "confirmed",
     "attribution": "secure",
     "prior": "new",
-    "note": "This Andantino in the same Zagreb collection (incipit 1.1.1, C major) is a Pleyel keyboard arrangement in a Saarbrücken manuscript (RISM 1001126779, BenP 501/2 and BenP 128/3, incipit 1.1.1), also printed as 'No. 8' (RISM 1001353649) and copied in Halle as 'Sonatino V.' (RISM 220032615): all 15 notes and the grace notes agree, rhythm included.",
+    "note": "This Andantino in the same Zagreb collection (incipit 1.1.1, C major) is a Pleyel keyboard arrangement in a Saarbrücken manuscript (RISM 1001126779, BenP 501/2 and BenP 128/3, incipit 1.1.1), also printed as 'No. 8' (RISM 1001353649) and copied in Halle as 'Sonatino V.' (RISM 220032615): all 15 notes and the grace notes agree, rhythm included. A Gotha 'Sonata. V.' (RISM 240009457) and a suite of Pleyel pieces in Brussels (RISM 700007234, 'No.8. Andantino') have it too.",
     "date": "2026-12-05",
     "class": "good",
     "prior_documentation": [],
@@ -39853,7 +39939,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -41368,7 +41459,12 @@
         "same_voice": false,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -41927,7 +42023,12 @@
         "same_voice": true,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -42917,7 +43018,12 @@
         "same_voice": true,
         "eligible": true
        }
-      ]
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -45558,7 +45664,12 @@
        "timesig": "c",
        "data": "4''CC{8D'G}8-''D/{E3EF6G}{8.F6E}{8D'G}-''G/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -46035,7 +46146,12 @@
        "timesig": "2/4",
        "data": "8''C/{6FACC}{8C'Bt}/{6A''C'FF}8F-/=1/4-8-''C/8(6{FAF};3)({CCC})({CDC})({'B''C'B})/({A''C'A})({FFF})8F-/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [
@@ -46570,7 +46686,12 @@
        "timesig": "2/4",
        "data": "4''E6{D'BAG}/q8E4A8-''E/6.3{FD}4A6{GF}/gG668{FED}8-E/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      },
      {
       "incipit": "1.2.1 Rondo.",
@@ -53243,7 +53364,12 @@
        "timesig": "c/",
        "data": "''6{qqDFAr}'''2D''4.A8F/{AGEC}4D-/4.D8D4GB/q8B2A8-{DFA}/"
       },
-      "witnesses": []
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-05",
+       "note": ""
+      }
      }
     ],
     "incipits_matched": [

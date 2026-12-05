@@ -1,0 +1,77 @@
+[
+ {
+  "anon_id": "400061334",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–C major; Manuscript copy; CH-Sa Rz 221/32",
+  "composer": "Ruge, Filippo (1725c-1767p)",
+  "attribution": "disputed",
+  "note": "The first flute part of this Sion sonata (incipit 1.1.1, Posato assai, C major, 3/8) is the Posato assai of Filippo Ruge's flute duet 'Sonata 5.' in Copenhagen (RISM 150206460, DK-Kk mu 6211.1240, incipit 1.1.1): all 13 notes of the Copenhagen incipit agree, rhythm included. The 'Divertimento à due Flauti Traversi | Del Sig: Filippo Ruge' in Udine (RISM 850001811) and a Karlsruhe duet (RISM 453002343) have the first 12. The Karlsruhe record says the movement is also in a flute duet attributed to 'Ferrari' (D-KA Mus. Hs. 132) and cross-references Domenico Ferrari as Conjectural, so a second composer is named.",
+  "comparators": [
+   {
+    "id": "150206460",
+    "label": "Duets–C major; Manuscript copy; DK-Kk (mu 6211.1240)",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "451509360",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–C major; Manuscript copy; D-W Cod. Guelf. 298 Mus. Hdschr. (Nr. 58)",
+  "composer": "Schickhardt, Johann Christian (1682c-1762)",
+  "attribution": "secure",
+  "note": "No. 58 of a Wolfenbüttel book of flute pieces, an Allemanda (incipit 1.1.1, C major), is the Allemande. Allegro of a Schickhardt trio in Schwerin (RISM 240004041, D-SWl Mus.4878, flute 1, incipit 1.1.1): all 13 notes agree, the second C entering half a beat later (dotted quarter and eighth for two quarters).",
+  "comparators": [
+   {
+    "id": "240004041",
+    "label": "Trios–C major; Manuscript copy; D-SWl Mus.4878",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "450032076",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–F major; Manuscript copy; D-RH Ms 860",
+  "composer": "Schmoll, Johann Friedrich (1739-1794)",
+  "attribution": "secure",
+  "note": "This Rheda violin part (incipit 1.1.1, Allegro, F major; 'other parts probably missing') is the violin part of Schmoll's 'Sonata III | per il Cembalo. Violino | è | Violoncello.' in Frankfurt (RISM 455004364, D-F Mus Hs 1937, incipit 1.1.1): all 12 notes agree, rhythm included, through the bar's rest that ends the Rheda incipit.",
+  "comparators": [
+   {
+    "id": "455004364",
+    "label": "Sonatas–F major; Manuscript copy; D-F Mus Hs 1937",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "500000640",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–A major; Manuscript copy; HR-OMf VI/316",
+  "composer": "Schulthesius, Johann Paul (1748-1816)",
+  "attribution": "secure",
+  "note": "The first of three Omiš sonatas for harpsichord and violin (incipit 1.1.1, Andantino, A major) opens like a Schulthesius sonata in Montecassino (RISM 852034706, I-MC 6-F-19/11b, incipit 1.1.1, Andante espressivo): 13 notes agree, rhythm included, with one grace note E for G sharp, before Omiš has E where Montecassino has D. The Omiš Rondo (1.2.1) has no counterpart; the Montecassino record encodes one incipit.",
+  "comparators": [
+   {
+    "id": "852034706",
+    "label": "Sonatas–A major; Manuscript copy; I-MC 6-F-19/11b",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "1001035489",
+  "genre": "sonatas",
+  "anon_label": "Sonatas; Print",
+  "composer": "Wilms, Johann Wilhelm (1772-1847)",
+  "attribution": "disputed",
+  "note": "'Sonata I' of an anonymous print of two keyboard sonatas at Einsiedeln (incipit 1.1.1, Allegro, D major) is the 'Sonate puer[!] le Piano=Forte accompagned dum[!] flute obligat composes | pan[!] Wilms.' in Mainz (RISM 1001039530, D-MZmi Zugangsnummer 16 N 53, incipit 1.1.1, Wilms as Ascertained): all 10 notes and the three grace notes agree, rhythm included. The print's parent record (RISM 992004481, A/I AN 2613) gives Steibelt as Doubtful, so the print has been tied to another composer.",
+  "comparators": [
+   {
+    "id": "1001039530",
+    "label": "Sonatas–D major; Manuscript copy; D-MZmi Zugangsnummer 16 N 53",
+    "references": []
+   }
+  ]
+ }
+]
