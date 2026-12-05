@@ -40,7 +40,7 @@ The rerun leaves the results, leads and local-search entries of the first 1,300 
 | 551002892 | Haslinger | quick | confirmed | a Prague 'Sonatina I' is the first sonatina of Haslinger's *Musikalischer Jugendfreund* in both movements |
 | 700009638 | Honauer | local | confirmed | 'Sonata V' of six Brussels keyboard sonatas is the 'Sonata V.' headed Honauer in the Brussels Conservatoire, 14 notes |
 | 800247909 | Paisiello | quick | confirmed | a one-movement London sonata for violin and piano is Paisiello's capriccio RobP 8.14/36, in three named copies |
-| 850667212 | Rinck | quick | confirmed | a Naples organ sonata is Rinck's sonata 'ex D#. 5.' in Brescia, 14 notes |
+| 850667212 | Rinck | quick | confirmed | a Naples organ sonata is Rinck's sonata 'ex D#. 5.' in Brixen (op. 38), 14 notes |
 | 850778383 | Rauzzini | quick | confirmed | the first of six Parma sonatas for harpsichord and violin is 'Sonata I' of a Rauzzini print, 11 notes |
 | 1001035489 | Wilms | quick | confirmed, disputed | 'Sonata I' of an anonymous Einsiedeln print is a Mainz sonata 'pan Wilms'; RISM's record of the print gives Steibelt as doubtful |
 | 400061334 | Ruge | local | confirmed, disputed | a Sion flute part is the Posato assai of Ruge's flute duet 'Sonata 5.' in Copenhagen; the Karlsruhe record says a duet attributed to 'Ferrari' has the movement too |
@@ -53,7 +53,65 @@ The rerun leaves the results, leads and local-search entries of the first 1,300 
 | 900005077 | Vanhal | quick | unresolved | a New Haven four-hand Allegro has the descending sequence of a Vanhal symphony finale; the other movements differ |
 | 10 others | Köhler, Haydn, Telemann, Caldara, C. P. E. Bach, Donizetti, Kzeilh, Clérambault, Guglielmi, Carulli | full for Caldara, local for C. P. E. Bach, quick for the rest | rejected | one note at an offset, a scale or arpeggio in other values, or no agreeing incipit; three of them dated before the composer could have written the music |
 
-BLIND
+## Blind re-read
+
+[`blind/`](blind), built with `--new --controls 4 --review blind-2026-12-05 --seed 20261205 --batches 6` (30 items
+in six batches: 23 test, 3 movement, 4 control), each batch read by a separate Claude session with no tools that saw
+only `prompts/blind-reader.md` and its batch (`claude -p --tools "" --strict-mcp-config --setting-sources ""`).
+
+- All 23 test pairs were read "same". In six of them the reader also called one or more decoys the same, each another
+  copy or arrangement of the same music, now cited in the notes: for the Basel Pleyel, the Adagio in an Oberbüren
+  beginners' book marked Bossart (RISM 400185542) and the Rondo in two Wrocław 'Sonatina V' arrangements and as a
+  gavotte in Jadin's ballet *Die Tanzsucht* (RISM 301000585, 301000883, 553004182); for the Zagreb Allegretto, an
+  anonymous Sagan 'Andantino Cum Variazion pour le Clavecin Mr Pleyel' (RISM 1001065742), an Edinburgh song
+  'Liebesbund' (RISM 450302868) and an anonymous Brussels organ piece (RISM 704000909); for the Zagreb Andantino, a
+  Gotha 'Sonata V.' and a Brussels suite of Pleyel pieces (RISM 240009457, 700007234); for the Chelleri Menuet, the
+  Beuron and Longleat copies, the Dresden print, and an anonymous set of variations in Lübeck (RISM 452012760) on the
+  same Menuet.
+- Two movement items, the Chelleri and Keller openings, were read "same", the reader noting the same small variants
+  as the notes (a grace note, a quarter split in two). The third set the Honauer Siciliana against the
+  Conservatoire copy's only incipit, its Allegro moderato, and was read "different", as it had to be.
+- Of the 4 controls, one was "none" and three "unsure", each with a decoy that shares a pitch line in another rhythm.
+
+`blind.py csv` over all rounds, in the order of BLIND_ROUNDS in `tests/test_data.py` (the round added there), adds
+25 rows to `data/reviewed_incipits.csv` and changes none.
+
+
+## Literature check
+
+[`literature/`](literature), merged in `literature-check.json`: the 19 entries confirmed as new (16 secure, the two
+disputed, and the Keller lead), in three groups. No source reached gives any of the matched works to a composer
+other than the ones named in the verdicts, and none identifies any of the anonymous copies, so nothing is added to
+`data/literature.csv`. Results, each re-checked against the quoted snippet or the RISM record before use:
+
+- Chelleri / Keller: Vavoulis's edition of Chelleri's keyboard music (2000) prints the sonata as Sonata No. 1 in A
+  major ([Allemanda], Giga, Menuet), and lists a Stockholm 'Minuetto del Signor Kelleri' among its sources. La
+  Laurencie's inventory of the Blancheton collection (1930) gives 'Keller, Cheler, Kellery, Kelleri' as spellings of
+  Chelleri's name. No source gives the sonata to Heinrich Michael Keller; the Keller verdict keeps the reviewed
+  composer, Chelleri, in `identity`.
+- Paisiello: Squire's catalogue of the King's Music Library (1929) lists the British Library copy as an anonymous
+  'Sonata in one movement ('Les Adieux de Madame.'), for violin and pianoforte'. The capriccio is RobP 8.14/36.
+- Wilms: the Einsiedeln print is anonymous in RISM A/I (AN 2613), which gives Steibelt as doubtful, and in
+  Haberkamp's register (1981). No source weighs Wilms against Steibelt; Klusen's Wilms catalogue (1975) was not
+  reached.
+- Ruge: the Karlsruhe duet that RISM ties to Ferrari is Mus. Hs. 132, headed 'Del Sige: Ferrari' (RISM 453002094),
+  which cross-references Ruge in turn; Copenhagen (Bittmann 1976) and Udine name Ruge. The attribution stays
+  disputed.
+- Schickhardt: Vogel's Wolfenbüttel catalogue (1890) names Schickhardt only for the book's first leaves (RISM nos.
+  1-16), so no. 58 is in the unattributed part, as far as the item order shows. Lasocki's Schickhardt catalogue
+  (1977) was not reached.
+- Pleyel: Benton's catalogue was not reached (no preview). A study of a Zaragoza manuscript (Yáñez Navarro,
+  *Anuario Musical* 2012) describes the same pairing as the Basel 'Sonatina', the Adagio of BenP 331 with the Rondo of
+  BenP 135, as a Pleyel sonatina, without the Basel copy. On the Zagreb collection's date, see the note on 500230725:
+  RISM's own records of the collection point later than c. 1780. A snippet of Tuksar (1993) says an item of the
+  collection is identical with no. 9 of a Zagreb 'Dodici Sonatine'; which item is cut off.
+- Rauzzini: Rice, *Venanzio Rauzzini in Britain* (2015), lists his op. 1 keyboard sonatas with violin (Welcker,
+  1777); nothing gives them to his brother Matteo.
+- Rinck: the Brixen copy is marked 'opus 38', which RISM, citing Donat, identifies as the 21 Orgelstücke (Breitkopf &
+  Härtel, 1816); Eitner and Kothe list that opus. Donat's work list itself was not reached.
+- Gyrowetz, Haslinger, Honauer, Finger, Schmoll, Schulthesius: no thematic catalogue reached, and no rival found.
+  The Munich copy of the Gyrowetz E flat sonata cites a print under his name (RISM A/I G 5439);
+  Haslinger's sonatinas are listed as his in the Whistling-Hofmeister *Handbuch* (1845).
 
 So 16 of the 200 are new identifications with the composer secure (Chelleri, Pleyel five times, Gyrowetz, Schmoll,
 Schickhardt, Finger, Schulthesius, Haslinger, Honauer, Paisiello, Rinck, Rauzzini), and two more are new with a

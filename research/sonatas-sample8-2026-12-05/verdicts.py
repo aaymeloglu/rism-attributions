@@ -19,14 +19,17 @@ ROWS = [
      "Manuscript 13, G major) has the same three movements a tone lower: 17 notes of the Menuet agree. RISM already "
      "links this copy to an anonymous New York Allmand (RISM 107116) with the same opening; neither names a composer. "
      "An anonymous set of variations in Lübeck (RISM 452012760, D-LÜh Mus. N 2403) has the Menuet as its theme, "
-     "17 notes with a trill added; this Matlock copy's Menuet also has variations."),
+     "17 notes with a trill added; this Matlock copy's Menuet also has variations. Vavoulis's edition of Chelleri's "
+     "keyboard music (2000) prints the sonata as Sonata No. 1 in A major ([Allemanda], Giga, Menuet), with a Stockholm "
+     "'Minuetto del Signor Kelleri' among its sources."),
     ("1001311590", "Keller", C, "uncertain", "new",
      "The same sonata as the Chelleri verdict: a Beuron organ book's 'Sonata. 1.' (RISM 1001323260, D-BEU Mus-Ms 150, "
      "A major) agrees with this copy in all three movements, the Menuet (incipit 1.3.1) for all 17 notes, and the Giga "
      "(1.2.1) and opening (1.1.1) with the print's readings. RISM's heading names Heinrich Michael Keller (1638-1710) as "
      "Alleged; the music is Chelleri's 'Sonata I' in the Dresden print (RISM 212001827), and the Longleat copy's "
-     "'Kelleri' shows how Chelleri's name could be read as Keller. The heading is probably wrong, and the reviewed "
-     "composer is Chelleri.", CHELLERI),
+     "'Kelleri' shows how Chelleri's name could be read as Keller: La Laurencie's inventory of the Blancheton "
+     "collection (1930) gives Keller, Cheler, Kellery and Kelleri as spellings of Chelleri's name. The heading is "
+     "probably wrong, and the reviewed composer is Chelleri.", CHELLERI),
     ("250003510", "Pleyel", C, "secure", "new",
      "'Sonate. 33' of a Halle keyboard book (incipit 1.1.1, Andante, B flat major) is the Andante of Pleyel's "
      "'Sonatatine. IV.' in Leipzig (RISM 201005264, D-LEm PM 8270, BenP 577, a keyboard arrangement, incipit 1.1.1): "
@@ -72,7 +75,8 @@ ROWS = [
      "'No.9: VII Sonatina' of a Zagreb collection (incipit 1.1.1, Gracioso, G major) is a Pleyel keyboard arrangement "
      "printed as 'No. 6' (RISM 1001353673, BenP 309/iiia), as 'Lesson XIV' (RISM 1001353718) and as 'Sonatina I' "
      "(RISM 1001353659): all 20 notes and the grace notes agree, rhythm included. RISM dates the Zagreb collection "
-     "c. 1780."),
+     "c. 1780 but dates its Pleyel variations (RISM 500185365) c. 1800, and already gives another of its items to "
+     "Pleyel (RISM 500230741, BenP 133/2), so the c. 1780 date is probably too early."),
     ("500230730", "Pleyel", C, "secure", "new",
      "This Allegretto in the same Zagreb collection (incipit 1.1.1, D major) is the keyboard arrangement of the "
      "Allegretto of the Pleyel quartet BenP 312, printed as 'No. 3' (RISM 1001353670, BenP 312/ii) and copied in "
@@ -102,10 +106,12 @@ ROWS = [
      "(RISM 450016231, incipit 1.1.1, Moderato), in Cambridge 'La partenza della gran duchessa :. per cembalo e "
      "violino' (RISM 806294034) and in Rome (RISM 853000490): all 10 notes, two rising arpeggios each held on C sharp "
      "for a bar, agree in every copy. The violin's entry (incipit 1.1.2) has no counterpart; the other records encode "
-     "one incipit."),
+     "one incipit. Squire's catalogue of the King's Music Library (1929) lists this copy as an anonymous 'Sonata in "
+     "one movement (\'Les Adieux de Madame.\')'."),
     ("850667212", "Rinck", C, "secure", "new",
-     "This Naples organ sonata (incipit 1.1.1, D major) opens like Rinck's sonata 'ex D#. 5.' in Brescia (RISM "
-     "650009155, I-BREd DKA M 1290, incipit 1.1.1): all 14 notes agree, rhythm included, C natural too."),
+     "This Naples organ sonata (incipit 1.1.1, D major) opens like Rinck's sonata 'ex D#. 5.' in Brixen (Bressanone; "
+     "RISM 650009155, I-BREd DKA M 1290, incipit 1.1.1), which the copy marks 'opus 38' (RISM: the 21 Orgelstücke, "
+     "Breitkopf & Härtel 1816): all 14 notes agree, rhythm included, C natural too."),
     ("850778383", "Rauzzini", C, "secure", "new",
      "The first of the 'VI | Sonate | per | Cimbalo, e | Con accompagnam.to di Violino' in Parma (incipit 1.1.1, "
      "Allegro, C major) is 'SONATA | I.' of a Rauzzini print (RISM 1001378867, [after 1771], incipit 1.1.1): all 11 notes "
@@ -123,7 +129,8 @@ ROWS = [
      "notes of the Copenhagen incipit agree, rhythm included. The 'Divertimento à due Flauti Traversi | Del Sig: "
      "Filippo Ruge' in Udine (RISM 850001811) and a Karlsruhe duet (RISM 453002343) have the first 12. The Karlsruhe "
      "record says the movement is also in a flute duet attributed to 'Ferrari' (D-KA Mus. Hs. 132) and cross-references "
-     "Domenico Ferrari as Conjectural, so a second composer is named."),
+     "Domenico Ferrari as Conjectural; that Ferrari duet (RISM 453002094, 'Del Sige: Ferrari', second flute only) "
+     "cross-references Ruge in turn. A second composer is named, so the attribution is disputed."),
     # probable
     ("250011013", "Manfredini", P, "disputed", "new",
      "The Andante (incipit 1.2.1, F major) of this Gotha harpsichord sonata has, a tone higher, the voice of an 'Aria "
