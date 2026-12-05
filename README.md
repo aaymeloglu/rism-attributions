@@ -20,8 +20,8 @@ The results, with each anonymous copy's movements rendered next to the attribute
 | of which the anonymous title already names the work (one known composer) | 0 | 0 | 0 | 1 | 44 |
 | of which already noted in RISM | 10 | 13 | 16 | 3 | 35 |
 | Probably the same music (transposed, arranged, partial, or part of a vocal work) | 20 | 18 | 24 | 7 | 29 |
-| Unresolved | 10 | 5 | 23 | 4 | 8 |
-| Rejected | 42 | 52 | 75 | 14 | 70 |
+| Unresolved | 10 | 5 | 24 | 4 | 8 |
+| Rejected | 42 | 52 | 74 | 14 | 70 |
 
 A source with leads in more than one genre is counted once, under the genre searched first. 16 symphony, 10 concerto, 15 opera, 24 sonata and 3 overture
 matches agree in two or more movements or numbers; the others agree in one, sometimes

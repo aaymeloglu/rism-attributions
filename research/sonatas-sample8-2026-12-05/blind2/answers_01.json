@@ -1,0 +1,30 @@
+[
+ {"item": "KFCLN",
+  "candidates": {
+   "A": {"verdict": "same", "notes_agreeing": 10, "reason": "Top voice of the anonymous chords is E5 F#5 | B4 C#5 | D5 C#5 B4 C#5 B4 A4 | C#5 B4. Candidate has E5 F#5 | B4 C#5 | D5 C#5 B4 C#5 B4 A4, identical in pitch and rhythm for all of its 10 notes, same key."},
+   "B": {"verdict": "different", "reason": "Bass vocal line A3 G#3 | F#3 G#3 A3 B3 | E3 in quarter-eighth rhythm; no relation to E F# | B C# | D C# B C# B A in dotted quarters."},
+   "C": {"verdict": "same", "notes_agreeing": 12, "reason": "E5 F#5 | B4 C#5 | D5 C#5 B4 C#5 B4 A4 | C#5 B4 matches the anonymous top voice exactly through all four of its bars, then the candidate repeats the phrase."},
+   "D": {"verdict": "different", "reason": "G5 F#5 E5 | D5 A4 D5 E5 | F#5 E5 G5 F#5 E5 in D major, quarter-eighth rhythm after rests; contour and rhythm differ from E F# | B C# | D C# B C# B A."}
+  }},
+ {"item": "BPWVZ",
+  "candidates": {
+   "A": {"verdict": "same", "notes_agreeing": 9, "reason": "After rests: G4 A4 B4 | C5 C5 B4 A4 | G4 D5 E5 F5, all 11 pitches as in the anonymous line at the same pitch. Only B4 (quarter against eighth) and G4 (dotted quarter against quarter) differ in length, where the anonymous bars are under-length as catalogued. Text also begins 'Vous enflammez'."},
+   "B": {"verdict": "same", "notes_agreeing": 9, "reason": "G4 A4 B4 | C5 C5 B4 A4 | G4 D5 E5 F5 matches all 11 anonymous pitches; B4 and G4 are longer, which fills the 6/8 bar correctly. The candidate then continues G5 A5 F5 E5 D5 C5 past the end of the anonymous opening. Same opening words."},
+   "C": {"verdict": "same", "notes_agreeing": 9, "reason": "After rests: G4 A4 B4 | C5 C5 B4 A4 | G4 D5 E5 F5, the same 11 pitches at the same pitch, with only the B4 and G4 durations differing. Same voice (S) and same opening words."},
+   "D": {"verdict": "different", "reason": "Pitch order G3 A3 B3 C4 | C4 B3 A3 G3 D4 E4 F4 coincides with the anonymous G A B C C B A G D E F an octave lower, but it is stepwise scale material. The rhythm and metric placement disagree entirely: 2/4 with 32nd-note slides and C arriving before the barline, against 6/8 even eighths. The text is a different German one."}
+  }},
+ {"item": "VNWJB",
+  "candidates": {
+   "A": {"verdict": "same", "notes_agreeing": 10, "reason": "Top voice of the anonymous chords is E5 F#5 | B4 C#5 | D5 C#5 B4 C#5 B4 A4 | C#5 B4. Candidate has E5 F#5 | B4 C#5 | D5 C#5 B4 C#5 B4 A4, identical in pitch and rhythm for all of its 10 notes."},
+   "B": {"verdict": "different", "reason": "G5 F#5 E5 | D5 A4 D5 E5 | F#5 E5 G5 F#5 E5 in D major with quarter-eighth rhythm; unrelated to E F# | B C# | D C# B C# B A in dotted quarters."},
+   "C": {"verdict": "same", "notes_agreeing": 12, "reason": "E5 F#5 | B4 C#5 | D5 C#5 B4 C#5 B4 A4 | C#5 B4 matches the anonymous top voice exactly through all four bars, then the candidate repeats the phrase."},
+   "D": {"verdict": "same", "notes_agreeing": 12, "reason": "D5 E5 | A4 B4 | C5 B4 A4 B4 A4 G4 | B4 A4 is the anonymous top voice E F# | B C# | D C# B C# B A | C# B exactly a whole tone lower (G major instead of A major), with identical rhythm for all 12 notes."}
+  }},
+ {"item": "SLKMQ",
+  "candidates": {
+   "A": {"verdict": "unsure", "reason": "Pitch sequence A4 (A4) Bb4 C#5 | D5 E5 F5 | G5 E5 D5 | C#5 agrees with the anonymous A4 | Bb4 | C#5 D5 E5 F5 G5 E5 D5 C#5 for 10 pitches at the same pitch, including the augmented second and the skip G to E. But the rhythm and metre are wholly different (3/2 vocal half and quarter notes against 2/4 half notes and a sixteenth run), and it then goes to A4 where the anonymous line goes to D5. It could be an instrumental variant of the same theme or a coincidence of a D-minor scale figure."},
+   "B": {"verdict": "different", "reason": "C5 Bb4 A4 Bb4 | C5 C5 C5 C5 D5 E5 F5 D5 in repeated sixteenths; no long opening notes and no C#, so the contour differs from A | Bb | C# D E F G E D C#."},
+   "C": {"verdict": "different", "reason": "A4 Bb4 C5 C5 | A4 Bb4 C5 C5 in dotted rhythm with C natural (F major Kyrie); it shares only the rising A Bb C, and rhythm and continuation differ."},
+   "D": {"verdict": "different", "reason": "E5 F5 | G5 E5 C5 C5 E5 F5 A5 in C major, a broken-triad figure; no relation to A | Bb | C# D E F G E D C#."}
+  }}
+]
