@@ -1,0 +1,91 @@
+[
+ {
+  "item": "VGRGW",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "Eb G Bb Eb arpeggio in 2/4 with dotted rhythm; anonymous is rest D D D | E F# G. A. G A — no agreement"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "C then sextuplet run C D E F G, F E E D; anonymous begins rest D D D repeated notes then E F# G — contour and rhythm differ"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "bass solo after 4 bars rest: B B | B A G F# G | F#; anonymous D D D | E F# G A G A | B — different contour and rhythm"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 13,
+    "reason": "rest D D D | E F# G. (grace B) A G A | B B C D E — same pitches and rhythm; dotted A e. vs A e plus grace note is a copying difference"
+   }
+  }
+ },
+ {
+  "item": "SNDXR",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "G A B C D E F# G D B scale run in G; anonymous D Eb F then repeated F on offbeats with rests — different"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "D Eb F, rest F rest F rest F | rest Bb C. D Eb. F G. Eb | D — identical pitches and rhythm; B continues Eb F"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "rest G C. D E. F | G. G A. A — dotted rising line in C, unlike D Eb F + repeated offbeat Fs"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "D E F G | A A D D quarters; anonymous has sixteenth D Eb F then offbeat F repetitions — different"
+   }
+  }
+ },
+ {
+  "item": "JGRVL",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "Bb | F Eb D (triplet) D, rest Eb F, G A Bb | A G F F — identical pitches and triplet rhythm, continues further"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "A B C# | D D C# C# B B A A descending dotted pairs in D; nothing like Bb | F Eb D D triplets"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C rest rest C D E | F rest rest F E D — quarter-plus-eighth pattern, differs from Bb | F Eb D triplets"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "Bb | F Eb D D(tied) D Eb F G A Bb | A G F F — same; tie vs rest is a copying difference, trills added"
+   }
+  }
+ },
+ {
+  "item": "HFXRC",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "E E | E D C# | D E F# C# B in A major; anonymous B B C D E | D B D — different"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "G C B C D | E D rest | F E rest; anonymous B B C D E | D B D — only a generic sixteenth run, rhythm and pitches differ"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "E B C | B A | G F# — descending vocal line; anonymous B B C D E | D B D rising — different"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 16,
+    "reason": "B B C D E | D B D | B B C D E | D C B — identical to the first four bars of the anonymous"
+   }
+  }
+ }
+]

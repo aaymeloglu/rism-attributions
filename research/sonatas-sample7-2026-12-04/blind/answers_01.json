@@ -1,0 +1,92 @@
+[
+ {
+  "item": "MPHJN",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "A (g)G F# G | A A (g)F# E D | G G A A — identical pitches and rhythm; grace notes only differ in value"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "A (g)G F# G | A A (g)F# E D | G G A A identical, then continues B G B D C B"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "C (g)Bb A Bb | C C (g)A G F | Bb Bb C C — same line a ninth lower in Bb"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "A (g)G F# G | A A (g)F# E D | G G A A identical in pitch and rhythm"
+   }
+  }
+ },
+ {
+  "item": "XQWQX",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "Bb C Bb A F dotted figure in F major, no relation to F# - E - | F# - E - | A F#G A..."
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "F# - E - | F# - E - | A - F#G A F#G A F#G identical; only barring differs"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "A F# G A B B A G — begins like the later figure but rhythm (dotted s/32nd) and continuation differ; no rest-punctuated opening"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "dotted A Bb | C C C D C Bb in F major; unrelated contour and rhythm"
+   }
+  }
+ },
+ {
+  "item": "TQBPJ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A Bb C C vocal Kyrie in 2/4; no relation to G D-C-D-E figuration"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "F E D E F | G F G A A — different contour and rhythm, 2/4 in C"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C# D | E D E D C# B A A in A major; unrelated"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "rest D D D | E F# G ... ; repeated-note opening unlike G D C D E figure"
+   }
+  }
+ },
+ {
+  "item": "NDBQB",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "D D E C | B B B C A | G D G B identical pitches and rhythm"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "F# F F# A G | D E F# — dotted rhythm, different contour"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "A~A B G repeated, then F# D E D C# D; unrelated"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "Bb Bb Bb C Ab | G G G Ab F in 2/4; repeated-note sequence only loosely similar, rhythm and continuation differ"
+   }
+  }
+ }
+]

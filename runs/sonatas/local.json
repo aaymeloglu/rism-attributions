@@ -1359,6 +1359,63 @@
      "notes": 12
     }
    ]
+  },
+  {
+   "anon": "136770",
+   "leads": [
+    {
+     "composer": "Bassani, Giovanni Battista",
+     "matched": [
+      "1.1.1 Allegro"
+     ],
+     "sources": [
+      "110089",
+      "121160"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "110089",
+     "composer": "Bassani, Giovanni Battista",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 12
+    },
+    {
+     "id": "121160",
+     "composer": "Bassani, Giovanni Battista",
+     "movements": [
+      "1.1.1 Allegro"
+     ],
+     "notes": 12
+    }
+   ]
+  },
+  {
+   "anon": "852031788",
+   "leads": [
+    {
+     "composer": "Ozi, Etienne",
+     "matched": [
+      "1.1.1 Grazioso"
+     ],
+     "sources": [
+      "1001381972"
+     ]
+    }
+   ],
+   "candidates": [
+    {
+     "id": "1001381972",
+     "composer": "Ozi, Etienne",
+     "movements": [
+      "1.1.1 Grazioso"
+     ],
+     "notes": 12
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,89 @@
+[
+ {
+  "item": "ZRMFS",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "Bb Eb Eb F G | G F Eb D Eb: rising fourth and stepwise vocal line in Eb, unrelated to the rest-E-F# / E D C# D figure"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "G A B C D | D C B A G D: rising scale in long notes, no rests; contour and rhythm unrelated"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "F# rest F# E rest D | C# C# D D E F# F# F#: repeated-eighth accompaniment, rhythm and contour differ"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 13,
+    "reason": "rest E F# rest E D C# D | E A C# D C# B: same pitches and rhythm an octave higher as the bass's upper part; the vl B is an eighth followed by figuration where the bass has B and E quarters"
+   }
+  }
+ },
+ {
+  "item": "MFLLP",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "rest C C B G D D | E D C B A B G: eighth-note line in C, unrelated to the sixteenth-note run D E F# G B A G"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "vocal bass C C D E E E E F | A G: different rhythm and contour"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "G q. A F F G G | E q. F D D E E: dotted descending sequence, unrelated"
+   },
+   "D": {
+    "verdict": "unsure",
+    "reason": "D E F# G B A G A C B A agrees with the anonymous run for 11 sixteenths (an octave lower). In bar 2 the anonymous has B G A F# G D cadencing, against D's B A G A B D C B continuing the sequence. Metre also differs (c vs 3/4)"
+   }
+  }
+ },
+ {
+  "item": "GDWLR",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C q then sextuplet run C D E F G | F E E D: rising run against the anonymous descending D C B A G; different"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "E C# | B A rest F# D | C# B: paired-sixteenth sequence, unrelated contour and rhythm"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "F Eb D C Bb | Eb (F) Eb D Eb F G | C C C F is the anonymous D C B A G | C C B C D E | A A A D a minor third higher; the turn is written with a grace note"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "rest F | F Eb D D D C Bb Bb in triplet sixteenths: shares a descending step pattern but rhythm and continuation differ"
+   }
+  }
+ },
+ {
+  "item": "GRDWT",
+  "candidates": {
+   "A": {
+    "verdict": "same",
+    "notes_agreeing": 20,
+    "reason": "G F# E D C B A G (G) A | F# E D# C# B A G F# (F#) G: identical pitches and rhythm"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "rest E G F# E D | C B A G A. B G: shares the descending scale but starts on E after a rest and then continues A. B G F# E G, unlike the anonymous appoggiatura to A h and sequence on F#"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "C | F F F E D C Bb A G F | E F G F E: repeated notes before the scale and a different continuation; generic descending scale only"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "G | C D C B C. D E ... G G A B | C B A G F E D C: rising opening; only the descending scale is shared"
+   }
+  }
+ }
+]
