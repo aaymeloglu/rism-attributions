@@ -1,0 +1,109 @@
+[
+ {
+  "item": "NFTZH",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "repeated G# in 3/8, then B. E B; it does not have the anonymous line's B B | B. D G D shape"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "Eb F | G G in 3/4, then arpeggio G Bb Eb Bb G; no agreement"
+   },
+   "C": {
+    "verdict": "unsure",
+    "reason": "flute bars 4-6 (B B | B. D G D | B) match the whole anonymous figure; the anonymous part then rests, so too little to go beyond the shared figure"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "repeated F#3 in dotted rhythm in common time; contour and metre differ"
+   }
+  }
+ },
+ {
+  "item": "QVMFQ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "D whole note, then repeated D, E, F# in long values; the anonymous line is F F F F Bb in quarters and eighths"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "2/4 repeated A's after D; it shares only the generic repeated-note idea"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Eb F G F Eb D C | C B; contour unrelated to F F F F Bb"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "dotted figures A Bb C C C D C Bb; it does not follow the anonymous repeated-note pattern"
+   }
+  }
+ },
+ {
+  "item": "QBJSB",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "sixteenth-note figuration F E F C F A; no relation to A F E D A D"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "D | G F# G repeated; does not match A F E D A D"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "A F E D A D | C# A D G A F E | D, identical pitches and rhythm; it continues beyond"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "D | G G G A Bb A ...; contour differs"
+   }
+  }
+ },
+ {
+  "item": "JXHTJ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "repeated C/F chords and scalar sixteenths; unrelated"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "A | E. F# E D C# E; differs from C C B G D D"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "long C, then a grace figure and detached A G A Bb; unrelated"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 13,
+    "reason": "C C B G D D | E D C B A B G, identical pitches and rhythm; it continues beyond"
+   }
+  }
+ },
+ {
+  "item": "GWGMB",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "F# G A D | C#, in common time; it does not match B C D G | F# G A"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "G. then a descending 32nd run, D C Bb A; unrelated"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "Eb F G F Eb D C | C B; unrelated"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "F C half notes, then triplet turns; unrelated"
+   }
+  }
+ }
+]

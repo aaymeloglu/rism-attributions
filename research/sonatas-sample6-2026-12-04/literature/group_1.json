@@ -1,0 +1,79 @@
+[
+ {
+  "anon_id": "550265356",
+  "genre": "sonatas",
+  "anon_label": "Sonatas; Manuscript copy; CZ-KRa A 570",
+  "composer": "Bertali, Antonio (1605-1669)",
+  "attribution": "secure",
+  "note": "The first violin of this Kroměříž sonata for violins, cornetti and organ (incipit 1.1.1) matches the first violin of Bertali's 'SONATA. a: 13' in the same collection (RISM 550000572, CZ-KRa A 558, headed 'A: Dno: Antonio Bertali: Ao 1669', incipit 1.1.1) for all 13 notes, rhythm included. The anonymous copy's surviving parts are fewer (two violins, two cornetti, organ), so it may be a reduced scoring.",
+  "comparators": [
+   {
+    "id": "550000572",
+    "label": "Sonatas; Manuscript copy; CZ-KRa A 558",
+    "references": [
+     "Caroli de Liechtenstein - Castelcorno Episcopi Olomucensis operum artis musicae collectio Cremsiri Reservata. Pars prima: A - SW, Pars secunda SW - Z (2vol.). [SehnalO 1997, no.65]",
+     "Hudební archiv kolegiátního kostela sv. Mořice v Kroměříži. [BreitenbacherK 1928, Br. IV 113]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "452517200",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–D minor; Manuscript copy; D-Bsommer Mus.ms. S 1",
+  "composer": "Corelli, Arcangelo (1653-1713)",
+  "attribution": "secure",
+  "note": "Three pieces in this Berlin keyboard book are a keyboard arrangement of Corelli's trio sonata op. 2 no. 2 (MarC 2.2) in D minor: the Adagio (incipit 1.1.1) matches the Allemanda (1.1.1) of a Berlin copy (RISM 452504371, D-B Am.B 249 (14)) for all 15 notes, the Corrente (1.2.1) the Corrente (1.2.1) of a Schwerin copy (RISM 240006680) for all 9, and the Gig. (1.3.1) the Giga of the printed op. 2 (RISM 1001222498, 'SONATA II') for all 14, rhythm included. The corrente's opening is also returned under other composers; the allemanda and giga are Corelli's alone.",
+  "comparators": [
+   {
+    "id": "1001222498",
+    "label": "Sonatas–D minor; Print",
+    "references": []
+   },
+   {
+    "id": "240006680",
+    "label": "Sonatas–D minor; Manuscript copy; MarC 2.2; D-SWl Mus.1544",
+    "references": [
+     "Die Überlieferung der Werke Arcangelo Corellis. Catalogue raisonné (Arcangelo Corelli. Historisch-kritische Gesamtausgabe der musikalischen Werke, Suppl.). [MarC, 2.2]"
+    ]
+   },
+   {
+    "id": "452504371",
+    "label": "Sonatas–D minor; Manuscript copy; MarC 2.2; D-B Am.B 249 (14)",
+    "references": [
+     "Die Überlieferung der Werke Arcangelo Corellis. Catalogue raisonné (Arcangelo Corelli. Historisch-kritische Gesamtausgabe der musikalischen Werke, Suppl.). [MarC, 2.2]"
+    ]
+   }
+  ]
+ },
+ {
+  "anon_id": "600236737",
+  "genre": "sonatas",
+  "anon_label": "Sonatas; Manuscript copy; A-Wn E. M. 92c",
+  "composer": "Fiorè, Andrea Stefano (1686-1732)",
+  "attribution": "secure",
+  "note": "The opening Grave of this Vienna sonata from the Este collection (incipit 1.1.1, 3/2) is the Largo of a Berlin sinfonia under Andrea Stefano Fiorè (RISM 469360503, D-Bsa SA 3605 (3), incipit 1.1.1): the 14 notes agree, rhythm included, except that Vienna ties the A over the bar where Berlin repeats it. Two more attributed copies agree.",
+  "comparators": [
+   {
+    "id": "469360503",
+    "label": "Symphonies–D major; Manuscript copy; D-Bsa SA 3605 (3)",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "500230869",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–C major; Manuscript copy; HR-OSm M - 3/107",
+  "composer": "Grill, Franz (1756c-1792)",
+  "attribution": "secure",
+  "note": "The first of three Osijek sonatas for violin and harpsichord (incipit 1.1.1, Allegro, 2/4) matches the Allegro of Franz Grill's C major sonata in Warsaw (RISM 300043738, PL-Wn Mus.1356, incipit 1.1.1) for all 20 notes, rhythm included.",
+  "comparators": [
+   {
+    "id": "300043738",
+    "label": "Sonatas–C major; Manuscript copy; PL-Wn Mus.1356",
+    "references": []
+   }
+  ]
+ }
+]

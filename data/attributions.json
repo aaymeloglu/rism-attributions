@@ -2685,6 +2685,107 @@
   "identified": "2026-10-03"
  },
  {
+  "id": "136770",
+  "genre": "sonatas",
+  "label": "Sonatas–A major; Manuscript copy; US-LAuc M401 P98s",
+  "shelfmark": "US-LAuc M401 P98s",
+  "leads": [
+   {
+    "composer": "Bassani, Giovanni Battista (1650c-1716)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "This continuo part, 'Sonata: 7' among the manuscript additions to a Los Angeles copy of Purcell's 'Sonnata's of III parts' (incipit 1.1.1, Allegro, A major), rests four bars and then enters with the subject that opens the first violin of Bassani's A major 'Sonata 7.ma' (HasB 5/7; RISM 110089, US-Cu MS 959, and RISM 121160, US-AAu M312.4.B32, both incipit 1.1.1): the first 12 notes agree, rhythm included, until the bass cadences on a quarter note where the violin runs on. The attributed copies encode only the first violin, so this is a fugal entry of the same subject in the bass, and the sonata number agrees. RISM's key, A major, is written with two sharps in the anonymous part and in the Chicago copy, an older notation of the key, not a different one; the Ann Arbor record says its incipit adds the third sharp in transcription.",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro",
+      "voice": "bc",
+      "text": "",
+      "anon": {
+       "clef": "F-4",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "=4/8-,E4F8-{6ED}{8CD}/{E,,A}{,C6DC},,4B,E/,,A{8A,D}{EDE,,E}/4A"
+      },
+      "notes": 20,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "110089",
+       "incipit": "1.1.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "8-''E4F8-{6ED}{8CD}/{E'A}{''C6DC}{'8B''6CD}{EDC'B}/"
+      },
+      "witnesses": [
+       {
+        "source": "121160",
+        "source_inc": "1.1.1 Allegro",
+        "source_voice": "vl 1",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       }
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro"
+    ],
+    "agreeing_copies": [
+     "110089",
+     "121160"
+    ],
+    "agreeing_manuscripts": [
+     "University of Chicago, Joseph Regenstein Library, Special Collections (US-Cu), MS 959",
+     "University of Michigan, Music Library (US-AAu), M312.4.B32"
+    ],
+    "sources": [
+     {
+      "id": "110089",
+      "label": "Sonatas–A major; Manuscript copy; HasB 5/7; US-Cu MS 959"
+     },
+     {
+      "id": "121160",
+      "label": "Sonatas–A major; Manuscript copy; HasB 5/7; US-AAu M312.4.B32"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "702020077",
   "genre": "operas",
   "label": "Airs–F major (Arrangement); Manuscript copy; F-SOM ms. 1691",
@@ -4517,6 +4618,85 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "550265356",
+  "genre": "sonatas",
+  "label": "Sonatas; Manuscript copy; CZ-KRa A 570",
+  "shelfmark": "CZ-KRa A 570",
+  "leads": [
+   {
+    "composer": "Bertali, Antonio (1605-1669)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The first violin of this Kroměříž 'SONATA a 13 istrom.' of about 1670, of which five parts survive (incipit 1.1.1), matches the first violin of Bertali's 'SONATA. a: 13' in the same collection (RISM 550000572, CZ-KRa A 558, headed 'A: Dno: Antonio Bertali: Ao 1669', incipit 1.1.1) for all 13 notes, rhythm included. Brewer (2016) lists both, A 570 as an anonymous sonata a 13 with two cornetti and A 558 as Bertali's, without linking them.",
+    "date": "2026-12-04",
+    "class": "date-early",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "c",
+       "data": "4-{''8CC}{'BG''DD}/4ED{8C'6BA}{8BG}/"
+      },
+      "notes": 11,
+      "overlap": 11,
+      "from_start": 11,
+      "counts": true,
+      "match": {
+       "source": "550000572",
+       "incipit": "1.1.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "c",
+       "data": "4-8{''CC}{'BG''DD}/4ED{8C'6BA}{8BG}/{AB''CE}4.D8D4/C"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1"
+    ],
+    "agreeing_copies": [
+     "550000572"
+    ],
+    "agreeing_manuscripts": [
+     "Arcibiskupský zámek - Hudební sbírka (CZ-KRa), A 558"
+    ],
+    "sources": [
+     {
+      "id": "550000572",
+      "label": "Sonatas; Manuscript copy; CZ-KRa A 558"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "142251",
   "genre": "operas",
   "label": "Artaserse (Excerpts); Manuscript copy; US-Wc M1505.A2 A79",
@@ -4652,6 +4832,237 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-12-01"
+ },
+ {
+  "id": "850809152",
+  "genre": "sonatas",
+  "label": "Sonata pastorale; Manuscript copy; I-Gl M. (3) 22.21.",
+  "shelfmark": "I-Gl M. (3) 22.21.",
+  "leads": [
+   {
+    "composer": "Besozzi, Alessandro (1702-1793)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "anonymous-record",
+    "note": "The anonymous record already names Alessandro Besozzi: Nikolaus Delius took this Genoa 'Sonata pastorale' to be Dothel's arrangement of two movements by Besozzi and two by Tartini. The first two agree with the Besozzi sonata at Berkeley (RISM 135789, US-BEm Italian MS 78): the Andante (1.1.1) for all 16 notes of the Genoa incipit and the Allegretto (1.2.2) with its Allegro (1.2.1) for all 15, rhythm included.",
+    "date": "2026-12-04",
+    "class": "known",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.2.2 Allegretto -> 135789 1.2.1 Allegro"
+    ],
+    "anonymous_record_authorship": [
+     "Attribuzione effettuata da Nikolaus Delius: copia probabile di Dothel che avrebbe arr. i movimenti 1 e 2 da Alessandro Besozzi e 3 e 4 da Tartini (?)."
+    ],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Andante",
+      "voice": "fl1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "{''3DC'BA}/8G''4G{3DC'BA}8G''4G{3GFED}/"
+      },
+      "notes": 15,
+      "overlap": 15,
+      "from_start": 15,
+      "counts": true,
+      "match": {
+       "source": "135789",
+       "incipit": "1.1.1 Andante",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "{''3DC'BA}/8G''4G{3DC'BA}8G''4G{3GFED}/{EDC'B}{AGFE}{8D''C}{'3BA6G}8G-"
+      },
+      "witnesses": [
+       {
+        "source": "190019962",
+        "source_inc": "1.1.1",
+        "source_voice": "vl 1",
+        "overlap": 15,
+        "agree": 15,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "453001950",
+        "source_inc": "1.1.1 Andante",
+        "source_voice": "fl",
+        "overlap": 15,
+        "agree": 15,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "453013184",
+        "source_inc": "1.1.1 Andante",
+        "source_voice": "fl 1",
+        "overlap": 15,
+        "agree": 15,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "469334800",
+        "source_inc": "1.1.1 Sonata. Andante.",
+        "source_voice": "vl 1",
+        "overlap": 15,
+        "agree": 15,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "850712746",
+        "source_inc": "1.1.1 And:e",
+        "source_voice": "vl",
+        "overlap": 15,
+        "agree": 15,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     },
+     {
+      "incipit": "1.2.2 Allegretto",
+      "voice": "fl1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "''8D/D4G{6EC}/8D4G{6EC}/{8D6EC}{8D6EC}/"
+      },
+      "notes": 14,
+      "overlap": 14,
+      "from_start": 14,
+      "counts": true,
+      "match": {
+       "source": "135789",
+       "incipit": "1.2.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "''8D/D4G{6EC}/8D4G{6EC}/{8D6EC}{8D6EC}/{D'BAG}''4C/{'6B''xCCD}"
+      },
+      "witnesses": []
+     },
+     {
+      "incipit": "1.3.3 Largo",
+      "voice": "fl1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "12/8",
+       "data": "=2/{8.E6F8E}4A8E{6EtD}4D+D8C/{'B''DG}q'8B4A8G4.G4-8-/"
+      },
+      "notes": 12,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Andante",
+     "1.2.2 Allegretto"
+    ],
+    "agreeing_copies": [
+     "135789",
+     "190019962",
+     "453001950",
+     "453013184",
+     "469334800",
+     "850712746"
+    ],
+    "agreeing_manuscripts": [
+     "Badische Landesbibliothek, Musiksammlung (D-KA), Mus. Hs. 41",
+     "Biblioteca del Conservatorio di Musica Benedetto Marcello (I-Vc), Busta 13.55",
+     "Jean Gray Hargrove Music Library - University of California (US-BEm), Italian MS 78",
+     "Musik- och teaterbiblioteket (S-Skma), Leuhusens saml.",
+     "Sing-Akademie zu Berlin, Notenarchiv (D-Bsa), SA 3348",
+     "Staats- und Stadtbibliothek (D-As), 4 Cod mus 42-26"
+    ],
+    "sources": [
+     {
+      "id": "135789",
+      "label": "Sonatas–G major; Manuscript copy; US-BEm Italian MS 78"
+     },
+     {
+      "id": "190019962",
+      "label": "Sonatas–G major; Manuscript copy; S-Skma Leuhusens saml."
+     },
+     {
+      "id": "453001950",
+      "label": "Sonatas–G major; Manuscript copy; GroT 3795-G; D-KA Mus. Hs. 41"
+     },
+     {
+      "id": "453013184",
+      "label": "Sonatas–G major; Manuscript copy; GroT 3795-G; D-As 4 Cod mus 42-26"
+     },
+     {
+      "id": "469334800",
+      "label": "Sonatas–G major; Manuscript copy; D-Bsa SA 3348"
+     },
+     {
+      "id": "850712746",
+      "label": "Sonatas–G major; Manuscript copy; I-Vc Busta 13.55"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
  },
  {
   "id": "118919",
@@ -5942,6 +6353,85 @@
   "identified": "2026-12-01"
  },
  {
+  "id": "141670",
+  "genre": "sonatas",
+  "label": "Sonatas–E minor; Manuscript copy; US-Bu H. C. Robbins Landon Collection, Scores |x781A, Box 6",
+  "shelfmark": "US-Bu H. C. Robbins Landon Collection, Scores |x781A, Box 6",
+  "leads": [
+   {
+    "composer": "Brühl, Hans Moritz von (1736-1809)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "'Sonata 4' in a Boston keyboard convolute (incipit 1.1.1, Allegro, E minor) is 'Sonata IV.' of the six harpsichord sonatas 'du Comte de Brühl de Martinskirch' in Dresden (RISM 211020220, D-Dl Mus.3719-T-1, incipit 1.1.1): all 18 notes and both grace notes agree, rhythm included.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro",
+      "voice": "cemb",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "{''6GFED}{C'BAG}q4G2A/{''6FExDxC}{'BAGF}q4F2G/"
+      },
+      "notes": 18,
+      "overlap": 18,
+      "from_start": 18,
+      "counts": true,
+      "match": {
+       "source": "211020220",
+       "incipit": "1.1.1 Allegro",
+       "voice": "cemb",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "{6''GFED}{C'BAG}q4G2A/{6''FExDxC}{'BAGF}q4F2G/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro"
+    ],
+    "agreeing_copies": [
+     "211020220"
+    ],
+    "agreeing_manuscripts": [
+     "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB) (D-Dl), Mus.3719-T-1"
+    ],
+    "sources": [
+     {
+      "id": "211020220",
+      "label": "Sonatas–E minor; Manuscript copy; D-Dl Mus.3719-T-1"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "800261847",
   "genre": "symphonies",
   "label": "Symphonies–F major; Manuscript copy; GB-Lbl R.M.21.d.13.",
@@ -6931,6 +7421,85 @@
   "identified": "2026-12-04"
  },
  {
+  "id": "851000021",
+  "genre": "sonatas",
+  "label": "Sonatas–B♭ major; Manuscript copy; I-Mc A/24/8/16 III",
+  "shelfmark": "I-Mc A/24/8/16 III",
+  "leads": [
+   {
+    "composer": "Chiabrano, Carlo Giuseppe Valentino (1723*)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "name-only",
+    "prior": "new",
+    "note": "This Milan violin sonata (incipit 1.1.1, Allegro, B flat) is the sonata 'Del Signore Scabrange' in Brussels, 'Sonata 4' (RISM 704004011, B-Bc 5661/3, incipit 1.1.1): all 14 notes agree, rhythm included; the Brussels record notes a second copy there (5661/4) headed 'Del Signor Chabran'. Both copies name only Chabran; RISM identifies him as Carlo Giuseppe Valentino Chiabrano. Another anonymous Brussels copy, marked 'Ch.' in its corner (RISM 702000434, B-Bc 73128), has the same opening, read as the same in the blind round.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro",
+      "voice": "vl",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "c",
+       "data": "'4B/{(''8FED)}4D(8-{EF})({8GAB})/({8AGF})4F"
+      },
+      "notes": 12,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "704004011",
+       "incipit": "1.1.1 Allegro",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "c/",
+       "data": "4'B/({8''FED})4D4(8-{EF};3)({8GAB})/({8AGF})4F-({8FDF})/4E({8FCF})4D({8FD'B})/4AB"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro"
+    ],
+    "agreeing_copies": [
+     "704004011"
+    ],
+    "agreeing_manuscripts": [
+     "Conservatoire royal de Bruxelles, Bibliothèque - Koninklijk Conservatorium Brussel, Bibliotheek (B-Bc), 5661/3"
+    ],
+    "sources": [
+     {
+      "id": "704004011",
+      "label": "Sonatas–B♭ major; Manuscript copy; B-Bc 5661/3"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "851002699",
   "genre": "concertos",
   "label": "Concertos–D major; Manuscript copy; I-Mdemicheli MSS.Mus 114",
@@ -7709,6 +8278,85 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "850694377",
+  "genre": "sonatas",
+  "label": "Sonatas–G major; Manuscript copy; I-SSVcap Ms 464@1",
+  "shelfmark": "I-SSVcap Ms 464@1",
+  "leads": [
+   {
+    "composer": "Cimarosa, Domenico (1749-1801)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "'Sonata Prima' of four anonymous harpsichord sonatas from San Severo (I-SSVcap Ms 464, incipit 1.1.1, G major) is the third of the 'Sonate per Organo Del Sig.r D. Domenico Cimarosa' in the same library (RISM 850692222, Ms 457@3, incipit 1.1.1): all 21 notes agree, rhythm included. The other three sonatas of Ms 464 open like nos. 9, 11 and 2 of Ms 457 (RISM 850692709, 850692878, 850692221); they are outside this sample.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1",
+      "voice": "cemb",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "{6'BAB''C}/4'B''GD'B/''C'A--/{8''AGFE}{DC'BA}/4B''DG-/"
+      },
+      "notes": 21,
+      "overlap": 21,
+      "from_start": 21,
+      "counts": true,
+      "match": {
+       "source": "850692222",
+       "incipit": "1.1.1",
+       "voice": "org",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "{6'BAB''C}/4'B''GD'B/''C'A2-/{8''AGFE}{DC'BA}/4B''DG-/D'G{8''GFED}/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1"
+    ],
+    "agreeing_copies": [
+     "850692222"
+    ],
+    "agreeing_manuscripts": [
+     "Archivio capitolare della Cattedrale S. Maria Assunta (I-SSVcap), Ms 457@3"
+    ],
+    "sources": [
+     {
+      "id": "850692222",
+      "label": "Sonatas–G major; Manuscript copy; I-SSVcap Ms 457@3"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "859000310",
   "genre": "sonatas",
   "label": "Sonatas–C major; Manuscript copy; I-Vire 170",
@@ -8039,6 +8687,85 @@
      {
       "id": "1001281527",
       "label": "Sonatas–C major; Print"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
+  "id": "851002254",
+  "genre": "sonatas",
+  "label": "Sonatas–B♭ major; Manuscript copy; I-Mdemicheli MSS.Mus 10",
+  "shelfmark": "I-Mdemicheli MSS.Mus 10",
+  "leads": [
+   {
+    "composer": "Colla, Composer",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "name-only",
+    "prior": "new",
+    "note": "An unfinished organ sonata in a Milan keyboard collection (incipit 1.1.1, Allegro, B flat) is a harpsichord sonata of a book in the same private library titled 'Suonate p. il Cembalo 1781 Colla 1798' (RISM 851003185, I-Mdemicheli MSS.Mus 50, incipit 1.1.1): all 14 notes of the anonymous incipit agree, rhythm included. RISM heads the book's other sonatas only 'Colla', an unidentified composer. The same book holds three Galuppi sonatas (RISM 851003183, 851003186, 851003187; two with Torrefranca numbers), so 'Colla' on its title page may name the owner or copyist rather than the composer.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro",
+      "voice": "org",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "c/",
+       "data": "{6''DE8F}8.6-F-F-F/-{'B''CDEFGE}/6D"
+      },
+      "notes": 11,
+      "overlap": 11,
+      "from_start": 11,
+      "counts": true,
+      "match": {
+       "source": "851003185",
+       "incipit": "1.1.1 Allegro",
+       "voice": "cemb",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "c/",
+       "data": "{6''DE8F}8.6-F-F-F/-{'B''CD}{EFGE}/{6DE8F}"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro"
+    ],
+    "agreeing_copies": [
+     "851003185"
+    ],
+    "agreeing_manuscripts": [
+     "Biblioteca privata Jorxe De Micheli (I-Mdemicheli), MSS.Mus 50"
+    ],
+    "sources": [
+     {
+      "id": "851003185",
+      "label": "Sonatas–B♭ major; Manuscript copy; I-Mdemicheli MSS.Mus 50"
      }
     ]
    }
@@ -8614,6 +9341,260 @@
   "identified": "2026-12-01"
  },
  {
+  "id": "452517200",
+  "genre": "sonatas",
+  "label": "Sonatas–D minor; Manuscript copy; D-Bsommer Mus.ms. S 1",
+  "shelfmark": "D-Bsommer Mus.ms. S 1",
+  "leads": [
+   {
+    "composer": "Corelli, Arcangelo (1653-1713)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "Three pieces in this Berlin keyboard book are a keyboard arrangement of Corelli's trio sonata op. 2 no. 2 (MarC 2.2) in D minor: the Adagio (incipit 1.1.1) matches the Allemanda (1.1.1) of a Berlin copy (RISM 452504371, D-B Am.B 249 (14)) for all 15 notes (one dotted sixteenth and 32nd where Berlin has two sixteenths), the Corrente (1.2.1) the Corrente (1.2.1) of a Schwerin copy (RISM 240006680) for all 9, and the Gig. (1.3.1) the Giga of the printed op. 2 (RISM 1001222498, 'SONATA II') for all 14, rhythm included. The corrente's opening is also returned under other composers; the allemanda and giga are Corelli's alone.",
+    "date": "2026-12-04",
+    "class": "strong",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Adagio",
+      "voice": "cemb",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c/",
+       "data": "6-'A/{8.A''6D}{8.D6E}8xC'4A{''6.A3B}/{8xC6DE}{8.E6D}4D"
+      },
+      "notes": 11,
+      "overlap": 11,
+      "from_start": 11,
+      "counts": true,
+      "match": {
+       "source": "452504371",
+       "incipit": "1.1.1 Allemanda. Adagio",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c",
+       "data": "6-'A/{8.A''6D}{8.D6E}8xC'4A{''6AB}/{8xC6DE}{8.E6D}4D"
+      },
+      "witnesses": [
+       {
+        "source": "1001222498",
+        "source_inc": "1.1.1 Allemanda Adagio",
+        "source_voice": "vl 1",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "130094",
+        "source_inc": "1.1.1 allemanda. Adagio",
+        "source_voice": "vl 1",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "852016439",
+        "source_inc": "1.1.1 Allemanda. Adagio",
+        "source_voice": "vl 1",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "240006680",
+        "source_inc": "1.1.1 Allemande. Adagio",
+        "source_voice": "vl 1",
+        "overlap": 7,
+        "agree": 7,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.2.1 Corrente.",
+      "voice": "cemb",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "3/4",
+       "data": "8-'A/4.A8A''4D/F4.E8G/2F4D/"
+      },
+      "notes": 7,
+      "overlap": 7,
+      "from_start": 7,
+      "counts": true,
+      "match": {
+       "source": "240006680",
+       "incipit": "1.2.1 Corrente. Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-1",
+       "keysig": "bB",
+       "timesig": "3/4",
+       "data": "8-'A/4.A8A4''D/F4.E8G/2F4D/'''D"
+      },
+      "witnesses": [
+       {
+        "source": "1001222498",
+        "source_inc": "1.2.1 Corrente Allegro",
+        "source_voice": "vl 1",
+        "overlap": 7,
+        "agree": 7,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       }
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.3.1 Gig.",
+      "voice": "cemb",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "12/8",
+       "data": "4-8---'A{FED}4A''8D/4.xC4A8D{GAF}4.E/D"
+      },
+      "notes": 14,
+      "overlap": 14,
+      "from_start": 14,
+      "counts": true,
+      "match": {
+       "source": "1001222498",
+       "incipit": "1.3.1 Giga Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "12/8",
+       "data": "'4-8---A{FED}4A''8D/4.xC4A8D{GAF}4.E/4.D+4D'''8D{C''bBA}4B'''8C/''4.A8--"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Adagio",
+     "1.2.1 Corrente.",
+     "1.3.1 Gig."
+    ],
+    "agreeing_copies": [
+     "1001222498",
+     "130094",
+     "240006680",
+     "452504371",
+     "852016439"
+    ],
+    "agreeing_manuscripts": [
+     "Landesbibliothek Mecklenburg-Vorpommern Günther Uecker, Musiksammlung (D-SWl), Mus.1544",
+     "Sibley Music Library, Eastman School of Music, University of Rochester (US-R), M311.C797",
+     "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung (D-B), Am.B 249 (14)",
+     "print, RISM 1001222498",
+     "print, RISM 852016439"
+    ],
+    "sources": [
+     {
+      "id": "1001222498",
+      "label": "Sonatas–D minor; Print"
+     },
+     {
+      "id": "130094",
+      "label": "Sonatas–D minor; Manuscript copy; MarC 2.2; US-R M311.C797"
+     },
+     {
+      "id": "240006680",
+      "label": "Sonatas–D minor; Manuscript copy; MarC 2.2; D-SWl Mus.1544"
+     },
+     {
+      "id": "452504371",
+      "label": "Sonatas–D minor; Manuscript copy; MarC 2.2; D-B Am.B 249 (14)"
+     },
+     {
+      "id": "852016439",
+      "label": "Sonatas–D minor; Print; MarC 2.2"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "702000704",
   "genre": "sonatas",
   "label": "Sonatas–D minor; Manuscript copy; B-LVu P206 (46/2)",
@@ -8770,6 +9751,149 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-12-03"
+ },
+ {
+  "id": "704002075",
+  "genre": "sonatas",
+  "label": "Sonatas–F major; Manuscript copy; B-Br Ms III 1511 (4) Mus",
+  "shelfmark": "B-Br Ms III 1511 (4) Mus",
+  "leads": [
+   {
+    "composer": "Corelli, Arcangelo (1653-1713)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "uncertain",
+    "prior": "new",
+    "note": "'Sonata dexima' of a Brussels book of fourteen sonatas (incipit 1.1.1, Allegro, F major) is the second of '6 Sonate' in Uppsala (RISM 190006333, S-Uu Instr. mus. i hs. 2:1, incipit 1.2.1), which RISM gives to Corelli as conjectural, not in Marx's catalogue (MarC deest): all 12 notes agree, rhythm included. 'Sonatte nonna' of the same Brussels book (RISM 704002074) opens like the Uppsala set's first sonata (incipit 1.1.1), one pitch apart, so the Brussels book has the first two Uppsala sonatas in order. The attribution is only conjectural. The sonata's Gavotta (1.5.1), which the Uppsala incipits do not cover, is also an anonymous Cambridge harpsichord gavotte (RISM 806293744), all 14 notes at pitch, rhythm included.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "190006333: composer qualified as Conjectural"
+    ],
+    "internal_matches": [
+     "1.1.1 Sonata dexima. Allegro -> 190006333 1.2.1"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Sonata dexima. Allegro",
+      "voice": "i",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c",
+       "data": "4.'F8F{8.''C6D}{CDC'B}/{8AF}2''F4E/"
+      },
+      "notes": 11,
+      "overlap": 11,
+      "from_start": 11,
+      "counts": true,
+      "match": {
+       "source": "190006333",
+       "incipit": "1.2.1",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c/",
+       "data": "'4.F8F''8.{C6D}{CDC'B}/8{AF}''2F4E/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.2.1 Presto",
+      "voice": "i",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "c",
+       "data": "2''C4.'F8''F/{EFGE}{FGAF}/{GABG}4AF+/"
+      },
+      "notes": 17,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.3.1 Largo",
+      "voice": "i",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "3/4",
+       "data": "4'FAB/''C4.'B8''C/4'A''CD/2'G4''E/FD'nB/"
+      },
+      "notes": 14,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.4.1 Giga.",
+      "voice": "i",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "9/8",
+       "data": "''8--C"
+      },
+      "notes": 1,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.5.1 gavotta. Allegro",
+      "voice": "i",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "2/4",
+       "data": "{''8.F6F8.C6C}/{8.D6D8.'A6A}/{8.B6''D8.C'6B}/4AF/"
+      },
+      "notes": 10,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Sonata dexima. Allegro"
+    ],
+    "agreeing_copies": [
+     "190006333"
+    ],
+    "agreeing_manuscripts": [
+     "Universitetsbibliotek, Carolina Rediviva (S-Uu), Instr. mus. i hs. 2:1"
+    ],
+    "sources": [
+     {
+      "id": "190006333",
+      "label": "6 Sonatas–G minor; Manuscript copy; MarC deest, MarC deest, MarC deest, MarC deest, MarC deest, MarC deest; S-Uu Instr. mus. i hs. 2:1"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
  },
  {
   "id": "806251914",
@@ -12601,6 +13725,128 @@
   "identified": "2026-12-01"
  },
  {
+  "id": "600236737",
+  "genre": "sonatas",
+  "label": "Sonatas; Manuscript copy; A-Wn E. M. 92c",
+  "shelfmark": "A-Wn E. M. 92c",
+  "leads": [
+   {
+    "composer": "Fiorè, Andrea Stefano (1686-1732)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The opening Grave of this Vienna sonata from the Este collection (incipit 1.1.1, 3/2) is the Largo of Andrea Stefano Fiorè's church sinfonia op. 1 no. 3 (printed Modena, 1699) in a Berlin score headed 'Sinfonia 3.' by J. F. Agricola (RISM 469360503, D-Bsa SA 3605 (3), incipit 1.1.1): the 14 notes agree, rhythm included, except that Vienna ties the A over the bar where Berlin repeats it. Two more attributed copies agree.",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Grave",
+      "voice": "vl",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "3/2",
+       "data": "2-''2AD/E4'A''BAG/FEFxG2A+/A1xG/2A"
+      },
+      "notes": 14,
+      "overlap": 14,
+      "from_start": 14,
+      "counts": true,
+      "match": {
+       "source": "469360503",
+       "incipit": "1.1.1 Largo.",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "3/2",
+       "data": "''2-2AD/E'4A''BAG/FEFxG2A/A1xG/2.A"
+      },
+      "witnesses": [
+       {
+        "source": "211011746",
+        "source_inc": "1.1.1",
+        "source_voice": "vl 1",
+        "overlap": 13,
+        "agree": 13,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "800263036",
+        "source_inc": "1.1.1 largo",
+        "source_voice": "vl",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": true,
+        "eligible": true
+       }
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Grave"
+    ],
+    "agreeing_copies": [
+     "211011746",
+     "469360503",
+     "800263036"
+    ],
+    "agreeing_manuscripts": [
+     "Bodleian Library (GB-Ob), MS. Mus. Sch. C.70",
+     "Sing-Akademie zu Berlin, Notenarchiv (D-Bsa), SA 3605 (3)",
+     "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB) (D-Dl), Mus.2212-Q-1"
+    ],
+    "sources": [
+     {
+      "id": "211011746",
+      "label": "Symphonies–D major; Manuscript copy; D-Dl Mus.2212-Q-1"
+     },
+     {
+      "id": "469360503",
+      "label": "Symphonies–D major; Manuscript copy; D-Bsa SA 3605 (3)"
+     },
+     {
+      "id": "800263036",
+      "label": "Sonatas–D major; Manuscript copy; GB-Ob MS. Mus. Sch. C.70"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "454600234",
   "genre": "operas",
   "label": "Semiramis–G major (Excerpts); Manuscript copy; D-MGmi HA IV 167",
@@ -15104,6 +16350,128 @@
   "identified": "2026-12-01"
  },
  {
+  "id": "400219252",
+  "genre": "sonatas",
+  "label": "Sonatas–C major; Manuscript copy; CH-EN Ms A 137",
+  "shelfmark": "CH-EN Ms A 137",
+  "leads": [
+   {
+    "composer": "Giordani, Tommaso (1733c-1806)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "This Engelberg sonata for flute, violin and keyboard, of which only the keyboard part survives (incipit 1.1.1, headed 'Son. III:', C major), opens like Tommaso Giordani's C major quartet for flute, violin, cello and harpsichord, 'Sonata III.' in Weimar (RISM 250001099, D-WRgs 32/465, violin, 'Brillante', incipit 1.1.1): all 19 notes agree, rhythm included; the Engelberg copy names no cello. Two more attributed copies agree: a print in which it is 'SONATA V.' (RISM 1001329604) and an Austin manuscript (RISM 112267).",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Son. III:",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "c/",
+       "data": "'4G/''C8.E6C4G8.G6E/'''4.C''6BA4GC/'B''CDE//4.F8G4A"
+      },
+      "notes": 18,
+      "overlap": 18,
+      "from_start": 18,
+      "counts": true,
+      "match": {
+       "source": "250001099",
+       "incipit": "1.1.1 Brillante",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "c/",
+       "data": "'4G/''C8.{E6C}4G8.{G6E}/'''4.Ct''6{BA}4GC/'B''CDE/4.Ft8G4A"
+      },
+      "witnesses": [
+       {
+        "source": "112267",
+        "source_inc": "1.1.1 Brillante",
+        "source_voice": "fl",
+        "overlap": 16,
+        "agree": 16,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001329604",
+        "source_inc": "1.1.1 Allegro",
+        "source_voice": "fl",
+        "overlap": 15,
+        "agree": 15,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Son. III:"
+    ],
+    "agreeing_copies": [
+     "1001329604",
+     "112267",
+     "250001099"
+    ],
+    "agreeing_manuscripts": [
+     "Klassik Stiftung Weimar, Goethe- und Schiller-Archiv (D-WRgs), 32/465",
+     "University of Texas at Austin, Harry Ransom Center (US-AUS), Finney 7",
+     "print, RISM 1001329604"
+    ],
+    "sources": [
+     {
+      "id": "1001329604",
+      "label": "Quartets–C major; Print"
+     },
+     {
+      "id": "112267",
+      "label": "Quartets–C major; Manuscript copy; US-AUS Finney 7"
+     },
+     {
+      "id": "250001099",
+      "label": "Quartets–C major; Manuscript copy; D-WRgs 32/465"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "400110665",
   "genre": "operas",
   "label": "Tema quell'alma audace che con insano orgolio–G major; Manuscript copy; GluckWV-online 3.1.1.1; CH-BEl SLA-Mus-JL MLHs 32a/10",
@@ -16311,6 +17679,85 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "500230869",
+  "genre": "sonatas",
+  "label": "Sonatas–C major; Manuscript copy; HR-OSm M - 3/107",
+  "shelfmark": "HR-OSm M - 3/107",
+  "leads": [
+   {
+    "composer": "Grill, Franz (1756c-1792)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The first of three Osijek sonatas for violin and harpsichord (incipit 1.1.1, Allegro, 2/4) matches the Allegro of Franz Grill's C major sonata in Warsaw (RISM 300043738, PL-Wn Mus.1356, incipit 1.1.1) for all 20 notes, rhythm included.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "2/4",
+       "data": "{''8C'8.E}{6DFE}/{EDDC}8C-/{E8.G}{6FAG}/{GFFE}8E-/"
+      },
+      "notes": 14,
+      "overlap": 14,
+      "from_start": 14,
+      "counts": true,
+      "match": {
+       "source": "300043738",
+       "incipit": "1.1.1 Allegro",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "2/4",
+       "data": "''8{C'8.E}{6DFE}/{EDDC}8C-/{E8.G}{6FAG}/{GFFE}8E-/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro"
+    ],
+    "agreeing_copies": [
+     "300043738"
+    ],
+    "agreeing_manuscripts": [
+     "Biblioteka Narodowa (PL-Wn), Mus.1356"
+    ],
+    "sources": [
+     {
+      "id": "300043738",
+      "label": "Sonatas–C major; Manuscript copy; PL-Wn Mus.1356"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
  },
  {
   "id": "450065499",
@@ -20824,6 +22271,159 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "806350659",
+  "genre": "sonatas",
+  "label": "Sonatas–B♭ major; Manuscript copy; GB-Lbl Add. 39815",
+  "shelfmark": "GB-Lbl Add. 39815",
+  "leads": [
+   {
+    "composer": "Hummel, Johann Nepomuk (1778-1837)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "name-only",
+    "prior": "new",
+    "note": "This London keyboard sonata in B flat is the Hummel sonata of a Brno copy (RISM 553013346, CZ-Bu RKPMus-0736.914), headed 'Monsieur Hummel', which RISM identifies as Johann Nepomuk Hummel; the work was not found in a Hummel catalogue: the Allegro moderato (1.1.1) matches for all 9 notes, the Andante con Variazioni (1.2.1) for all 7 of the Brno incipit (Brno dots the eighths), and the Rondo (1.3.1) for all 16 of the Brno incipit, rhythm included. The Allegro's opening is also returned under other composers; the Andante and Rondo are Hummel's alone.",
+    "date": "2026-12-04",
+    "class": "strong",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro Moderato",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "c/",
+       "data": "''2D+{8DFEC}/'2B4F{8GA}/4B"
+      },
+      "notes": 9,
+      "overlap": 9,
+      "from_start": 9,
+      "counts": true,
+      "match": {
+       "source": "553013346",
+       "incipit": "1.1.1 Allegro moderato",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "c/",
+       "data": "''2D+{8DFEC}/'2B4F{8GA}/4BB''CD/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.2.1 Andante con Variazioni",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "2/4",
+       "data": "''{8C'6A}6-{8A6F}6-/{8FG}A8-/{8B''6G}6-{'8A''6F}6-/"
+      },
+      "notes": 9,
+      "overlap": 5,
+      "from_start": 5,
+      "counts": true,
+      "match": {
+       "source": "553013346",
+       "incipit": "1.2.1 Andante con Variazioni",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "bB",
+       "timesig": "2/4",
+       "data": "{''8.C6'A}-{8.A6F}-/{8FG}A-/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.3.1 Rondo.",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "6/8",
+       "data": "''{6FnEFG8F}{8FB'''D}/''{6FnEFG8F}{FB'''D}/''{6FnEFG8F}{8F'''CbE}/"
+      },
+      "notes": 21,
+      "overlap": 14,
+      "from_start": 14,
+      "counts": true,
+      "match": {
+       "source": "553013346",
+       "incipit": "1.3.1 Rondo",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "6/8",
+       "data": "{''6FnEFG8F}{FB'''D}/{''6FnEFG8F}{FB'''D}/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro Moderato",
+     "1.2.1 Andante con Variazioni",
+     "1.3.1 Rondo."
+    ],
+    "agreeing_copies": [
+     "553013346"
+    ],
+    "agreeing_manuscripts": [
+     "Moravská zemská knihovna v Brně (CZ-Bu), RKPMus-0736.914"
+    ],
+    "sources": [
+     {
+      "id": "553013346",
+      "label": "Sonatas–B♭ major; Manuscript copy; CZ-Bu RKPMus-0736.914"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "110018",
   "genre": "overtures",
   "label": "Overtures–D major; Manuscript copy; GombosiH 1970 no.C I[.68]; US-WS H C I[.68]",
@@ -21436,6 +23036,160 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "1001355327",
+  "genre": "sonatas",
+  "label": "Sonatas–G major; Print",
+  "shelfmark": "Print",
+  "leads": [
+   {
+    "composer": "Jommelli, Niccolò (1714-1774)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "'SONATA IV' of a London print of eight sonatas for two violins or flutes 'from the Selected Manuscripts of Several Eminent Italian Composers' (Longman, [1767-1776]; RISM 1001355283) is the G major trio of a Stuttgart manuscript headed 'Trio à due Violini col Basso | Del Sig:r Nicola Jomella' (RISM 1001358821, D-Sl Cod. mus. II 2° 320, Ascertained). The print's Allegro (incipit 1.1.1) has the 14 notes of the manuscript's Allegro (1.2.1), the second half of bar 2 written as a trilled dotted eighth and two 32nds where Stuttgart has an appoggiatura, an eighth and two sixteenths; the Rondeau. Allegro (1.3.1) matches the Allegro (1.3.1) for all 16 notes, rhythm included. The Larghetto (1.2.1), which comes first in Stuttgart (1.1.1), is the same movement too: the same turns and descent over both bars, with C natural for C sharp, other grace notes and the turns divided differently; a second blind round read it against the Stuttgart Larghetto as the same.",
+    "date": "2026-12-04",
+    "class": "strong",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 [p. 8, at left of the 1st stave:] SONATA IV [underneath the 1st stave:] Allegro -> 1001358821 1.2.1 Allegro"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 [p. 8, at left of the 1st stave:] SONATA IV [underneath the 1st stave:] Allegro",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "8-{''DDD}/{3EF8.G}{8.At3GA}/4B{6B'''CDE}/{8D6C''B}{8'''C6''BA}/{8GDDD}/"
+      },
+      "notes": 19,
+      "overlap": 11,
+      "from_start": 11,
+      "counts": true,
+      "match": {
+       "source": "1001358821",
+       "incipit": "1.2.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "8-''{DDD}/{3EF8.G}gB{8A6GA}/4B6{B'''CDE}/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.2.1 [at left of the 12th stave:] Larghetto",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "{8''G3DCDE}{8D3DCDE}{8D3B'''C6D}4({6''B'''CDC''BA};6)/{8''G3DCDE}{8D3DCDE}{8D3B'''C6D}4({6''B'''CDC''BA};6)/{8G'G}6-"
+      },
+      "notes": 40,
+      "overlap": 2,
+      "from_start": 1,
+      "counts": true,
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      },
+      "match": {
+       "source": "1001358821",
+       "incipit": "1.1.1 Larghetto",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        12,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "''8Gq6E{3DxCDE}8Dq6E{3DxCDE}8D{3B'''C6D}{3''B'''C6D}q6D{C3''BA}/i/"
+      }
+     },
+     {
+      "incipit": "1.3.1 [p. 9, at left of the 6th stave:] Rondeau [underneath the 6th stave:] Allegro",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "3/8",
+       "data": "{8'B6B''CDE}/{8DB'''D}/{8'B6B''CDE}/{8DC'B}/{8'B6B''CDE}/{8DB'''D}/{8'B6B''CDE}/{8DC'B}/"
+      },
+      "notes": 27,
+      "overlap": 14,
+      "from_start": 14,
+      "counts": true,
+      "match": {
+       "source": "1001358821",
+       "incipit": "1.3.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "3/8",
+       "data": "'{8B6B''CDE}/8{DB'''D}/'{8B6B''CDE}/8{DC'B}/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 [p. 8, at left of the 1st stave:] SONATA IV [underneath the 1st stave:] Allegro",
+     "1.2.1 [at left of the 12th stave:] Larghetto",
+     "1.3.1 [p. 9, at left of the 6th stave:] Rondeau [underneath the 6th stave:] Allegro"
+    ],
+    "agreeing_copies": [
+     "1001358821"
+    ],
+    "agreeing_manuscripts": [
+     "Württembergische Landesbibliothek (D-Sl), Cod. mus. II 2° 320"
+    ],
+    "sources": [
+     {
+      "id": "1001358821",
+      "label": "Trio sonatas–G major; Manuscript copy; D-Sl Cod. mus. II 2° 320"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "850012899",
   "genre": "overtures",
   "label": "Overtures–D major; Manuscript copy; I-AN Ms. Mus. 165",
@@ -21686,6 +23440,163 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-12-01"
+ },
+ {
+  "id": "450102537",
+  "genre": "sonatas",
+  "label": "Sonatas–A major; Manuscript copy; D-Lr Mus.ant.pract. 188",
+  "shelfmark": "D-Lr Mus.ant.pract. 188",
+  "leads": [
+   {
+    "composer": "Kalkbrenner, Christian (1755-1806)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "anonymous-record",
+    "note": "The anonymous record already gives Kalkbrenner, as a doubtful attribution (Welter's catalogue, and a later pencil 'Kalkbrenner?' in the source), with Rauschelbach also suggested; RISM links the name to Friedrich Kalkbrenner (born 1785), but the music identifies his father: this Lüneburg keyboard 'Sonate III' is the keyboard part of Christian Kalkbrenner's op. 2 no. 3 (print, Cassel [1784], RISM 1001155065, 'SONATE 3.'), all three movements: the Allegro moderato (1.1.1) for all 21 notes of the print's incipit, three grace notes included (only Lüneburg marks the D-C sharp-B group as a triplet), the Minuetto (1.2.1) for 10 of the print's 11 (Lüneburg has E where the print has D) and the Rondo (1.3.1) for all 17, rhythm included.",
+    "date": "2026-12-04",
+    "class": "known",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [
+     "cross-reference to Rauschelbach, Justus Theodor (1755-1813) (Conjectural)",
+     "Fragliche Zuschreibung an Kalkbrenner bei Welter, p. 220; in der Quelle späterer Zusatz mit Bleistift: \"Kalkbrenner?\"",
+     "Angesichts der Zählung in der Quelle käme auch Rauschelbach als Komponist in Frage: Die beiden voranstehenden Sonaten sind mit den Nummern 1 und 2 bezeichnet, diese mit 3."
+    ],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro moderato",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "c",
+       "data": "8''E/qq6{xDEF}r4.E(6{nDC'B}){8A''AGF}/{ExD}4.nD{6CD}{EDC'B}/{8AG}"
+      },
+      "notes": 23,
+      "overlap": 21,
+      "from_start": 21,
+      "counts": true,
+      "match": {
+       "source": "1001155065",
+       "incipit": "1.1.1 Allegro | moderato.",
+       "voice": "clav",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "c",
+       "data": "8''E/qq{6xDEF}r4.E{6nDC'B}{8A''AGF}/{8ExD}4.nD{6CD}{EDC'B}/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04g",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.2.1 Minuetto.",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "3/4",
+       "data": "{8.C6D}/2E4F/2D{8.E6D}/{8.C6E}4AA/q4A2G"
+      },
+      "notes": 11,
+      "overlap": 8,
+      "from_start": 8,
+      "counts": true,
+      "match": {
+       "source": "1001155065",
+       "incipit": "1.2.1 Minuetto.",
+       "voice": "clav",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "3/4",
+       "data": "{8.6'CD}/2E4F/2D{8.6ED}/{CD}4AA/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04g",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.3.1 Rondo. Scherzando",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "6/8",
+       "data": "8''E/{8.E6F8E}A-E/{8.E6F8E}B-D/{CDE}{FGA}/"
+      },
+      "notes": 15,
+      "overlap": 15,
+      "from_start": 15,
+      "counts": true,
+      "match": {
+       "source": "1001155065",
+       "incipit": "1.3.1 Rondo | scherzando.",
+       "voice": "clav",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "6/8",
+       "data": "8''E/{8.68EFE}8A-E/{8.68EFE}8B-D/{CDE}{FGA}/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04g",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro moderato",
+     "1.2.1 Minuetto.",
+     "1.3.1 Rondo. Scherzando"
+    ],
+    "agreeing_copies": [
+     "1001155065"
+    ],
+    "agreeing_manuscripts": [
+     "print, RISM 1001155065"
+    ],
+    "sources": [
+     {
+      "id": "1001155065",
+      "label": "Sonatas–A major; Print"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
  },
  {
   "id": "840028510",
@@ -22440,6 +24351,129 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "240007632",
+  "genre": "sonatas",
+  "label": "Sonatas–G major; Manuscript copy; D-SWl Mus.512",
+  "shelfmark": "D-SWl Mus.512",
+  "leads": [
+   {
+    "composer": "Körn",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "name-only",
+    "prior": "anonymous-record",
+    "note": "The anonymous record already says this Schwerin flute sonata is in Berlin Mus.ms. 11826/102 under 'Körn' and that no such composer could be traced. The Andante (incipit 1.1.1) matches that copy's only incipit (RISM 452025492, 1.1.1) for all 15 notes, rhythm included; its other movements are not encoded there.",
+    "date": "2026-12-04",
+    "class": "known",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "heading 'Körn' names no identifiable person"
+    ],
+    "internal_matches": [],
+    "anonymous_record_authorship": [
+     "Diese Sonata befindet sich in D-B Mus.ms. 11826/102; als Autor wird \"[Körn]\" vermutet, es konnte kein Nachweis zu diesem Komponisten ermittelt werden; es handelt sich eventuell um einen Komponisten \"Körner\" oder \"Körnlein\""
+    ],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Andante",
+      "voice": "fl",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "{8''G'G}(6-{''GA})({BAG}){6A'''xC8D}(6-{''DE})({6FED})/"
+      },
+      "notes": 15,
+      "overlap": 15,
+      "from_start": 15,
+      "counts": true,
+      "match": {
+       "source": "452025492",
+       "incipit": "1.1.1 Andante",
+       "voice": "fl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "{8''G'G}(6-''{GA})({BAG})6{A'''xC8D}(6-{''DE})({FED})/6{G'''ExC''A}"
+      },
+      "witnesses": []
+     },
+     {
+      "incipit": "1.2.1 Allegro",
+      "voice": "fl",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "{6'GBAG}{8''DG}/qG4.F8E/{6D3BA6BD}"
+      },
+      "notes": 13,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.3.1 Largo",
+      "voice": "fl",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "3/4",
+       "data": "4''BE'''C/C''B'''E/{6'B''xDFA}({8AGF})"
+      },
+      "notes": 11,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.4.1 Allegro",
+      "voice": "fl",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "6/8",
+       "data": "8''D/{6'B''D'G''D8G+}{6GBAGFG}/"
+      },
+      "notes": 11,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Andante"
+    ],
+    "agreeing_copies": [
+     "452025492"
+    ],
+    "agreeing_manuscripts": [
+     "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung (D-B), Mus.ms. 11826/102"
+    ],
+    "sources": [
+     {
+      "id": "452025492",
+      "label": "Sonatas–G major; Manuscript copy; D-B Mus.ms. 11826/102"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
  },
  {
   "id": "453010622",
@@ -27177,6 +29211,115 @@
   "identified": "2026-12-01"
  },
  {
+  "id": "702000330",
+  "genre": "sonatas",
+  "label": "Sonatas–D major; Manuscript copy; B-LVu P206 (54)",
+  "shelfmark": "B-LVu P206 (54)",
+  "leads": [
+   {
+    "composer": "Montanari, Antonio (1676-1737)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "'Sonata 2:da' of a Leuven collection of trio sonatas (incipit 1.1.1, Allegro, D major) is the sonata a 3 'del Sig:r Ant.o Montanari' in Manchester (RISM 806549996, GB-Mp Ms. 580Ct51, incipit 1.1.1): all 13 notes agree, rhythm included, the opening quarter notes and rests and the turn figures after the change of metre (Leuven bars the opening in alla breve, Manchester in shorter bars).",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c/",
+       "data": "4''F-E-/'F-E-/@c 4''A8-{6FG}{866AFG}{AFG}/{AFG}{8AB}{866ABA}{GAG}/{FDE}"
+      },
+      "notes": 27,
+      "overlap": 13,
+      "from_start": 13,
+      "counts": true,
+      "match": {
+       "source": "806549996",
+       "incipit": "1.1.1",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "''4F4-E4-/'F4-/E4-/''A8-{6FG}{8A6FG}{8A6FG}/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.2.1 Adagio tocata.",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "{8'FFFF}{F''CF'F}/{FFFF}{B''FB'B}/{''EEEE}{ECF'F}/{FFFF}"
+      },
+      "notes": 12,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.3.1 Allegro",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "3/8",
+       "data": "8''D4'A/8F4C/8D4E/8F4A/"
+      },
+      "notes": 8,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro"
+    ],
+    "agreeing_copies": [
+     "806549996"
+    ],
+    "agreeing_manuscripts": [
+     "Henry Watson Music Library (GB-Mp), Ms. 580Ct51 vv.7-9, 11-13"
+    ],
+    "sources": [
+     {
+      "id": "806549996",
+      "label": "Sonatas–D major; Manuscript copy; GB-Mp Ms. 580Ct51 vv.7-9, 11-13"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "450060124",
   "genre": "operas",
   "label": "Sonatas–F major; Manuscript copy; D-KNmi R 1111 R",
@@ -29484,6 +31627,101 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "450025162",
+  "genre": "sonatas",
+  "label": "Sonatas–B♭ major; Manuscript copy; D-Hs M A/2864 (Nr. 1)",
+  "shelfmark": "D-Hs M A/2864 (Nr. 1)",
+  "leads": [
+   {
+    "composer": "Nicolai, Valentin (1743c-1798c)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "No. 1 of this Hamburg collection of keyboard pieces and songs (incipit 1.1.1, Allegro moderato) is Valentin Nicolai's B flat sonata in Cologne (RISM 450061216, D-KNh R 645, incipit 1.1.1): all 12 notes of the Hamburg incipit agree, the opening grace note and dotted rhythm included.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro moderato",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "c",
+       "data": "q8'A2B4.''D8'A/4BF-{8.''D6'A}/{8.B6F}{''8.D6'A}"
+      },
+      "notes": 12,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "450061216",
+       "incipit": "1.1.1 Allegro moderato",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "c",
+       "data": "8q'A2B4.''D8'A/4BF-8.{''D6'A}/8.6{BF''D'A}{BF''D'A}/"
+      },
+      "witnesses": [
+       {
+        "source": "450061216",
+        "source_inc": "1.1.2",
+        "source_voice": "pf",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": true,
+        "eligible": true
+       }
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro moderato"
+    ],
+    "agreeing_copies": [
+     "450061216"
+    ],
+    "agreeing_manuscripts": [
+     "Hochschule für Musik und Tanz, Bibliothek (D-KNh), R 645"
+    ],
+    "sources": [
+     {
+      "id": "450061216",
+      "label": "Sonatas–B♭ major; Manuscript copy; D-KNh R 645"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "240006980",
   "genre": "operas",
   "label": "Das Grab des Mufti (Excerpts); Manuscript copy; D-SWl Mus.2818/6",
@@ -29917,6 +32155,87 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-12-01"
+ },
+ {
+  "id": "852031788",
+  "genre": "sonatas",
+  "label": "Sonatas–G major; Manuscript copy; I-MC 5-B-3/10j",
+  "shelfmark": "I-MC 5-B-3/10j",
+  "leads": [
+   {
+    "composer": "Ozi, Etienne (1754-1813)",
+    "identity": "Vogel, Johann Christoph (1758-1788)",
+    "verdict": "confirmed",
+    "attribution": "uncertain",
+    "prior": "new",
+    "note": "This 'Air de Telemaque' for harpsichord (incipit 1.1.1, Grazioso, G major) is no. 6 of Ozi's 'Nouvelle suite de pièces d'harmonie' no. 22 (RISM 1001381972, part of 1001381960), headed 'Air de danse de la Toison d'or', in its first clarinet a minor third higher (incipit 1.1.1): all 15 notes agree, rhythm included; the clarinet adds a grace note. RISM's heading on that copy is Ozi, who arranged the suite ('Airs et Ariettes d'Opera ... Arrangées ... par M. Ozi'); the air is from Vogel's La Toison d'or (1786), which RISM cross-references there, and a Lille catalogue of 1839 lists music from Vogel's Toison d'or 'intercalée dans le ballet de Télémaque' (Gardel, 1790), without saying which, which is consistent with this copy's title. The composer of the air rests on the suite's heading and that catalogue, not on a Vogel copy. The Montecassino miscellany's title page has 'Del Sig.r Pleyel' crossed out (RISM 852031778).",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "1001381972: cross-reference to Vogel, Johann Christoph (1758-1788)"
+    ],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Grazioso",
+      "voice": "cemb",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "4''D{6C'BAG}/{6''C33C'B}{''6CD}4E/8{'AA}{A''D}/"
+      },
+      "notes": 12,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "1001381972",
+       "incipit": "1.1.1 [p. 5, at left of the 7th stave:] N|o 6 | Air de danse | de la Toison d'or [at left above the 7th stave:] Gratioso",
+       "voice": "cl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "2/4",
+       "data": "4''F{6EDC'B}/{6''Eq8F3ED}{6EF}4G/{8CCCF}/{ED}4C/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Grazioso"
+    ],
+    "agreeing_copies": [
+     "1001381972"
+    ],
+    "agreeing_manuscripts": [
+     "print, RISM 1001381972"
+    ],
+    "sources": [
+     {
+      "id": "1001381972",
+      "label": "Sextets–B♭ major; Print"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
  },
  {
   "id": "150201913",
@@ -33901,6 +36220,89 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "469388807",
+  "genre": "sonatas",
+  "label": "Sonatas–A major; Manuscript copy; D-Bsa SA 3888 (7)",
+  "shelfmark": "D-Bsa SA 3888 (7)",
+  "leads": [
+   {
+    "composer": "Pichler",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "name-only",
+    "prior": "comparator-record",
+    "note": "This Berlin 'Sonata 7.' (incipit 1.1.1, Allemande) matches the Allemande of a Dresden trio sonata (RISM 212002046, D-Dl Mus.2-Q-2,5, GroT 4647-A, incipit 1.1.1) for 14 of the Berlin incipit's 15 notes, rhythm included; the last note is E where Dresden has F sharp. The Dresden record already names this copy ('D-Bsa, SA 3888, als Nr.7') as another copy of the sonata. RISM's composer heading there is only 'Pichler' (the cover label, as transcribed, names no composer), and its identification with Johann Melchior Pichler is conjectural. The concordance is already in print: Ágústsson (Studi Vivaldiani 17, 2017, p. 21, note 71), whom the Berlin record cites, names this copy beside the Dresden trio and takes the composer to be J. M. Pichler; the record itself still gives Anonymus.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "212002046: composer qualified as Conjectural",
+     "212002046: cross-reference to Pichler, Johann Melchior (1695*) (Conjectural)",
+     "heading 'Pichler' names no identifiable person"
+    ],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "Jóhannes Ágústsson, 'Joseph Johann Adam of Liechtenstein, Patron of Vivaldi', Studi Vivaldiani 17 (2017), p. 21, note 71, names D-Bsa SA 3888 (7) as a copy of the Dresden trio Mus.2-Q-2,5 and gives it to Johann Melchior Pichler; Gronefeld (GroT vol. 1, p. 83) had listed it as anonymous.",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allemande.",
+      "voice": "vl",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "c",
+       "data": "{6''EAG}/{8''AE}{6''E3FG6AG}{8''A'A}{8'A6''AE}"
+      },
+      "notes": 13,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "212002046",
+       "incipit": "1.1.1 Allemande.",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "c",
+       "data": "6''{EAG}/8{AE}6{E3FG6AG}8{A'A}{A6''AF}/{CDFD}{CDED}{C'B8A}{''E'A}/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allemande."
+    ],
+    "agreeing_copies": [
+     "212002046"
+    ],
+    "agreeing_manuscripts": [
+     "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB) (D-Dl), Mus.2-Q-2,5"
+    ],
+    "sources": [
+     {
+      "id": "212002046",
+      "label": "Sonatas–A major; Manuscript copy; GroT 4647-A; D-Dl Mus.2-Q-2,5"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "469388824",
   "genre": "sonatas",
   "label": "Sonatas–G major; Manuscript copy; D-Bsa SA 3888 (24)",
@@ -34621,6 +37023,509 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-12-01"
+ },
+ {
+  "id": "400187603",
+  "genre": "sonatas",
+  "label": "Sonatas–G major; Manuscript copy; CH-Bu kr IV 408",
+  "shelfmark": "CH-Bu kr IV 408",
+  "leads": [
+   {
+    "composer": "Pleyel, Ignace (1757-1831)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "uncertain",
+    "prior": "new",
+    "note": "This two-movement 'Sonatina' in a Basel keyboard book is the Pleyel 'Sonata I.' of a D-SAAsm manuscript (RISM 1001124530, B III-23a), an arrangement of the second movement of the quartet BenP 337 and the third of BenP 332: the Amoroso (incipit 1.1.1) matches the Amoroso (1.1.1) for all 15 notes and the grace note, and the Rondo (1.2.1) the Rondo (1.2.1) for all 12 notes and both grace notes, rhythm included; the Rondo is also the keyboard 'Rondo. par Pleyel' of another Saarbrücken manuscript (RISM 1001127343, B III-36, incipit 1.1.1, headed Menuetto in the incipit), against which the blind round read it. Three quartet copies have the Amoroso as 'Amoroso con sordini', and the rondo has more copies, one of which, Warsaw M.R.0440 (RISM 1001089378), qualifies the attribution as alleged; the rest do not. The blind reader also read as the same an anonymous Sarnen keyboard copy of the Amoroso (RISM 408004228), new here, and the rondo in a Leipzig ballet pasticcio (RISM 201007209) and two André arrangements catalogued under Compilations (RISM 301000880, 301000582), already noted with an earlier Pleyel match (850684964).",
+    "date": "2026-12-04",
+    "class": "strong",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "1001089378: composer qualified as Alleged"
+    ],
+    "internal_matches": [
+     "1.2.1 Rondo -> 1001127343 1.1.1 Menuetto"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Amoroso",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c/",
+       "data": "4''DGEA/{8GFEF}q8F4GD/{8GFED}4.D"
+      },
+      "notes": 14,
+      "overlap": 14,
+      "from_start": 14,
+      "counts": true,
+      "match": {
+       "source": "1001124530",
+       "incipit": "1.1.1 Amoroso",
+       "voice": "cemb (pf)",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c/",
+       "data": "4''DGEA/8{GFEF}8qF4GD/8{GFED}4.D8xD/8{EnDC'B}4B8A-/"
+      },
+      "witnesses": [
+       {
+        "source": "1001352366",
+        "source_inc": "1.2.1 Amoroso con sordini",
+        "source_voice": "vl 1",
+        "overlap": 14,
+        "agree": 14,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001352372",
+        "source_inc": "1.2.1 Amoroso con sordini",
+        "source_voice": "vl 1",
+        "overlap": 14,
+        "agree": 14,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001352375",
+        "source_inc": "1.2.1 Amoroso Con Sordini",
+        "source_voice": "vl 1",
+        "overlap": 14,
+        "agree": 14,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001283853",
+        "source_inc": "1.1.1 Amoroso",
+        "source_voice": "vl",
+        "overlap": 10,
+        "agree": 10,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.2.1 Rondo",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "6/8",
+       "data": "''q6A8{GFG}/4A8Aq6G8{FED}/4G8G4A8A"
+      },
+      "notes": 11,
+      "overlap": 11,
+      "from_start": 11,
+      "counts": true,
+      "match": {
+       "source": "1001127343",
+       "incipit": "1.1.1 Menuetto",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "6/8",
+       "data": "6q''A8{GFG}/4A8A8qG8{FED}/48GGAA/8{BGB}{'''DC''B}/4B8A"
+      },
+      "witnesses": [
+       {
+        "source": "1001089378",
+        "source_inc": "1.3.1 Rondo",
+        "source_voice": "vl 1",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001099779",
+        "source_inc": "1.3.1 Rondo",
+        "source_voice": "vl 1",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001124530",
+        "source_inc": "1.2.1 Rondo",
+        "source_voice": "cemb (pf)",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001218572",
+        "source_inc": "1.3.1 Rondeau",
+        "source_voice": "vl I",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001283853",
+        "source_inc": "1.2.1 Rondo",
+        "source_voice": "vl",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001352164",
+        "source_inc": "1.3.1 Rondeau",
+        "source_voice": "vl 1",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001352167",
+        "source_inc": "1.3.1 Rondeau",
+        "source_voice": "vl 1",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001352170",
+        "source_inc": "1.3.1 Rondeau",
+        "source_voice": "vl 1",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Amoroso",
+     "1.2.1 Rondo"
+    ],
+    "agreeing_copies": [
+     "1001089378",
+     "1001099779",
+     "1001124530",
+     "1001127343",
+     "1001218572",
+     "1001283853",
+     "1001352164",
+     "1001352167",
+     "1001352170",
+     "1001352366",
+     "1001352372",
+     "1001352375"
+    ],
+    "agreeing_manuscripts": [
+     "Biblioteka Bobolanum przy Kolegium Księży Jezuitów (PL-Wb), M.R.0440",
+     "Biblioteka Bobolanum przy Kolegium Księży Jezuitów (PL-Wb), M.R.0679",
+     "Moravian Music Foundation (US-BETm), B Misc [61.]5 Beth ms",
+     "Saarlandmuseum (D-SAAsm), B III-23a",
+     "Saarlandmuseum (D-SAAsm), B III-36",
+     "Universitätsbibliothek Rostock, Sondersammlungen (D-ROu), Mus. Saec. XVIII-53.5",
+     "print, RISM 1001352164",
+     "print, RISM 1001352167",
+     "print, RISM 1001352170",
+     "print, RISM 1001352366",
+     "print, RISM 1001352372",
+     "print, RISM 1001352375"
+    ],
+    "sources": [
+     {
+      "id": "1001089378",
+      "label": "Quartets–G major; Manuscript copy; BenP 332; PL-Wb M.R.0440"
+     },
+     {
+      "id": "1001099779",
+      "label": "Quartets–G major; Manuscript copy; BenP 332; PL-Wb M.R.0679"
+     },
+     {
+      "id": "1001124530",
+      "label": "Sonatas–G major; Manuscript copy; BenP 337/2, BenP 332/3; D-SAAsm B III-23a"
+     },
+     {
+      "id": "1001127343",
+      "label": "Quartets–G major (Excerpts, Arrangement); Manuscript copy; BenP 332/3; D-SAAsm B III-36"
+     },
+     {
+      "id": "1001218572",
+      "label": "Quartets–G major (Excerpts); Manuscript copy; BenP 332; US-BETm B Misc [61.]5 Beth ms"
+     },
+     {
+      "id": "1001283853",
+      "label": "Sonatas–G major; Manuscript copy; BenP 337/2, BenP 332/3, BenP Suppl.1/5888-5888.1; D-ROu Mus. Saec. XVIII-53.5"
+     },
+     {
+      "id": "1001352164",
+      "label": "Quartets–G major; Print; BenP 332"
+     },
+     {
+      "id": "1001352167",
+      "label": "Quartets–G major; Print; BenP 332"
+     },
+     {
+      "id": "1001352170",
+      "label": "Quartets–G major; Print; BenP 332"
+     },
+     {
+      "id": "1001352366",
+      "label": "Quartets–D major; Print; BenP 337"
+     },
+     {
+      "id": "1001352372",
+      "label": "Quartets–D major; Print; BenP 337"
+     },
+     {
+      "id": "1001352375",
+      "label": "Quartets–D major; Print; BenP 337"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
+  "id": "400196013",
+  "genre": "sonatas",
+  "label": "Sonatas–G major; Manuscript copy; CH-Bu kr II 182:17",
+  "shelfmark": "CH-Bu kr II 182:17",
+  "leads": [
+   {
+    "composer": "Pleyel, Ignace (1757-1831)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "This Basel 'Sonata I' for strings, whose parts are incomplete, is the G major quartet BenP 320 in a Prague arrangement (RISM 550506662, CZ-Pu 59 R 2231): the Adagio (incipit 1.2.1) matches the Adagio cantabile (1.2.1) for all 13 notes, grace note and rests included, and the Rondo (1.3.1) the Rondo (1.3.1) for all 9 of its notes and its rests (read 'same' in a second blind round). The opening Allegro assai (1.1.1) is an accompaniment part, mostly rests, and has no counterpart.",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro assai",
+      "voice": "vl",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c/",
+       "data": "=/4-''EE-/=/-'BB-/8-''D'4B8-A4F/"
+      },
+      "notes": 6,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.2.1 Adagio",
+      "voice": "vl",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "3/4",
+       "data": "''4E8{CDEF}/q6E8{D6CD}4C-/'2.A/4FE-/1-"
+      },
+      "notes": 13,
+      "overlap": 13,
+      "from_start": 13,
+      "counts": true,
+      "match": {
+       "source": "550506662",
+       "incipit": "1.2.1 Adagio cantabile",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "3/4",
+       "data": "''E{8CDEF}/8qE{8D6CD}4C-/'2.A/4FE-/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.3.1 Rondo Allegro",
+      "voice": "vl",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "'8{BB}/{8.B''6D8GD}/'4B-/1-/4-8{BB}"
+      },
+      "notes": 5,
+      "overlap": 5,
+      "from_start": 5,
+      "counts": true,
+      "match": {
+       "source": "550506662",
+       "incipit": "1.3.1 Rondo. Allegro",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "{8BB}/{8.B''6D8GD}/'4B-/=1/4-{8BB}/{8.B''6D8GD}/'4B"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.2.1 Adagio",
+     "1.3.1 Rondo Allegro"
+    ],
+    "agreeing_copies": [
+     "550506662"
+    ],
+    "agreeing_manuscripts": [
+     "Národní knihovna České republiky (CZ-Pu), 59 R 2231"
+    ],
+    "sources": [
+     {
+      "id": "1001353592",
+      "label": "Duets–G major; Print; BenP 274/ii, BenP 320/iii"
+     },
+     {
+      "id": "550506662",
+      "label": "Quartets–G major (Arrangement); Manuscript copy; BenP 320; CZ-Pu 59 R 2231"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
  },
  {
   "id": "450030110",
@@ -41732,6 +44637,100 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "704002014",
+  "genre": "sonatas",
+  "label": "Sonatas–D major; Manuscript copy; B-Br Ms III 1511 (12) Mus",
+  "shelfmark": "B-Br Ms III 1511 (12) Mus",
+  "leads": [
+   {
+    "composer": "Somis, Giovanni Battista (1686-1763)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "modern-copy",
+    "prior": "new",
+    "note": "This single Brussels first-violin part (incipit 1.1.1, Andante) is the first violin of G. B. Somis's trio sonata op. 5 no. 1 in D, 'Sonata I.' of a Berlin score (RISM 452510160, D-B Mus.ms. 20895, incipit 1.1.1): all 25 notes agree, rhythm included. That score was set by Maxim Husche in Berlin in 1922 from the printed op. 5 (Paris, engraved by De Gland; RISM A/I S 3945), whose title names Somis, with six sonatas of op. 8; the print itself was not compared. The Allegro (1.2.1) has no counterpart in the score's incipits.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Andante",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "8'A/{6''DCDE}{8DE}{6FEFG}{8FG}/{A6GA}{8B6AG}{8A6GA}{8B6AG}/"
+      },
+      "notes": 25,
+      "overlap": 25,
+      "from_start": 25,
+      "counts": true,
+      "match": {
+       "source": "452510160",
+       "incipit": "1.1.1 Andante",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "'8A/{''6DCDE}{8DE}{6FEFG}{8FG}/{A6GA}{8B6AG}{8A6GA}{8B6AG}/{8A6GF}{8GF}{FE}"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.2.1 Allegro",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "6/8",
+       "data": "8'D/4D8D4D8D/{DFG}{AB''C}/{DFG}{AB'''C}/"
+      },
+      "notes": 12,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Andante"
+    ],
+    "agreeing_copies": [
+     "452510160"
+    ],
+    "agreeing_manuscripts": [
+     "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung (D-B), Mus.ms. 20895"
+    ],
+    "sources": [
+     {
+      "id": "452510160",
+      "label": "Sonatas–D major; Manuscript copy; D-B Mus.ms. 20895"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "280002277",
   "genre": "symphonies",
   "label": "Symphonies–E♭ major; Manuscript copy; D-RUl SH 604",
@@ -43014,6 +46013,107 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "230007415",
+  "genre": "sonatas",
+  "label": "Sonatas–B♭ major; Manuscript copy; D-LEm PM 175",
+  "shelfmark": "D-LEm PM 175",
+  "leads": [
+   {
+    "composer": "Telemann, Georg Philipp (1681-1767)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The 'Sonatina. dolce.' in this Leipzig keyboard book (incipit 1.1.1, 3/8) is the opening Dolce of Telemann's violin sonata TWV 41:B2 (RISM 225003139, D-LEm Becker III.12.17, incipit 1.1.1): all 18 notes of the keyboard incipit agree, rhythm and the 32nd-note turn included. The blind reader also called the same an anonymous 'Dolce' in a Donaueschingen keyboard book (RISM 450031954, D-KA Don Mus.Ms. 1017|1), which has the same three bars: another anonymous copy of the movement, outside this sample.",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "C-1",
+       "keysig": "bBE",
+       "timesig": "3/8",
+       "data": "{6'B''D8FF}/{3EF6G8F}-/{8B6AGFE}/{DEDC8'B}/"
+      },
+      "notes": 17,
+      "overlap": 17,
+      "from_start": 17,
+      "counts": true,
+      "match": {
+       "source": "225003139",
+       "incipit": "1.1.1 Dolce",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "3/8",
+       "data": "{6'B''D8FF}/{3EF6G}8F-/{8B6AGFE}/{DEDC8'B}/{6'A''C8FF}/{6'B''D8G}"
+      },
+      "witnesses": [
+       {
+        "source": "240007412",
+        "source_inc": "1.1.1 Dolce",
+        "source_voice": "vl",
+        "overlap": 12,
+        "agree": 12,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1"
+    ],
+    "agreeing_copies": [
+     "225003139",
+     "240007412"
+    ],
+    "agreeing_manuscripts": [
+     "Landesbibliothek Mecklenburg-Vorpommern Günther Uecker, Musiksammlung (D-SWl), Mus.541a",
+     "Leipziger Stadtbibliothek - Musikbibliothek (D-LEm), Becker III.12.17"
+    ],
+    "sources": [
+     {
+      "id": "225003139",
+      "label": "Sonatas–B♭ major; Manuscript copy; TWV 41: B 2; D-LEm Becker III.12.17"
+     },
+     {
+      "id": "240007412",
+      "label": "Sonatas–B♭ major; Manuscript copy; TWV 41: B 2; D-SWl Mus.541a"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "800273642",
   "genre": "concertos",
   "label": "?Sonatas?; Manuscript copy; GB-Ob Ms. Mus. e.36",
@@ -43323,6 +46423,196 @@
   "rism_update": "",
   "verdict": "confirmed",
   "identified": "2026-12-03"
+ },
+ {
+  "id": "806250936",
+  "genre": "sonatas",
+  "label": "Sonatas–B♭ major; Manuscript copy; GB-Lbl Add. 54194",
+  "shelfmark": "GB-Lbl Add. 54194",
+  "leads": [
+   {
+    "composer": "Tessarini, Carlo (1690c-1766p)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "'Sonata 1st' for treble and bass in William Wordsworth's music book of 1771 (London) is Tessarini's B flat violin sonata 'Sonata II' in Brussels (RISM 700009583, B-Br Ms II 4329 Mus) in all four encoded movements: the Largo (incipit 1.1.1) for the first 9 of the Brussels incipit's 18 notes, where London's incipit ends (London repeats the B that Brussels ties over the bar), the Vivace (1.2.1) for 20, the Andante (1.3.1) for 19 and the Allegro (1.4.1) for 12, each against the incipit of the same number, rhythm included. The Allegro's 12 pitches also run through an aria in a Dresden copy of Lotti's Polidoro (RISM 211007020, incipit 1.6.1, from its third note) and open an anonymous Schwerin oboe sonata (RISM 240006794), both in other rhythms; the four-movement Tessarini match decides.",
+    "date": "2026-12-04",
+    "class": "strong",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Largo",
+      "voice": "treble",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "3/4",
+       "data": "'4B''F'B/4B2A/(4{''8CDE};3)4DC/"
+      },
+      "notes": 9,
+      "overlap": 9,
+      "from_start": 9,
+      "counts": true,
+      "match": {
+       "source": "700009583",
+       "incipit": "1.1.1 Largo",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "3/4",
+       "data": "4'B''F'B+/B2A/({8''CDE})4DC/DC'B/({8''DCD})4FD/C"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.2.1 Vivace",
+      "voice": "treble",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "c",
+       "data": "''8F/{8D6C'B}{''8C'6BA}{8B''6CD}{6EFGA}/8B4F8B{8GtF}8-8B/"
+      },
+      "notes": 20,
+      "overlap": 20,
+      "from_start": 20,
+      "counts": true,
+      "match": {
+       "source": "700009583",
+       "incipit": "1.2.1 Vivace",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "c",
+       "data": "8''F/{D6C'B}{8''C6'BA}{8B6''CD}{EFGA}/8B4F8B{GF}-B/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.3.1 Andante",
+      "voice": "treble",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "2/4",
+       "data": "{''8DD}(8{6DCD};3)(8{6EDC};3)/{8D'xF}4G/(8{6AB''C};3)(8{6CDE};3){8.D6C}/"
+      },
+      "notes": 16,
+      "overlap": 16,
+      "from_start": 16,
+      "counts": true,
+      "match": {
+       "source": "700009583",
+       "incipit": "1.3.1 Andante",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "2/4",
+       "data": "{8''DD}({6DCD})({EDC})/{8D'xF}4G/({6AB''C})({CDE}){8.D6C}/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.4.1 Allegro",
+      "voice": "treble",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "3/4",
+       "data": "{'8B''CDEF'B}/''4GF4-/(4{8EDE};3)4D4-/"
+      },
+      "notes": 12,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "700009583",
+       "incipit": "1.4.1 Allegro",
+       "voice": "vl",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "3/4",
+       "data": "{8'B''CDEF'B}/4''GF-/({8EDE})4D-/({8C'B''C})4'B-/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Largo",
+     "1.2.1 Vivace",
+     "1.3.1 Andante",
+     "1.4.1 Allegro"
+    ],
+    "agreeing_copies": [
+     "700009583"
+    ],
+    "agreeing_manuscripts": [
+     "Bibliothèque royale de Belgique (KBR) - Koninklijke Bibliotheek van België (KBR) (B-Br), Ms II 4329 Mus"
+    ],
+    "sources": [
+     {
+      "id": "700009583",
+      "label": "Sonatas–B♭ major; Manuscript copy; B-Br Ms II 4329 Mus"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
  },
  {
   "id": "400007392",
@@ -46193,6 +49483,187 @@
   "identified": "2026-12-01"
  },
  {
+  "id": "400112629",
+  "genre": "sonatas",
+  "label": "Sonatas–D major; Manuscript copy; CH-SAf MusSAf.Ms.220",
+  "shelfmark": "CH-SAf MusSAf.Ms.220",
+  "leads": [
+   {
+    "composer": "Vschejanski, Philipp (18/19)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "uncertain",
+    "prior": "comparator-record",
+    "note": "The Bratislava 'Sonatina III' (RISM 1001360462, SK-BRj HJ 235), headed Philipp Vschejanski as alleged, already cites this Sarnen copy. All four movements agree: the Cadenza (incipit 1.1.1) for 13 notes, the Marcia (1.2.1) for all 17 notes of the Bratislava incipit, the Rondo (1.4.1) for 17 and the grace note, each against the incipit of the same number, and the Andante gratioso (1.3.1) has the same 12 notes, rhythm included, though Bratislava's incipit is headed 2/4 over bars of three quarters, adds a grace note and has no sharps where Sarnen has F and C sharp; a second blind round read that pair as the same.",
+    "date": "2026-12-04",
+    "class": "known",
+    "prior_documentation": [
+     {
+      "source": "1001360462",
+      "text": "de\": [\"Bemerkungen\"], \"en\": [\"General note\"], \"pl\": [\"Uwaga ogólna\"], \"fr\": [\"Remarque générale\"]}, \"value\": {\"none\": [\"Cf. CH-SAf MusSAf.Ms.220 (=RISM ID no.: 400112629).\", \"Supported using public fu"
+     }
+    ],
+    "attribution_flags": [
+     "1001360462: composer qualified as Alleged"
+    ],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Cadenza 1",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "'6-{F''D'F}-{nF''D'F}-{xF''D'F}-{E''C'E}/1''D//"
+      },
+      "notes": 13,
+      "overlap": 13,
+      "from_start": 13,
+      "counts": true,
+      "match": {
+       "source": "1001360462",
+       "incipit": "1.1.1 Cadenza",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "6-{F''D'F}-{nF''D'F}-{xF''D'F}-{E''C'E}/1''D//"
+      },
+      "witnesses": []
+     },
+     {
+      "incipit": "1.2.1 Marcia Allegro maestoso",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "''4D{8.D6D}4E{8.E6E}/4F{6AGFE}4D-/4B{8.D6D}4AF/gA{8.G6F8.G6A}4F-/"
+      },
+      "notes": 17,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "1001360462",
+       "incipit": "1.2.1 Marcia All[egr]o majestoso",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "''4D{8.D6D}4E{8.E6E}/4F{6AGFE}4D-/4B{8.D6D}4AF/"
+      },
+      "witnesses": []
+     },
+     {
+      "incipit": "1.3.1 Andante gratioso",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "3/4",
+       "data": "''4.F8G4E/2D4C/'{8BxAB''CD'B}/2A4-/"
+      },
+      "notes": 12,
+      "overlap": 2,
+      "from_start": 1,
+      "counts": true,
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04i",
+       "note": ""
+      },
+      "match": {
+       "source": "1001360462",
+       "incipit": "1.3.1 Andante Gratioso",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        6
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "2/4",
+       "data": "''4.F8G4E/8qE2D4C/'{8BxAB''CD'B}/2nA4-/"
+      }
+     },
+     {
+      "incipit": "1.4.1 Rondo",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "2/4",
+       "data": "{'8A''6FE}{DC'BA}/{B''CD'B}4A/gA{8G6FG}{8.E6G}/"
+      },
+      "notes": 17,
+      "overlap": 17,
+      "from_start": 17,
+      "counts": true,
+      "match": {
+       "source": "1001360462",
+       "incipit": "1.4.1 Rondo Allegro",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "2/4",
+       "data": "{'8A''6FE}{DC'BA}/{B''CD'B}4A/6qA{8G6FG}{8.E6G}/"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Cadenza 1",
+     "1.2.1 Marcia Allegro maestoso",
+     "1.3.1 Andante gratioso",
+     "1.4.1 Rondo"
+    ],
+    "agreeing_copies": [
+     "1001360462"
+    ],
+    "agreeing_manuscripts": [
+     "Jezuitský kostol (SK-BRj), HJ 235"
+    ],
+    "sources": [
+     {
+      "id": "1001360462",
+      "label": "Sonatinas–D major; Manuscript copy; SK-BRj HJ 235"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "530012639",
   "genre": "symphonies",
   "label": "Symphonies–D major; Manuscript copy; H-Gk AMC, Sinf. 20/1.",
@@ -48801,6 +52272,85 @@
   "identified": "2026-12-03"
  },
  {
+  "id": "850508957",
+  "genre": "sonatas",
+  "label": "Sonatas; Manuscript copy; I-Rsg ms. mus. C.32c",
+  "shelfmark": "I-Rsg ms. mus. C.32c",
+  "leads": [
+   {
+    "composer": "Zipoli, Domenico (1688-1726)",
+    "identity": "",
+    "verdict": "confirmed",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The Largo of this Rome organ sonata (incipit 1.1.1, B minor) matches the Largo of a London keyboard piece under Zipoli (RISM 800226455, GB-Lam MS 299, incipit 1.1.1) for all 15 notes of the Rome incipit, 32nd notes and dotted rhythms included, except that Rome's G in the second bar is a sixteenth where London has an eighth. Rome's source title is 'Aria', London's 'Aria Largo'.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Largo",
+      "voice": "org",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "{'8B''F+}{6.3FGFE}{6.3DC'8B}6.-'''{3C''6.B3A}/{6G3FE8B}"
+      },
+      "notes": 15,
+      "overlap": 15,
+      "from_start": 15,
+      "counts": true,
+      "match": {
+       "source": "800226455",
+       "incipit": "1.1.1 Largo",
+       "voice": "cemb",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "{'8B''F+}{6.3FGFE}{DC'8B}6.3-{'''C''BA}/{8G3FE8B+}{3BAGF6ED}{6.C'3B8A}"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Largo"
+    ],
+    "agreeing_copies": [
+     "800226455"
+    ],
+    "agreeing_manuscripts": [
+     "Royal Academy of Music, Library (GB-Lam), MS 299"
+    ],
+    "sources": [
+     {
+      "id": "800226455",
+      "label": "Airs–B minor; Manuscript copy; GB-Lam MS 299"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "confirmed",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "850508958",
   "genre": "sonatas",
   "label": "Sonatas; Manuscript copy; I-Rsg ms. mus. C.32d",
@@ -48989,6 +52539,85 @@
   "rism_update": "",
   "verdict": "probable",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "900010104",
+  "genre": "sonatas",
+  "label": "Sonatas; Manuscript copy; US-LOu Profana 265/1",
+  "shelfmark": "US-LOu Profana 265/1",
+  "leads": [
+   {
+    "composer": "Adam, Louis (1758-1848)",
+    "identity": "",
+    "verdict": "probable",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "This Louisville cello duet, on p. 8 of its volume and copied for only 16 bars (incipit 1.1.1), has all 18 notes, in rhythm and two octaves lower, of an Allegro vivace in Louis Adam's 'Fortepianoschule' (RISM 450066316, incipit 1.3.1, which opens with an extra F sharp grace note), one of the pieces that record calls Adam's own. The material is scales, in a teaching piece, and the anonymous record compares an anonymous keyboard lesson (RISM 854005854): the same music, probably, but who borrowed from whom is open.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "450066316: cross-reference to Mozart, Wolfgang Amadeus (1756-1791) (Ascertained)",
+     "450066316: cross-reference to Paër, Ferdinando (1771-1839) (Ascertained)"
+    ],
+    "internal_matches": [
+     "1.1.1 -> 450066316 1.3.1 Allegro vivace"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1",
+      "voice": "vlc 1",
+      "text": "",
+      "anon": {
+       "clef": "F-4",
+       "keysig": "n",
+       "timesig": "2/4",
+       "data": ",4G{6AGFE}/4D{6GFED}/{CDEF}{GAB'C}/,4G-"
+      },
+      "notes": 19,
+      "overlap": 18,
+      "from_start": 18,
+      "counts": true,
+      "match": {
+       "source": "450066316",
+       "incipit": "1.3.1 Allegro vivace",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "2/4",
+       "data": "8''qxF4G6{AGnFE}/4D6{GFED}/{CDEF}{GAB'''C}/"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1"
+    ],
+    "agreeing_copies": [
+     "450066316"
+    ],
+    "agreeing_manuscripts": [
+     "Universitäts- und Landesbibliothek (D-BNu), PGB 2° 1222 a"
+    ],
+    "sources": [
+     {
+      "id": "450066316",
+      "label": "Tutors; Manuscript copy; WotG 1A.40/114, WotG 1A.44/130, WotG 1A.41/116, WotG 1A.45/139/140, WotG 1A.45/136/137, Hob III:39/2, WotG 1A.47/146, Hob I:101/2-3, Hob I:100/2-3, WotG 1A.47/151; D-BNu PGB 2° 1222 a"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "probable",
+  "identified": "2026-12-04"
  },
  {
   "id": "456008015",
@@ -55131,6 +58760,247 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "650006532",
+  "genre": "sonatas",
+  "label": "Sonatas–D major; Manuscript copy; HofH deest, BenP deest; A-ST Mus.ms. 1903",
+  "shelfmark": "A-ST Mus.ms. 1903",
+  "leads": [
+   {
+    "composer": "Hoffmeister, Franz Anton (1754-1812)",
+    "identity": "",
+    "verdict": "probable",
+    "attribution": "disputed",
+    "prior": "anonymous-record",
+    "note": "'N.ro 3. in D.' of three Stams flute duets titled 'Del Sig.re Hoffmeister et Pleyel', which RISM leaves anonymous because they are in neither composer's catalogue, has two movements of Hoffmeister's 'TRIO IV.' in C for two violins and cello (print, RISM 1001064606), a tone higher: the Menuetto (incipit 1.2.1) matches the Menuetto (1.2.1) for all 16 notes and the Rondo Allegro (1.5.1) the Rondo Allegro (1.4.1) for 11, rhythm included. The duet's Marche Vivace (1.1.1) and Adagio (1.4.1) differ from the trio's Allegro and Poco Adagio, and its Trio (1.3.1) is not accounted for, so the match is partial, and the rest of the duet and its title's pairing of two composers are not settled by it.",
+    "date": "2026-12-04",
+    "class": "known",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 Marche Vivace -> 1001064606 1.2.1 Menuetto",
+     "1.5.1 Rondo Allegro -> 1001064606 1.4.1 Rondo Allegro"
+    ],
+    "anonymous_record_authorship": [
+     "cross-reference to Pleyel, Ignace (1757-1831) (Ascertained)"
+    ],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Marche Vivace",
+      "voice": "fl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c/",
+       "data": "4'A/''D{8.D6D}4DE/F{8.F6F}4FG/A8{'''DC}{''BAGF}/{AGFG}4FF/"
+      },
+      "notes": 17,
+      "overlap": 9,
+      "from_start": 1,
+      "counts": false,
+      "match": {
+       "source": "1001064606",
+       "incipit": "1.2.1 Menuetto",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        3,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "3/4",
+       "data": "''8{EF}/2G{8'''C''B}/{AGFEDC}/4DEF/xDE8-C/"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "different",
+       "by": "hand-2026-12-04",
+       "note": "nine pitches from the march's tenth note (its fourth pitch once repeated notes are merged) against the start of the Menuetto, in another metre and rhythm"
+      }
+     },
+     {
+      "incipit": "1.1.2",
+      "voice": "fl 2",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c/",
+       "data": "4'E/F{8.A6A}4F''C/D{8.D6D}4DE/F8{BA}{GFED}/{FEDE}4DD/"
+      },
+      "notes": 19,
+      "overlap": 5,
+      "from_start": 1,
+      "counts": false,
+      "match": {
+       "source": "1001064606",
+       "incipit": "1.2.2 Menuetto",
+       "voice": "vl 2",
+       "text": "",
+       "offset": [
+        7,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "3/4",
+       "data": "4-/2E{8AG}/{FEAGFE}/{,B'GCGDG}/2G4-/"
+      },
+      "witnesses": []
+     },
+     {
+      "incipit": "1.2.1 Menuetto",
+      "voice": "fl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "3/4",
+       "data": "8{''FG}/2A8{'''DC}/{''BAGFED}/4EFG/xEF8-"
+      },
+      "notes": 16,
+      "overlap": 16,
+      "from_start": 16,
+      "counts": true,
+      "match": {
+       "source": "1001064606",
+       "incipit": "1.2.1 Menuetto",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "3/4",
+       "data": "''8{EF}/2G{8'''C''B}/{AGFEDC}/4DEF/xDE8-C/"
+      },
+      "witnesses": []
+     },
+     {
+      "incipit": "1.3.1 Trio",
+      "voice": "fl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "3/4",
+       "data": "4''E/2A8{'''C''A}/4GEE/AB'''C/D''B-/"
+      },
+      "notes": 11,
+      "overlap": 5,
+      "from_start": 2,
+      "counts": false,
+      "match": {
+       "source": "1001064606",
+       "incipit": "1.1.1 Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        5,
+        0
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "c",
+       "data": "'4G/''C{3qDqC'qB}''{8.C6D}4E{3qFqEqD}{8.E6F}/4G2G8{AB}/'''C''{BA}{GF}{ED}C/4.D6{EF}4E8-'E/"
+      },
+      "witnesses": []
+     },
+     {
+      "incipit": "1.4.1 Adagio",
+      "voice": "fl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c/",
+       "data": "4''D/2G8{GBB'''D}/4D4.D6{ED}{C''BAG}/8{GF}4.F"
+      },
+      "notes": 11,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.5.1 Rondo Allegro",
+      "voice": "fl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "6/8",
+       "data": "8''A/{AFA}{AFD}/4E6{GF}8F-"
+      },
+      "notes": 8,
+      "overlap": 8,
+      "from_start": 8,
+      "counts": true,
+      "match": {
+       "source": "1001064606",
+       "incipit": "1.4.1 Rondo Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "6/8",
+       "data": "''8G/{GE}G{GEC}/4D6{FE}8E-Ct/4A8xG6{AnGFEDC}/{'B''CD'B''C'A}8G-''G/"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.2.1 Menuetto",
+     "1.5.1 Rondo Allegro"
+    ],
+    "agreeing_copies": [
+     "1001064606"
+    ],
+    "agreeing_manuscripts": [
+     "print, RISM 1001064606"
+    ],
+    "sources": [
+     {
+      "id": "1001064606",
+      "label": "Trios–C major; Print"
+     }
+    ]
+   },
+   {
+    "composer": "Pleyel, Ignace (1757-1831)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Seven notes at an offset: the Trio (incipit 1.3.1) against a broken-chord Menuetto of a Pleyel symphony (RISM 1001377180). Two of this duet's movements are Hoffmeister's (see that verdict).",
+    "date": "2026-12-04",
+    "class": "known",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [
+     "cross-reference to Hoffmeister, Franz Anton (1754-1812) (Ascertained)"
+    ],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "probable",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "850026338",
   "genre": "symphonies",
   "label": "Symphonies–D major; Manuscript copy; I-Rc Mss. 6245/12",
@@ -58735,6 +62605,262 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "450202320",
+  "genre": "sonatas",
+  "label": "Sonatas–E major; Manuscript copy; D-Eu Esl VIII 403b",
+  "shelfmark": "D-Eu Esl VIII 403b",
+  "leads": [
+   {
+    "composer": "Pleyel, Ignace (1757-1831)",
+    "identity": "",
+    "verdict": "probable",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The Allegretto vivace of this Eichstätt violin duet (incipit 1.1.1, E minor, 2/4) has all 14 notes, in rhythm, of the finale of Pleyel's F minor symphony, a semitone lower: two prints of the symphony (RISM 990050379, 990050383, BenP 138, incipit 1.4.1) agree, and an arrangement is catalogued as BenP 138/iv (RISM 1001353658). The Krzeszów parts (RISM 300500082, PL-KRZ XV-22), whose finale is headed 'Larghetto a staccato', are catalogued as BenP 321. Twelve Pleyel records agree, eleven copies (RISM 116870 and 185519 describe the same Berkeley manuscript). A two-violin arrangement of a symphony movement, in the same set of forty duets as an arrangement of Pleyel's Hymne à la liberté (RISM 450202326); who arranged it is not known. RISM's title gives E major; the incipit is encoded with one sharp and is in E minor.",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 Allegretto vivace -> 300500082 1.4.1 Larghetto a staccato"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegretto vivace",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "{6''EFGF}{8EE}/4E8xD-/{6FGAG}{8FF}/"
+      },
+      "notes": 11,
+      "overlap": 11,
+      "from_start": 11,
+      "counts": true,
+      "match": {
+       "source": "300500082",
+       "incipit": "1.4.1 Larghetto a staccato",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "bBEAD",
+       "timesig": "2/4",
+       "data": "''{6FGAG}{8FF}/4F8nE8-/{6GABA}{8GG}/4G8F8-/"
+      },
+      "witnesses": [
+       {
+        "source": "990050379",
+        "source_inc": "1.4.1 Finale Rondo",
+        "source_voice": "vl 1",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": true,
+        "eligible": true
+       },
+       {
+        "source": "990050383",
+        "source_inc": "1.4.1 Finale Rondo",
+        "source_voice": "vl 1",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": true,
+        "eligible": true
+       },
+       {
+        "source": "1001124518",
+        "source_inc": "1.3.1 Rondo. Allegretto",
+        "source_voice": "cemb (pf)",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001353658",
+        "source_inc": "1.1.1 Rondo | Allegro",
+        "source_voice": "pf",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "1001423100",
+        "source_inc": "1.3.1 [p. 26, at left of the 1st system:] Rondo. | Allegro.",
+        "source_voice": "clav",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "116870",
+        "source_inc": "1.6.1 Rondo / [Symphonie-Arrangement].",
+        "source_voice": "cemb",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "185519",
+        "source_inc": "1.1.1 Rondo. Allegro",
+        "source_voice": "cemb",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "190022640",
+        "source_inc": "1.4.1 Finale. Rondo.",
+        "source_voice": "i",
+        "overlap": 11,
+        "agree": 11,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegretto vivace"
+    ],
+    "agreeing_copies": [
+     "1001124518",
+     "1001353658",
+     "1001423100",
+     "116870",
+     "185519",
+     "190022640",
+     "300500082",
+     "990050379",
+     "990050383"
+    ],
+    "agreeing_manuscripts": [
+     "Jean Gray Hargrove Music Library - University of California (US-BEm), MS 1055",
+     "Musik- och teaterbiblioteket (S-Skma), P-R",
+     "Opactwo Benedyktynek (PL-KRZ), XV-22",
+     "Saarlandmuseum (D-SAAsm), B III-23b",
+     "print, RISM 1001353658",
+     "print, RISM 1001423100",
+     "print, RISM 990050379",
+     "print, RISM 990050383"
+    ],
+    "sources": [
+     {
+      "id": "1001124518",
+      "label": "Sonatas–F major; Manuscript copy; BenP 343/3, BenP 138/3-4; D-SAAsm B III-23b"
+     },
+     {
+      "id": "1001353658",
+      "label": "Instrumental pieces–F minor (Arrangement); Print; BenP 138/iv"
+     },
+     {
+      "id": "1001423100",
+      "label": "Sonatinas–F major; Print; BenP 343/3, BenP 138/3, BenP 138/3a, BenP 138/4"
+     },
+     {
+      "id": "116870",
+      "label": "10 Sonatas–G major (Arrangement); Manuscript copy; BenP 272/2, BenP 126/3, BenP 336/2, BenP 336/3, BenP 338/2, BenP 138/4, BenP 136/2, BenP 520/2, BenP 384/2, BenP deest; US-BEm MS 1055"
+     },
+     {
+      "id": "185519",
+      "label": "Symphonies–F minor (Excerpts, Arrangement); Manuscript copy; BenP 138/4; US-BEm MS 1055"
+     },
+     {
+      "id": "190022640",
+      "label": "Sonatas–F major; Manuscript copy; BenP 343/3, BenP 138/3, BenP 138/4; S-Skma P-R"
+     },
+     {
+      "id": "190022647",
+      "label": "Sonatas–F major; Manuscript copy; BenP 343/3, BenP 138/3, BenP 138/4; S-Skma PA-R"
+     },
+     {
+      "id": "300500082",
+      "label": "Symphonies–F minor; Manuscript copy; BenP 321; PL-KRZ XV-22"
+     },
+     {
+      "id": "301000882",
+      "label": "Symphonies–G major (Excerpts, Arrangement); Manuscript copy; BenP 138/3, BenP 138/4; PL-WRu 60452 Muz."
+     },
+     {
+      "id": "551004252",
+      "label": "Symphonies–G minor (Excerpts, Arrangement); Manuscript copy; BenP 138/4; CZ-Pu 59 rm 406"
+     },
+     {
+      "id": "990050379",
+      "label": "Symphonies; Print; BenP 138, BenP (1695)"
+     },
+     {
+      "id": "990050383",
+      "label": "Symphonies–F minor; Print; BenP (1699), BenP 138"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "probable",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "450202326",
   "genre": "sonatas",
   "label": "Sonatas–G major; Manuscript copy; D-Eu Esl VIII 403b",
@@ -59401,6 +63527,82 @@
   "rism_update": "",
   "verdict": "probable",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "119777",
+  "genre": "sonatas",
+  "label": "Sonatas–B♭ major; Manuscript copy; US-BEm MS 884",
+  "shelfmark": "US-BEm MS 884",
+  "leads": [
+   {
+    "composer": "Ristori, Giovanni Alberto (1692-1753)",
+    "identity": "",
+    "verdict": "probable",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The opening of this Berkeley violin sonata, 'Sonata 7' (incipit 1.1.1, Allegro, B flat), is a minor third higher the first violin of an aria in Ristori's Cleonice (Dresden autograph, 1718; RISM 211010394, incipit 1.47.1) for 16 notes, rhythm included: the rising repeated eighths, two sixteenths and the octave drop. Then the sonata rests and returns to the upper B flat where the aria runs on, and its incipit ends. The sonata's other movements are not encoded, so this is an instrumental version of the aria's opening, or a sonata that borrows it.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 Allegro -> 211010394 1.47.1 [Aria]. Allegro"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro",
+      "voice": "vl",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "c",
+       "data": "'8F/{BBB''C}{DDDE}/{FF}{F6GA}{8B'B}-''B/"
+      },
+      "notes": 11,
+      "overlap": 11,
+      "from_start": 11,
+      "counts": true,
+      "match": {
+       "source": "211010394",
+       "incipit": "1.47.1 [Aria]. Allegro",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "c",
+       "data": "8'D/{GGGA}{BBB''C}/{DD}{D6ExF}{8G'G}{''G6AB}/{AGxFA}{BAGB}{8AD}-"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro"
+    ],
+    "agreeing_copies": [
+     "211010394"
+    ],
+    "agreeing_manuscripts": [
+     "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB) (D-Dl), Mus.2455-F-10"
+    ],
+    "sources": [
+     {
+      "id": "211010394",
+      "label": "Cleonice (Excerpts); Autograph manuscript; D-Dl Mus.2455-F-10"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "probable",
+  "identified": "2026-12-04"
  },
  {
   "id": "452524102",
@@ -60095,6 +64297,82 @@
   "rism_update": "",
   "verdict": "probable",
   "identified": "2026-09-26"
+ },
+ {
+  "id": "550264034",
+  "genre": "sonatas",
+  "label": "Sonatas; Manuscript copy; CZ-KRa A 645",
+  "shelfmark": "CZ-KRa A 645",
+  "leads": [
+   {
+    "composer": "Schmelzer, Johann Heinrich (1620p-1680)",
+    "identity": "",
+    "verdict": "probable",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "Only the continuo of this Kroměříž '10. Sonata' survives (incipit 1.1.1): its 10 notes match, rhythm included, the continuo of Schmelzer's 'Sonata tubicinum' in Wolfenbüttel (RISM 1001295757, incipit 1.1.2). A bass line alone, opening with a falling fifth, then by step and fourth, and the upper parts are lost.",
+    "date": "2026-12-04",
+    "class": "date-early",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 10. Sonata. -> 1001295757 1.1.2"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 10. Sonata.",
+      "voice": "bc",
+      "text": "",
+      "anon": {
+       "clef": "C-3",
+       "keysig": "xFC",
+       "timesig": "c/",
+       "data": "'2AD/4E,B2A/4BF4.G8F/2E"
+      },
+      "notes": 10,
+      "overlap": 10,
+      "from_start": 10,
+      "counts": true,
+      "match": {
+       "source": "1001295757",
+       "incipit": "1.1.2",
+       "voice": "bc",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "C-3",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "2'AD4E,B2A/4BF4.G8F2E%F-4 ,,A/4BF2G4A,D,,GB/"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 10. Sonata."
+    ],
+    "agreeing_copies": [
+     "1001295757"
+    ],
+    "agreeing_manuscripts": [
+     "Herzog August Bibliothek (D-W), Cod. Guelf. 34.7 Aug. 2°"
+    ],
+    "sources": [
+     {
+      "id": "1001295757",
+      "label": "Sonata tubicinum–D major; Manuscript copy; D-W Cod. Guelf. 34.7 Aug. 2°"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "probable",
+  "identified": "2026-12-04"
  },
  {
   "id": "400003944",
@@ -61866,6 +66144,87 @@
   "identified": "2026-09-26"
  },
  {
+  "id": "450202298",
+  "genre": "sonatas",
+  "label": "Sonatas–E major; Manuscript copy; D-Eu Esl VIII 403b",
+  "shelfmark": "D-Eu Esl VIII 403b",
+  "leads": [
+   {
+    "composer": "Weigl, Joseph (1766-1846)",
+    "identity": "",
+    "verdict": "probable",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "'No: 3' of 'Variettes Amusantes', a volume of 40 violin duets in Eichstätt (incipit 1.1.1, Agitato) is the Agitato that is no. 4 of a piano potpourri on Joseph Weigl's opera Die Schweizer Familie (Vienna, Thadé Weigl, 1810; RISM 551004895, incipit 1.4.1): all 12 notes and the grace note agree, rhythm included. Two neighbouring anonymous duets in the same volume open like the potpourri's nos. 1 and 3 (RISM 450202296, 450202297), so the set arranges numbers from the opera. The match identifies the music as Weigl's, not who arranged the duets. The duet's second movement, an Allegro in E major and 6/8 (1.2.1), is listed without notes and not compared, so the match is partial; RISM's key, E major, is that movement's. RISM dates the volume 1785-1795, before the opera (1809), and names the copyist Zink and other hands; the duets on the opera were presumably entered later, which the evidence here allows but does not date.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 Agitato -> 551004895 1.4.1 N|r|o 4. Agitato"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Agitato",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "{6''xABGF}{8EE}/g'B4''G8E-/{6xABGF}"
+      },
+      "notes": 12,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "551004895",
+       "incipit": "1.4.1 N|r|o 4. Agitato",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "{6''xABGF}8{EE}/'gB48''GE8-/6{xABGF}8{EE}8/'gB488''GE-/{6B'''C''AG}8{FF}488/AF-/{6FGBG}8E-/4.8'B''xD/8E"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "same",
+       "by": "blind-2026-12-04h",
+       "note": ""
+      }
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Agitato"
+    ],
+    "agreeing_copies": [
+     "551004895"
+    ],
+    "agreeing_manuscripts": [
+     "Národní muzeum - České muzeum hudby, Sbírka hudebněhistorického oddělení (CZ-Pnm), XLII A 199"
+    ],
+    "sources": [
+     {
+      "id": "551004895",
+      "label": "Die Schweizer Familie (Excerpts, Arrangement); Print; CZ-Pnm XLII A 199"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "probable",
+  "identified": "2026-12-04"
+ },
+ {
   "id": "190001882",
   "genre": "symphonies",
   "label": "Quartets–B♭ major; Manuscript copy; S-L Saml.Kraus 157",
@@ -62276,6 +66635,132 @@
   "identified": ""
  },
  {
+  "id": "850019468",
+  "genre": "sonatas",
+  "label": "Sonatas–C major; Manuscript copy; I-Rc 2278@20",
+  "shelfmark": "I-Rc 2278@20",
+  "leads": [
+   {
+    "composer": "Bühler, Franz, OSB (1760-1823)",
+    "identity": "",
+    "verdict": "unresolved",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "This Rome organ sonata's Allegro (incipit 1.1.1, 3/8, C major) has the pitches of the opening of Franz Bühler's hymn 'Jesu dulcis memoria' (print, RISM 400108836, incipit 1.1.1, 2/4), E E D D C, a turn and C, then E E D, one D short at the cadence, in another metre and rhythm (even eighths and sixteenths against a dotted eighth and two 32nds). A stepwise descent; the same tune, or a coincidence.",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro",
+      "voice": "org",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "3/8",
+       "data": "''8{EED}/qD{6C'B''CD}8C/{EED}/4C"
+      },
+      "notes": 10,
+      "overlap": 10,
+      "from_start": 10,
+      "counts": true,
+      "match": {
+       "source": "400108836",
+       "incipit": "1.1.1 Andante",
+       "voice": "S",
+       "text": "Jesu dulcis memoria dans vera cordis gaudia",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "C-1",
+       "keysig": "n",
+       "timesig": "2/4",
+       "data": "=1/4-8-''E/EDDC/'8.B{''3CD}8CE/EDDC/'8.B{''3CD}8C"
+      },
+      "witnesses": [
+       {
+        "source": "455040910",
+        "source_inc": "1.1.2",
+        "source_voice": "S",
+        "overlap": 10,
+        "agree": 10,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "455040910",
+        "source_inc": "1.1.1 Andante",
+        "source_voice": "vl 1",
+        "overlap": 10,
+        "agree": 1,
+        "offset": [
+         0,
+         13
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "400108836",
+        "source_inc": "1.1.2",
+        "source_voice": "vl 1",
+        "overlap": 8,
+        "agree": 1,
+        "offset": [
+         0,
+         13
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro"
+    ],
+    "agreeing_copies": [
+     "400108836",
+     "455040910"
+    ],
+    "agreeing_manuscripts": [
+     "Katholisches Pfarramt im Seelsorgebereich Frankenhöhe (D-SCHIFkp), Mus. Hs. Bühler 2",
+     "print, RISM 400108836"
+    ],
+    "sources": [
+     {
+      "id": "400108836",
+      "label": "Jesu dulcis memoria–C major; Print"
+     },
+     {
+      "id": "455040910",
+      "label": "Jesu dulcis memoria–C major; Manuscript copy; D-SCHIFkp Mus. Hs. Bühler 2"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "unresolved",
+  "identified": ""
+ },
+ {
   "id": "450026720",
   "genre": "overtures",
   "label": "Overtures–D major; Manuscript copy; D-Hs ND VII 524",
@@ -62341,6 +66826,82 @@
      {
       "id": "990002094",
       "label": "Les Dettes; Print"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "unresolved",
+  "identified": ""
+ },
+ {
+  "id": "453002334",
+  "genre": "sonatas",
+  "label": "Sonatas; Manuscript copy; D-KA Mus. Hs. 244",
+  "shelfmark": "D-KA Mus. Hs. 244",
+  "leads": [
+   {
+    "composer": "Chelleri, Fortunato (1690-1757)",
+    "identity": "",
+    "verdict": "unresolved",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "Same pitches, other rhythm: this sketchy Karlsruhe flute part (incipit 1.1.1, E minor, 2/4) and the voice of an aria in Chelleri's oratorio 'Dio sul Sinai' (RISM 212006823, incipit 1.9.1, A minor) share 12 pitches a fifth apart if the flute's appoggiaturas are sounded, but the flute's dotted figures are even eighths in the aria. An aria reworked as an instrumental piece, or a shared opening; relationship open.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 -> 212006823 1.9.1 Aria."
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1",
+      "voice": "fl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "2/4",
+       "data": "8'B/68.{''E'B}{''F'B}/{8''Gtq8FE}F{6Gq8F6E}/"
+      },
+      "notes": 12,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "212006823",
+       "incipit": "1.9.1 Aria.",
+       "voice": "A",
+       "text": "Ma tornerà si quel dì",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "C-3",
+       "keysig": "n",
+       "timesig": "2/4",
+       "data": "8-/=17/4-8-'E/AEBE/4''C8-'BA{6B''C}8'BA/{AxG}-"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1"
+    ],
+    "agreeing_copies": [
+     "212006823"
+    ],
+    "agreeing_manuscripts": [
+     "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB) (D-Dl), Mus.2414-D-1"
+    ],
+    "sources": [
+     {
+      "id": "212006823",
+      "label": "Dio sul Sinai; Manuscript copy; D-Dl Mus.2414-D-1"
      }
     ]
    }
@@ -63240,6 +67801,336 @@
   "identified": ""
  },
  {
+  "id": "650006784",
+  "genre": "sonatas",
+  "label": "Sonatas–D major; Manuscript copy; A-ST Mus.ms. 1815",
+  "shelfmark": "A-ST Mus.ms. 1815",
+  "leads": [
+   {
+    "composer": "Galuppi, Baldassare (1706-1785)",
+    "identity": "",
+    "verdict": "unresolved",
+    "attribution": "disputed",
+    "prior": "new",
+    "note": "The Rondo Allegro of this Stams sonata (incipit 1.3.1, 6/8, D major) has the 11 pitches, a fourth higher, of 'Ne' giorni tuoi felici', the duet from Galuppi's L'Olimpiade (RISM 106436, incipit 1.1.2, and six more records), with the appoggiaturas written out as eighths, in 6/8 against the duet's alla breve. A rondo on the duet's tune, or the common falling figure of both; the sonata's other three incipits do not match it. One Basel copy of the duet (RISM 400006551) is headed 'Del Sig.r Carlo Monza'.",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "400006551: cross-reference to Monza, Carlo (1735c-1801)"
+    ],
+    "internal_matches": [
+     "1.3.1 Rondo Allegro -> 106436 1.1.2"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro moderato",
+      "voice": "vl",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "4''F-2-/4A--8{'AG}/4FFBB/2G4AA/"
+      },
+      "notes": 8,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.1.2 Moderato",
+      "voice": "vl 2",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "4,A-2-/i/i/2'DxD/"
+      },
+      "notes": 3,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.2.1 Adagio",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFCG",
+       "timesig": "2/4",
+       "data": "4''A6{AGFE}/4E6{EDC'B}/8AqB{6A3GA}8{B''C}/{6ExD8nD}4-/"
+      },
+      "notes": 15,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.3.1 Rondo Allegro",
+      "voice": "vl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "6/8",
+       "data": "8''A/{GFA}{FEA}/{EDD}4D"
+      },
+      "notes": 9,
+      "overlap": 9,
+      "from_start": 9,
+      "counts": true,
+      "match": {
+       "source": "106436",
+       "incipit": "1.1.2",
+       "voice": "S 2",
+       "text": "Ne' giorni tuoi felici",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "C-1",
+       "keysig": "xFCG",
+       "timesig": "c/",
+       "data": "=10/2-4-''E/q8D4.C8EqC'4.B''8E/{'6B8.A}4A-A/{6A8.G}{6B8.A}"
+      },
+      "witnesses": [
+       {
+        "source": "106474",
+        "source_inc": "1.1.2 Andantino",
+        "source_voice": "S 2",
+        "overlap": 9,
+        "agree": 9,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "150204689",
+        "source_inc": "1.1.1 Tempo giusto",
+        "source_voice": "S",
+        "overlap": 9,
+        "agree": 9,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "400006551",
+        "source_inc": "1.1.2",
+        "source_voice": "V 2",
+        "overlap": 9,
+        "agree": 9,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "453002966",
+        "source_inc": "1.1.3",
+        "source_voice": "S 2",
+        "overlap": 9,
+        "agree": 9,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "455027682",
+        "source_inc": "1.1.1 Duetto. Andantino",
+        "source_voice": "S",
+        "overlap": 9,
+        "agree": 9,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       },
+       {
+        "source": "455027683",
+        "source_inc": "1.1.1 Duetto. Andantino",
+        "source_voice": "S",
+        "overlap": 9,
+        "agree": 9,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     }
+    ],
+    "incipits_matched": [
+     "1.3.1 Rondo Allegro"
+    ],
+    "agreeing_copies": [
+     "106436",
+     "106474",
+     "150204689",
+     "400006551",
+     "453002966",
+     "455027682",
+     "455027683"
+    ],
+    "agreeing_manuscripts": [
+     "Badische Landesbibliothek, Musiksammlung (D-KA), Mus. Hs. 1067",
+     "Det Kongelige Bibliotek på Slotsholmen - Den Sorte Diamant (DK-Kk), (mu 6409.1533)",
+     "New York Public Library for the Performing Arts, Music Division (US-NYp), Mus. Res. *MP (Italian)",
+     "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung (D-B), Mus.ms. 30135 (1)",
+     "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Musikabteilung (D-B), Mus.ms. 30135 (2)",
+     "Universitätsbibliothek, Musiksammlung (CH-Bu), kr IV 188"
+    ],
+    "sources": [
+     {
+      "id": "106436",
+      "label": "L'Olimpiade (Excerpts); Manuscript copy; US-NYp Mus. Res. *MP (Italian)"
+     },
+     {
+      "id": "106474",
+      "label": "L'Olimpiade (Excerpts); Manuscript copy; US-NYp Mus. Res. *MP (Italian)"
+     },
+     {
+      "id": "150204689",
+      "label": "L'Olimpiade (Excerpts); Manuscript copy; DK-Kk (mu 6409.1533)"
+     },
+     {
+      "id": "400006551",
+      "label": "L'olimpiade (Excerpts); Manuscript copy; CH-Bu kr IV 188"
+     },
+     {
+      "id": "453002966",
+      "label": "L'Olimpiade (Excerpts); Manuscript copy; D-KA Mus. Hs. 1067"
+     },
+     {
+      "id": "455027682",
+      "label": "Olimpiade (Excerpts); Manuscript copy; D-B Mus.ms. 30135 (1)"
+     },
+     {
+      "id": "455027683",
+      "label": "Olimpiade (Excerpts); Manuscript copy; D-B Mus.ms. 30135 (2)"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "unresolved",
+  "identified": ""
+ },
+ {
+  "id": "469490000",
+  "genre": "sonatas",
+  "label": "Trios–C major; Manuscript copy; Wq deest, HelB deest; D-Bsa SA 4900",
+  "shelfmark": "D-Bsa SA 4900",
+  "leads": [
+   {
+    "composer": "Hamel",
+    "identity": "",
+    "verdict": "unresolved",
+    "attribution": "name-only",
+    "prior": "new",
+    "note": "The Allegretto of this Berlin trio (incipit 1.1.1, 3/4, C major) has a tone lower the pitch line of the Andante of a Prague divertimento headed 'Hamel' (RISM 551006415, incipit 1.7.1): all 14 pitches of the trio's incipit, the first bar in the same rhythm, then the divertimento ornaments the same line with sixteenths where the trio has dotted eighths and quarters. Same tune or a shared formula; 'Hamel' is not an identifiable composer. The trio's title page reads 'Dell Sigl: Bach'; RISM leaves its authorship open and cross-references C. P. E. Bach.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "heading 'Hamel' names no identifiable person"
+    ],
+    "internal_matches": [
+     "1.1.1 Allegretto. -> 551006415 1.7.1 And[an]te"
+    ],
+    "anonymous_record_authorship": [
+     "cross-reference to Bach",
+     "cross-reference to Bach, Carl Philipp Emanuel (1714-1788)"
+    ],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegretto.",
+      "voice": "fl 1",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "3/4",
+       "data": "4''G{8''EFFG}/{8.''G6'''C}4''BA/{8.''G6A}4''GF/4''E"
+      },
+      "notes": 12,
+      "overlap": 12,
+      "from_start": 12,
+      "counts": true,
+      "match": {
+       "source": "551006415",
+       "incipit": "1.7.1 And[an]te",
+       "voice": "vl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "3/4",
+       "data": "4''A{8FGGA}/6{A'''DC''B}4.8AB/8{AG}4FEt/{6D'''DC''B}4.8AB/{8AG}4FE/{6DEFD}4E-/{6EFGE}4.F"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegretto."
+    ],
+    "agreeing_copies": [
+     "551006415"
+    ],
+    "agreeing_manuscripts": [
+     "Národní muzeum - České muzeum hudby, Sbírka hudebněhistorického oddělení (CZ-Pnm), XLII C 81"
+    ],
+    "sources": [
+     {
+      "id": "551006415",
+      "label": "Divertimentos–D major; Manuscript copy; CZ-Pnm XLII C 81"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "unresolved",
+  "identified": ""
+ },
+ {
   "id": "450106317",
   "genre": "sonatas",
   "label": "Sonatas–A major; Manuscript copy; D-JE C 4g",
@@ -64050,6 +68941,210 @@
   "identified": ""
  },
  {
+  "id": "551002614",
+  "genre": "sonatas",
+  "label": "Sonatine–G major; Manuscript copy; CZ-Pu 59 R 1334",
+  "shelfmark": "CZ-Pu 59 R 1334",
+  "leads": [
+   {
+    "composer": "Müller, Christian Gottlieb (1800-1863)",
+    "identity": "",
+    "verdict": "unresolved",
+    "attribution": "work-only",
+    "prior": "new",
+    "note": "The 'Thema con Variazioni' of this Prague sonatina (incipit 1.3.1, 2/4) has, a fourth higher, all 15 pitches of the voice of Christian Gottlieb Müller's song 'Mein Thüringen' (RISM 464131307, Müller's autograph, incipit 1.1.2), and the second variation (1.5.1) keeps them; but not its rhythm: the song's quarter and half notes are eighths here, and the song rests where the theme runs on. A blind reader called both pairs different. RISM dates the Prague copy 1800-1824, and the song, op. 25 no. 4, was printed in 1861 from this autograph: if both dates hold, the tune is older than the song. A shared tune or a coincidence; relationship open.",
+    "date": "2026-12-04",
+    "class": "strong",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.3.1 Thema con Variazioni. Allegretto -> 464131307 1.1.2",
+     "1.5.1 Var: 2 -> 464131307 1.1.2"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro assai",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "c",
+       "data": "'4GGG-/BBB-/''D{8EF}{GFED}/{DC'B''C}'4BG/''4EFGE/8{DBAG}"
+      },
+      "notes": 22,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.2.1 Andante quasi allegretto",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "6/8",
+       "data": "''{8DCD}{EDE}/4.F4D8D/{'B''CD}{'A''CD}/{EGF}4E'8A/{8''DCD}{EDE}4./F48D'A/"
+      },
+      "notes": 28,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.3.1 Thema con Variazioni. Allegretto",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "'{8B''CDG}/{FG}4A/{8B6AG}{FEDxC}/{8DDD}-://:8{'''C''B}4A/8{BA}4G/{8EEFF}4/G-://"
+      },
+      "notes": 24,
+      "overlap": 15,
+      "from_start": 15,
+      "counts": false,
+      "match": {
+       "source": "464131307",
+       "incipit": "1.1.2",
+       "voice": "V",
+       "text": "O schönes Land",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "/=1/4-{8FG}4A''D/2C4-{8DE}/4F{8ED}{C'B}{AxG}/2A"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "different",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.4.1 Var: 1",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "{'6GAB''C}{DEFG}/{DEFG}{AB'''CD}/{C''BAG}{FEDxC}/{8DDD}-://:{6D'''C''BA}{GFBA}/{GFGA}{B'''C8D}/"
+      },
+      "notes": 39,
+      "overlap": 5,
+      "from_start": 1,
+      "counts": false,
+      "match": {
+       "source": "464131307",
+       "incipit": "1.1.1 Marschmäßig.",
+       "voice": "pf",
+       "text": "",
+       "offset": [
+        0,
+        3
+       ],
+       "first": true,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "4''D'''D''D{8'DE}/F-{FG}A-''D-/2C"
+      },
+      "witnesses": []
+     },
+     {
+      "incipit": "1.5.1 Var: 2",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "'{8B''C}{DG}/{FG}4A/g'B''{8B6AG}{FEDxC}/{8DDD}-://:8'''{C''B}4A/8'''{DC}4''B/{EA}{FF}4/G-://"
+      },
+      "notes": 25,
+      "overlap": 15,
+      "from_start": 15,
+      "counts": false,
+      "match": {
+       "source": "464131307",
+       "incipit": "1.1.2",
+       "voice": "V",
+       "text": "O schönes Land",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "/=1/4-{8FG}4A''D/2C4-{8DE}/4F{8ED}{C'B}{AxG}/2A"
+      },
+      "witnesses": [],
+      "review": {
+       "outcome": "different",
+       "by": "blind-2026-12-04e",
+       "note": ""
+      }
+     },
+     {
+      "incipit": "1.6.1 Var: 3",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "6/8",
+       "data": "'{6B''CDE8D}{6DEFG8D}/{6DEFGA'''C}''4B8-/{6'B''CDE8D}{6DEFGAB}/{6AGFEDxC}4D8-://:6'''{CD''B'''C8''A}"
+      },
+      "notes": 37,
+      "overlap": 5,
+      "from_start": 3,
+      "counts": false,
+      "match": {
+       "source": "464131307",
+       "incipit": "1.1.2",
+       "voice": "V",
+       "text": "O schönes Land",
+       "offset": [
+        0,
+        4
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "xFC",
+       "timesig": "c",
+       "data": "/=1/4-{8FG}4A''D/2C4-{8DE}/4F{8ED}{C'B}{AxG}/2A"
+      },
+      "witnesses": []
+     }
+    ],
+    "incipits_matched": [],
+    "agreeing_copies": [],
+    "agreeing_manuscripts": [],
+    "sources": [
+     {
+      "id": "464131307",
+      "label": "Mein Thüringen–C major; Autograph manuscript; D-B Mus.ms.autogr. Müller, C. G. 71 M (4)"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "unresolved",
+  "identified": ""
+ },
+ {
   "id": "300001535",
   "genre": "overtures",
   "label": "Overtures–C major; Manuscript copy; PL-CZ III-891",
@@ -64612,6 +69707,98 @@
   "identified": ""
  },
  {
+  "id": "500500390",
+  "genre": "sonatas",
+  "label": "Sonatas–G major; Manuscript copy; HR-CRb I/20",
+  "shelfmark": "HR-CRb I/20",
+  "leads": [
+   {
+    "composer": "Poißl, Johann Nepomuk (1783-1865)",
+    "identity": "",
+    "verdict": "unresolved",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The Andante of this keyboard sonata from the Benedictine convent of St Peter in Cres (HR-CRb I/20; incipit 1.1.1, 2/4, G major), 18 notes, has a fourth lower the pitches of the flute in the 'Qui tollis' Larghetto of Poißl's E flat Mass in Dresden (RISM 1001182803, incipit 1.3.1, 3/4; 12 notes and four grace notes): the dotted second and fourth bars agree, but the turn on the first beat is four sixteenths in the sonata and two grace notes before quarters in the Mass, and the metres differ. The same melody recast, or a shared figure. Anonymous organ versets in the same library open like the sonata, all 14 notes of their incipits in rhythm, at pitch (RISM 500500251) or a tone higher (500500235, 500500645).",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 Andante -> 1001182803 1.3.1 Qui tollis Larghetto"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Andante",
+      "voice": "pf",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "xF",
+       "timesig": "2/4",
+       "data": "'4B''{6C'BAB}/''{8.D6C}'{8AA}/''4C{6DC'B''C}/{8.E6D}'{8BB}/"
+      },
+      "notes": 16,
+      "overlap": 16,
+      "from_start": 16,
+      "counts": true,
+      "match": {
+       "source": "1001182803",
+       "incipit": "1.3.1 Qui tollis Larghetto",
+       "voice": "fl 1",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": false,
+       "clef": "G-2",
+       "keysig": "n",
+       "timesig": "3/4",
+       "data": "''4E6qq{FE}r4DE/8.6{GF}4D-/F6qq{GF}r4EF/8.6{AG}4E-/"
+      },
+      "witnesses": [
+       {
+        "source": "1001182803",
+        "source_inc": "1.3.2",
+        "source_voice": "A solo",
+        "overlap": 16,
+        "agree": 16,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": false,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Andante"
+    ],
+    "agreeing_copies": [
+     "1001182803"
+    ],
+    "agreeing_manuscripts": [
+     "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek (SLUB) (D-Dl), Mus.4644-D-1"
+    ],
+    "sources": [
+     {
+      "id": "1001182803",
+      "label": "Masses–E♭ major; Manuscript copy; D-Dl Mus.4644-D-1"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "unresolved",
+  "identified": ""
+ },
+ {
   "id": "190006310",
   "genre": "symphonies",
   "label": "Symphonies–D major; Manuscript copy; S-Uu Instr. mus. i hs. 65:12",
@@ -64988,6 +70175,132 @@
      {
       "id": "806933995",
       "label": "Sonatas–A major; Manuscript copy; GB-Lbl Add. 31466"
+     }
+    ]
+   }
+  ],
+  "rism_update": "",
+  "verdict": "unresolved",
+  "identified": ""
+ },
+ {
+  "id": "550504002",
+  "genre": "sonatas",
+  "label": "Sonatas–E♭ major; Manuscript copy; CZ-Pu 59 R 6165",
+  "shelfmark": "CZ-Pu 59 R 6165",
+  "leads": [
+   {
+    "composer": "Quaglia, Agostino (1744-1823)",
+    "identity": "",
+    "verdict": "unresolved",
+    "attribution": "secure",
+    "prior": "new",
+    "note": "The Allegro of this Prague harpsichord sonata (incipit 1.1.1, 2/4, E flat) has an octave higher the opening pitches of the organ part of Agostino Quaglia's Tantum ergo in Milan (RISM 851002040, and the copy 851002041, incipit 1.1.1, 3/4): the E flat arpeggio, the leap up to B flat and the paired falling eighths B flat, A flat, G, 11 notes, in other values and another metre. Then the sonata returns to E flat where the organ moves to B flat. A common figure or the same opening recast; not settled.",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": "",
+    "incipits": [
+     {
+      "incipit": "1.1.1 Allegro",
+      "voice": "cemb",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBEA",
+       "timesig": "2/4",
+       "data": "8{EGBG}/488E-''B/8{BAAG}4/G-/8{'EGBG}4/EB/8{BAAG}4/G-4''E6{FEDE}4/D-"
+      },
+      "notes": 22,
+      "overlap": 8,
+      "from_start": 8,
+      "counts": true,
+      "match": {
+       "source": "851002040",
+       "incipit": "1.1.1 Andante",
+       "voice": "org",
+       "text": "",
+       "offset": [
+        0,
+        0
+       ],
+       "first": true,
+       "clef": "F-4",
+       "keysig": "bBEA",
+       "timesig": "3/4",
+       "data": "{,8EGBG}E-/%G-2 '{BB}{AA}{GG}/%F-4 {,,B,DFD},,B-/"
+      },
+      "witnesses": [
+       {
+        "source": "851002041",
+        "source_inc": "1.1.1 Andante",
+        "source_voice": "org",
+        "overlap": 8,
+        "agree": 8,
+        "offset": [
+         0,
+         0
+        ],
+        "figuration": 0.0,
+        "same_key": true,
+        "same_voice": false,
+        "eligible": true
+       }
+      ]
+     },
+     {
+      "incipit": "1.2.1 Rondo. Andante",
+      "voice": "cemb",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBE",
+       "timesig": "2/4",
+       "data": "6.3888''{FGF}{BB}/{FGF}4D/6.3888{''FGF}'{AA}6/{BAB''D}4'B/6.3888{''FGF}{BB}/6.38{FGF}4D/8''{EECC}/{DD}4'B://"
+      },
+      "notes": 29,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     },
+     {
+      "incipit": "1.3.1 Finale. Presto",
+      "voice": "cemb",
+      "text": "",
+      "anon": {
+       "clef": "G-2",
+       "keysig": "bBEA",
+       "timesig": "3/8",
+       "data": "8B/''{E'BG}/B-G/{BGE}/E-''G/{FGA}/G-B/{BAG}/F-'B/{''E'BG}/B-G/{BGE}/E"
+      },
+      "notes": 27,
+      "overlap": 0,
+      "from_start": 0,
+      "counts": false
+     }
+    ],
+    "incipits_matched": [
+     "1.1.1 Allegro"
+    ],
+    "agreeing_copies": [
+     "851002040",
+     "851002041"
+    ],
+    "agreeing_manuscripts": [
+     "Archivio della Chiesa di S. Maria presso S. Celso (I-Msc), 93/8.1",
+     "Archivio della Chiesa di S. Maria presso S. Celso (I-Msc), 93/8.2"
+    ],
+    "sources": [
+     {
+      "id": "851002040",
+      "label": "Tantum ergo–E♭ major; Manuscript copy; I-Msc 93/8.1"
+     },
+     {
+      "id": "851002041",
+      "label": "Tantum ergo–E♭ major; Manuscript copy; I-Msc 93/8.2"
      }
     ]
    }
@@ -67388,6 +72701,62 @@
   "identified": ""
  },
  {
+  "id": "1001356722",
+  "genre": "sonatas",
+  "label": "Sonatas–F major; Manuscript copy; D-Rp Ra 42",
+  "shelfmark": "D-Rp Ra 42",
+  "leads": [
+   {
+    "composer": "Bergt, Christian Gottlob August (1771-1837)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "The local search's lead: the Presto (incipit 1.2.1, 2/4) and a Bergt minuet (RISM 220001079, 3/4) both rise a third, fall by step to the dominant, repeat it and then repeat the whole figure, a tone apart; but the repeated notes are two to the bar against three, in other numbers and values. The same figure opens a number in Salieri's 'Il talismano' (RISM 211007206, 1.11.1, 2/4), so it is a common opening rather than evidence for Bergt; the Adagio (1.1.1) has no counterpart.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.2.1 Presto -> 220001079 1.1.1 [Menuett]. Allegretto"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "702000547",
+  "genre": "sonatas",
+  "label": "Sonatas–C major; Manuscript copy; B-LVu P206 (38)",
+  "shelfmark": "B-LVu P206 (38)",
+  "leads": [
+   {
+    "composer": "Beutel von Lattenberg, Félix Valois (1791-1860)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Broken chords: the violin's C major arpeggio in quarters (incipit 1.2.1) against the sixteenth-note B major arpeggio of an étude (RISM 550504177).",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.2.1 Allegro -> 550504177 1.1.1 Vivace"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
   "id": "1001295732",
   "genre": "sonatas",
   "label": "Sonatas–A minor; Manuscript copy; D-W Cod. Guelf. 34.7 Aug. 2°",
@@ -67522,6 +72891,34 @@
   "identified": ""
  },
  {
+  "id": "190100290",
+  "genre": "sonatas",
+  "label": "Sonatas–E minor; Manuscript copy; S-Skma C2-R",
+  "shelfmark": "S-Skma C2-R",
+  "leads": [
+   {
+    "composer": "Brescianello, Giuseppe Antonio (1690c-1758)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "A neighbour-note figure: the flutes' Allegro (incipit 1.1.1, E minor, 2/4, eighths) against a Brescianello Adagio (RISM 212001387, incipit 1.3.1, in C minor in an E flat work, sixteenths) with the same repeated turn.",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 Allegro -> 212001387 1.3.1 Adagio"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
   "id": "469359400",
   "genre": "symphonies",
   "label": "Trios–G major; Manuscript copy; D-Bsa SA 3594",
@@ -67542,6 +72939,36 @@
     ],
     "internal_matches": [
      "1.1.1 Allegro. -> 551001337 1.3.1 Mater Christi."
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "806550177",
+  "genre": "sonatas",
+  "label": "Sonatas–B minor; Manuscript copy; GB-Lbl Tyson MS 2",
+  "shelfmark": "GB-Lbl Tyson MS 2",
+  "leads": [
+   {
+    "composer": "Brixi",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Same pitches, other rhythm: a repeated four-note sixteenth figure falling to the leading note (incipit 1.2.1) against the quarter notes of a pastoral duet (RISM 551000894), a vocal work; a common lament figure.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "heading 'Brixi' names no identifiable person"
+    ],
+    "internal_matches": [
+     "1.2.1 -> 551000894 1.1.1 [Duetto pastorale]. Allabreve"
     ],
     "anonymous_record_authorship": [],
     "literature": ""
@@ -67674,6 +73101,32 @@
     "note": "Nine pitches agree with the psalm In exitu Israel (RISM 1001369263, 1.1.1) in a different key, metre and rhythm.",
     "date": "2026-12-01",
     "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "390000049",
+  "genre": "sonatas",
+  "label": "Sonatas–C major; Manuscript copy; RCH-Sbnc jp/o/20140924",
+  "shelfmark": "RCH-Sbnc jp/o/20140924",
+  "leads": [
+   {
+    "composer": "Candotti, Giovanni Battista (1809-1876)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Repeated notes and a falling third: 11 notes of an organ sonata copied about 1783-1790 against a Kyrie by Candotti, who was born in 1809 (RISM 850039976), in other values.",
+    "date": "2026-12-04",
+    "class": "date-impossible",
     "prior_documentation": [],
     "attribution_flags": [],
     "internal_matches": [],
@@ -68264,6 +73717,32 @@
   "identified": ""
  },
  {
+  "id": "850712404",
+  "genre": "sonatas",
+  "label": "Sonatas–G major; Manuscript copy; I-Vc Busta 14.12",
+  "shelfmark": "I-Vc Busta 14.12",
+  "leads": [
+   {
+    "composer": "Davaux, Jean-Baptiste (1742-1822)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "One note at the start: an Adagio against a Davaux symphonie concertante (RISM 1001349016), with the agreement only at an offset. The same Adagio opens another anonymous sonata in the same Venice collection (RISM 850715146, Busta 14.14), identical for all 11 notes of this incipit.",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
   "id": "854005377",
   "genre": "symphonies",
   "label": "Symphonies–G major; Possible autograph manuscript; I-Ria Mss. Vess. 910",
@@ -68550,6 +74029,35 @@
     "attribution_flags": [],
     "internal_matches": [
      "1.2.1 Allegro -> 1001094247 1.1.2 Con spirito"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "1001164181",
+  "genre": "sonatas",
+  "label": "Sonatas–D minor; Manuscript copy; D-ROu Mus. Saec. XVII.18-51.13",
+  "shelfmark": "D-ROu Mus. Saec. XVII.18-51.13",
+  "leads": [
+   {
+    "composer": "Fasch, Johann Friedrich (1688-1758)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Seven movements and none matched: the Aria Allegro (1.2.1) shares nine pitches at an offset with the violin of a Fasch cantata (RISM 1001010878), a vocal work, in other values, and the Menuet and Aria Adagio (1.5.1, 1.6.1) share a cadential turn with the Andante of Fasch's oboe sonata FaWV N:d2 (RISM 450001902). A D minor cadence formula. The Adagio (1.1.1) is another anonymous copy's (RISM 452524073, Berlin, whose copyist cites the Rostock shelfmark) for all 12 notes; the Rostock record cites Krüger (2006) for a possible J. N. Nicolai.",
+    "date": "2026-12-04",
+    "class": "strong",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.2.1 Aria Allegro -> 1001010878 1.1.1 [Soli & Coro]",
+     "1.5.1 Menuet -> 450001902 1.1.1 Andante"
     ],
     "anonymous_record_authorship": [],
     "literature": ""
@@ -69022,6 +74530,34 @@
   "identified": ""
  },
  {
+  "id": "550402114",
+  "genre": "sonatas",
+  "label": "Sonatas–A major; Manuscript copy; CZ-Pu 59 R 3959",
+  "shelfmark": "CZ-Pu 59 R 3959",
+  "leads": [
+   {
+    "composer": "Glauning, Friedrich (1810-1882)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "The Trio's flute line (incipit 1.3.1, 3/4) against a chorale melody in common time (RISM 450112797) from its second note: a stepwise line in other values.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.3.1 Trio -> 450112797 1.1.1"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
   "id": "1001036244",
   "genre": "operas",
   "label": "Der betrogene Bräutigam; Manuscript copy; US-CAe Mus 894.110",
@@ -69292,6 +74828,36 @@
     "attribution_flags": [],
     "internal_matches": [],
     "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "455032325",
+  "genre": "sonatas",
+  "label": "Sonatas–A major; Manuscript copy; D-MÜu Nk Ms.mus. 90",
+  "shelfmark": "D-MÜu Nk Ms.mus. 90",
+  "leads": [
+   {
+    "composer": "Grimm, Daniel Johann, Moravians (1719-1760)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "The Adagio's cello line in half and quarter notes (incipit 1.2.1, 3/4) against the dotted figures of a Larghetto in 3/8 (RISM 220010216), from its third note: same pitches, other rhythm.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.2.1 Adagio -> 220010216 1.1.1 No 55. Larghetto"
+    ],
+    "anonymous_record_authorship": [
+     "cross-reference to Graziani, Carlo (1720c-1787) (Conjectural)"
+    ],
     "literature": ""
    }
   ],
@@ -69911,6 +75477,34 @@
   "identified": ""
  },
  {
+  "id": "400213373",
+  "genre": "sonatas",
+  "label": "Sonatas–F major; Manuscript copy; CH-E 728,8|2|0",
+  "shelfmark": "CH-E 728,8|2|0",
+  "leads": [
+   {
+    "composer": "Händel, Georg Friedrich (1685-1759)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Broken chords: a keyboard Vivace's arpeggios after rests (incipit 1.1.1) against the accompaniment of a Handel anthem trio (RISM 230003522), a vocal work.",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 Vivace -> 230003522 1.5.1 [Terzetto]. Adagio"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
   "id": "453001018",
   "genre": "concertos",
   "label": "Concertos–F major; Manuscript copy; D-Gs 8|o Cod. Ms. philos. 84|e: Anon. 15b",
@@ -70011,6 +75605,34 @@
     "class": "weak",
     "prior_documentation": [],
     "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "250013165",
+  "genre": "sonatas",
+  "label": "Sonatas (Excerpts); Manuscript copy; D-GOl Mus. 4˚ 20h/2",
+  "shelfmark": "D-GOl Mus. 4˚ 20h/2",
+  "leads": [
+   {
+    "composer": "John",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "One note at the start: a keyboard Andante against a vocal duet (RISM 1001353390), with the agreement only at an offset, in other values.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [
+     "heading 'John' names no identifiable person"
+    ],
     "internal_matches": [],
     "anonymous_record_authorship": [],
     "literature": ""
@@ -70546,6 +76168,32 @@
   "identified": ""
  },
  {
+  "id": "212002083",
+  "genre": "sonatas",
+  "label": "Sonatas–G major; Manuscript copy; D-Dl Mus.2-N-19,1",
+  "shelfmark": "D-Dl Mus.2-N-19,1",
+  "leads": [
+   {
+    "composer": "Luparini, Giovanni Battista (17.sc)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "No incipit agrees on comparison: RISM's search returned this trio's Adagio first violin (incipit 1.2.2), eight repeated G eighths, against the repeated sixteenths of a Luparini Alma redemptoris mater (RISM 1001218980).",
+    "date": "2026-12-04",
+    "class": "weak",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
   "id": "850637966",
   "genre": "sonatas",
   "label": "Sonatas–C major; Manuscript copy; I-COLbarcella 103",
@@ -70563,6 +76211,34 @@
     "prior_documentation": [],
     "attribution_flags": [],
     "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "806550172",
+  "genre": "sonatas",
+  "label": "Sonatas–D minor; Manuscript copy; GB-Lbl Tyson MS 2",
+  "shelfmark": "GB-Lbl Tyson MS 2",
+  "leads": [
+   {
+    "composer": "Mancini, Francesco (1672-1737)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "One note at the start: a violin Giga against a Mancini cantata (RISM 840029861), a vocal work, with the agreement only at an offset. Separately, the sonata's opening (1.1.1, 3/4) shares its first eight notes, in rhythm and an octave apart, with the Louree of Telemann's concerto TWV 54:F 1 (RISM 210000295, 1.3.1), then diverges: a common dance tune, perhaps.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.4.1 Giga -> 840029861 1.1.1"
+    ],
     "anonymous_record_authorship": [],
     "literature": ""
    }
@@ -70593,6 +76269,32 @@
      "1.3.2 -> 550280525 1.10.1 Allegro",
      "1.5.1 -> 550280525 1.10.2"
     ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "1001034781",
+  "genre": "sonatas",
+  "label": "Sonatas–E minor; Print",
+  "shelfmark": "Print",
+  "leads": [
+   {
+    "composer": "Martini, Giovanni Battista, OFMConv (1706-1784)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Same pitches, other rhythm and date: the violin's rising thirds in dotted pairs (incipit 1.1.1) are, from the fifth note, the even sixteenths of the violin in Martini's Beatus vir (RISM 103795), a vocal work; and this Venice print is dated 1713, when Martini was seven.",
+    "date": "2026-12-04",
+    "class": "date-impossible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
     "anonymous_record_authorship": [],
     "literature": ""
    }
@@ -70732,6 +76434,36 @@
     "attribution_flags": [],
     "internal_matches": [],
     "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "230008083",
+  "genre": "sonatas",
+  "label": "Sonatas–G major; Manuscript copy; D-LEm PM 8283",
+  "shelfmark": "D-LEm PM 8283",
+  "leads": [
+   {
+    "composer": "Mikuli, Karol (1819-1897)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Broken chords: the flute Gigue (incipit 1.3.1) against the piano arpeggios of Mikuli's Grand Duo for violin and piano op. 26 (RISM 1001155555).",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.3.1 Gique. -> 1001155555 1.2.2 Allegro giojoso"
+    ],
+    "anonymous_record_authorship": [
+     "cross-reference to Scherer, Johann (18.sc) (Conjectural)"
+    ],
     "literature": ""
    }
   ],
@@ -70932,6 +76664,34 @@
   "identified": ""
  },
  {
+  "id": "850676007",
+  "genre": "sonatas",
+  "label": "Sonatas–E minor; Manuscript copy; I-MFc Mss.Mus.Fasc.XXXIII.85",
+  "shelfmark": "I-MFc Mss.Mus.Fasc.XXXIII.85",
+  "leads": [
+   {
+    "composer": "Mozart, Wolfgang Amadeus (1756-1791)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "A chromatic descent: the second violin's falling semitones in quarters and eighths (incipit 1.1.1, 3/4) against the eighths of the finale of Mozart's quintet KV 593 (RISM 400090201, 6/8).",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 -> 400090201 1.6.1 Allegro"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
   "id": "650005279",
   "genre": "concertos",
   "label": "Concertos–C major; Manuscript copy; A-ST Mus.ms. 2480",
@@ -71072,6 +76832,32 @@
   "identified": ""
  },
  {
+  "id": "806935413",
+  "genre": "sonatas",
+  "label": "Sonatinas–G minor; Manuscript copy; GB-Lbl Add. 31500",
+  "shelfmark": "GB-Lbl Add. 31500",
+  "leads": [
+   {
+    "composer": "Niccolò Patavino (1516+)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Same pitches, other rhythm: the violin's first nine notes (incipit 1.1.1), a stepwise line with an upper neighbour, are an octave above nine pitches of a sixteenth-century frottola (RISM 993100258), a vocal work, from its second note, in other values; a seventeenth-century sonatina, and a common line.",
+    "date": "2026-12-04",
+    "class": "good",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
   "id": "850001637",
   "genre": "sonatas",
   "label": "Sonatas–D major; Manuscript copy; I-PEsp M CXXXIV/23@1",
@@ -71144,6 +76930,32 @@
      "1.12.1 Parte 2.da Scena 1.a [sic] | Preludio | And.te mosso agitato | quasi All.o mod.to -> 141724 1.1.1 Andantino espressivo",
      "1.17.1 Aria drammatica | And.te mosso quasi All.o -> 141724 1.1.1 Andantino espressivo"
     ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "702000711",
+  "genre": "sonatas",
+  "label": "Sonatas–F♯ minor; Manuscript copy; B-LVu P206 (46/9)",
+  "shelfmark": "B-LVu P206 (46/9)",
+  "leads": [
+   {
+    "composer": "Palestrina, Giovanni Pierluigi da (1525-1594)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "One note at the start: an organ Largo against a Palestrina motet (RISM 1001197005), a vocal work, with the agreement only at an offset.",
+    "date": "2026-12-04",
+    "class": "date-early",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
     "anonymous_record_authorship": [],
     "literature": ""
    }
@@ -71495,6 +77307,34 @@
   "identified": ""
  },
  {
+  "id": "703004024",
+  "genre": "sonatas",
+  "label": "Sonatas–C major; Manuscript copy; B-Bc 15138",
+  "shelfmark": "B-Bc 15138",
+  "leads": [
+   {
+    "composer": "Rathgeber, Johann Valentin, OSB (1682-1750)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Scales: the organ's falling and rising sixteenths (incipit 1.1.1, common time) against the scales of a Gloria's 'Et in terra pax' in 3/4 (RISM 1001035881), which begins with repeated notes.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 -> 1001035881 1.2.1"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
   "id": "240007362",
   "genre": "concertos",
   "label": "Concertos–C major; Manuscript copy; D-SWl Mus.293",
@@ -71688,6 +77528,34 @@
   "identified": ""
  },
  {
+  "id": "600236675",
+  "genre": "sonatas",
+  "label": "Sonatas; Manuscript copy; A-Wn E. M. 83",
+  "shelfmark": "A-Wn E. M. 83",
+  "leads": [
+   {
+    "composer": "Rosetti, Antonio (1750c-1792)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Ten pitches in other values: the Adagio in common time (incipit 1.1.1) against the bassoon's 6/8 Rondo of a Rosetti concerto (RISM 240003743, MurR C69), neighbour-note figures.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 [Adagio]. -> 240003743 1.3.1 Rondo."
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
   "id": "900010805",
   "genre": "operas",
   "label": "Operas (Excerpts); Manuscript copy; US-Bu BSO Collection, vol.207",
@@ -71762,6 +77630,34 @@
     "attribution_flags": [],
     "internal_matches": [
      "1.4.1 Vivace -> 1001349092 1.2.1 Largo"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "850605938",
+  "genre": "sonatas",
+  "label": "Sonatas–E♭ major; Manuscript copy; I-OS Mss.Mus.B 3363/9",
+  "shelfmark": "I-OS Mss.Mus.B 3363/9",
+  "leads": [
+   {
+    "composer": "Sacchini, Antonio (1730-1786)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Eight notes at an offset: the harp's dotted figures in 2/4 (incipit 1.1.1) against the broken chords of a 6/8 Andante in a Sacchini trio (RISM 1001391191). An anonymous Frankfurt Allegretto (RISM 455004065) has eight of the harp's nine notes in rhythm, a semitone lower, before its cadence differs.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 Allegretto -> 1001391191 1.2.1 [p. 9, at left underneath the 4th stave:] Andante Espressivo"
     ],
     "anonymous_record_authorship": [],
     "literature": ""
@@ -72216,6 +78112,32 @@
   "identified": ""
  },
  {
+  "id": "851003047",
+  "genre": "sonatas",
+  "label": "Elevations–Mode: 8t – Hypomixolydian; Manuscript copy; I-Mdemicheli MSS.Mus 91@3",
+  "shelfmark": "I-Mdemicheli MSS.Mus 91@3",
+  "leads": [
+   {
+    "composer": "Sorge, Georg Andreas (1703-1778)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "The local search's lead: organ figuration, a rising scale and turns in sixteenths (incipit 1.1.1, common time), against the same figuration in a chorale arrangement in 3/4 (RISM 1001295109) from its third note (D after two Gs); they agree for 12 notes and diverge.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
   "id": "600258858",
   "genre": "operas",
   "label": "Operas (Excerpts, Arrangement); Manuscript copy; A-Wn Mus. Hs. 14917",
@@ -72258,6 +78180,32 @@
     "note": "Only repeated notes agree",
     "date": "2026-09-26",
     "class": "date-impossible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "702000332",
+  "genre": "sonatas",
+  "label": "Sonatas–D minor; Manuscript copy; B-LVu P206 (54)",
+  "shelfmark": "B-LVu P206 (54)",
+  "leads": [
+   {
+    "composer": "Stössel, Nikolaus (1793-1839)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Ten notes: a falling fifth and repeated eighths (incipit 1.1.1, 3/4) against an organ part in common time (RISM 454501265). This Leuven sonata is already listed as an anonymous concordance of a Vienna concerto (RISM 600236799).",
+    "date": "2026-12-04",
+    "class": "weak",
     "prior_documentation": [],
     "attribution_flags": [],
     "internal_matches": [],
@@ -72511,6 +78459,32 @@
     "internal_matches": [
      "1.3.1 Presto -> 454600170 1.1.1 Allegro Maestoso"
     ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "469474804",
+  "genre": "sonatas",
+  "label": "Minuets–E minor; Manuscript copy; D-Bsa SA 4748 (4)",
+  "shelfmark": "D-Bsa SA 4748 (4)",
+  "leads": [
+   {
+    "composer": "Turrini, Ferdinando Gasparo (1749-1812)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "One note at the start: a minuet in 3/4 against a 2/4 concerto Vivace (RISM 340000134), with the agreement only at an offset.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
     "anonymous_record_authorship": [],
     "literature": ""
    }
@@ -72990,6 +78964,34 @@
   "identified": ""
  },
  {
+  "id": "190015675",
+  "genre": "sonatas",
+  "label": "Sonatas–D minor; Manuscript copy; S-Uu Instr. mus. i hs. 11:1",
+  "shelfmark": "S-Uu Instr. mus. i hs. 11:1",
+  "leads": [
+   {
+    "composer": "Zelenka, Jan Dismas (1679-1745)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Nine notes only, at an offset: the gamba's first bars (incipit 1.1.1, alla breve) against the soprano of an Agnus Dei (RISM 1001000582, incipit 1.6.2) in 3/4, in other values.",
+    "date": "2026-12-04",
+    "class": "plausible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [
+     "1.1.1 Sonata seconda. -> 1001000582 1.6.2"
+    ],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
   "id": "450031931",
   "genre": "concertos",
   "label": "Concertos–C major; Manuscript copy; D-KA Don Mus.Ms. 1017|1",
@@ -73032,6 +79034,32 @@
     "note": "A D major broken chord in quarters, eighths and sixteenths (incipit 1.1.1) has the same intervals as the A major triplet arpeggio of Zelter's song 'Wiedersehen' (RISM 452518041), a vocal work, in other values; and Zelter was born after Francis Withy, whose hand this Oxford copy is in, had died.",
     "date": "2026-12-04",
     "class": "date-impossible",
+    "prior_documentation": [],
+    "attribution_flags": [],
+    "internal_matches": [],
+    "anonymous_record_authorship": [],
+    "literature": ""
+   }
+  ],
+  "rism_update": "",
+  "verdict": "rejected",
+  "identified": ""
+ },
+ {
+  "id": "850608797",
+  "genre": "sonatas",
+  "label": "Sonatas–E♭ major; Manuscript copy; I-OS Mss.Mus.B 4898",
+  "shelfmark": "I-OS Mss.Mus.B 4898",
+  "leads": [
+   {
+    "composer": "Zelter, Carl Friedrich (1758-1832)",
+    "identity": "",
+    "verdict": "rejected",
+    "attribution": "",
+    "prior": "",
+    "note": "Thirteen notes from the eighth note of a singing exercise (RISM 452522539, a scale and repeated notes) against the keyboard quartet's dotted opening (incipit 1.1.1), in other values.",
+    "date": "2026-12-04",
+    "class": "plausible",
     "prior_documentation": [],
     "attribution_flags": [],
     "internal_matches": [],

@@ -1,0 +1,258 @@
+[
+ {
+  "item": "BMCQF",
+  "kind": "test",
+  "anon_id": "450102537",
+  "composer": "Kalkbrenner, Christian (1755-1806)",
+  "expected": "B",
+  "review": "blind-2026-12-04g",
+  "anon_incipit": "1.3.1 Rondo. Scherzando",
+  "match_source": "1001155065",
+  "match_incipit": "1.3.1 Rondo | scherzando.",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "1001075381",
+    "incipit": "1.1.1 Andante",
+    "agree": 4
+   },
+   "B": {
+    "role": "true",
+    "source": "1001155065",
+    "incipit": "1.3.1 Rondo | scherzando.",
+    "agree": 15
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001239303",
+    "incipit": "1.17.1 [Textteil, p. 36: 7. Szene] RONDE POUR LES FEMMES. | L'Air est à la fin. [Notenteil, p. 56:] RONDE, page 36.",
+    "agree": 4
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001352164",
+    "incipit": "1.3.1 Rondeau",
+    "agree": 4
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "C D C F q E | E Db D D q in F; unrelated to the anonymous E | E. F# E A - E",
+   "B": "E | E. F# E A rest E | E. F# E B rest D | C# D E F# G# A: identical throughout",
+   "C": "B q C | D q D E q E, a song melody in a different contour and rhythm",
+   "D": "grace-note figure G F# G | A q A ... in G; does not match the anonymous E. F# E A pattern"
+  },
+  "notes_agreeing": {
+   "B": 14
+  }
+ },
+ {
+  "item": "HLNHS",
+  "kind": "test",
+  "anon_id": "450102537",
+  "composer": "Kalkbrenner, Christian (1755-1806)",
+  "expected": "D",
+  "review": "blind-2026-12-04g",
+  "anon_incipit": "1.2.1 Minuetto.",
+  "match_source": "1001155065",
+  "match_incipit": "1.2.1 Minuetto.",
+  "candidates": {
+   "A": {
+    "role": "rival",
+    "source": "452006991",
+    "incipit": "1.1.1",
+    "agree": 8
+   },
+   "B": {
+    "role": "rival",
+    "source": "452006978",
+    "incipit": "1.1.1",
+    "agree": 8
+   },
+   "C": {
+    "role": "rival",
+    "source": "452007030",
+    "incipit": "1.1.1",
+    "agree": 8
+   },
+   "D": {
+    "role": "true",
+    "source": "1001155065",
+    "incipit": "1.2.1 Minuetto.",
+    "agree": 8
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "D"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "4/4 vocal A q. Bb C D Bb | C Bb A; contour and metre differ from the 3/4 anonymous C# D | E h F# | D h",
+   "B": "same melody as A (A q. Bb C D Bb C Bb A); unrelated to the anonymous E h F# | D h line",
+   "C": "tenor A q. Bb C D Bb | C Bb A in 4/4; unrelated to the anonymous",
+   "D": "C# D | E h F# q | D h E e. D s | C# e. D/E s A q A q: identical except the sixteenth in bar 3 (D vs E)"
+  },
+  "notes_agreeing": {
+   "D": 10
+  }
+ },
+ {
+  "item": "KHQMK",
+  "kind": "control",
+  "anon_id": "706001411",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-04g",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "700006666",
+    "incipit": "1.1.1 [Aria].",
+    "agree": 6
+   },
+   "B": {
+    "role": "pool",
+    "source": "1001110376",
+    "incipit": "1.3.1 Allegro ma non troppo",
+    "agree": 5
+   },
+   "C": {
+    "role": "near-miss",
+    "source": "453002609",
+    "incipit": "1.1.1 Adagio; Allegro fresco; Adagio",
+    "agree": 6
+   },
+   "D": {
+    "role": "pool",
+    "source": "1001112380",
+    "incipit": "1.1.1 Allegro moderato.",
+    "agree": 5
+   }
+  },
+  "outcome": "unsure",
+  "same": [],
+  "unsure": [
+   "C"
+  ],
+  "unanswered": [],
+  "reasons": {
+   "A": "D F# G A D A then turn figures; no repeated-note pattern",
+   "B": "G G | C h B C B C, a melodic line unlike the repeated G eighths",
+   "C": "12 repeated eighths (D, a fifth above the anonymous G) followed by a lower-neighbour move C# D at the same point where the anonymous has F# G F# G. The rhythm there differs (q q against e s s e e), and the shared material is generic repeated notes, so this may be a different part of the same texture or unrelated",
+   "D": "sixteenth-note oscillations E F E F ...; not repeated eighths"
+  },
+  "notes_agreeing": {}
+ },
+ {
+  "item": "KLTJC",
+  "kind": "control",
+  "anon_id": "850013314",
+  "composer": "",
+  "expected": null,
+  "review": "blind-2026-12-04g",
+  "anon_incipit": "1.1.1",
+  "candidates": {
+   "A": {
+    "role": "near-miss",
+    "source": "1001053487",
+    "incipit": "1.4.1 Andante",
+    "agree": 5
+   },
+   "B": {
+    "role": "rival",
+    "source": "1001368234",
+    "incipit": "1.1.1",
+    "agree": 15
+   },
+   "C": {
+    "role": "rival",
+    "source": "1001304107",
+    "incipit": "1.1.1",
+    "agree": 15
+   },
+   "D": {
+    "role": "rival",
+    "source": "455033293",
+    "incipit": "1.4.1",
+    "agree": 15
+   }
+  },
+  "outcome": "same-found",
+  "same": [
+   "D"
+  ],
+  "unsure": [
+   "C"
+  ],
+  "unanswered": [],
+  "reasons": {
+   "A": "3/8 G C B C D | E D | F E: a different figure",
+   "B": "choral Kyrie in long values, G w. F# E | F# D E F#; unrelated",
+   "C": "pitches C B A | B G A B | C E D C | D B C D are identical to the anonymous, but in half and quarter notes against sixteenths, and not in uniform proportion (C h B q A q). This may be an augmented or reduced version of the same line, or a different setting",
+   "D": "A G# F# | G# E F# G# | A C# B A | B G# A B is exactly the anonymous C B A | B G A B | C E D C | D B C D a minor third lower, in sixteenths; only the first note is an eighth"
+  },
+  "notes_agreeing": {
+   "D": 14
+  }
+ },
+ {
+  "item": "VVMDN",
+  "kind": "test",
+  "anon_id": "450102537",
+  "composer": "Kalkbrenner, Christian (1755-1806)",
+  "expected": "B",
+  "review": "blind-2026-12-04g",
+  "anon_incipit": "1.1.1 Allegro moderato",
+  "match_source": "1001155065",
+  "match_incipit": "1.1.1 Allegro | moderato.",
+  "candidates": {
+   "A": {
+    "role": "pool",
+    "source": "135789",
+    "incipit": "1.1.1 Andante",
+    "agree": 9
+   },
+   "B": {
+    "role": "true",
+    "source": "1001155065",
+    "incipit": "1.1.1 Allegro | moderato.",
+    "agree": 17
+   },
+   "C": {
+    "role": "pool",
+    "source": "1001280681",
+    "incipit": "1.16.1 Aria. Andantino gratioso",
+    "agree": 7
+   },
+   "D": {
+    "role": "pool",
+    "source": "123153",
+    "incipit": "1.1.1 Andantino grazioso",
+    "agree": 8
+   }
+  },
+  "outcome": "same",
+  "same": [
+   "B"
+  ],
+  "unsure": [],
+  "unanswered": [],
+  "reasons": {
+   "A": "G major descending 32nd runs D C B A | G G' ...; nothing like the anonymous E | (D# E F#) E q. D C# B A A G# F#",
+   "B": "E | (D# E F#) E q. D C# B A A G# F# | E D# D q. C# D E D C# B: identical in pitch and rhythm throughout B's length, with only the tuplet notation of D C# B differing",
+   "C": "upbeat C# D then E e. D E D C# B A A3, a different line and rhythm from the anonymous E | E q. D C# B A A5 G# F#",
+   "D": "upbeat C# D then F# E D C# B A G#, a different contour and rhythm from the anonymous E | E q. ... A A5 G# F#"
+  },
+  "notes_agreeing": {
+   "B": 19
+  }
+ }
+]

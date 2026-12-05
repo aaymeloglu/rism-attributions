@@ -1,0 +1,89 @@
+[
+ {
+  "item": "VXWGW",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "anonymous F q. F e C e. D s C D C Bb | A F F5 h E q; candidate rest E F# rest E D C# D | E A C# ... no agreement in contour or rhythm"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "candidate D E G F# G B C B A G, repeated figure; nothing like F F C D C D C Bb A F F E"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "F q. F e C e. D s C D C Bb | A F F h E q identical pitches and rhythm; only metre sign c/ vs c"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "continuous sixteenth scale runs F G F Eb D Bb C D...; anonymous opens with dotted quarter F F and dotted figure"
+   }
+  }
+ },
+ {
+  "item": "GVWHT",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "repeated Eb Eb Eb Eb Eb D then scale runs; anonymous rising Bb C D Eb F Bb | G F"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 11,
+    "reason": "Bb C D Eb F Bb | G F rest | Eb D Eb (triplet) D rest — identical, candidate continues with sequence"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "2/4, D F# D E F# G A D...; contour and rhythm unrelated"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "starts Bb C D Eb F then F q. Bb e | G q. F Eb D q. — same opening scale but in c/ with dotted rhythms, no triplet, no rests; diverges in rhythm after the opening figure"
+   }
+  }
+ },
+ {
+  "item": "FNKJQ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "D E F G | A A D D | E E F; anonymous G | C E. C G G. E | C6..."
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "G A B C D E F# G sixteenth run then D B; anonymous G q | C q E e. C s G q"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 18,
+    "reason": "G | C E. C G G. E | C. B A G C | B C D E | F. G A identical in pitch and rhythm (trill added)"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "G then F# G A B sixteenths, C q. B A; anonymous G | C q E e. C s — diverges at note 2"
+   }
+  }
+ },
+ {
+  "item": "GPSHV",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A q. D e B e. B s A e. G s; anonymous F A Bb | C Bb q. C e — unrelated"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "C | G C E F | G F E D C A in common time; anonymous 3/4 F A Bb | C Bb. C"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "A h B q | C# q B e C# e A q | C# h D q; anonymous F A Bb | C Bb. C | A C D | G h E — rhythm and contour differ"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "G B C | D C e D e B q | D E D C B; anonymous F A Bb | C Bb q. C e | A C D — share rising triad start only, then rhythm and contour differ"
+   }
+  }
+ }
+]

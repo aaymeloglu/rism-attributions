@@ -1,0 +1,66 @@
+[
+ {
+  "item": "MGGMV",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "anonymous D5 h D4 D4 | E F# G F# E | D5 F# F#; A has a 32nd-note upbeat A B C# then a descending scale in dotted pairs D D C# C# B B A A, nothing like the octave leap and stepwise rise"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "C major organ piece: C5 q rests C D E | F5 q rests F E D; detached quarters and rests, unrelated contour"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "2/4 in Eb: Eb5 Eb4 Eb4 with sextuplet runs E F G Ab G F; the anonymous octave drop is only vaguely similar, and rhythm and continuation differ"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "tenor Alleluia: rests, then A3 E4 E3 E3 F# G# | A G# A with figuration; contour and rhythm differ from D5 D4 D4 E F# G"
+   }
+  }
+ },
+ {
+  "item": "ZRMFS",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "3/8 piano: G#3 G#3 G#3 repeated, then B3 E4 B3 dotted; shares only a generic dotted-arpeggio figure, while the anonymous line is B B | B. D G D | B"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "soprano after 37 bars rest: Eb4 h F q | G h G | ... G Bb Eb Bb G; unrelated"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "tenor repeated F#3 e. F#3 s F#3 q | A D A F# F# F#; repeated-note figure, contour differs"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 10,
+    "reason": "B B | B. D G D | B q rest | rest | rest B B: identical in pitch and rhythm, and D continues with the same figure repeated"
+   }
+  }
+ },
+ {
+  "item": "NLHNX",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "G5 h F5 q | E5 q then sextuplet descent C6 B A G F E; anonymous is G | (g)F# q. E D. C | (g)B G. A B. C. The G-F-E start is generic and the rhythm diverges"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "Bb major: F G F Eb | D F D Bb F | F Bb F D Bb arpeggios; unrelated"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "4/4 vocal: F3 C4 C4 C4 F4 | E D C ...; different metre and contour"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "basso continuo D3 D4 C# D A F# A pattern; unrelated"
+   }
+  }
+ }
+]

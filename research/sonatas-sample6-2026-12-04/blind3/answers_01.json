@@ -1,0 +1,111 @@
+[
+ {
+  "item": "VVMDN",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "G major descending 32nd runs D C B A | G G' ...; nothing like the anonymous E | (D# E F#) E q. D C# B A A G# F#"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 19,
+    "reason": "E | (D# E F#) E q. D C# B A A G# F# | E D# D q. C# D E D C# B: identical in pitch and rhythm throughout B's length, with only the tuplet notation of D C# B differing"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "upbeat C# D then E e. D E D C# B A A3, a different line and rhythm from the anonymous E | E q. D C# B A A5 G# F#"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "upbeat C# D then F# E D C# B A G#, a different contour and rhythm from the anonymous E | E q. ... A A5 G# F#"
+   }
+  }
+ },
+ {
+  "item": "HLNHS",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "4/4 vocal A q. Bb C D Bb | C Bb A; contour and metre differ from the 3/4 anonymous C# D | E h F# | D h"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "same melody as A (A q. Bb C D Bb C Bb A); unrelated to the anonymous E h F# | D h line"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "tenor A q. Bb C D Bb | C Bb A in 4/4; unrelated to the anonymous"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 10,
+    "reason": "C# D | E h F# q | D h E e. D s | C# e. D/E s A q A q: identical except the sixteenth in bar 3 (D vs E)"
+   }
+  }
+ },
+ {
+  "item": "BMCQF",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C D C F q E | E Db D D q in F; unrelated to the anonymous E | E. F# E A - E"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "E | E. F# E A rest E | E. F# E B rest D | C# D E F# G# A: identical throughout"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "B q C | D q D E q E, a song melody in a different contour and rhythm"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "grace-note figure G F# G | A q A ... in G; does not match the anonymous E. F# E A pattern"
+   }
+  }
+ },
+ {
+  "item": "KLTJC",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "3/8 G C B C D | E D | F E: a different figure"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "choral Kyrie in long values, G w. F# E | F# D E F#; unrelated"
+   },
+   "C": {
+    "verdict": "unsure",
+    "reason": "pitches C B A | B G A B | C E D C | D B C D are identical to the anonymous, but in half and quarter notes against sixteenths, and not in uniform proportion (C h B q A q). This may be an augmented or reduced version of the same line, or a different setting"
+   },
+   "D": {
+    "verdict": "same",
+    "notes_agreeing": 14,
+    "reason": "A G# F# | G# E F# G# | A C# B A | B G# A B is exactly the anonymous C B A | B G A B | C E D C | D B C D a minor third lower, in sixteenths; only the first note is an eighth"
+   }
+  }
+ },
+ {
+  "item": "KHQMK",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "D F# G A D A then turn figures; no repeated-note pattern"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "G G | C h B C B C, a melodic line unlike the repeated G eighths"
+   },
+   "C": {
+    "verdict": "unsure",
+    "reason": "12 repeated eighths (D, a fifth above the anonymous G) followed by a lower-neighbour move C# D at the same point where the anonymous has F# G F# G. The rhythm there differs (q q against e s s e e), and the shared material is generic repeated notes, so this may be a different part of the same texture or unrelated"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "sixteenth-note oscillations E F E F ...; not repeated eighths"
+   }
+  }
+ }
+]

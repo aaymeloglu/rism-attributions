@@ -1,0 +1,109 @@
+[
+ {
+  "item": "RQXJV",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "F C | A Bb C C F E F G triplet figures in 4/4; anonymous is B C D G | F# G A in 2/4, no shared contour"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "vocal F# G A D | C# ... after rests; anonymous B C D G | F# G A then G (g) B A G F# E D C#; only a generic rising step shared"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "G q. then G F Eb D C Bb A in dotted 4/4 rhythm; anonymous rises B C D G F# G A"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "Eb q. F G F Eb D C | C B, minor-key descending line; unrelated to B C D G F# G A"
+   }
+  }
+ },
+ {
+  "item": "DPSQS",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "A C# B A G# G# A E with triplet figures in 4/4; anonymous D C# D E D E | F# q. D in 6/8"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "shares the neighbour figure D C# D E D E F# but in 4/4 sixteenths, then rests and D C# D F# D E D; anonymous continues F# q. D | B C# D A C# D"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "D C# D E D E is shared, then sequence F# E F# G F# G | A G A B A G in 4/4 sixteenths; anonymous has F# q. D q D | B C# D A C# D in 6/8"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "vocal F# G A D | C# D E | F# E D C# B A G# A; anonymous D C# D E D E | F# D | B C# D A C# D, different contour and metre"
+   }
+  }
+ },
+ {
+  "item": "NLPKM",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "G w G h | A G F G F E in F major vocal line; anonymous A D | E A B A G | F# E F# G# A"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "rest A D | E A B A G | F# E F# G# A | A G# | A: identical pitches and rhythm; only the final note length differs"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "A A Bb C# | D E F | G E D | C# A rising line; anonymous A D | E A B A G, different contour"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "bass line A B A B | C# A C# | D B E in a different rhythm; no match with A D | E A B A G"
+   }
+  }
+ },
+ {
+  "item": "MLFJV",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "vocal F# G A D | C# ... D E | F# E D C# B A G# A in 4/4; anonymous is sixteenth runs B C D E D, D E F# G D"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "repeated A A A A F# G A B and rests; anonymous begins with runs B C D E D | D E F# G A C B"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "A B C# D anacrusis figures, then D D C# D E F# G A B in 4/4; only a generic scale is shared"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "G q. G F Eb D C Bb A in a minor key; unrelated"
+   }
+  }
+ },
+ {
+  "item": "KJDWW",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C Bb Ab G F Db C in a minor key; anonymous B F#~ F# G F# E D C# B C# B A G"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "G q. G F Eb D C Bb A; different contour and rhythm"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 15,
+    "reason": "B F#~ F# G F# E D C# B rest C# B A | G F# E B: same pitches and rhythm; only the G is an eighth here against a sixteenth in the anonymous"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "G h~ G Ab G F | Eb D C G Ab F G Ab; unrelated to B F# G F# E D C#"
+   }
+  }
+ }
+]

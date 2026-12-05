@@ -1,0 +1,88 @@
+[
+ {
+  "item": "JTXBG",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C B | A B C E D C | B D G B D: a stepwise turn, then G-major arpeggios in 3/4; no single-note-then-arpeggio pattern like F# | A D F# A G | A C# E G F#"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "D E | F E D A G F | E G C E G: stepwise and broken-chord 3/4 figure, unrelated to the anonymous F#, arpeggio to G, arpeggio to F# pattern"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "D E | D E F# G A | B D G B D: rising scale then G-major arpeggios in 3/4, not the anonymous pattern"
+   },
+   "D": {
+    "verdict": "unsure",
+    "reason": "the degrees match the anonymous line throughout: D, F Bb D F, Eb, F A C Eb, D (3, 5 1 3 5, 4, 5 7 2 4, 3) against F#, A D F# A, G, A C# E G, F#. The rhythm does not: half notes and eighth-note arpeggios against a quarter, rests and sixteenth-note arpeggios. The shared figure is a stock arpeggiated texture"
+   }
+  }
+ },
+ {
+  "item": "ZDNFS",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "D C | B B B A B | D C A: some repeated-note likeness, but the rhythm (16ths in 2/4) and continuation differ from C Bb | A A A G A | C Bb G"
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "A | D D D | D C# F# E ...: a D-major repeated-note and figuration line, unrelated"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "A | B D C# B | A D F# | E A G: different contour from the anonymous C Bb A A A G A"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "F D C | F G F E | D C D C D E | F C: different contour and rhythm"
+   }
+  }
+ },
+ {
+  "item": "WLTVJ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "D Db | D D E | F D G | E C F: chant-like quarter notes, unrelated to F# G E | D C#"
+   },
+   "B": {
+    "verdict": "same",
+    "notes_agreeing": 12,
+    "reason": "F q. G e E q | D h C q | B A# B C D B | A h: same pitches and rhythm as the anonymous line, with a grace note added and the sharps missing from the key signature"
+   },
+   "C": {
+    "verdict": "different",
+    "reason": "repeated 16th-note figuration C B A B | C C C C D E F D, unrelated"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "F# h, G e, E h, D C#: the pitches start alike but the rhythm differs; then E D C# B A# F# diverges from B A# B C# D B | A"
+   }
+  }
+ },
+ {
+  "item": "MQSXZ",
+  "candidates": {
+   "A": {
+    "verdict": "different",
+    "reason": "C# D | E D E D C# B A A: a different figure and rhythm from G D C D E D ..."
+   },
+   "B": {
+    "verdict": "different",
+    "reason": "E C# D E D C# B | A: a vocal descending line, unrelated to the anonymous G D C D E turn figures"
+   },
+   "C": {
+    "verdict": "same",
+    "notes_agreeing": 30,
+    "reason": "G e, D C# D E turn, D e, D C# D E turn, D, B C D, B C D C B A, then the repeated bar: same as the anonymous line, with grace notes and the sextuplet written slightly differently"
+   },
+   "D": {
+    "verdict": "different",
+    "reason": "C# D | F# E D C# B A G# G# A: a different line and rhythm"
+   }
+  }
+ }
+]

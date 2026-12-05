@@ -1,0 +1,65 @@
+[
+ {
+  "anon_id": "806350659",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–B♭ major; Manuscript copy; GB-Lbl Add. 39815",
+  "composer": "Hummel, Johann Nepomuk (1778-1837)",
+  "attribution": "secure",
+  "note": "This London keyboard sonata in B flat is the Hummel sonata of a Brno copy (RISM 553013346, CZ-Bu RKPMus-0736.914): the Allegro moderato (1.1.1) matches for all 9 notes, the Andante con Variazioni (1.2.1) for all 7 of the Brno incipit (Brno dots the eighths), and the Rondo (1.3.1) for all 16 of the Brno incipit, rhythm included. The Allegro's opening is also returned under other composers; the Andante and Rondo are Hummel's alone.",
+  "comparators": [
+   {
+    "id": "553013346",
+    "label": "Sonatas–B♭ major; Manuscript copy; CZ-Bu RKPMus-0736.914",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "551002614",
+  "genre": "sonatas",
+  "anon_label": "Sonatine–G major; Manuscript copy; CZ-Pu 59 R 1334",
+  "composer": "Müller, Christian Gottlieb (1800-1863)",
+  "attribution": "work-only",
+  "note": "The 'Thema con Variazioni' of this Prague sonatina (incipit 1.3.1, 2/4) is Christian Gottlieb Müller's song 'Mein Thüringen' (RISM 464131307, Müller's autograph, the voice, incipit 1.1.2): all 15 notes of the song's incipit agree a fourth higher, with the song's note values mostly doubled, and the second variation (1.5.1) keeps them. The sonatina's other movements (1.1.1, 1.2.1) are not in the song: the theme is Müller's, the variations' author is not known.",
+  "comparators": [
+   {
+    "id": "464131307",
+    "label": "Mein Thüringen–C major; Autograph manuscript; D-B Mus.ms.autogr. Müller, C. G. 71 M (4)",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "450025162",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–B♭ major; Manuscript copy; D-Hs M A/2864 (Nr. 1)",
+  "composer": "Nicolai, Valentin (1743c-1798c)",
+  "attribution": "secure",
+  "note": "No. 1 of this Hamburg collection of keyboard pieces and songs (incipit 1.1.1, Allegro moderato) is Valentin Nicolai's B flat sonata in Cologne (RISM 450061216, D-KNh R 645, incipit 1.1.1): all 11 notes of the Hamburg incipit agree, grace note and dotted rhythm included.",
+  "comparators": [
+   {
+    "id": "450061216",
+    "label": "Sonatas–B♭ major; Manuscript copy; D-KNh R 645",
+    "references": []
+   }
+  ]
+ },
+ {
+  "anon_id": "469388807",
+  "genre": "sonatas",
+  "anon_label": "Sonatas–A major; Manuscript copy; D-Bsa SA 3888 (7)",
+  "composer": "Pichler",
+  "attribution": "name-only",
+  "note": "This Berlin 'Sonata 7.' (incipit 1.1.1, Allemande) matches the Allemande of a Dresden trio sonata (RISM 212002046, D-Dl Mus.2-Q-2,5, GroT 4647-A, incipit 1.1.1) for 14 of the Berlin incipit's 15 notes, rhythm included; the last note is E where Dresden has F sharp. Dresden is headed only 'Pichler', and RISM's identification with Johann Melchior Pichler is conjectural.",
+  "comparators": [
+   {
+    "id": "212002046",
+    "label": "Sonatas–A major; Manuscript copy; GroT 4647-A; D-Dl Mus.2-Q-2,5",
+    "references": [
+     "Flauto traverso und Flauto dolce in den Triosonaten des 18. Jahrhunderts (4 vol.): Ein thematisches Verzeichnis. [GroT, 4647-A]",
+     "Studi Vivaldiani: rivista annuale dell'Istituto Italiano Antonio Vivaldi della Fondazione Giorgio Cini [ÁgústssonL 2017, p.20]"
+    ]
+   }
+  ]
+ }
+]
