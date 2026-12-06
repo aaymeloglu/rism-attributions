@@ -55,7 +55,7 @@
       row.hidden = !matches;
       if (matches) visible++;
     });
-    count.textContent = `Showing ${visible} of ${rows.length} copies. Bubble counts are totals for this table.`;
+    count.textContent = `Showing ${visible} of ${rows.length} copies. Filter counts are for the whole table.`;
     empty.hidden = visible !== 0;
     fitNotes();
   }

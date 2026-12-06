@@ -344,7 +344,7 @@ def results_section(data, genre_labels):
         '<th scope="col" data-col="6" aria-sort="descending" title="Day the match was first recorded as same music or probable">Identified</th>'
         '<th scope="col">Explanation</th></tr></thead><tbody>'
         + "".join(rows) + '</tbody></table></div>'
-        '<p id="no-results" hidden>No copies match these filters. Select another bubble or reset the filters.</p></section>')
+        '<p id="no-results" hidden>No copies match these filters. Choose another filter or reset the filters.</p></section>')
 
 
 def build():
