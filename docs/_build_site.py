@@ -32,11 +32,14 @@ STYLE = """
 * { box-sizing:border-box; }
 body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.5; }
 .wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
-h1 { font-family:var(--serif); font-size:34px; font-weight:600; letter-spacing:-.01em; line-height:1.15; margin:8px 0 6px; }
+h1 { font-family:var(--serif); font-size:34px; font-weight:600; letter-spacing:-.01em; line-height:1.15; margin:8px 0 6px; overflow-wrap:anywhere; }
 h2 { font-family:var(--serif); font-size:24px; font-weight:600; margin:32px 0 10px; }
 h3 { font-family:var(--serif); font-size:19px; margin:24px 0 8px; }
 p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
 a { color:var(--accent); }
+.skip { position:absolute; left:8px; top:-60px; z-index:10; padding:8px 12px; background:var(--surface); color:var(--ink); border:1px solid var(--rule); }
+.skip:focus { top:8px; outline:2px solid var(--accent); outline-offset:3px; }
+main:focus { outline:none; }
 .scroll { overflow-x:auto; }
 table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
 table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
@@ -50,10 +53,10 @@ ul.flags { font-size:14px; color:var(--muted); }
 .credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
 .mv { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:10px 0 22px; }
 .mv > div { background:var(--surface); border:1px solid var(--rule); padding:10px 12px; min-width:0; }
-.mv h4 { margin:0 0 4px; font-size:13px; color:var(--muted); font-weight:600; }
+.mv h3 { margin:0 0 4px; font-family:var(--sans); font-size:13px; color:var(--muted); font-weight:600; }
 .score { min-height:40px; filter:var(--notation); }
 .score svg { max-width:100%; height:auto; }
-code.pae { display:block; font-family:var(--mono); font-size:12px; color:var(--muted); word-break:break-all; margin-top:6px; }
+code.pae { display:block; font-family:var(--mono); font-size:12px; color:var(--muted); word-break:break-all; overflow-wrap:anywhere; margin-top:6px; }
 .agree { font-size:14px; margin:18px 0 4px; }
 details { margin:18px 0; } summary { cursor:pointer; color:var(--accent); }
 @media (max-width:700px) { body { font-size:16px; } .mv { grid-template-columns:1fr; } table.idx td { padding:8px; } }
@@ -67,6 +70,8 @@ document.addEventListener('DOMContentLoaded', function() {{
     tk.setOptions({{inputFrom:'pae', scale:32, pageWidth:1400, adjustPageHeight:true, header:'none', footer:'none', breaks:'none'}});
     document.querySelectorAll('.score[data-pae]').forEach(function(el) {{
       try {{ el.innerHTML = tk.renderData(el.dataset.pae, {{}}); }} catch (e) {{ el.textContent = '(could not render)'; }}
+      // The container is the named image; the drawing inside it is not read out glyph by glyph.
+      el.querySelectorAll('svg').forEach(function(svg) {{ svg.setAttribute('aria-hidden', 'true'); }});
     }});
   }};
 }});
@@ -135,8 +140,8 @@ def page(title, body, crumbs="", depth=0, results=False):
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title><link rel="icon" type="image/svg+xml" href="{up}favicon.svg"><style>{STYLE}</style>{extra}</head>
-<body{' class="results-page"' if results else ''}><div class="wrap">{crumbs.replace('HREF_UP', up)}{body}
-<p class="credit">Catalogue data and incipits come from <a href="https://rism.online/">RISM</a> (Répertoire International des Sources Musicales), CC BY 4.0. Incipits are rendered with <a href="https://www.verovio.org/">Verovio</a>. Source and data: <a href="{REPO}">{REPO}</a>.</p>
+<body{' class="results-page"' if results else ''}><a class="skip" href="#main">Skip to content</a><div class="wrap">{crumbs.replace('HREF_UP', up)}<main id="main" tabindex="-1">{body}</main>
+<footer><p class="credit">Catalogue data and incipits come from <a href="https://rism.online/">RISM</a> (Répertoire International des Sources Musicales), CC BY 4.0. Incipits are rendered with <a href="https://www.verovio.org/">Verovio</a>. Source and data: <a href="{REPO}">{REPO}</a>.</p></footer>
 </div></body></html>
 """
 
@@ -159,8 +164,12 @@ def pae_string(p):
     return f"@clef:{p['clef']}\n@keysig:{p['keysig']}\n@timesig:{p['timesig']}\n@data:{expand_repeats(p['data'])}"
 
 
-def score(p):
-    return f'<div class="score" data-pae="{html.escape(pae_string(p))}"></div><code class="pae">{html.escape(p["data"])}</code>'
+def score(p, name):
+    """One incipit: the container Verovio draws into, named for screen readers, and the Plaine & Easie
+    code as its text. `name` says whose incipit it is."""
+    label = html.escape(f"Incipit in music notation: {name}")
+    return (f'<div class="score" role="img" aria-label="{label}" data-pae="{html.escape(pae_string(p))}"></div>'
+            f'<code class="pae">{html.escape(p["data"])}</code>')
 
 
 def evidence(lead, compact=False):
@@ -228,21 +237,24 @@ def record_page(r):
             text = f" · “{html.escape(p['text'])}”" if p.get("text") else ""
             parts.append(f"<p class='agree'><b>{html.escape(p['incipit'])}</b>{voice}{text} "
                          f"<span class='where'>· {pair_caption(p)}</span></p>")
-            left = f"<div><h4>Anonymous copy</h4>{score(p['anon'])}</div>"
+            part = p["incipit"] + (f", {p['voice']}" if p.get("voice") else "")
+            left = f"<div><h3>Anonymous copy</h3>{score(p['anon'], f'anonymous copy, {part}')}</div>"
             if p.get("match"):
                 m = p["match"]
                 mvoice = f" · {html.escape(m['voice'])}" if m.get("voice") else ""
                 others = "".join(f"<br>also <a href='{RISM}{w['source']}'>RISM {w['source']}</a> {html.escape(w['source_inc'])}"
                                  for w in p.get("witnesses", [])[:4])
-                right = (f"<div><h4>{html.escape(lead['composer'].split(' (')[0])} · <a href='{RISM}{m['source']}'>RISM {m['source']}</a> "
-                         f"{html.escape(m['incipit'])}{mvoice}</h4>{score(m)}<p class='where'>{others[4:] if others else ''}</p></div>")
+                name = f"{lead['composer'].split(' (')[0]}, RISM {m['source']} {m['incipit']}" + (f", {m['voice']}" if m.get("voice") else "")
+                right = (f"<div><h3>{html.escape(lead['composer'].split(' (')[0])} · <a href='{RISM}{m['source']}'>RISM {m['source']}</a> "
+                         f"{html.escape(m['incipit'])}{mvoice}</h3>{score(m, name)}<p class='where'>{others[4:] if others else ''}</p></div>")
             else:
-                right = "<div><h4>Attributed copies</h4><p class='where'>No encoded incipit matches this one.</p></div>"
+                right = "<div><h3>Attributed copies</h3><p class='where'>No encoded incipit matches this one.</p></div>"
             parts.append(f"<div class='mv'>{left}{right}</div>")
-    crumbs = ('<div class="crumbs"><a href="HREF_UPdocumented.html">Already documented</a> · '
-              '<a href="HREF_UPindex.html">Main results</a></div>' if already_documented(r)
-              else '<div class="crumbs"><a href="HREF_UPindex.html">Main results</a></div>')
-    return page(f"{r['shelfmark']} · RISM attributions", "".join(parts) + RENDER_JS, crumbs, depth=1)
+    crumbs = ('<nav class="crumbs" aria-label="Breadcrumb"><a href="HREF_UPdocumented.html">Already documented</a> · '
+              '<a href="HREF_UPindex.html">Main results</a></nav>' if already_documented(r)
+              else '<nav class="crumbs" aria-label="Breadcrumb"><a href="HREF_UPindex.html">Main results</a></nav>')
+    # Shelfmarks repeat ("Print", or two works in one volume); the RISM number makes the title unique.
+    return page(f"{r['shelfmark']} · RISM {r['id']} · RISM attributions", "".join(parts) + RENDER_JS, crumbs, depth=1)
 
 
 def already_documented(record):
@@ -434,7 +446,7 @@ def build():
         + results_section(documented_data, genre_labels))
     (DOCS / "documented.html").write_text(page(
         "Already documented · RISM attributions", documented_body,
-        '<div class="crumbs"><a href="index.html">Main results</a></div>', results=True))
+        '<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Main results</a></nav>', results=True))
     shown_conc = [c for c in conc if c["verdict"] in ("same", "probable")]
     crows = "".join(
         f'<tr><td><a href="{RISM}{c["a"]}">{html.escape(c["a_label"])}</a></td><td><a href="{RISM}{c["b"]}">{html.escape(c["b_label"])}</a></td>'
@@ -448,8 +460,9 @@ def build():
         "on two or more differently numbered incipits (at least eight pitches each), each pair compared by eye. Each is "
         "probably two copies of one work; naming either copy's composer would name both. Automatic candidates judged "
         "not to be the same music are recorded but not listed.</p>"
-        '<div class="scroll"><table class="idx"><tr><th>Anonymous copy</th><th>Matches anonymous copy</th><th>Incipits</th><th>Verdict</th></tr>'
-        + crows + "</table></div>", '<div class="crumbs"><a href="index.html">All results</a></div>'))
+        '<div class="scroll"><table class="idx"><thead><tr><th scope="col">Anonymous copy</th><th scope="col">Matches anonymous copy</th>'
+        '<th scope="col">Incipits</th><th scope="col">Verdict</th></tr></thead><tbody>'
+        + crows + "</tbody></table></div>", '<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All results</a></nav>'))
     (DOCS / ".nojekyll").write_text("")
 
 
