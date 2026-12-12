@@ -331,6 +331,21 @@ def test_site_is_up_to_date():
         assert {p.relative_to(dst) for p in (dst / "docs").rglob("*.html")} == {p.relative_to(ROOT) for p in (ROOT / "docs").rglob("*.html")}
 
 
+def test_pages_are_navigable_without_sight():
+    """Every page has a skip link to its one main landmark, a title no other page has, and headings
+    that never skip a level. On record pages each incipit is an image with a name, since the notation
+    is drawn in the browser and has no text of its own."""
+    titles = {}
+    for p in (ROOT / "docs").rglob("*.html"):
+        text = p.read_text()
+        assert text.count("<main ") == 1 and '<a class="skip" href="#main">' in text and 'id="main"' in text, p
+        titles.setdefault(re.search(r"<title>(.*?)</title>", text).group(1), []).append(p.name)
+        levels = [int(n) for n in re.findall(r"<h([1-6])[ >]", text)]
+        assert levels[0] == 1 and all(b - a <= 1 for a, b in zip(levels, levels[1:])), (p, levels[:12])
+        assert text.count('<div class="score"') == len(re.findall(r'<div class="score" role="img" aria-label="[^"]+"', text)), p
+    assert not {t: ps for t, ps in titles.items() if len(ps) > 1}
+
+
 def test_reviewed_incipits_point_at_real_pairs():
     """Each row of data/reviewed_incipits.csv must name a lead and one of its anonymous incipits,
     so an override cannot silently go stale."""

@@ -19,13 +19,17 @@
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'note-toggle';
-      button.textContent = 'Show all';
-      button.setAttribute('aria-expanded', 'false');
-      button.addEventListener('click', () => {
-        const openNow = note.classList.toggle('open');
-        button.textContent = openNow ? 'Show less' : 'Show all';
+      // The visible text is the same in every row, so the accessible name adds which copy it is.
+      const row = note.closest('tr');
+      const copy = `${row.querySelector('.copy-link').textContent}, RISM ${row.querySelector('.rism-id').textContent.trim()}`;
+      const label = openNow => {
+        const text = openNow ? 'Show less' : 'Show all';
+        button.textContent = text;
+        button.setAttribute('aria-label', `${text} of the explanation for ${copy}`);
         button.setAttribute('aria-expanded', String(openNow));
-      });
+      };
+      label(false);
+      button.addEventListener('click', () => label(note.classList.toggle('open')));
       note.after(button);
     });
   }
